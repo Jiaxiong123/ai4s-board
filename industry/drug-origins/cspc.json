@@ -1,0 +1,775 @@
+{
+  "cspc": {
+    "syh2053": {
+      "name": "SYH2053",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-11-30",
+          "text": "公司称 SYH2053 注射液获中国临床试验批准。它是集团第一个获准做临床试验的 siRNA，靶点是 PCSK9，用 GalNAc 送到肝脏",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---syh2053-injection-(sirna-drug)-obtains-clinical-trial-approval.html"
+        }
+      ],
+      "basis": "公司称，临床前药效持续时间长于同类型 siRNA",
+      "brief": {
+        "intro": "肝脏靶向PCSK9 siRNA，治高胆固醇血症。",
+        "problem": "血脂需要长期压低",
+        "problemNote": "同类型药药效不够久",
+        "what": "公司称，它是双链 siRNA，用 GalNAc 偶联送到肝脏，抑制 PCSK9。适应症是成人原发性高胆固醇血症或混合型血脂异常。公司称，全序列化学修饰让基因沉默更持久。",
+        "design": [
+          "做成双链 siRNA，用 GalNAc 偶联，把药送到肝脏。",
+          "公司称用全序列化学修饰，让沉默比同类型 siRNA 更持久。",
+          "靶点选 PCSK9，用于原发性高胆固醇血症或混合型血脂异常。"
+        ],
+        "innovation": "公司称，这是集团第一个获准做临床试验的 siRNA，临床前药效持续时间长于同类型产品。",
+        "summary": "",
+        "indication": "原发性高胆固醇血症或混合型血脂异常",
+        "indications": [
+          {
+            "en": "primary hypercholesterolaemia or mixed dyslipidaemia",
+            "zh": "原发性高胆固醇血症或混合型血脂异常"
+          }
+        ]
+      }
+    },
+    "sys6043": {
+      "name": "SYS6043",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-12-20",
+          "text": "中国获准开展晚期实体瘤临床试验。当时的公告只写结合肿瘤表面的特定受体，没有点名靶点。公司称按 1 类治疗用生物制品申报，专利已提交",
+          "url": "https://en.e-cspc.com/news/sys6043-(antibody-drug-conjugate)-obtains-clinical-trial-approval.html"
+        },
+        {
+          "date": "2026-06-02",
+          "text": "公司在 2026 年 ASCO 口头报告 1 期。截至 2026 年 3 月 31 日入组 627 人，533 人可评价，客观缓解率 41.8%，疾病控制率 81.4%，中位缓解持续时间 6.9 个月。单臂，没有对照",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---phase-i-clinical-study-data-of-novel-b7-h3-antibody-drug-conjugate-sys6043-presented-in-an-oral-session-at-the-2026-asco-annual-meeting.html"
+        },
+        {
+          "date": "2026-07-02",
+          "text": "中国授予突破性治疗，用于铂耐药卵巢癌、原发性腹膜癌和输卵管癌的单药。公司称无进展生存较非铂单药化疗和 mirvetuximab soravtansine 更持久，但没有给出风险比",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---sys6043-granted-breakthrough-therapy-designation-in-china-for-the-treatment-of-platinum-resistant-ovarian-cancer,-primary-peritoneal-carcinoma-and-fallopian-tube-cancer.html"
+        }
+      ],
+      "basis": "公司称靶点是 B7-H3。突破性治疗公告拿非铂单药化疗和 mirvetuximab soravtansine 做比较，没有给出风险比",
+      "sources": [
+        "https://en.e-cspc.com/news/voluntary-announcement---phase-i-clinical-study-data-of-novel-b7-h3-antibody-drug-conjugate-sys6043-presented-in-an-oral-session-at-the-2026-asco-annual-meeting.html"
+      ],
+      "brief": {
+        "intro": "B7-H3抗体偶联药，治多种实体瘤。",
+        "problem": "晚期实体瘤仍会进展",
+        "problemNote": "铂耐药后选择很少",
+        "what": "公司称，它是人源化单抗偶联药，靶向 B7-H3。载荷是拓扑异构酶 I 抑制剂，药物抗体比大约 6，连接子可裂解。公司称 B7-H3 在多种肿瘤里高表达，在正常组织里表达很少。",
+        "design": [
+          "做成靶向 B7-H3 的人源化抗体偶联药，载荷用拓扑异构酶 I 抑制剂。",
+          "公司称药物抗体比大约 6，并做了 Fcγ 受体沉默和可裂解连接子，用来降低脱靶毒性。"
+        ],
+        "innovation": "公司称采用 Fcγ 受体沉默。突破性治疗公告称，在铂耐药卵巢癌、原发性腹膜癌和输卵管癌里，无进展生存比非铂单药化疗和 mirvetuximab soravtansine 更持久，但没有给出风险比。",
+        "summary": "",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "advanced solid tumors",
+            "zh": "晚期实体瘤"
+          },
+          {
+            "en": "platinum-resistant ovarian cancer, primary peritoneal carcinoma and fallopian tube cancer",
+            "zh": "铂耐药卵巢癌、原发性腹膜癌和输卵管癌"
+          }
+        ]
+      }
+    },
+    "sys6010": {
+      "name": "SYS6010",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-08-26",
+          "text": "公司称 3 期 SYNSTAR-01（NCT06927986）达到预设的无进展生存终点。独立评审的无进展生存优于含铂化疗，总生存有获益趋势。公告没有风险比和绝对差值",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---phase-iii-clinical-study-of-sys6010-for-egfr-mutated-locally-advanced-or-metastatic-nsclc-following-failure-of-egfr-tki-therapy-meets-pre-specified-primary-endpoint.html"
+        },
+        {
+          "date": "2026",
+          "text": "Cancer Cell 发表 1 期 ChiCTR2300072141：236 名非小细胞肺癌患者，EGFR 突变且用过靶向药和铂类后客观缓解率 34.7%，中位无进展生存 7.6 个月，中位总生存 19.4 个月",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42594871/"
+        }
+      ],
+      "basis": "公司称，它是人源化抗 EGFR 抗体经可裂解连接子偶联拓扑异构酶 I 抑制剂。3 期对照是含铂化疗",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42594871/"
+      ],
+      "brief": {
+        "intro": "EGFR抗体偶联药，治非小细胞肺癌。",
+        "problem": "靶向药耐药后难治",
+        "problemNote": "耐药后化疗获益有限",
+        "what": "公司称，它是人源化抗 EGFR 抗体偶联药，载荷是拓扑异构酶 I 抑制剂，连接子可裂解。抗体结合肿瘤细胞表面的 EGFR，进入细胞后释放载荷。",
+        "design": [
+          "用人源化抗 EGFR 单抗，经可裂解连接子偶联拓扑异构酶 I 抑制剂。",
+          "公司称，结合 EGFR 后内化，在细胞内释放载荷。"
+        ],
+        "innovation": "公司称，这是集团自研的 EGFR 抗体偶联药，3 期对照是 EGFR 靶向药失败后的含铂化疗。",
+        "summary": "236 名非小细胞肺癌患者接受治疗。6.4 mg/kg 出现 1 次剂量限制毒性，扩展剂量是 4.2、4.5 和 4.8 mg/kg。治疗相关不良反应任何级别 99.6%，3 级及以上 57.2%。3 级及以上中性粒细胞减少 30.9%，白细胞减少 25.0%，血小板减少 17.4%。EGFR 突变、已用靶向药和铂类后的客观缓解率 34.7%，只用过靶向药的是 45.7%。野生型鳞癌 20.0%，野生型非鳞癌 35.7%。前一组中位无进展生存 7.6 个月，中位总生存 19.4 个月。这是单臂 1 期。公司称 3 期无进展生存优于含铂化疗，但没有公布风险比。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "EGFR-mutated locally advanced or metastatic non-small cell lung cancer",
+            "zh": "EGFR 突变的局部晚期或转移性非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "ammoxetine": {
+      "name": "Ammoxetine",
+      "aliases": [
+        "HA1406"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-07-27",
+          "text": "公司称 3 期 HA1406-007 达到主要终点。第 8 周 MADRS 相对基线的变化优于安慰剂（P<0.0001），数值上优于阳性对照。公告没有给出评分差值",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---phase-iii-clinical-trial-of-ammoxetine-hydrochloride-enteric-coated-tablets-(ha1406)-for-the-treatment-of-patients-with-depression-met-the-primary-endpoint.html"
+        },
+        {
+          "date": "2025",
+          "text": "JAMA Network Open 发表 2 期 NCT05762458：239 人，8 周 MADRS 最小二乘均值变化，40 mg 为 -16.7，60 mg 为 -16.6，安慰剂为 -13.5",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40982284/"
+        }
+      ],
+      "basis": "论文把它鉴定为血清素和去甲肾上腺素再摄取抑制剂。2016 年动物实验用度洛西汀做阳性对照",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/40982284/",
+        "https://pubmed.ncbi.nlm.nih.gov/27424654/",
+        "https://pubmed.ncbi.nlm.nih.gov/33482315/"
+      ],
+      "brief": {
+        "intro": "口服 SNRI，治抑郁症。",
+        "problem": "不少患者反应不好",
+        "problemNote": "有的药起效慢或副作用大",
+        "what": "它抑制血清素和去甲肾上腺素再摄取。论文称，这两种递质和抑郁症状有关，抑制再摄取可以提高突触间隙里的水平。公司称它做成肠溶片。",
+        "design": [
+          "论文给出结构为 (±)-3-(benzo[d][1,3]dioxol-4-yloxy)-N-methyl-3-(thiophen-2-yl)propan-1-amine。",
+          "论文称它是血清素和去甲肾上腺素再摄取抑制剂，并在小鼠和大鼠疼痛模型里与度洛西汀比较。"
+        ],
+        "innovation": "论文称，它对血清素和去甲肾上腺素转运体的抑制更强，并减少不良反应和肝毒性。公司称 3 期有阳性对照，但没有公布和阳性药的评分差。",
+        "summary": "239 名患者分到 40 mg（80 人）、60 mg（80 人）和安慰剂（79 人）。8 周时 MADRS 最小二乘均值变化，40 mg 是 -16.7，60 mg 是 -16.6，安慰剂是 -13.5。与安慰剂的差是 -3.3（97.3% 置信区间 -6.3 到 -0.3）和 -3.1（97.3% 置信区间 -6.2 到 0.0）。60 mg 组 85.0% 出现治疗期不良事件，40 mg 组 78.8%，安慰剂 60.8%。每组大约 80 人，只看了 8 周。公司称 3 期已达到主要终点，但公告没有给出评分差值。",
+        "indication": "抑郁症",
+        "indications": [
+          {
+            "en": "major depressive disorder",
+            "zh": "抑郁症"
+          }
+        ]
+      }
+    },
+    "hb1801": {
+      "name": "Docetaxel",
+      "aliases": [
+        "HB1801",
+        "Taxotere"
+      ],
+      "approved": {
+        "date": "1996-05-14",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020449"
+      }
+    },
+    "sirolimus": {
+      "name": "Sirolimus",
+      "aliases": [
+        "Rapamune",
+        "HB1901"
+      ],
+      "approved": {
+        "date": "1999-09-15",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021083"
+      }
+    },
+    "aprocitentan": {
+      "name": "Aprocitentan",
+      "aliases": [
+        "SYH9108",
+        "Tryvio"
+      ],
+      "approved": {
+        "date": "2024-03-19",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217686"
+      }
+    },
+    "cm326": {
+      "name": "CM326",
+      "aliases": [],
+      "kind": "引进",
+      "from": "成都康诺亚研发的 TSLP 抗体",
+      "history": [
+        {
+          "date": "2025",
+          "text": "Nature Communications 发表鼻息肉 1b/2a 期 NCT05324137：嗜酸性患者里，每 2 周 220 mg 相对安慰剂，第 16 周鼻息肉评分平均差 -1.2",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41022848/"
+        },
+        {
+          "date": "2025",
+          "text": "BioDrugs 发表从临床前到健康人 1 期的研究。论文称体外活性高于 tezepelumab，22 到 880 mg 药代呈线性",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40185989/"
+        }
+      ],
+      "basis": "已上市的 TSLP 抗体 tezepelumab。论文称 CM326 在体外阻断 2 型炎症的活性更高",
+      "sources": [
+        "https://en.e-cspc.com/healthcare-pipelines/",
+        "https://pubmed.ncbi.nlm.nih.gov/41022848/",
+        "https://pubmed.ncbi.nlm.nih.gov/40185989/"
+      ],
+      "brief": {
+        "intro": "抗TSLP抗体，治慢性鼻窦炎伴鼻息肉。",
+        "problem": "鼻息肉控制不住",
+        "problemNote": "现有药对部分人不够",
+        "what": "它是抗 TSLP 的人源化单抗。论文称 TSLP 推动 2 型炎症。阻断它以后，血液和组织里的嗜酸性粒细胞下降，血浆 IL-13 和 IL-5 也下降。",
+        "design": [
+          "做成抗 TSLP 的人源化单抗。",
+          "论文称体外阻断 2 型炎症的活性高于 tezepelumab，并在过敏的食蟹猴里看了药效。"
+        ],
+        "innovation": "石药管线称，它由成都康诺亚研发，是当时中国第一个进入临床的 TSLP 抗体。论文称体外活性高于 tezepelumab。",
+        "summary": "84 名未控制的慢性鼻窦炎伴鼻息肉患者入组。每 2 周 220 mg 的 40 人对照安慰剂 20 人。嗜酸性患者第 16 周鼻息肉评分平均差 -1.2（95% 置信区间 -2.3 到 -0.1），P = 0.04。摘要没有给出这个亚组的人数。事后分析里，基线 TSLP 高于 330 fg/mL 的差值是 -1.75（95% 置信区间 -3.06 到 -0.44）。64 周内的治疗期不良事件都是轻度或中度。安慰剂每 4 周组只有 4 人。",
+        "indication": "慢性鼻窦炎伴鼻息肉",
+        "indications": [
+          {
+            "en": "chronic rhinosinusitis with nasal polyps",
+            "zh": "慢性鼻窦炎伴鼻息肉"
+          },
+          {
+            "en": "asthma",
+            "zh": "哮喘"
+          }
+        ]
+      }
+    },
+    "sys6002": {
+      "name": "SYS6002",
+      "aliases": [
+        "CRB-701"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-10-28",
+          "text": "中国获准开展晚期实体瘤临床试验。当时的公告只写结合肿瘤表面的特定受体",
+          "url": "https://en.e-cspc.com/news/antibody-drug-conjugate-sys6002-obtains-clinical-trial-approval.html"
+        },
+        {
+          "date": "2024-02-21",
+          "text": "首次人体研究在 ASCO-GU 以壁报 B622 公布，复旦大学附属肿瘤医院叶定伟、张剑参加。网页没有写客观缓解率",
+          "url": "https://en.e-cspc.com/news/first-human-study-of-cspc-s-sys6002-presented-at-asco-gu.html"
+        },
+        {
+          "date": "2024-12-04",
+          "text": "公司称 FDA 授予快速通道，用于复发或转移性宫颈癌。Corbus 经集团授权开发。美国和欧洲 1 期 NCT06265727 剂量递增已完成入组，公告没有客观缓解率",
+          "url": "https://en.e-cspc.com/news/crb-701-(sys6002)-granted-fast-track-designation-by-the-u.s.-fda.html"
+        },
+        {
+          "date": "2026",
+          "text": "Cancer Research Communications 发表临床前研究：药物抗体比为 2 的 Nectin-4 抗体偶联药，血浆稳定性高于 enfortumab vedotin",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42636059/"
+        }
+      ],
+      "basis": "已上市的 Nectin-4 抗体偶联药 enfortumab vedotin。论文用它做临床前对照",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42636059/"
+      ],
+      "brief": {
+        "intro": "Nectin-4抗体偶联药，治实体瘤。",
+        "problem": "尿路上皮癌会复发",
+        "problemNote": "已上市同类药不够稳",
+        "what": "它靶向 Nectin-4。论文称 Nectin-4 在多种肿瘤里高表达。抗体带着 MMAE 进入细胞，连接子裂开后释放载荷，杀死肿瘤细胞。",
+        "design": [
+          "用微生物转谷氨酰胺酶，把两分子 MMAE 经可裂解连接子接到抗 Nectin-4 抗体上。",
+          "论文称抗体亲和力高、选择性高，药物抗体比是 2。"
+        ],
+        "innovation": "论文称，它在血浆里比 enfortumab vedotin 更稳定，游离 MMAE 更少，半衰期大约长 2 倍，猴里的安全窗至少高 2 倍。公司称定点偶联。",
+        "summary": "论文称，在 PC-3-NECTIN4、MDA-MB-468、HT1376 和膀胱癌 PDX BL0597 里，抗肿瘤作用与 enfortumab vedotin 相当或更强。半衰期大约长 2 倍，猴里的安全窗至少高 2 倍。这些是临床前数据。公司称美国和欧洲 1 期剂量递增已经入组完成，公告没有客观缓解率。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "advanced solid tumors",
+            "zh": "晚期实体瘤"
+          },
+          {
+            "en": "relapsed or refractory metastatic cervical cancer",
+            "zh": "复发或难治的转移性宫颈癌"
+          }
+        ]
+      }
+    },
+    "tg103": {
+      "name": "TG103",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023",
+          "text": "单次递增 1 期发表：TG103 是 GLP-1/Fc 融合蛋白，健康人剂量 3、7.5、15、22.5 mg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37062422/"
+        },
+        {
+          "date": "2024-05-29",
+          "text": "BMC Medicine 发表超重或肥胖、无糖尿病的 1b 期 NCT04855292：48 人，12 周平均体重下降 5.65、5.35 和 5.13 kg，安慰剂 1.37 kg",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38807146/"
+        }
+      ],
+      "basis": "论文称它是 GLP-1 类似物，也是 GLP-1/Fc 融合蛋白",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38807146/",
+        "https://pubmed.ncbi.nlm.nih.gov/37062422/",
+        "https://en.e-cspc.com/healthcare-pipelines/"
+      ],
+      "brief": {
+        "intro": "每周一次GLP-1类似物，治肥胖。",
+        "problem": "肥胖需要长期减重",
+        "problemNote": "要靠每周用药来维持",
+        "what": "论文称，它是 GLP-1 类似物，也是 GLP-1/Fc 融合蛋白。GLP-1 受体激动后会降低食欲、延缓胃排空。每周皮下注射一次。",
+        "design": [
+          "论文称做成 GLP-1/Fc 融合蛋白。",
+          "单次递增从 3 mg 做到 22.5 mg，多次给药研究每周 15.0、22.5 和 30.0 mg。"
+        ],
+        "innovation": "论文称半衰期 110 到 116 小时，可以每周给药一次。打开的资料没有把它和已上市的 GLP-1 药做头对头比较。",
+        "summary": "48 人随机分到每周 15.0、22.5、30.0 mg 和安慰剂，每组 12 人，没有生活方式干预。12 周平均体重下降 5.65、5.35 和 5.13 kg，安慰剂下降 1.37 kg。到第 85 天，各剂量组体重下降百分比的最小二乘均值都超过 5%，相对安慰剂 p < 0.05。没有严重不良事件、死亡或停药。每组只有 12 人，只看了 12 周。糖尿病和肥胖的 3 期登记已经完成，打开的资料里没有顶线数字。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "overweight or obesity",
+            "zh": "超重或肥胖"
+          },
+          {
+            "en": "type 2 diabetes",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "hydroxocobalaminchloride": {
+      "name": "Hydroxocobalamin",
+      "aliases": [
+        "Hydroxocobalamin Chloride",
+        "Cyanokit"
+      ],
+      "approved": {
+        "date": "1978-08-16",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=085998"
+      }
+    },
+    "syhx1901": {
+      "name": "SYHX1901",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025",
+          "text": "银屑病 2 期 NCT05858047 的登记状态是已完成",
+          "url": "https://clinicaltrials.gov/study/NCT05858047"
+        }
+      ],
+      "basis": "石药管线称，它对 JAK 各亚型和 Syk 都有较强抑制，临床前能减轻红斑狼疮皮损并降低关节炎指数",
+      "sources": [
+        "https://en.e-cspc.com/healthcare-pipelines/"
+      ],
+      "brief": {
+        "intro": "口服JAK和Syk抑制剂，治银屑病。",
+        "problem": "自身免疫病容易反复",
+        "problemNote": "单靶点药覆盖不全",
+        "what": "石药管线称，它同时抑制 JAK 各亚型和 Syk。这些激酶参与免疫细胞的信号。抑制以后，管线称可以覆盖更多自身免疫病。",
+        "design": [
+          "做成口服小分子，同时抑制 JAK 各亚型和 Syk。",
+          "管线称临床前选择性较高，能减轻红斑狼疮皮损并降低关节炎指数。"
+        ],
+        "innovation": "管线称它是 JAK 和 Syk 的双靶点抑制剂，当时获准的临床适应症是类风湿关节炎和系统性红斑狼疮。",
+        "summary": "",
+        "indication": "银屑病",
+        "indications": [
+          {
+            "en": "moderate-to-severe plaque psoriasis",
+            "zh": "中重度斑块状银屑病"
+          },
+          {
+            "en": "rheumatoid arthritis",
+            "zh": "类风湿关节炎"
+          },
+          {
+            "en": "systemic lupus erythematosus",
+            "zh": "系统性红斑狼疮"
+          }
+        ]
+      }
+    },
+    "chidamide": {
+      "name": "Chidamide",
+      "aliases": [
+        "CS055",
+        "Hiyasta",
+        "HBI-8000"
+      ],
+      "approved": {
+        "date": "2014-12",
+        "where": "中国",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27672541/"
+      }
+    },
+    "dextromethorphanandbupropion": {
+      "name": "Dextromethorphan and Bupropion",
+      "aliases": [
+        "Auvelity"
+      ],
+      "approved": {
+        "date": "2022-08-18",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215430"
+      }
+    },
+    "amphotericinbcholesterylsulfatecomplex": {
+      "name": "Amphotericin B",
+      "aliases": [
+        "Amphotec",
+        "ABCD"
+      ],
+      "approved": {
+        "date": "1996-11-22",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=050729"
+      }
+    },
+    "liposomalirinotecan": {
+      "name": "Irinotecan liposome",
+      "aliases": [
+        "Onivyde",
+        "Duoenyi"
+      ],
+      "approved": {
+        "date": "2015-10-22",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207793"
+      }
+    },
+    "cm310": {
+      "name": "Stapokibart",
+      "aliases": [
+        "CM310",
+        "司普奇拜单抗",
+        "康悦达"
+      ],
+      "approved": {
+        "date": "2024",
+        "where": "中国",
+        "url": "https://www.keymedbio.com/cn/product.html"
+      }
+    },
+    "mitoxantroneliposome": {
+      "name": "Mitoxantrone hydrochloride liposome",
+      "aliases": [],
+      "approved": {
+        "date": "2022-01-11",
+        "where": "中国",
+        "url": "https://en.e-cspc.com/news/congratulations-on-the-successful-approval.html"
+      }
+    },
+    "dp303c": {
+      "name": "DP303c",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-10-22",
+          "text": "ESMO 迷你口头报告 385MO，复旦大学附属肿瘤医院胡夕春牵头。公司称这是石药独立开发的第一个抗体偶联药。截至 2023 年 2 月 28 日，94 人入组",
+          "url": "https://en.e-cspc.com/news/cspc-s-dp303c-research-findings-presented-at-esmo.html"
+        },
+        {
+          "date": "2024",
+          "text": "npj Precision Oncology 发表 1 期 NCT04146610：91 名可评价患者客观缓解率 42.9%，乳腺癌 66 人中位无进展生存 6.4 个月",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39266619/"
+        }
+      ],
+      "basis": "论文在移植瘤里与 T-DM1 比较，称活性相当或更好。载荷是 MMAE，连接子可裂解",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39266619/",
+        "https://en.e-cspc.com/news/cspc-s-dp303c-research-findings-presented-at-esmo.html"
+      ],
+      "brief": {
+        "intro": "HER2抗体偶联药，治HER2阳性肿瘤。",
+        "problem": "经治后仍会进展",
+        "problemNote": "现有偶联药仍会耐药",
+        "what": "它靶向 HER2。论文称抗体经可裂解连接子带上 MMAE。进入肿瘤细胞后释放载荷，从而抑制肿瘤。",
+        "design": [
+          "做成 HER2 抗体偶联药，连接子可裂解，载荷用 MMAE。",
+          "论文称在移植瘤里与 T-DM1 比较，活性相当或更好。"
+        ],
+        "innovation": "公司称这是石药独立开发的第一个抗体偶联药。论文称 3.0 mg/kg 时，偶联药的血药峰浓度按摩尔计比游离 MMAE 高 132 倍。",
+        "summary": "截至 2023 年 2 月 28 日，94 人用药，其中乳腺癌 68 人。91 名可评价患者客观缓解率 42.9%（39 人），疾病控制率 68.1%（62 人）。66 名可评价乳腺癌患者客观缓解率 51.5%（34 人），中位无进展生存 6.4 个月。3 级及以上治疗相关不良反应里，视物模糊 16.0%，干眼 6.4%，周围神经病变 5.3%。没有治疗相关死亡。推荐剂量是每 3 周 3.0 mg/kg。这是单臂 1 期，没有对照。",
+        "indication": "HER2 阳性实体瘤",
+        "indications": [
+          {
+            "en": "HER2-positive advanced solid tumors",
+            "zh": "HER2 阳性晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "syhx2011": {
+      "name": "Paclitaxel",
+      "aliases": [
+        "SYHX2011",
+        "Taxol",
+        "Abraxane"
+      ],
+      "approved": {
+        "date": "1992-12-29",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+      }
+    },
+    "sg001": {
+      "name": "Enlonstobart",
+      "aliases": [
+        "SG001",
+        "Enshuxing",
+        "恩朗苏拜单抗"
+      ],
+      "approved": {
+        "date": "2024-06-28",
+        "where": "中国",
+        "url": "https://en.e-cspc.com/news/voluntary-announcement---enlonstobart-injection-obtains-conditional-marketing-approval-granted-by-nmpa.html"
+      }
+    },
+    "sys6023": {
+      "name": "SYS6023",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-03-20",
+          "text": "中国获准开展晚期实体瘤临床试验。公告只写结合肿瘤表面的特定受体，没有点名靶点。公司称专利已提交",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---antibody-drug-conjugate-sys6023-obtains-clinical-trial-approval.html"
+        }
+      ],
+      "brief": {
+        "intro": "抗体偶联药，治晚期实体瘤。",
+        "problem": "晚期实体瘤选择少",
+        "problemNote": "多线治疗后仍会进展",
+        "what": "公司称，它是单抗偶联药，能结合肿瘤表面的特定受体，经内吞进入细胞后释放毒素，从而杀死肿瘤细胞。公告没有写出受体名称。",
+        "design": [],
+        "innovation": "公司称已提交多项专利。打开的公告没有写靶点和载荷。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "syh2062": {
+      "name": "SYH2062",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-12-23",
+          "text": "公司称 SYH2062 注射液获中国临床试验批准。它是 GalNAc 偶联的双链 siRNA，靶点是血管紧张素原，用于高血压",
+          "url": "https://en.e-cspc.com/news/syh2062-injection-(sirna-drug)-obtains-clinical-trial-approval.html"
+        }
+      ],
+      "basis": "公司称，临床前药效持续时间长于同类型 siRNA",
+      "brief": {
+        "intro": "GalNAc偶联AGT siRNA，治高血压。",
+        "problem": "高血压需要长期服药",
+        "problemNote": "现有药大多每天吃",
+        "what": "公司称，它是双链 siRNA，用 GalNAc 偶联给药，抑制血管紧张素原。血管紧张素原是肾素血管紧张素系统的上游底物。抑制它以后，公司称可以降血压。",
+        "design": [
+          "做成双链 siRNA，用 GalNAc 偶联。",
+          "公司称通过序列优化和化学修饰延长基因沉默，并有每 6 个月给药一次的可能。"
+        ],
+        "innovation": "公司称，临床前药效持续时间长于同类型 siRNA，有机会每 6 个月给药一次。",
+        "summary": "",
+        "indication": "高血压",
+        "indications": [
+          {
+            "en": "hypertension",
+            "zh": "高血压"
+          }
+        ]
+      }
+    },
+    "syh9061": {
+      "name": "SYH9061",
+      "aliases": [],
+      "history": [
+        {
+          "date": "2026-11-02",
+          "text": "石药恩必普登记 2 期 NCT07933133，成人特发性肺纤维化，对照安慰剂和 Ofev，状态是尚未开始招募。登记没有写靶点",
+          "url": "https://clinicaltrials.gov/study/NCT07933133"
+        }
+      ],
+      "brief": {
+        "intro": "在研药，治特发性肺纤维化。",
+        "problem": "",
+        "problemNote": "",
+        "what": "试验把它用于成人特发性肺纤维化。对照是安慰剂和 Ofev。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "特发性肺纤维化",
+        "indications": [
+          {
+            "en": "Idiopathic Pulmonary Fibrosis",
+            "zh": "特发性肺纤维化"
+          }
+        ]
+      }
+    },
+    "syh2051": {
+      "name": "SYH2051",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-06",
+          "text": "公司称中国于 2023 年 6 月获准开展晚期实体瘤临床试验",
+          "url": "https://en.e-cspc.com/news/syh2051-(selective-atm-inhibitor)-obtains-clinical-trial-approval-in-the-u.s..html"
+        },
+        {
+          "date": "2025-03-13",
+          "text": "公司称美国获准开展临床试验。中国 1a 期单药剂量递增已完成，得到安全性和药代数据。与放疗、抗体偶联药、化疗的联合试验在进行。公告没有缓解率",
+          "url": "https://en.e-cspc.com/news/syh2051-(selective-atm-inhibitor)-obtains-clinical-trial-approval-in-the-u.s..html"
+        }
+      ],
+      "basis": "公司称选择性抑制 ATM 及其下游 CHK2 和 KAP1 的磷酸化",
+      "brief": {
+        "intro": "口服ATM抑制剂，治晚期实体瘤。",
+        "problem": "晚期实体瘤难治",
+        "problemNote": "断裂能被肿瘤细胞修回",
+        "what": "公司称，它选择性抑制 ATM 激酶及其下游 CHK2 和 KAP1 的磷酸化。ATM 负责修复 DNA 双链断裂。抑制以后，断裂持续存在，细胞周期停住，肿瘤细胞增殖受抑。",
+        "design": [
+          "公司称做成选择性 ATM 抑制剂，作用于 ATM 以及下游 CHK2 和 KAP1。"
+        ],
+        "innovation": "公司称它对 ATM 选择性好，临床前体内外活性好。公告没有给出和其他 ATM 抑制剂的对照数据。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "sys6062": {
+      "name": "SYS6062",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "text": "公司称 SYS6062 获中国临床试验批准，适应症是晚期实体瘤。公告只写结合肿瘤细胞表面的特定受体，没有点名靶点",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---sys6062-(antibody-drug-conjugate)-obtains-clinical-trial-approval-in-china.html"
+        }
+      ],
+      "brief": {
+        "intro": "抗体偶联药，治晚期实体瘤。",
+        "problem": "晚期实体瘤选择少",
+        "problemNote": "多线治疗后仍会进展",
+        "what": "公司称，它是单抗偶联药，按 1 类治疗用生物制品申报。它结合肿瘤细胞表面的特定受体，经内吞进入细胞后释放毒素。公告没有写出受体名称。",
+        "design": [],
+        "innovation": "公司称临床前对多种癌症有抗肿瘤作用。打开的公告没有写靶点和载荷。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "advanced solid tumours",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "syh2066": {
+      "name": "SYH2066",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-09-12",
+          "text": "公司称 SYH2066 片于 2025 年 9 月获中国临床试验批准，用于呼吸道合胞病毒感染。公司称当时国内外没有获批的同类小分子",
+          "url": "https://en.e-cspc.com/news/voluntary-announcement---syh2066-tablets-obtain-clinical-trial-approval-in-china.html"
+        }
+      ],
+      "brief": {
+        "intro": "口服小分子，治合胞病毒感染。",
+        "problem": "合胞病毒感染常见",
+        "problemNote": "公司称尚无同类小分子",
+        "what": "公司称，它是口服小分子，针对呼吸道合胞病毒。临床前口服生物利用度较好，并能降低动物模型里的病毒滴度。公告没有写出细胞内的具体靶点。",
+        "design": [
+          "做成口服小分子，针对呼吸道合胞病毒。",
+          "公司称临床前降低了疾病动物模型里的病毒滴度。"
+        ],
+        "innovation": "公司称，公告当时国内外没有获批的、针对呼吸道合胞病毒的小分子药。",
+        "summary": "",
+        "indication": "呼吸道合胞病毒感染",
+        "indications": [
+          {
+            "en": "respiratory infections caused by respiratory syncytial virus",
+            "zh": "呼吸道合胞病毒感染"
+          }
+        ]
+      }
+    },
+    "sklb1028": {
+      "name": "SKLB1028",
+      "aliases": [],
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2012-03",
+          "text": "四川大学杨胜勇组在 Leukemia 发表这个口服多激酶抑制剂，主要打 FLT3、EGFR 和 Abl",
+          "url": "https://www.nature.com/articles/leu201267"
+        },
+        {
+          "date": "2016-02",
+          "text": "石药公告称与四川大学联合研发，已获临床试验批件，化合物专利已在中国授权",
+          "url": "https://doc.irasia.com/listco/hk/cspc/announcement/a160225.pdf"
+        },
+        {
+          "date": "2021-03",
+          "text": "3 期 ALIVE 开始入组，对照挽救化疗。登记自 2021 年 11 月后没有更新，也没有疗效结果",
+          "url": "https://clinicaltrials.gov/study/NCT04716114"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Shengyong Yang"
+        }
+      ],
+      "basis": "FLT3 内部串联重复是急性髓系白血病里已知的不良预后突变。论文写作时，在研的 FLT3 抑制剂多数临床疗效不突出，也还没有一支上市",
+      "brief": {
+        "intro": "口服多激酶抑制剂，打 FLT3，治急性髓系白血病。",
+        "problem": "突变型容易复发",
+        "problemNote": "当时单靶点药疗效有限",
+        "what": "它抑制 FLT3、EGFR 和 Abl。FLT3 内部串联重复会驱动一部分急性髓系白血病。论文称抑制以后，带这个突变的细胞长得慢，对伊马替尼耐药的 Abl-T315I 也有活性。",
+        "design": [
+          "四川大学杨胜勇组发现口服多激酶抑制剂 SKLB1028，并测了它对一组激酶和白血病细胞的活性。"
+        ],
+        "innovation": "论文称，同时打 FLT3、EGFR 和 Abl，是想补上只打 FLT3 的药临床疗效不够的问题。它对 Abl-T315I 仍有活性。",
+        "summary": "3 期 ALIVE（NCT04716114）的登记自 2021 年 11 月后再没有更新，页面上也没有疗效结果。",
+        "indication": "FLT3 突变的复发或难治急性髓系白血病",
+        "indications": [
+          {
+            "en": "FLT3-mutated relapsed or refractory acute myeloid leukemia",
+            "zh": "FLT3 突变的复发或难治急性髓系白血病"
+          }
+        ]
+      }
+    }
+  }
+}

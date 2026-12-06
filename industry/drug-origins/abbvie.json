@@ -1,0 +1,676 @@
+{
+  "abbvie": {
+    "telisotuzumabadizutecan": {
+      "name": "Telisotuzumab adizutecan",
+      "aliases": [
+        "ABBV-400",
+        "Temab-A"
+      ],
+      "kind": "引进",
+      "from": "Pierre Fabre 免疫学中心的临床前抗 c-Met 抗体 h224G11。2010 年 2 月 1 日雅培获得全球独家许可，首付 2500 万美元，并资助两年后续抗体研究。人源化后称 ABT-700，通用名 telisotuzumab。Temab-A 由艾伯维用这个抗体接上自己的拓扑异构酶 I 抑制剂 adizutecan",
+      "history": [
+        {
+          "date": "2010-02",
+          "text": "雅培从 Pierre Fabre 引进临床前抗 c-Met 抗体 h224G11，首付 2500 万美元",
+          "url": "https://www.prnewswire.com/news-releases/abbott-and-pierre-fabre-sa-announce-collaboration-to-research-and-develop-novel-treatments-for-cancer-83251777.html"
+        },
+        {
+          "date": "2026-10",
+          "text": "FDA 给予两项突破性疗法认定：联合贝伐珠单抗用于经治转移性结直肠癌，以及单药用于经治、EGFR 野生型、c-Met 蛋白阳性的非鳞非小细胞肺癌。公司称依据包括首次人体研究 NCT05029882",
+          "url": "https://news.abbvie.com/2026-10-07-AbbVies-Telisotuzumab-Adizutecan-Temab-A-Receives-Two-Breakthrough-Therapy-Designations-From-the-U-S-FDA-for-CRC-and-NSCLC"
+        },
+        {
+          "date": "2026-10",
+          "text": "公司在 ESMO 更新 1 期数据：结直肠癌 2.4 mg/kg 联合贝伐珠单抗 30 人中位总生存 14.7 个月，标准治疗 20 人是 10.2 个月",
+          "url": "https://news.abbvie.com/2026-10-18-AbbVie-to-Present-Data-at-the-2026-European-Society-for-Medical-Oncology-ESMO-Congress-Highlighting-Progress-Across-its-Expanding-Solid-Tumor-Portfolio"
+        }
+      ],
+      "patent": {
+        "id": "WO2017201204A1",
+        "url": "https://patents.google.com/patent/WO2017201204A1/en",
+        "applicant": "AbbVie Inc.",
+        "date": "2016-05"
+      },
+      "inventors": [
+        "Edward B. Reilly",
+        "Daniel E. Afar"
+      ],
+      "scientists": [
+        {
+          "name": "Edward B. Reilly"
+        },
+        {
+          "name": "Daniel E. Afar"
+        }
+      ],
+      "basis": "Pierre Fabre 的鼠抗体 224G11 人源化成 ABT-700，通用名 telisotuzumab。公司称这次改用 adizutecan 平台，接上拓扑异构酶 I 抑制剂",
+      "brief": {
+        "intro": "c-Met 抗体偶联药，治结直肠癌和肺癌。",
+        "problem": "经治后仍会进展",
+        "problemNote": "标准治疗生存仍然有限",
+        "what": "它把人源化抗 c-Met 抗体 telisotuzumab 和拓扑异构酶 I 抑制剂连在一起。c-Met 在多种实体瘤里增多，和病情进展、耐药有关。抗体把载荷送进肿瘤细胞，连接子切开后载荷损伤 DNA。",
+        "design": [
+          "Pierre Fabre 做出临床前抗 c-Met 抗体 h224G11，雅培 2010 年引进并人源化成 ABT-700。",
+          "同一抗体曾接上 MMAE。公司称 Temab-A 改用 adizutecan 平台，用可切开的缬氨酸-丙氨酸连接子和稳定的溴乙酰胺把拓扑异构酶 I 抑制剂接上。"
+        ],
+        "innovation": "公司称这是下一代 c-Met 抗体偶联药，载荷从微管抑制剂换成拓扑异构酶 I 抑制剂。2026 年 10 月 FDA 给了结直肠癌和肺癌两项突破性疗法认定。公司称尚未获批。",
+        "summary": "1 期里，2.4 mg/kg 联合贝伐珠单抗的经治结直肠癌 30 人，中位随访 18.2 个月，客观缓解率 30%，中位总生存 14.7 个月。标准治疗 20 人中位总生存 10.2 个月。EGFR 野生型非鳞非小细胞肺癌 48 人单药客观缓解率 50%，中位总生存 13.8 个月。EGFR 突变的 41 人客观缓解率 63%，中位总生存 16.2 个月。结直肠癌这边有对照，但每组只有 20 到 30 人，而且不是 3 期。下一步看 3 期 NCT07525206，以及肺癌 3 期 NCT07821684。",
+        "indication": "结直肠癌",
+        "indications": [
+          {
+            "en": "Colorectal Cancer",
+            "zh": "结直肠癌"
+          },
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "agn151586": {
+      "name": "TrenibotulinumtoxinE",
+      "aliases": [
+        "AGN-151586",
+        "Boey",
+        "TrenibotE"
+      ],
+      "approved": {
+        "date": "2026-07-15",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/boey"
+      }
+    },
+    "noalift": {
+      "name": "NOA LIFT",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "对照药是同公司已有的透明质酸填充剂 JUVÉDERM VOLIFT",
+      "brief": {
+        "intro": "透明质酸填充剂，用于鼻唇沟。",
+        "problem": "鼻唇沟皱褶明显",
+        "problemNote": "要和已有填充剂比较",
+        "what": "它是含透明质酸的皮肤填充剂。试验把它注射到鼻唇沟的深层真皮，用来垫平中重度皱褶。",
+        "design": [
+          "做成含透明质酸的填充剂，注入鼻唇沟深层真皮。"
+        ],
+        "innovation": "中国 3 期把它和同公司的 JUVÉDERM VOLIFT 加利多卡因作对照。",
+        "summary": "NCT07794878 正在招募，计划约 288 人，随访大约 12 个月。登记里还没有疗效结果。",
+        "indication": "鼻唇沟皱褶",
+        "indications": [
+          {
+            "en": "Nasolabial Folds",
+            "zh": "鼻唇沟皱褶"
+          }
+        ]
+      }
+    },
+    "abbv722": {
+      "name": "ABBV-722",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-06",
+          "text": "公司在收购 Apogee 的材料里把 ABBV-722 列为 LPAR1 抑制剂，单药用于特发性肺纤维化，和乌帕替尼合用用于类风湿关节炎和系统性硬化症",
+          "url": "https://investors.abbvie.com/static-files/6d04e489-98d6-47f5-b310-bfaa0704f3b3"
+        }
+      ],
+      "basis": "溶血磷脂酸受体 LPAR1。综述称它参与肺和皮肤的纤维化，已有口服拮抗剂在做纤维化",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11262619/"
+      ],
+      "brief": {
+        "intro": "口服 LPAR1 抑制剂，治系统性硬化症。",
+        "problem": "皮肤和内脏变硬",
+        "problemNote": "现有治疗挡不住纤维化",
+        "what": "公司材料把它写成 LPAR1 抑制剂。溶血磷脂酸激活 LPAR1 后，成纤维细胞更容易迁移，炎症因子也增多。阻断这条通路，是为了减轻皮肤和肺的纤维化。试验里它还和 JAK 抑制剂乌帕替尼一起用，合称 ABBV-2294。",
+        "design": [
+          "公司把它做成口服小分子，管线标成 LPAR1 抑制剂。"
+        ],
+        "innovation": "公司把它和乌帕替尼组成复方，同时压 LPAR1 和 JAK，用于系统性硬化症，也单列了特发性肺纤维化。",
+        "summary": "2/3 期 NCT07933211 尚未招募，登记里没有疗效结果。",
+        "indication": "系统性硬化症",
+        "indications": [
+          {
+            "en": "Systemic Sclerosis",
+            "zh": "系统性硬化症"
+          },
+          {
+            "en": "Idiopathic Pulmonary Fibrosis",
+            "zh": "特发性肺纤维化"
+          }
+        ]
+      }
+    },
+    "etentamig": {
+      "name": "Etentamig",
+      "aliases": [
+        "ABBV-383",
+        "TNB-383B"
+      ],
+      "kind": "收购得来",
+      "from": "Teneobio 子公司 TeneoOne 的 BCMA×CD3 双抗 TNB-383B。2019 年 2 月 11 日艾伯维付 9000 万美元，买下做完 1 期后收购 TeneoOne 的独家权利。2021 年 6 月按 1 期中期分析行使权利，认股权付款 4 亿美元，之后里程碑最高 2.5 亿美元",
+      "history": [
+        {
+          "date": "2019-02",
+          "text": "艾伯维、Teneobio 和 TeneoOne 达成交易，引进 BCMA×CD3 双抗 TNB-383B，首付 9000 万美元，TeneoOne 负责做到 1 期",
+          "url": "https://news.abbvie.com/2019-02-11-AbbVie-and-Teneobio-Announce-a-Strategic-Transaction-to-Develop-a-New-Treatment-for-Multiple-Myeloma"
+        },
+        {
+          "date": "2021-06",
+          "text": "艾伯维按 1 期中期分析行使权利，收购 TeneoOne 和 TNB-383B，认股权付款 4 亿美元，里程碑最高 2.5 亿美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115221000025/R12.htm"
+        },
+        {
+          "date": "2021-06",
+          "text": "公司按 1 期中期分析行使收购权：剂量至少 40 mg 的 24 人客观缓解率 79%，中位随访 6.1 个月",
+          "url": "https://news.abbvie.com/2021-06-24-AbbVie-Exercises-Right-to-Acquire-TeneoOne-and-Lead-Asset-TNB-383B-for-the-Potential-Treatment-of-Relapsed-or-Refractory-Multiple-Myeloma"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Ben Buelow"
+        }
+      ],
+      "basis": "BCMA 主要出现在浆细胞上，骨髓瘤细胞表达更高。先行的是其他 BCMA×CD3 双抗，公司称那些药多要每周给药",
+      "sources": [
+        "https://www.abbviescience.com/en/pipeline.html"
+      ],
+      "brief": {
+        "intro": "BCMA×CD3 双抗，治复发骨髓瘤。",
+        "problem": "多线治疗后仍复发",
+        "problemNote": "现有双抗常要每周打",
+        "what": "它一边以高亲和力、二价结合骨髓瘤细胞上的 BCMA，一边以低亲和力结合 T 细胞上的 CD3。BCMA 帮助浆细胞存活，骨髓瘤细胞上更多。T 细胞被拉到肿瘤细胞旁边后把它们杀掉。公司称低亲和力 CD3 是为了少释放细胞因子，保留的 FcRn 结合是为了拉长给药间隔。",
+        "design": [
+          "Teneobio 用自己的抗 CD3 平台做成同时认 BCMA 和 CD3 的双抗 TNB-383B。",
+          "公司材料写它是低亲和力 CD3、高亲和力二价 BCMA，并保留 FcRn 结合。"
+        ],
+        "innovation": "公司称其他 BCMA×CD3 双抗常要每周给药，这款 1 期选的是每 3 周静脉给药。后来的方案在一次爬坡后改成每月一次。",
+        "summary": "2021 年 6 月的 1 期中期分析里，剂量至少 40 mg 的剂量爬坡队列 24 人，客观缓解率 79%，非常好的部分缓解或更好是 63%，完全缓解 29%，中位随访 6.1 个月。当时一共治疗 103 人。任何级别细胞因子释放综合征 52%。公司称推荐 2 期剂量是 60 mg 每 3 周，这一档任何级别细胞因子释放综合征 67%，3 级及以上是 39 人里的 1 人。这是单臂中期结果，缓解持续时间的中位数还没到。下一步看正在招募的 3 期 NCT07728188。",
+        "indication": "多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Relapsed or Refractory Multiple Myeloma",
+            "zh": "复发或难治多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "surabgenelomparvovec": {
+      "name": "Surabgene lomparvovec",
+      "aliases": [
+        "ABBV-RGX-314",
+        "RGX-314",
+        "sura-vec"
+      ],
+      "kind": "合作开发",
+      "from": "REGENXBIO 的 RGX-314。2021 年 9 月 13 日宣布合作，首付 3.7 亿美元，开发和销售里程碑最高 13.8 亿美元。美国利润对半，美国以外由艾伯维销售并付分级提成。协议 2021 年 11 月生效",
+      "history": [
+        {
+          "date": "2017-12",
+          "text": "Molecular Therapy 发表临床前研究：视网膜下注射 AAV8，表达抗 VEGF 的抗体片段，文中称为 RGX-314",
+          "url": "https://doi.org/10.1016/j.ymthe.2017.12.002"
+        },
+        {
+          "date": "2021-09",
+          "text": "艾伯维与 REGENXBIO 合作开发 RGX-314，首付 3.7 亿美元，里程碑最高 13.8 亿美元",
+          "url": "https://news.abbvie.com/2021-09-13-AbbVie-and-REGENXBIO-Announce-Eye-Care-Collaboration"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Peter A. Campochiaro"
+        },
+        {
+          "name": "James M. Wilson"
+        }
+      ],
+      "basis": "反复玻璃体腔注射的抗 VEGF 抗体和抗体片段。论文用 AAV8 把抗 VEGF 抗体片段的基因送进眼底细胞",
+      "sources": [
+        "https://www.regenxbio.com/therapeutic-programs/rgx-314/"
+      ],
+      "brief": {
+        "intro": "抗 VEGF 基因治疗，用于视网膜病变。",
+        "problem": "要反复往眼里打针",
+        "problemNote": "停打后视力好处会丢",
+        "what": "它是不能复制的 AAV8，携带抗 VEGF 抗体片段的基因。视网膜细胞自己持续做出这个片段，挡住 VEGF。VEGF 促使异常新生血管生长、渗漏。少了渗漏，黄斑里的积液才有机会退下去。",
+        "design": [
+          "论文把抗 VEGF 抗体片段的重链和轻链装进 AAV8，用 CB7 启动子，中间加 furin 和 F2A，让两条链在细胞内配成片段。",
+          "REGENXBIO 称这个载体是 NAV AAV8，给药途径有视网膜下和脉络膜上腔。"
+        ],
+        "innovation": "公司称想用一次基因治疗，代替湿性黄斑变性和糖尿病视网膜病变里隔几周打一次的抗 VEGF 针。",
+        "summary": "脉络膜上腔给药、治疗没有中心受累黄斑水肿的糖尿病视网膜病变的 2/3 期 NCT07592273 正在招募，登记里没有疗效结果。湿性黄斑变性的视网膜下给药 3 期仍在做。",
+        "indication": "糖尿病视网膜病变",
+        "indications": [
+          {
+            "en": "Diabetic Retinopathy",
+            "zh": "糖尿病视网膜病变"
+          },
+          {
+            "en": "Neovascular age-related macular degeneration",
+            "zh": "新生血管性年龄相关性黄斑变性"
+          }
+        ]
+      }
+    },
+    "abbv706": {
+      "name": "ABBV-706",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-06",
+          "text": "Nature Medicine 发表 1 期：复发小细胞肺癌单药客观缓解率 52%（65/124），1.8 mg/kg 组中位总生存 12.4 个月",
+          "url": "https://doi.org/10.1038/s41591-026-04452-0"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Lauren Averett Byers"
+        }
+      ],
+      "basis": "SEZ6 在小细胞肺癌里高表达、正常肺组织很少。前一代是卡奇霉素偶联的 ABBV-011，药物抗体比是 2",
+      "brief": {
+        "intro": "SEZ6 抗体偶联药，治小细胞肺癌。",
+        "problem": "复发后很快耐药",
+        "problemNote": "二线化疗缓解往往不长",
+        "what": "它是靶向 SEZ6 的抗体偶联药，载荷是拓扑异构酶 I 抑制剂。SEZ6 是神经内分泌谱系的膜蛋白，小细胞肺癌上多，正常肺泡上很少。抗体把药带进细胞，连接子在溶酶体里切开，载荷造成 DNA 损伤并促使凋亡。",
+        "design": [
+          "先有卡奇霉素、不可切开连接子、药物抗体比 2 的 ABBV-011。",
+          "ABBV-706 改成拓扑异构酶 I 抑制剂，用稳定连接子，药物抗体比是 6。",
+          "论文称在 SEZ6 阳性的病人来源移植瘤里，它比 ABBV-011 和标准化疗更有效。"
+        ],
+        "innovation": "论文称它是第一个把拓扑异构酶 I 抑制剂送到 SEZ6 的抗体偶联药。按安全性和生存，1.8 mg/kg 每 3 周被定成推荐 2 期剂量。",
+        "summary": "复发或难治小细胞肺癌 124 人接受单药，客观缓解率 52%（65/124）。1.8 mg/kg 的 41 人缓解率 56%，中位总生存 12.4 个月。2.5 mg/kg 的 39 人缓解率 59%。单药组贫血 61%。这是单臂 1 期，没有对照。3 期 NCT07365241 正在对照拓扑替康、芦比替定或氨柔比星。",
+        "indication": "小细胞肺癌",
+        "indications": [
+          {
+            "en": "Small Cell Lung Cancer",
+            "zh": "小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "livmoniplimab": {
+      "name": "Livmoniplimab",
+      "aliases": [
+        "ABBV-151"
+      ],
+      "skip": "2026 年 11 月 3 日公司发言人称已停止临床开发。原因是相对结直肠癌、肺癌等实体瘤的现有标准治疗，潜在获益有限。NCT06236438 是因此要停的一线非鳞非小细胞肺癌 2/3 期。"
+    },
+    "abbv1480": {
+      "name": "ABBV-1480",
+      "aliases": [
+        "RC148"
+      ],
+      "kind": "引进",
+      "from": "荣昌生物自研的 PD-1/VEGF 双抗 RC148。2026 年 1 月 12 日签约，大中华区以外独家开发、生产和销售。首付 6.5 亿美元，里程碑最高 49.5 亿美元，另有分级、两位数的销售提成。协议 2026 年 3 月 10 日生效，荣昌 4 月 15 日公告已收到首付",
+      "history": [
+        {
+          "date": "2026-01",
+          "text": "艾伯维与荣昌生物签订 RC148 许可，首付 6.5 亿美元，里程碑最高 49.5 亿美元",
+          "url": "https://news.abbvie.com/2026-01-12-AbbVie-and-RemeGen-Announce-Exclusive-Licensing-Agreement-to-Develop-A-Novel-Bispecific-Antibody-for-Advanced-Solid-Tumors"
+        },
+        {
+          "date": "2026-04",
+          "text": "荣昌生物公告已收到 6.5 亿美元首付，协议于 2026 年 3 月 10 日生效",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0112/2026011201185.pdf"
+        }
+      ],
+      "basis": "分别挡住 PD-1 和 VEGF 的抗体。公司称把两个靶点做进一个双抗，并准备和自己的抗体偶联药联用",
+      "brief": {
+        "intro": "PD-1/VEGF 双抗，治非小细胞肺癌。",
+        "problem": "一线后很多病人进展",
+        "problemNote": "单挡 PD-1 常常不够",
+        "what": "它同时结合 PD-1 和 VEGF。PD-1 被占住后，T 细胞不那么容易被关掉。VEGF 被挡住后，肿瘤血管不那么容易长。公司称两个信号一起挡，是为了既松开免疫抑制，又把肿瘤微环境变得更适合抗体偶联药发挥作用。",
+        "design": [
+          "荣昌生物做成同时靶向 PD-1 和 VEGF 的双抗 RC148。",
+          "艾伯维引进后代号 ABBV-1480，并计划与 c-Met 抗体偶联药 Temab-A 联用。"
+        ],
+        "innovation": "公司称早期研究里，RC148 和抗体偶联药联用看到初步抗肿瘤活性。艾伯维打算在肺癌和结直肠癌里把它和 Temab-A 合用。",
+        "summary": "艾伯维申办的一线非小细胞肺癌 3 期 NCT07756645 正在招募，对照帕博利珠单抗加化疗。登记里还没有疗效结果。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-Small Cell Lung Cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "armourthyroid": {
+      "name": "Armour Thyroid",
+      "aliases": [],
+      "kind": "收购得来",
+      "from": "艾尔建销售的猪甲状腺粉片。艾伯维 2019 年 6 月 25 日宣布收购艾尔建，股权价值约 630 亿美元。现行说明书写由艾伯维发行，Armour 商标属于艾尔建",
+      "history": [
+        {
+          "date": "2019-06",
+          "text": "艾伯维宣布以约 630 亿美元股权价值收购艾尔建，产品包括医学美容和眼科等艾尔建业务",
+          "url": "https://news.abbvie.com/2019-06-25-AbbVie-to-Acquire-Allergan-in-Transformative-Move-for-Both-Companies"
+        }
+      ],
+      "basis": "用动物甲状腺补充甲状腺激素的老做法。合成的左甲状腺素只提供 T4",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=56b41079-60db-4256-9695-202b3a65d13d",
+        "https://www.fda.gov/drugs/enforcement-activities-fda/fdas-actions-address-unapproved-thyroid-medications"
+      ],
+      "brief": {
+        "intro": "猪甲状腺粉片，用于甲状腺功能减退。",
+        "problem": "自身甲状腺激素不够",
+        "problemNote": "合成药只补充 T4",
+        "what": "它是猪甲状腺干燥后做成的口服片。标签写每格令含左甲状腺素 38 微克、碘塞罗宁 9 微克。T4 在体内可以转成 T3，T3 直接作用在核受体上，维持代谢。",
+        "design": [
+          "用猪甲状腺制成干燥粉末，压成口服片，同时提供 T4 和 T3。"
+        ],
+        "innovation": "和只含 T4 的左甲状腺素相比，它同时带上 T3。标签写明 FDA 还没有把它作为新药批准。",
+        "summary": "对照合成 T4 的 2/3 期 NCT06345339 仍在进行，登记里没有疗效结果。FDA 写明这类动物甲状腺药未经批准，艾伯维正在用这项试验比较它和左甲状腺素。",
+        "indication": "甲状腺功能减退",
+        "indications": [
+          {
+            "en": "Primary Hypothyroidism",
+            "zh": "原发性甲状腺功能减退"
+          }
+        ]
+      }
+    },
+    "abbv444": {
+      "name": "ABBV-444",
+      "aliases": [
+        "Refresh Relieva PF Xtra"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-02",
+          "text": "Clinical Optometry 发表单臂概念验证：34 人用 30 天，眼表疾病指数平均下降 6.8 分",
+          "url": "https://www.dovepress.com/patient-experience-with-abbv-444-a-proof-of-concept-study-for-a-novel--peer-reviewed-fulltext-article-OPTO"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Charlotte C. Dancey"
+        }
+      ],
+      "basis": "同公司不含防腐剂的羧甲基纤维素滴眼液 Refresh Relieva。海藻糖加透明质酸此前被用来降低泪液渗透压",
+      "brief": {
+        "intro": "人工泪液，用于干眼症状。",
+        "problem": "泪膜稳不住",
+        "problemNote": "单用纤维素仍有人干",
+        "what": "它是不含防腐剂的滴眼液，含羧甲基纤维素、透明质酸钠和海藻糖。羧甲基纤维素贴在角膜上，让药液多留一会儿。论文称海藻糖能帮着眼表细胞抵抗干燥。",
+        "design": [
+          "以 Refresh Relieva 的羧甲基纤维素配方为底。",
+          "论文称再加入海藻糖，做成同时含羧甲基纤维素、透明质酸和海藻糖的人工泪液。"
+        ],
+        "innovation": "论文称，做到当时为止，它是同时含这三种成分的人工泪液。",
+        "summary": "单臂概念验证 NCT05878067 的 34 人，每天至少两次，30 天后眼表疾病指数平均下降 6.8 分，标准差 15.0。给药 30 秒症状评分平均下降 3.3 分，5 分钟下降 10.1 分。没有安慰剂对照，只看了 30 天。对照 Refresh Optive 的 3 期 NCT07284381 已经完成，登记里还没有结果。",
+        "indication": "干眼",
+        "indications": [
+          {
+            "en": "Dry Eye Disease",
+            "zh": "干眼"
+          }
+        ]
+      }
+    },
+    "lutikizumab": {
+      "name": "Lutikizumab",
+      "aliases": [
+        "ABT-981"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司公布化脓性汗腺炎 3 期 INTREPID 顶线：第 16 周 HiSCR75 为 31.4% 对安慰剂 23.4%",
+          "url": "https://news.abbvie.com/2026-10-22-AbbVie-Announces-Topline-Results-from-the-Phase-3-INTREPID-Trial-Showing-Lutikizumab-Significantly-Improved-Signs-and-Symptoms-of-Disease-in-Patients-with-Hidradenitis-Suppurativa"
+        }
+      ],
+      "basis": "化脓性汗腺炎皮损里 IL-1α 和 IL-1β 都升高。已有的药多只针对其中一条炎症通路",
+      "brief": {
+        "intro": "抗 IL-1α/IL-1β 抗体，治化脓性汗腺炎。",
+        "problem": "脓肿瘘管反复长",
+        "problemNote": "现有生物药不是人人有效",
+        "what": "它是双可变区抗体，一条分子同时结合 IL-1α 和 IL-1β。公司称这两种细胞因子在化脓性汗腺炎的皮损里升高。两个都挡住，是为了压住由它们推动的中性粒细胞炎症。",
+        "design": [
+          "艾伯维把它做成双可变区抗体，每个臂上有两段串联的可变区，分别认 IL-1α 和 IL-1β。"
+        ],
+        "innovation": "公司称 INTREPID 是第一个把第 16 周 HiSCR75 作为主要终点、并且同时纳入成人和青少年的化脓性汗腺炎 3 期。",
+        "summary": "INTREPID 随机 1400 人，1 比 1 接受皮下 lutikizumab 或安慰剂。第 16 周 HiSCR75 是 31.4% 对 23.4%。公司称第 8 周的疼痛和第 16 周内的发作也显著好于安慰剂。绝对差距不大。36 周盲态延长期的数据还没公布。公司称打算在 2027 年下半年用这些数据申报。",
+        "indication": "化脓性汗腺炎",
+        "indications": [
+          {
+            "en": "Hidradenitis Suppurativa",
+            "zh": "化脓性汗腺炎"
+          }
+        ]
+      }
+    },
+    "abbv951": {
+      "name": "Foscarbidopa and foslevodopa",
+      "aliases": [
+        "ABBV-951",
+        "Vyalev"
+      ],
+      "approved": {
+        "date": "2024-10-16",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/216962Orig1s000Approv.pdf"
+      }
+    },
+    "navitoclax": {
+      "name": "Navitoclax",
+      "aliases": [
+        "ABT-263"
+      ],
+      "skip": "公司已停止临床开发。2024 年 4 月 26 日业绩会称，综合 TRANSFORM-1 和监管反馈，不就骨髓纤维化提交上市申请，并收缩复发难治的 TRANSFORM-2。2024 年 6 月 6 日致法国药监的信写明，主要终点脾脏缩小达到了，症状总分却没有显著优于芦可替尼加安慰剂，因此中断整个临床开发，不是因为安全性问题。"
+    },
+    "functionalconstipationparticipants": {
+      "name": "Functional Constipation participants",
+      "aliases": [],
+      "skip": "不是药。NCT04166058 把功能性便秘受试者分组写成了条目，实际用药是 linaclotide。"
+    },
+    "abbv295": {
+      "name": "ABBV-295",
+      "aliases": [
+        "GUB014295",
+        "GUBamy"
+      ],
+      "kind": "引进",
+      "from": "Gubra 用 streaMLine 找到的长效胰淀素类似物 GUB014295，也称 GUBamy。2025 年 3 月 3 日宣布许可，艾伯维全球负责开发和销售。首付 3.5 亿美元，里程碑最高 18.75 亿美元，另有分级销售提成。Gubra 称 2025 年 4 月 1 日完成交割",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "艾伯维从 Gubra 引进长效胰淀素类似物 GUB014295，首付 3.5 亿美元，里程碑最高 18.75 亿美元",
+          "url": "https://news.abbvie.com/2025-03-03-AbbVie-and-Gubra-Announce-License-Agreement-to-Develop-an-Amylin-Analog-for-the-Treatment-of-Obesity"
+        },
+        {
+          "date": "2026-09",
+          "text": "公司公布 1 期多次给药：每周给药组 12 周体重下降 7.8% 到 9.8%，安慰剂大约 0.3%",
+          "url": "https://news.abbvie.com/2026-09-30-AbbVie-Presents-Detailed-Phase-1-Data-for-ABBV-295,-a-Long-Acting-Amylin-Analog,-Demonstrating-Favorable-Tolerability-and-Pharmacokinetic-Profile-at-EASD-2026"
+        }
+      ],
+      "basis": "胰淀素是饱腹激素，已有的胰淀素类药用来减肥。公司称这款要拉长半衰期，好少打几次",
+      "brief": {
+        "intro": "长效胰淀素类似物，用于减重。",
+        "problem": "食欲和胃排空难压住",
+        "problemNote": "肠促胰素药不是人人适合",
+        "what": "它是长效胰淀素类似物，激动胰淀素受体和降钙素受体。胰淀素告诉大脑减少进食，也延缓胃排空。公司称它不属于 GLP-1、GIP 这一类肠促胰素药。",
+        "design": [
+          "Gubra 用 streaMLine 做出长效胰淀素类似物 GUB014295。",
+          "公司称半衰期大约 11 到 12 天，因此除了每周打，也试了隔周和每月。"
+        ],
+        "innovation": "公司称它是非肠促胰素的胰淀素机制，半衰期支持每周以下的给药间隔。",
+        "summary": "1 期多次给药部分 60 人，ABBV-295 45 人，安慰剂 15 人，88% 是男性，平均体重指数 29.3。每周给药组第 12 周体重最小二乘均值下降 7.8% 到 9.8%，隔周组第 13 周下降 9.7%，每月组下降 7.9%，安慰剂大约下降 0.3%。平均半衰期 10.7 到 12.3 天。恶心 33.3%，安慰剂 20.0%。人不多，男性为主，只看了 12 到 13 周。2 期 NCT07956923 尚未招募。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          }
+        ]
+      }
+    },
+    "agn151607dp": {
+      "name": "AGN-151607-DP",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "艾伯维用艾尔建代号在做的注射抗抑郁药，试验对照安慰剂",
+      "brief": {
+        "intro": "注射剂，治中重度抑郁。",
+        "problem": "抑郁发作迁延",
+        "problemNote": "口服抗抑郁药常常不够",
+        "what": "它是艾伯维在研的注射剂。试验在成人中重度抑郁里把它和安慰剂比较，看抑郁症状和不良事件。",
+        "design": [],
+        "innovation": "试验用注射给药，双盲之后还有一段开放治疗。",
+        "summary": "2 期 NCT07952737 尚未招募，计划约 378 人，总疗程大约 28 周。登记里没有疗效结果。",
+        "indication": "重度抑郁",
+        "indications": [
+          {
+            "en": "Major Depressive Disorder",
+            "zh": "重度抑郁障碍"
+          }
+        ]
+      }
+    },
+    "surzetoclax": {
+      "name": "Surzetoclax",
+      "aliases": [
+        "ABBV-453"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-12",
+          "text": "ASH 摘要报告下一代口服 BCL-2 抑制剂 ABBV-453 的结合实验和细胞活性",
+          "url": "https://ashpublications.org/blood/article/144/Supplement%201/4966/529652/Abbv-453-A-Highly-Potent-and-Selective-Next"
+        }
+      ],
+      "basis": "已上市的 BCL-2 抑制剂维奈克拉。摘要称新分子用大环把结合位点约束住，想提高效价和对 BCL-XL、MCL-1 的选择性",
+      "sources": [
+        "https://www.abbviescience.com/en/pipeline.html"
+      ],
+      "brief": {
+        "intro": "口服 BCL-2 抑制剂，治复发骨髓瘤。",
+        "problem": "骨髓瘤依赖 BCL-2 存活",
+        "problemNote": "维奈克拉会有肿瘤溶解",
+        "what": "它结合抗凋亡蛋白 BCL-2，把被 BCL-2 按住的促凋亡蛋白换下来，线粒体通路重新打开，细胞走向凋亡。公司称带有 t(11;14) 或 BCL-2 高表达的骨髓瘤更依赖 BCL-2。",
+        "design": [
+          "摘要称在 BCL-2 的热点结合区加入大环，把分子约束住。",
+          "摘要称由此得到高选择性的口服抑制剂 ABBV-453。"
+        ],
+        "innovation": "摘要称加入大环之后，它对 BCL-2 的亲和力到了亚纳摩尔，并且比 BCL-XL 和 MCL-1 更有选择性。",
+        "summary": "复发骨髓瘤的 1/2 期 NCT06953960 正在招募，登记里没有临床疗效结果。摘要里的数字来自结合实验和细胞、移植瘤。",
+        "indication": "多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Multiple Myeloma",
+            "zh": "多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "imgn632": {
+      "name": "Pivekimab sunirine",
+      "aliases": [
+        "IMGN632",
+        "Decnupaz",
+        "pivekimab sunirine-pvzy"
+      ],
+      "approved": {
+        "date": "2026-05-27",
+        "where": "美国",
+        "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pivekimab-sunirine-pvzy-blastic-plasmacytoid-dendritic-cell-neoplasm-ultra-rare"
+      }
+    },
+    "trenibotulinumtoxineandonabotulinumtoxina": {
+      "name": "TrenibotulinumtoxinE and OnabotulinumtoxinA",
+      "aliases": [],
+      "kind": "收购得来",
+      "from": "E 型肉毒来自 Bonti 的 EB-001，美学项目代号 EB-001A。Allergan 2018 年 9 月 14 日宣布收购 Bonti，首付 1.95 亿美元，另有商业化里程碑，2018 年 10 月 24 日完成。A 型肉毒 onabotulinumtoxinA 是艾尔建的 Botox。艾伯维 2019 年 6 月宣布以约 630 亿美元股权价值收购艾尔建。本条目是把两种毒素重新溶解后一起注射",
+      "history": [
+        {
+          "date": "2018-09",
+          "text": "Allergan 宣布收购 Bonti，获得 E 型肉毒 EB-001 的全球权利，首付 1.95 亿美元",
+          "url": "https://news.abbvie.com/2018-09-14-Allergan-to-Acquire-Bonti-Adding-New-Neurotoxin-Programs-to-Medical-Aesthetics-Pipeline"
+        },
+        {
+          "date": "2018-10",
+          "text": "Allergan 完成收购 Bonti，首付 1.95 亿美元，或有对价最高 9000 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1578845/000156459019003111/R13.htm"
+        },
+        {
+          "date": "2019-06",
+          "text": "艾伯维宣布以约 630 亿美元股权价值收购艾尔建",
+          "url": "https://news.abbvie.com/2019-06-25-AbbVie-to-Acquire-Allergan-in-Transformative-Move-for-Both-Companies"
+        }
+      ],
+      "basis": "已上市的 A 型肉毒 onabotulinumtoxinA 起效要几天、持续时间以月计。Bonti 的 E 型肉毒起效更快、持续时间更短",
+      "brief": {
+        "intro": "A 型和 E 型肉毒合剂，用于上面部皱纹。",
+        "problem": "皱纹要等几天才淡",
+        "problemNote": "A 型肉毒起效偏慢",
+        "what": "它把 E 型肉毒 trenibotulinumtoxinE 和 A 型肉毒 onabotulinumtoxinA 溶在一起注射。两种毒素都切开神经末梢的 SNARE 蛋白，让肌肉暂时收不紧。E 型起效快、持续时间短，A 型起效慢、持续时间长。合在一起，是想既早点看见效果，又不要几天就消失。",
+        "design": [
+          "Bonti 开发 E 型肉毒 EB-001，Allergan 收购后继续做成 trenibotulinumtoxinE。",
+          "艾伯维把 E 型和已有的 A 型肉毒重新溶解成一个注射剂。"
+        ],
+        "innovation": "Allergan 收购时称，EB-001 大约 24 小时内起效，效果持续 2 到 4 周。这次试验看的是两种血清型合用，而不是已在欧盟获批的 E 型单药。",
+        "summary": "2 期 NCT07871513 正在招募，第一部分看眉间纹，对照单独的 onabotulinumtoxinA 和安慰剂。登记里还没有疗效结果。",
+        "indication": "上面部皱纹",
+        "indications": [
+          {
+            "en": "Upper Facial Lines",
+            "zh": "上面部皱纹"
+          },
+          {
+            "en": "Glabellar Lines",
+            "zh": "眉间纹"
+          }
+        ]
+      }
+    },
+    "medi0618": {
+      "name": "MEDI0618",
+      "aliases": [],
+      "kind": "引进",
+      "from": "阿斯利康的全人源抗 PAR2 抗体 MEDI0618。健康人单次给药 1 期由阿斯利康申办。发作性偏头痛 2 期 AURORA 现由艾伯维申办",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "Brain 发表临床前论文：MEDI0618 是增强 FcRn 再循环的抗 PAR2 抗体，能挡住多种偏头痛样模型里的皮肤痛觉过敏",
+          "url": "https://doi.org/10.1093/brain/awae344"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Frank Porreca"
+        },
+        {
+          "name": "Iain Chessell"
+        }
+      ],
+      "basis": "CGRP 单抗已经用于预防偏头痛。论文称有些发作不靠 CGRP 受体，PAR2 是另一条路",
+      "brief": {
+        "intro": "抗 PAR2 抗体，预防发作性偏头痛。",
+        "problem": "偏头痛反复发作",
+        "problemNote": "CGRP 药盖不住全部发作",
+        "what": "它是抗 PAR2 的单抗。PAR2 在脑膜的神经元、成纤维细胞和肥大细胞上都有。蛋白酶把它切开后，细胞内钙升高，痛觉被放大。抗体挡住人 PAR2 后，这条钙信号起不来。",
+        "design": [
+          "阿斯利康做成全人源抗 PAR2 抗体，并加强 FcRn 再循环。",
+          "论文称它能挡住 matriptase 引起的钙升高，而且不作用在 PAR1。"
+        ],
+        "innovation": "论文称，CGRP 受体拮抗剂能挡住 CGRP 引起的痛觉过敏，挡不住炎症介质鸡尾酒引起的那一种。MEDI0618 两种都能挡住。它没有改善轻度外伤后的头痛模型。",
+        "summary": "预防发作性偏头痛的 2 期 NCT06602479 已停止招募，登记里还没有疗效结果。",
+        "indication": "发作性偏头痛",
+        "indications": [
+          {
+            "en": "Episodic Migraine",
+            "zh": "发作性偏头痛"
+          }
+        ]
+      }
+    }
+  }
+}

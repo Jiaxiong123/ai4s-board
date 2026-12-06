@@ -1,0 +1,628 @@
+{
+  "takeda": {
+    "elritercept": {
+      "name": "Elritercept",
+      "aliases": [
+        "TAK-226",
+        "KER-050"
+      ],
+      "kind": "引进",
+      "from": "Keros 的 KER-050。2024 年 12 月 3 日武田获得除中国大陆、香港、澳门以外的全球独家开发、生产和商业化许可，首付 2 亿美元。Keros 称还可获得开发、批准和商业里程碑，潜在总额超过 11 亿美元，另加分层销售提成",
+      "history": [
+        {
+          "date": "2024-10",
+          "text": "Blood Advances 发表 1 期：健康绝经后女性皮下给药后，网织红细胞、血红蛋白和血小板上升",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11758838/"
+        },
+        {
+          "date": "2024-12",
+          "text": "Keros 宣布与武田签约，首付 2 亿美元，许可区域不包括中国大陆、香港和澳门",
+          "url": "https://ir.kerostx.com/news-releases/news-release-details/keros-therapeutics-announces-global-license-agreement-takeda/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jennifer Lachey"
+        },
+        {
+          "name": "Jasbir Seehra"
+        }
+      ],
+      "basis": "激活素受体 IIA 配体陷阱。论文称 elritercept 在天然受体基础上做了修饰，用来结合激活素 A、激活素 B、GDF-8 和 GDF-11",
+      "sources": [
+        "https://doi.org/10.1182/blood-2025-787",
+        "https://www.sec.gov/Archives/edgar/data/1664710/000166471024000097/kros-20241203.htm"
+      ],
+      "brief": {
+        "intro": "ActRIIA 配体陷阱，治低危 MDS 贫血。",
+        "problem": "要靠反复输血",
+        "problemNote": "促红素常常不够用",
+        "what": "它是修饰过的激活素受体 IIA 胞外区，连着人 IgG1 的 Fc。论文称它像可溶性陷阱，绑住激活素 A、激活素 B、GDF-8 和 GDF-11。这些配体属于 TGF-β 超家族。挡住以后，网织红细胞、血红蛋白和血小板上升。",
+        "design": [
+          "做成修饰过的 ActRIIA 胞外区与人 IgG1 Fc 的融合蛋白。",
+          "临床前研究形式 RKER-050 在啮齿动物里同时增加红细胞和血小板。"
+        ],
+        "innovation": "论文称它同时推动红细胞和血小板生成，白细胞没有出现有害变化。公司把它用于骨髓增生异常和骨髓纤维化的血细胞减少。",
+        "summary": "开放标签 2 期里，推荐剂量 3.75 mg/kg 每 4 周一次。可评估患者在前 24 周有 38.5% 达到至少 8 周不输血，前 48 周有 26.9% 达到至少 24 周不输血。达到 8 周不输血的人，中位持续时间 110.9 周。没有安慰剂对照。3 期 RENEW（NCT06499285）正在做。",
+        "indication": "骨髓增生异常综合征",
+        "indications": [
+          {
+            "en": "Anemia-associated myelodysplastic syndromes",
+            "zh": "骨髓增生异常综合征伴贫血"
+          },
+          {
+            "en": "Anemia-associated myelofibrosis",
+            "zh": "骨髓纤维化伴贫血"
+          }
+        ]
+      }
+    },
+    "mezagitamab": {
+      "name": "Mezagitamab",
+      "aliases": [
+        "TAK-079"
+      ],
+      "kind": "合作开发",
+      "from": "2006 年 XOMA 与武田合作发现治疗用抗体。mezagitamab 是这次合作得到的抗 CD38 抗体，选自 BioInvent 的 n-CoDeR 库，再由 XOMA 转授给武田，武田负责推进临床",
+      "history": [
+        {
+          "date": "2020-11",
+          "text": "重症肌无力 2 期首次给药，XOMA 因此收到 200 万美元里程碑",
+          "url": "https://investors.xoma.com/news-events/press-releases/detail/382/xoma-earns-2-million-milestone-from-takeda-as-mezagitamab"
+        },
+        {
+          "date": "2025-04",
+          "text": "原发免疫性血小板减少进入 3 期，BioInvent 收到 100 万美元里程碑",
+          "url": "https://www.bioinvent.com/en/press/bioinvent-receives-milestone-payment-takeda-moves-mezagitamab-phase-3-2317912"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "David J. Kuter"
+        }
+      ],
+      "basis": "论文称它是抗 CD38 抗体，靶向浆细胞、浆母细胞和自然杀伤细胞",
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2513120"
+      ],
+      "brief": {
+        "intro": "皮下抗 CD38 抗体，治原发免疫性血小板减少。",
+        "problem": "血小板持续偏低",
+        "problemNote": "至少 20% 现有治疗无效",
+        "what": "它是抗 CD38 单抗，皮下注射。论文称它打浆细胞、浆母细胞和自然杀伤细胞。血小板应答定义为计数至少达到每微升 50000，并且高于基线。",
+        "design": [
+          "2006 年 XOMA 与武田合作筛选治疗用抗体。",
+          "这款抗 CD38 抗体从 BioInvent 的 n-CoDeR 库中找出，再转授给武田。",
+          "武田把它做成皮下注射，用于免疫性血小板减少。"
+        ],
+        "innovation": "论文称现有治疗至少 20% 无效。这款抗体改去打浆细胞，并且皮下给药 8 周。",
+        "summary": "600 mg 组 11 人里 10 人在 16 周内出现血小板应答，比例 91%。合并安慰剂组 13 人里 3 人，比例 23%。合并给药组 28 人，平均年龄 50 岁，此前治疗次数平均 4 次。主要终点是不良事件，不是疗效，而且每组只有十几人。3 期 NCT06722235 还在招募，计划 171 人。",
+        "indication": "原发免疫性血小板减少",
+        "indications": [
+          {
+            "en": "Primary immune thrombocytopenia",
+            "zh": "原发免疫性血小板减少"
+          },
+          {
+            "en": "Immunoglobulin A nephropathy",
+            "zh": "IgA 肾病"
+          }
+        ]
+      }
+    },
+    "idursulfaseit": {
+      "name": "Idursulfase-IT",
+      "aliases": [
+        "TAK-609",
+        "SHP609"
+      ],
+      "skip": "2022 年 5 月 11 日公司宣布停止开发 TAK-609。公司称与监管机构讨论多年后，数据不够支持向 FDA、EMA 或其他药监机构申报。NCT06031259 只继续给已经入组、研究者认为仍有临床获益的人用药，用来收集长期安全性，不是重新开发。"
+    },
+    "tdv": {
+      "name": "Qdenga",
+      "aliases": [
+        "TDV",
+        "TAK-003",
+        "Tetravalent Dengue Vaccine",
+        "Dengue Tetravalent Vaccine"
+      ],
+      "approved": {
+        "date": "2022-12-05",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qdenga"
+      }
+    },
+    "fazirsiran": {
+      "name": "Fazirsiran",
+      "aliases": [
+        "TAK-999",
+        "ARO-AAT"
+      ],
+      "kind": "合作开发",
+      "from": "Arrowhead 的 ARO-AAT。2020 年 10 月 8 日签约。Arrowhead 获得首付 3 亿美元，开发、注册和商业里程碑最高 7.4 亿美元。美国由两家共同开发，批准后对半分成。美国以外武田独家商业化，Arrowhead 提成 20% 到 25%",
+      "history": [
+        {
+          "date": "2020-10",
+          "text": "武田与 Arrowhead 宣布合作开发 ARO-AAT，首付 3 亿美元",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2020/takeda-and-arrowhead-collaborate-to-co-develop-and-co-commercialize-aro-aat-foralpha-1-antitrypsin-associated-liver-disease/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Pavel Strnad"
+        },
+        {
+          "name": "Thomas Schluep"
+        }
+      ],
+      "basis": "SERPINA1 的 Z 等位基因产生突变蛋白 Z-AAT。论文称这种蛋白堆在肝细胞里，推动肝病和纤维化",
+      "sources": [
+        "https://doi.org/10.1056/NEJMoa2205416"
+      ],
+      "brief": {
+        "intro": "肝脏 GalNAc siRNA，治抗胰蛋白酶缺乏肝病。",
+        "problem": "突变蛋白堆在肝里",
+        "problemNote": "肝细胞里的蛋白清不掉",
+        "what": "它是带 GalNAc 的小干扰 RNA，皮下注射后进入肝脏。Z 型抗胰蛋白酶在肝细胞里堆积。论文称它减少这种突变蛋白的生成，肝脏和血清里的 Z-AAT 都会下降。",
+        "design": [
+          "Arrowhead 做成针对突变抗胰蛋白酶的 GalNAc 小干扰 RNA，代号 ARO-AAT。",
+          "设计目标是减少肝细胞产生 Z-AAT，而不是往血液里补充正常蛋白。"
+        ],
+        "innovation": "公司称它针对肝病进展的原因，也就是突变抗胰蛋白酶产生过多，有可能成为这一类里的第一个。",
+        "summary": "开放标签 2 期里，肝脏 Z-AAT 中位下降 83%，血清最低大约下降 90%。球蛋白负担评分从平均 7.4 降到 2.3。纤维化退步见于 15 人中的 7 人，进展见于 15 人中的 2 人。没有安慰剂，只看了 24 或 48 周。3 期仍在做。",
+        "indication": "α1 抗胰蛋白酶缺乏相关肝病",
+        "indications": [
+          {
+            "en": "Alpha-1 antitrypsin deficiency-associated liver disease",
+            "zh": "α1 抗胰蛋白酶缺乏相关肝病"
+          }
+        ]
+      }
+    },
+    "zasocitinib": {
+      "name": "Zasocitinib",
+      "aliases": [
+        "TAK-279",
+        "NDI-034858"
+      ],
+      "kind": "收购得来",
+      "from": "Nimbus Therapeutics 的 TYK2 子公司 Nimbus Lakshmi，候选药当时叫 NDI-034858。2022 年 12 月 13 日宣布收购，2023 年 2 月 8 日完成。首付约 40 亿美元，另有两笔各 10 亿美元的里程碑，分别在该项目产品年销售额达到 40 亿和 50 亿美元时支付",
+      "history": [
+        {
+          "date": "2022-12",
+          "text": "武田宣布收购 Nimbus 的 TYK2 项目，首付 40 亿美元",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2022/takeda-to-acquire-late-stage-potential-best-in-class-oral-allosteric-tyk2-inhibitor--ndi-034858-from-nimbus-therapeutics/"
+        },
+        {
+          "date": "2023-02",
+          "text": "收购完成，NDI-034858 改称 TAK-279",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2023/takeda-completes-acquisition-of-nimbus-therapeutics-tyk2-program-subsidiary/"
+        },
+        {
+          "date": "2026-09",
+          "text": "公司公布与 deucravacitinib 头对头的 3 期结果，并称 FDA 已受理上市申请、给予优先审评",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2026/zasocitinib-superior-efficacy/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Silvana M. Leit"
+        },
+        {
+          "name": "Scott D. Edmondson"
+        },
+        {
+          "name": "Craig E. Masse"
+        }
+      ],
+      "basis": "TYK2 的 JH2 假激酶域。先行的变构抑制剂是已上市的 deucravacitinib。论文用计算化学和 FEP+ 设计新骨架",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11339701/",
+        "https://www.takeda.com/newsroom/newsreleases/2026/fda-priority-review-zasocitinib-psoriasis/"
+      ],
+      "brief": {
+        "intro": "口服变构 TYK2 抑制剂，治斑块状银屑病。",
+        "problem": "皮损厚且反复",
+        "problemNote": "现有口服药清皮有限",
+        "what": "它结合 TYK2 的 JH2 假激酶域，从而抑制 TYK2 激酶活性。论文称 TYK2 传递 IL-12、IL-23 和 I 型干扰素的信号，这些因子参与银屑病。每天口服一次。",
+        "design": [
+          "论文称 Nimbus 用计算设计找到这款变构 TYK2 抑制剂。",
+          "它结合 TYK2 的 JH2 假激酶域，从而抑制激酶活性。",
+          "论文称一个甲氧基环丁基挡住 JAK1 和 JAK2，所以它对 TYK2 的选择性高于 deucravacitinib。"
+        ],
+        "innovation": "论文称它和 deucravacitinib 都结合 JH2，但对 TYK2 的选择性更高。公司在 3 期里把它和 deucravacitinib 头对头比较。",
+        "summary": "LATITUDE Atlas 收入 606 人，zasocitinib 30 mg 每天一次，对照 deucravacitinib 6 mg。16 周时 PASI 100 为 36.5%（301 人）对 13.9%（303 人），PASI 90 为 62.5% 对 34.0%，皮损完全清除 43.2% 对 18.5%。只看了 16 周，对照的是另一种 TYK2 药，不是安慰剂。公司称 FDA 已受理优先审评。",
+        "indication": "斑块状银屑病",
+        "indications": [
+          {
+            "en": "Plaque psoriasis",
+            "zh": "斑块状银屑病"
+          },
+          {
+            "en": "Psoriatic arthritis",
+            "zh": "银屑病关节炎"
+          }
+        ]
+      }
+    },
+    "tak360": {
+      "name": "TAK-360",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司管线把它列为口服食欲素 2 受体激动剂，1 型发作性睡病、2 型和特发性嗜睡都在 2 期",
+          "url": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
+        }
+      ],
+      "basis": "公司同一条神经科学管线里，口服食欲素 2 受体激动剂 oveporexton（TAK-861）已获批用于 1 型发作性睡病。TAK-360 也是这类口服激动剂",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT06812078"
+      ],
+      "brief": {
+        "intro": "口服食欲素 2 受体激动剂，治发作性睡病。",
+        "problem": "白天难以保持清醒",
+        "problemNote": "嗜睡妨碍日常活动",
+        "what": "登记写食欲素是大脑里帮助保持清醒的化学物质，TAK-360 起到类似食欲素的作用。公司管线写它是口服小分子，作用在食欲素 2 受体。用于 1 型、2 型发作性睡病和特发性嗜睡。",
+        "design": [],
+        "innovation": "公司已有一款食欲素 2 受体激动剂获批用于 1 型发作性睡病。TAK-360 把同一类作用扩到 2 型和特发性嗜睡。",
+        "summary": "特发性嗜睡的 2 期 NCT06812078 还在招募，计划约 96 人，主要看安全和耐受，同时看能不能帮助保持清醒。登记里没有疗效结果。",
+        "indication": "发作性睡病",
+        "indications": [
+          {
+            "en": "Narcolepsy type 1",
+            "zh": "1 型发作性睡病"
+          },
+          {
+            "en": "Narcolepsy type 2",
+            "zh": "2 型发作性睡病"
+          },
+          {
+            "en": "Idiopathic hypersomnia",
+            "zh": "特发性嗜睡"
+          }
+        ]
+      }
+    },
+    "tak928": {
+      "name": "TAK-928",
+      "aliases": [
+        "IBI363"
+      ],
+      "kind": "合作开发",
+      "from": "Innovent Biologics 的 IBI363。2025 年 10 月 21 日宣布，2025 年 12 月 4 日交割。武田首付 12 亿美元，其中 1 亿美元以溢价认购 Innovent 股份。双方全球共同开发，美国共同商业化，费用和美国盈亏按武田 60%、Innovent 40% 分。大中华区和美国以外由武田独家商业化",
+      "history": [
+        {
+          "date": "2025-10",
+          "text": "武田与 Innovent 宣布就 IBI363 和 IBI343 合作，IBI363 首付计入 12 亿美元总额",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2025/innovent/"
+        },
+        {
+          "date": "2025-12",
+          "text": "合作交割，武田获得大中华区以外的相应权利",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2025/closing-partnership-innovent/"
+        }
+      ],
+      "basis": "PD-1 抗体已经用于多种实体瘤。公司称 IBI363 在阻断 PD-1 的同时，用偏向 IL-2α 的方式只激活同时表达 PD-1 和 IL-2α 的肿瘤特异性 T 细胞",
+      "sources": [
+        "https://www.takedaoncology.com/science/pipeline/"
+      ],
+      "brief": {
+        "intro": "PD-1/IL-2 融合蛋白，治鳞状非小细胞肺癌。",
+        "problem": "免疫治疗后仍进展",
+        "problemNote": "后线选择仍然很少",
+        "what": "它是 PD-1/IL-2α 偏向的双特异性抗体融合蛋白。公司称它既挡住 PD-1 与 PD-L1，又激活 IL-2 通路。这种偏向让同时带有 PD-1 和 IL-2α 的肿瘤特异性 T 细胞扩增，而少去激活外周 T 细胞。",
+        "design": [
+          "Innovent 做成 PD-1 抗体与偏向 IL-2α 的 IL-2 融合在一起的蛋白。",
+          "公司称这样可以把激活集中到肿瘤特异性 T 细胞，减少传统 IL-2 对外周 T 细胞的毒性。"
+        ],
+        "innovation": "公司称这是第一类 PD-1/IL-2α 偏向融合蛋白。早期研究纳入了对 PD-1 或 PD-L1 治疗耐药的患者。",
+        "summary": "公司称早期研究里已有超过 1200 名患者用过，包括免疫治疗耐药的人，在鳞状和非鳞状非小细胞肺癌以及微卫星稳定结直肠癌里看到活性。这些还不是这项适应症的随机 3 期结果。公司肿瘤管线写，二线鳞状非小细胞肺癌已在 3 期。",
+        "indication": "鳞状非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Squamous non-small cell lung cancer",
+            "zh": "鳞状非小细胞肺癌"
+          },
+          {
+            "en": "Solid tumors",
+            "zh": "实体瘤"
+          }
+        ]
+      }
+    },
+    "tak881": {
+      "name": "TAK-881",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司在 ESID 公布 2/3 期 IgGNITE：主要终点达到，药代与 HYQVIA 相当，输液体积减少 50%",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2026/tak-881-esid-2026/"
+        },
+        {
+          "date": "2026-10",
+          "text": "公司称已向美国 FDA 提交 TAK-881 的申请，用于原发性免疫缺陷",
+          "url": "https://www.takeda.com/investors/events/interim-business-report/"
+        }
+      ],
+      "basis": "已上市的 HYQVIA 是 10% 免疫球蛋白加上 Halozyme 的重组人透明质酸酶。TAK-881 把免疫球蛋白浓度提高到 20%，仍使用这种酶",
+      "sources": [],
+      "brief": {
+        "intro": "20% 皮下免疫球蛋白，治原发免疫缺陷。",
+        "problem": "终身输注负担重",
+        "problemNote": "10% 制剂体积偏大",
+        "what": "它是一瓶 20% 人免疫球蛋白，加一瓶 Halozyme 的重组人透明质酸酶。免疫球蛋白来自人血浆，用来补充抗体。酶让皮下组织暂时疏松，更大体积可以打在同一个部位。",
+        "design": [
+          "在 HYQVIA 的做法上，把皮下免疫球蛋白从 10% 提高到 20%。",
+          "仍配 Halozyme 的重组人透明质酸酶，方便皮下给药。"
+        ],
+        "innovation": "公司称同样剂量的输液体积比 HYQVIA 少 50%，一个部位的中位输液时间少 56.2 分钟，仍可最多大约每月一次。",
+        "summary": "16 岁及以上的随机交叉试验里，谷浓度几何均数 11.7 g/L，HYQVIA 是 11.9 g/L，主要终点是药代暴露相当。一个输液部位的中位时间 75.8 分钟，HYQVIA 是 132 分钟。两个部位是 58.3 分钟对 86 分钟。不良事件 56.1%（23/41），HYQVIA 为 50.0%（19/38）。这是和已上市药比药代，不是安慰剂对照。公司称美国申请已经提交。",
+        "indication": "原发免疫缺陷",
+        "indications": [
+          {
+            "en": "Primary immunodeficiency",
+            "zh": "原发免疫缺陷"
+          },
+          {
+            "en": "Chronic inflammatory demyelinating polyradiculoneuropathy",
+            "zh": "慢性炎症性脱髓鞘性多发性神经根神经病"
+          }
+        ]
+      }
+    },
+    "pevonedistat": {
+      "name": "Pevonedistat",
+      "aliases": [
+        "TAK-924",
+        "MLN4924"
+      ],
+      "skip": "2021 年 9 月 1 日公司宣布 3 期 PANTHER 没有达到无事件生存的主要终点。公司在 2022 财年第三季度报告里写，因此停止 pevonedistat 的全部研发。试验比较的是一线联合阿扎胞苷，对照单用阿扎胞苷，对象是较高危骨髓增生异常综合征、慢性粒单核细胞白血病和低原始细胞急性髓系白血病。"
+    },
+    "vonicogalfa": {
+      "name": "Vonicog Alfa",
+      "aliases": [
+        "Vonvendi",
+        "Veyvondi",
+        "TAK-577"
+      ],
+      "approved": {
+        "date": "2015-12-08",
+        "where": "美国",
+        "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=125577&event=productdetails"
+      }
+    },
+    "tak755": {
+      "name": "Adzynma",
+      "aliases": [
+        "TAK-755"
+      ],
+      "approved": {
+        "date": "2023-11-09",
+        "where": "美国",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-rare-inherited-blood-clotting-disorder"
+      }
+    },
+    "tak771": {
+      "name": "HyQvia",
+      "aliases": [
+        "TAK-771"
+      ],
+      "approved": {
+        "date": "2014-09-12",
+        "where": "美国",
+        "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=125402&event=productdetails"
+      }
+    },
+    "tak330": {
+      "name": "Prothromplex Total",
+      "aliases": [
+        "TAK-330",
+        "Prothromplex TOTAL"
+      ],
+      "approved": {
+        "date": "2014-11-03",
+        "where": "爱尔兰",
+        "url": "https://assets.hpra.ie/products/Human/30012/Licence_PA2004-005-001_27012025121022.pdf"
+      }
+    },
+    "tak625": {
+      "name": "Maralixibat",
+      "aliases": [
+        "TAK-625",
+        "LIVMARLI"
+      ],
+      "approved": {
+        "date": "2021-09-29",
+        "where": "美国",
+        "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2021"
+      }
+    },
+    "advate": {
+      "name": "ADVATE",
+      "aliases": [
+        "octocog alfa"
+      ],
+      "approved": {
+        "date": "2003-07-25",
+        "where": "美国",
+        "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=125063&event=productdetails"
+      }
+    },
+    "timpglia": {
+      "name": "TIMP-GLIA",
+      "aliases": [
+        "TAK-101"
+      ],
+      "skip": "公司 2026 财年第二季度管线写，2026 财年第一季度已把 TAK-101 移出管线。原因是评估这个乳糜泻项目和已有资料之后，停止开发。它曾是含麦醇溶蛋白的免疫修饰纳米粒，做到 2 期。"
+    },
+    "tak411": {
+      "name": "TAK-411",
+      "aliases": [],
+      "kind": "引进",
+      "from": "Momenta 的在研高唾液酸化免疫球蛋白。Momenta 已被强生收购。2022 年 6 月武田引进。公司称它有可能用比普通免疫球蛋白更低的剂量达到相近效果",
+      "history": [
+        {
+          "date": "2022-06",
+          "text": "武田宣布引进 Momenta 的高唾液酸化免疫球蛋白，对方当时已属于强生",
+          "url": "https://www.takeda.com/newsroom/newsreleases/2022/takeda-delivers-strong-first-quarter-fy2022-results-on-track-towards-full-year-management-guidance/"
+        }
+      ],
+      "basis": "静脉或皮下免疫球蛋白已用于慢性炎症性脱髓鞘性多发性神经根神经病。公司想靠更高的唾液酸化，在更低剂量下保住效力",
+      "sources": [
+        "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
+      ],
+      "brief": {
+        "intro": "高唾液酸免疫球蛋白，治慢性脱髓鞘神经病。",
+        "problem": "肢体无力反复发作",
+        "problemNote": "普通丙球剂量体积大",
+        "what": "它是高唾液酸化的人免疫球蛋白，静脉注射。公司称唾液酸化提高了效力，有可能用比普通免疫球蛋白更低的剂量达到相近效果，从而减少给药体积。公司管线把它用于慢性炎症性脱髓鞘性多发性神经根神经病。",
+        "design": [
+          "Momenta 做出这款高唾液酸化的人免疫球蛋白。",
+          "2022 年 6 月武田从已被强生收购的 Momenta 引进。"
+        ],
+        "innovation": "公司称它可能用更低剂量达到和免疫球蛋白相近的效果，并减轻输注体积。",
+        "summary": "公司 2026 年 10 月管线写它在 2 期。还没有公布疗效结果。",
+        "indication": "慢性炎症性脱髓鞘性多发性神经根神经病",
+        "indications": [
+          {
+            "en": "Chronic inflammatory demyelinating polyradiculoneuropathy",
+            "zh": "慢性炎症性脱髓鞘性多发性神经根神经病"
+          }
+        ]
+      }
+    },
+    "tak505": {
+      "name": "TAK-505",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "公司肿瘤管线把它写成结合 PD-L1 和 Vδ1 的 γδ T 细胞衔接器，用于实体瘤",
+      "sources": [
+        "https://www.takedaoncology.com/science/pipeline/"
+      ],
+      "brief": {
+        "intro": "PD-L1 与 Vδ1 双抗，治实体瘤。",
+        "problem": "晚期实体瘤难治",
+        "problemNote": "",
+        "what": "公司肿瘤管线写它是结合 PD-L1 和 Vδ1 的双特异性 γδ T 细胞衔接器，注射给药，用于实体瘤。1/2 期在美国进行。",
+        "design": [
+          "公司把它做成同时结合 PD-L1 和 Vδ1 的双特异性抗体。"
+        ],
+        "innovation": "公司肿瘤管线把它标成 PD-L1 与 Vδ1 的 γδ T 细胞衔接器。",
+        "summary": "1/2 期 NCT07436728 正在做，还没有疗效结果。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "Solid tumors",
+            "zh": "实体瘤"
+          }
+        ]
+      }
+    },
+    "dazostinag": {
+      "name": "Dazostinag",
+      "aliases": [
+        "TAK-676"
+      ],
+      "skip": "公司 2024 财年第四季度管线（截至 2025 年 5 月 8 日）写明，TAK-676 的实体瘤项目已从 2 期移除。原因是根据 1/2 期已有临床数据，作出停止开发的决定。它是 STING 激动剂，曾单药并与 pembrolizumab 合用。"
+    },
+    "tak188": {
+      "name": "TAK-188",
+      "aliases": [],
+      "kind": "引进",
+      "from": "公司肿瘤管线页写，TAK-188 使用 Heidelberg Pharma 和纪念斯隆凯特琳癌症中心授权的技术，武田拥有全球开发和商业化权利",
+      "history": [
+        {
+          "date": "2025-11",
+          "text": "1/2 期 NCT07205718 开始，在经治的局部晚期或转移性实体瘤里做剂量爬坡",
+          "url": "https://clinicaltrials.gov/study/NCT07205718"
+        }
+      ],
+      "basis": "试验把瘤内调节性 T 细胞和效应 T 细胞数量的变化列为终点，抗体靶点是 CCR8",
+      "sources": [
+        "https://www.takedaoncology.com/science/pipeline/"
+      ],
+      "brief": {
+        "intro": "CCR8 抗体偶联药，治经治实体瘤。",
+        "problem": "标准治疗用尽后进展",
+        "problemNote": "瘤内抑制细胞仍在",
+        "what": "它是靶向 CCR8 的抗体偶联药，静脉给药。公司称全球开发和商业化权利在武田，并用了 Heidelberg Pharma 和纪念斯隆凯特琳癌症中心授权的技术。试验关注瘤内调节性 T 细胞和效应 T 细胞怎么变。",
+        "design": [
+          "公司称这款抗体偶联药使用 Heidelberg Pharma 和纪念斯隆凯特琳癌症中心授权的技术。"
+        ],
+        "innovation": "公司把它作为靶向 CCR8 的抗体偶联药推进，并把瘤内调节性 T 细胞的变化列为终点。",
+        "summary": "1/2 期 NCT07205718 还在剂量爬坡，主要看不良事件和剂量限制毒性。还没有疗效结果。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "Locally advanced or metastatic solid tumors",
+            "zh": "局部晚期或转移性实体瘤"
+          }
+        ]
+      }
+    },
+    "tak341": {
+      "name": "TAK-341",
+      "aliases": [
+        "MEDI1341"
+      ],
+      "skip": "公司 2025 财年第二季度管线写，TAK-341 用于多系统萎缩的 2 期没有达到主要终点和次要终点，结果不支持继续开发这个适应症。它是与阿斯利康合作的抗 α-突触核蛋白抗体，也曾考虑帕金森病。"
+    },
+    "tak853": {
+      "name": "Elahere",
+      "aliases": [
+        "TAK-853",
+        "mirvetuximab soravtansine",
+        "mirvetuximab soravtansine-gynx"
+      ],
+      "approved": {
+        "date": "2024-11-14",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elahere"
+      }
+    },
+    "tak007": {
+      "name": "TAK-007",
+      "aliases": [],
+      "skip": "公司在与 MD 安德森癌症中心的合作说明里写，已根据数据决定停止 TAK-007 用于复发或难治 B 细胞恶性肿瘤的临床开发。它是脐带血来源、靶向 CD19 的嵌合抗原受体自然杀伤细胞疗法。"
+    },
+    "tak781": {
+      "name": "TAK-781",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司管线把它列为靶向 CYP7A1 的 GalNAc 小干扰 RNA，原发性硬化性胆管炎 1 期",
+          "url": "https://assets-dam.takeda.com/image/upload/v1793241392/Global/Investor/Financial-Results/FY2026/Q2/qr2026_q2_Pipeline_table_en.pdf"
+        }
+      ],
+      "basis": "公司管线写它的靶点是 CYP7A1，剂型是 GalNAc 小干扰 RNA",
+      "sources": [],
+      "brief": {
+        "intro": "靶向 CYP7A1 的 siRNA，治原发性硬化性胆管炎。",
+        "problem": "大胆管慢性发炎",
+        "problemNote": "纳入的人尚未硬化",
+        "what": "它是靶向 CYP7A1 的 GalNAc 小干扰 RNA，皮下或注射给药。公司管线把它用于原发性硬化性胆管炎。1 期 NCT07229911 收健康人，以及大胆管、尚未肝硬化的患者。",
+        "design": [],
+        "innovation": "",
+        "summary": "1 期 NCT07229911 还在早期，登记里没有疗效结果。",
+        "indication": "原发性硬化性胆管炎",
+        "indications": [
+          {
+            "en": "Primary sclerosing cholangitis",
+            "zh": "原发性硬化性胆管炎"
+          }
+        ]
+      }
+    },
+    "tak004": {
+      "name": "TAK-004",
+      "aliases": [],
+      "skip": "公司 2026 财年第二季度管线写，TAK-004 用于恶心和呕吐的 1 期已经移出管线。原因是出于战略考虑停止开发。该决定记在 2026 财年第一季度的移除清单里。"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "metis": {
+    "mts109": {
+      "name": "MTS109",
+      "aliases": [
+        "MTS-109"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-03",
+          "text": "上海长征医院的研究者发起试验开始，给中重度难治自身免疫病皮下注射",
+          "url": "https://clinicaltrials.gov/study/NCT07526350"
+        },
+        {
+          "date": "2026-04",
+          "text": "公司在 AACR 展示临床前数据，称 mRNA 编码 CD19×BCMA×CD3 三特异性 T 细胞衔接器，经淋巴器官递送",
+          "url": "https://www.metispharma.com/qyxw/253.html"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司称已获药品审评中心临床试验默示许可，用于系统性红斑狼疮，1 期即将启动",
+          "url": "https://www.metispharma.com/qyxw/310.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Wei Xu"
+        },
+        {
+          "name": "Beibei Cao"
+        }
+      ],
+      "basis": "CD19 靶向的 T 细胞衔接器和 CAR-T 能清除 B 细胞。公司称这款药再加上 BCMA，把浆细胞也覆盖进去，并用 mRNA 在体内表达",
+      "sources": [
+        "https://doi.org/10.1158/1538-7445.am2026-261",
+        "https://clinicaltrials.gov/study/NCT07960992"
+      ],
+      "brief": {
+        "intro": "mRNA 编码的三特异性衔接器，治红斑狼疮。",
+        "problem": "自身抗体反复致病",
+        "problemNote": "只清 B 细胞不够",
+        "what": "mRNA 在体内翻译出同时识别 CD19、BCMA 和 CD3 的衔接器。CD19 在 B 细胞上，BCMA 在浆细胞上，CD3 把 T 细胞拉过来杀它们。公司称脂质纳米颗粒把它送到淋巴结和脾脏。",
+        "design": [
+          "公司用 NanoForge 设计脂质纳米颗粒，让 mRNA 更多到达淋巴结、脾脏和骨髓。",
+          "mRNA 编码 CD19、BCMA 和 CD3 的三特异性 T 细胞衔接器，在体内翻译后分泌。"
+        ],
+        "innovation": "公司称，这是第一个用 mRNA 编码、同时打 CD19、BCMA 和 CD3 的 T 细胞衔接器，想把 B 细胞和浆细胞一起清掉。",
+        "summary": "研究者发起试验 NCT07526350 和红斑狼疮 1 期 NCT07960992 都还没有公布疗效数字。",
+        "indication": "系统性红斑狼疮",
+        "indications": [
+          {
+            "en": "Systemic lupus erythematosus",
+            "zh": "系统性红斑狼疮"
+          },
+          {
+            "en": "Refractory autoimmune diseases",
+            "zh": "难治性自身免疫病"
+          }
+        ]
+      }
+    }
+  }
+}

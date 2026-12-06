@@ -1,0 +1,681 @@
+{
+  "bms": {
+    "navlimetostat": {
+      "name": "Navlimetostat",
+      "aliases": [
+        "BMS-986504",
+        "MRTX1719"
+      ],
+      "kind": "收购得来",
+      "from": "Mirati Therapeutics 的 MTA 协同 PRMT5 抑制剂 MRTX1719。2023 年 10 月 8 日百时美施贵宝宣布收购 Mirati，每股现金 58 美元，股权价值 48 亿美元；再加不能交易的或有价值权，每股最高 12 美元，合计约 10 亿美元，条件是交割后 7 年内 FDA 受理 MRTX1719 用于特定非小细胞肺癌的新药申请。新闻稿写企业价值约 37 亿美元，已扣除 Mirati 大约 11 亿美元现金。2024 年 1 月 23 日完成收购。这笔钱买的是整家公司，还包括已上市的 adagrasib，不是这一支药单独的首付。",
+      "history": [
+        {
+          "date": "2022-01",
+          "text": "Journal of Medicinal Chemistry 在线发表片段筛选到临床候选药 MRTX1719 的过程",
+          "url": "https://doi.org/10.1021/acs.jmedchem.1c01900"
+        },
+        {
+          "date": "2023-10",
+          "text": "百时美施贵宝宣布以每股 58 美元、股权价值 48 亿美元收购 Mirati，并点名 1 期的 MRTX1719",
+          "url": "https://news.bms.com/news/details/2023/Bristol-Myers-Squibb-Strengthens-and-Diversifies-Oncology-Portfolio-With-Acquisition-of-Mirati-Therapeutics/default.aspx"
+        },
+        {
+          "date": "2024-01",
+          "text": "收购完成。公司称由此得到一款潜在同类首创的 MTA 协同 PRMT5 抑制剂",
+          "url": "https://news.bms.com/news/details/2024/Bristol-Myers-Squibb-Completes-Acquisition-of-Mirati-Therapeutics-Strengthening-and-Diversifying-Oncology-Portfolio/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Christopher R. Smith",
+          "citations": 4834,
+          "hIndex": 31
+        },
+        {
+          "name": "Matthew A. Marx"
+        },
+        {
+          "name": "James G. Christensen"
+        }
+      ],
+      "basis": "MTAP 缺失的癌细胞堆高 MTA，因而对 PRMT5 合成致死。论文称，更早的 PRMT5 抑制剂不能按这种基因型来选择",
+      "brief": {
+        "intro": "口服 PRMT5 抑制剂，治 MTAP 缺失肿瘤。",
+        "problem": "缺选择性的药",
+        "problemNote": "老的 PRMT5 药伤血液",
+        "what": "它在 MTA 存在时结合 PRMT5。MTAP 缺失的癌细胞清不掉 MTA，MTA 会积起来。药就在这些细胞里抑制 PRMT5，减弱对称二甲基化，肿瘤细胞更难活。MTAP 还在的细胞里 MTA 不高，抑制弱得多。",
+        "design": [
+          "论文称，PRMT5 与 MTA 的复合物被当成 MTAP 缺失肿瘤的合成致死靶点。",
+          "片段筛选找到一个只在有 MTA 时结合 PRMT5 的酞嗪酮苗头。",
+          "用晶体结构把片段长大，并改药代，得到临床候选药 MRTX1719。"
+        ],
+        "innovation": "论文称，以前的 PRMT5 抑制剂不能选择 MTAP 缺失。这款药借缺失细胞里升高的 MTA 来区分肿瘤细胞和正常细胞。",
+        "summary": "一线 MTAP 纯合缺失转移性非小细胞肺癌的 3 期 NCT07063745 仍在招募，试验药加帕博利珠单抗和化疗，对照是安慰剂加同样的治疗。登记里没有疗效结果。",
+        "indication": "MTAP 缺失的实体瘤",
+        "indications": [
+          {
+            "en": "MTAP-deleted non-small cell lung cancer",
+            "zh": "MTAP 缺失的非小细胞肺癌"
+          },
+          {
+            "en": "MTAP-deleted solid tumors",
+            "zh": "MTAP 缺失的实体瘤"
+          }
+        ]
+      }
+    },
+    "pumitamig": {
+      "name": "Pumitamig",
+      "aliases": [
+        "BNT327",
+        "BMS-986545",
+        "PM8002"
+      ],
+      "kind": "合作开发",
+      "from": "Biotheus 的 PD-L1×VEGF-A 双特异性抗体 PM8002。2023 年 11 月 BioNTech 与 Biotheus 的许可完成，BioNTech 获得大中华区以外的开发、生产和商业化权利；后来的新闻稿没有写出这笔许可的首付款。2024 年 11 月 BioNTech 宣布收购 Biotheus 全部股权，对价 8 亿美元，另加最高 1.5 亿美元里程碑，从而拿到包括大中华区在内的全球权利；2025 年 2 月 3 日完成。2025 年 6 月 2 日 BioNTech 与百时美施贵宝约定全球共同开发和共同商业化。百时美施贵宝付首付款 15 亿美元，到 2028 年再付合计 20 亿美元的非或有周年付款，开发、注册和商业里程碑最高 76 亿美元。联合试验费用和全球盈亏原则上对半。",
+      "history": [
+        {
+          "date": "2023-11",
+          "text": "BioNTech 与 Biotheus 的许可完成，获得 PM8002 在大中华区以外的权利",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2024/11/biontech-acquire-biotheus-boost-oncology-strategy.html"
+        },
+        {
+          "date": "2025-02",
+          "text": "BioNTech 完成收购 Biotheus，对价 8 亿美元，里程碑最高 1.5 亿美元，获得 BNT327 的全球权利",
+          "url": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2025/02/biontech-completes-acquisition-biotheus.html"
+        },
+        {
+          "date": "2025-06",
+          "text": "与百时美施贵宝达成全球共同开发、共同商业化，首付款 15 亿美元，周年付款合计 20 亿美元，里程碑最高 76 亿美元",
+          "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/2025/bmy-bioNtech-press-release.pdf"
+        },
+        {
+          "date": "2026-10",
+          "text": "公布 2 期 ROSETTA Lung-107：免疫加化疗失败后的非小细胞肺癌，加多西他赛，30 名可评估患者确认客观缓解率 36.7%",
+          "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2026/10/BioNTech-and-Bristol-Myers-Squibb-Report-Encouraging-Global-Phase-2-data-for-Pumitamig-in-Advanced-NSCLC-After-Progression-on-Immunotherapy-Plus-Chemotherapy.html"
+        }
+      ],
+      "basis": "已用于肿瘤的 PD-L1 抗体和 VEGF 抗体。公司称，把两件事做进一个分子",
+      "brief": {
+        "intro": "PD-L1/VEGF-A 双抗，治多种实体瘤。",
+        "problem": "免疫后容易进展",
+        "problemNote": "后线化疗撑不久",
+        "what": "它是同时针对 PD-L1 和 VEGF-A 的双特异性抗体。PD-L1 会让 T 细胞停手，VEGF-A 促进肿瘤血管。公司称，两边一起挡，是为了在恢复免疫的同时压住血管生成。",
+        "design": [],
+        "innovation": "公司称，PD-L1 低表达和阴性的肿瘤对现有检查点抑制剂通常反应较差，这类双抗在这些病人里也看到了活性。",
+        "summary": "ROSETTA Lung-107 到 2026 年 7 月 10 日有 50 人接受 pumitamig 加多西他赛，中位随访 12.2 周。可评估的 30 人里，确认客观缓解率 36.7%，疾病控制率 90.0%。全组中位无进展生存 6.9 个月，95% 置信区间 4.2 到尚未达到。这不是随机对照。公司用历史上多西他赛大约 3.6 或 3.9 个月来比较。下一步看正在进行的全球 3 期。",
+        "indication": "非小细胞肺癌等实体瘤",
+        "indications": [
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Small cell lung cancer",
+            "zh": "小细胞肺癌"
+          },
+          {
+            "en": "Gastric, gastroesophageal junction, or esophageal adenocarcinoma",
+            "zh": "胃、胃食管结合部或食管腺癌"
+          }
+        ]
+      }
+    },
+    "bms986489": {
+      "name": "BMS-986489",
+      "aliases": [
+        "atigotatug + nivolumab"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-09",
+          "text": "公司在 ESMO 投资者材料中报告 2 期：atigotatug 加纳武利尤单抗加化疗，中位总生存 15.6 个月，对照 11.4 个月，风险比 0.71（95% 置信区间 0.44 到 1.16）；无进展生存风险比 0.81，P 值 0.32。中位随访 17.2 个月，两组大约 67 和 66 人",
+          "url": "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2024/ESMO-2024-investor-presentation.pdf"
+        },
+        {
+          "date": "2025-02",
+          "text": "3 期 TIGOS 开始，比较固定剂量组合加化疗与阿替利珠单抗加化疗",
+          "url": "https://clinicaltrials.gov/study/NCT06646276"
+        }
+      ],
+      "basis": "已上市的 PD-1 抗体纳武利尤单抗。fucosyl-GM1 主要出现在小细胞肺癌表面，正常组织里很少",
+      "sources": [
+        "https://www.bmsclinicaltrials.com/us/en/tigos-hcp/how-tigos-work"
+      ],
+      "brief": {
+        "intro": "fuc-GM1 抗体加 PD-1 抗体，治小细胞肺癌。",
+        "problem": "广泛期容易复发",
+        "problemNote": "一线免疫化疗仍差",
+        "what": "它是 atigotatug 和纳武利尤单抗的固定剂量组合。atigotatug 是不去岩藻糖的人 IgG1，结合小细胞肺癌上的 fucosyl-GM1，公司称由此带来抗体依赖的细胞毒、吞噬和补体杀伤。纳武利尤单抗挡住 PD-1，让 T 细胞不被关掉。",
+        "design": [
+          "公司把 atigotatug 做成选择性结合 fucosyl-GM1、不去岩藻糖的人 IgG1。",
+          "再和本公司的纳武利尤单抗做成一支固定剂量组合，代号 BMS-986489。"
+        ],
+        "innovation": "公司称，fucosyl-GM1 主要在肺癌上、正常组织很少。这支组合是把这种糖脂抗体和 PD-1 抗体放在一起用。",
+        "summary": "3 期 TIGOS（NCT06646276）仍在招募。试验组是 BMS-986489 加卡铂和依托泊苷，对照是阿替利珠单抗加同样的化疗。登记里没有疗效结果。",
+        "indication": "广泛期小细胞肺癌",
+        "indications": [
+          {
+            "en": "Extensive-stage small cell lung cancer",
+            "zh": "广泛期小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "xanomelineenteric": {
+      "name": "Xanomeline Enteric",
+      "aliases": [
+        "KarX-EC",
+        "BMS-986519"
+      ],
+      "kind": "收购得来",
+      "from": "Karuna Therapeutics 的 xanomeline 项目 KarXT。xanomeline 本身是礼来在 1990 年代做的 M1/M4 毒蕈碱激动剂，后因外周副作用停下。Karuna 把它和进不了脑的拮抗剂曲司氯铵配在一起。2023 年 12 月 22 日百时美施贵宝宣布收购 Karuna，每股现金 330 美元，股权价值 140 亿美元，扣除预计现金后约 127 亿美元。这笔钱买的是整家公司，主资产是 KarXT，不是肠溶胶囊单独的首付。肠溶胶囊 KarX-EC 是后来单独装 xanomeline、打算在小肠释放的制剂，和已上市的 Cobenfy 胶囊不是同一个产品。",
+      "history": [
+        {
+          "date": "2023-12",
+          "text": "百时美施贵宝宣布以每股 330 美元、股权价值 140 亿美元收购 Karuna，主资产是 KarXT",
+          "url": "https://news.bms.com/news/details/2023/Bristol-Myers-Squibb-Strengthens-Neuroscience-Portfolio-with-Acquisition-of-Karuna-Therapeutics/default.aspx"
+        },
+        {
+          "date": "2025-06",
+          "text": "Alzforum 记载，公司在做只含 xanomeline 的肠溶胶囊 KarX-EC，打算在小肠而不是胃里释放，以减轻胃肠道副作用，并与 KarXT 同用",
+          "url": "https://www.alzforum.org/therapeutics/karxt"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "S. M. Paul"
+        }
+      ],
+      "basis": "礼来的 xanomeline，以及 Karuna 把 xanomeline 与曲司氯铵配伍的 KarXT。已上市商品名 Cobenfy",
+      "sources": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/216158Orig1s005lbl.pdf"
+      ],
+      "brief": {
+        "intro": "肠溶毒蕈碱激动剂，治阿尔茨海默病激越。",
+        "problem": "激越难以控制",
+        "problemNote": "老的激动剂副作用大",
+        "what": "xanomeline 优先激动 M1 和 M4 毒蕈碱受体。这些受体和认知、行为有关，但外周的同族受体会带来恶心、呕吐和流涎。KarXT 用进不了脑的曲司氯铵挡住外周作用。KarX-EC 是只含 xanomeline 的肠溶胶囊，和 KarXT 一起口服。",
+        "design": [
+          "礼来做成 M1/M4 激动剂 xanomeline，后因外周毒蕈碱副作用停止开发。",
+          "Karuna 把它和外周拮抗剂曲司氯铵配成 KarXT。",
+          "Alzforum 称，后来的肠溶胶囊让 xanomeline 在小肠释放，目的是减轻胃肠道副作用。"
+        ],
+        "innovation": "Alzforum 称，肠溶胶囊改的是释放部位，想在已有的 xanomeline 加曲司氯铵之外再减一次胃肠刺激。已上市的 Cobenfy 不是这颗肠溶胶囊。",
+        "summary": "ADAGIO-2（NCT07011745）仍在招募，比较 KarXT 加 KarX-EC 与安慰剂，主要看 14 周时激越量表。登记里没有疗效结果。",
+        "indication": "阿尔茨海默病激越",
+        "indications": [
+          {
+            "en": "Agitation associated with Alzheimer's disease",
+            "zh": "阿尔茨海默病激越"
+          }
+        ]
+      }
+    },
+    "arlocabtageneautoleucel": {
+      "name": "Arlocabtagene Autoleucel",
+      "aliases": [
+        "BMS-986393",
+        "CC-95266",
+        "arlo-cel"
+      ],
+      "kind": "收购得来",
+      "from": "新基的 GPRC5D 自体 CAR-T，代号 CC-95266。2019 年 1 月 3 日百时美施贵宝宣布收购新基，股权价值大约 740 亿美元。新基股东每股获得 1 股百时美施贵宝股票、50 美元现金，以及一份或有价值权。这笔钱买的是整家新基，不是这一支细胞治疗单独的首付。百时美施贵宝后来的代号是 BMS-986393。",
+      "history": [
+        {
+          "date": "2019-01",
+          "text": "百时美施贵宝宣布以大约 740 亿美元股权价值收购新基",
+          "url": "https://news.bms.com/news/details/2019/Bristol-Myers-Squibb-to-Acquire-Celgene-to-Create-a-Premier-Innovative-Biopharma-Company/default.aspx"
+        },
+        {
+          "date": "2024-08",
+          "text": "1 期论文的数据截止日。可评估 79 人总缓解率 87%，完全缓解率 53%，中位随访 16.1 个月",
+          "url": "https://doi.org/10.1182/blood.2025030750"
+        },
+        {
+          "date": "2026-09",
+          "text": "公司称注册 2 期 QUINTESSENTIAL 达到总缓解率和完全缓解率终点。新闻稿没有给出百分比",
+          "url": "https://news.bms.com/news/details/2026/Bristol-Myers-Squibb-Announces-Positive-Topline-Results-from-Registrational-Phase-2-QUINTESSENTIAL-Trial-of-the-Potential-First-in-Class-GPRC5D-Directed-CAR-T-Cell-Therapy-Arlocabtagene-Autoleucel----/default.aspx"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Susan Bal"
+        }
+      ],
+      "basis": "已获批的 BCMA CAR-T。GPRC5D 是骨髓瘤细胞上的另一个表面靶点，用来接住 BCMA 治疗之后的病人",
+      "brief": {
+        "intro": "GPRC5D CAR-T，治复发骨髓瘤。",
+        "problem": "多线治疗后仍复发",
+        "problemNote": "BCMA 之后选择少",
+        "what": "它是病人自体 T 细胞，装上识别 GPRC5D 的嵌合抗原受体。论文写，受体含人源单链抗体、CD28 跨膜区、4-1BB 共刺激和 CD3ζ。GPRC5D 在恶性浆细胞上表达。输注一次，T 细胞找到这些浆细胞并杀死它们。",
+        "design": [
+          "新基代号 CC-95266。论文写，CAR 用人源 GPRC5D 单链抗体、CD28 跨膜区、4-1BB 和 CD3ζ 做成。"
+        ],
+        "innovation": "论文称，它针对的是 GPRC5D，不是 BCMA。1 期里，用过 BCMA 治疗的病人也有缓解。",
+        "summary": "1 期可评估 79 人，中位随访 16.1 个月，总缓解率 87%，完全缓解率 53%，中位无进展生存 18.3 个月，95% 置信区间 11.8 到 21.9。入组 84 人，中位 5 线既往治疗，49% 用过 BCMA 治疗。单臂，没有对照。细胞因子释放综合征发生在 82% 的人。2026 年 9 月公司称注册 2 期达到总缓解率和完全缓解率终点，但没有公布百分比。",
+        "indication": "复发或难治多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory multiple myeloma",
+            "zh": "复发或难治多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "izabren": {
+      "name": "Iza-bren",
+      "aliases": [
+        "BMS-986507",
+        "BL-B01D1"
+      ],
+      "approved": {
+        "date": "2026-06-22",
+        "where": "中国",
+        "url": "https://www.prnewswire.com/news-releases/systimmune-announces-first-approval-of-iza-bren-for-the-treatment-of-recurrent-or-metastatic-nasopharyngeal-carcinoma-in-china-302806766.html"
+      }
+    },
+    "lisocel": {
+      "name": "Liso-cel",
+      "aliases": [
+        "Breyanzi",
+        "lisocabtagene maraleucel"
+      ],
+      "approved": {
+        "date": "2021-02-05",
+        "where": "美国",
+        "url": "https://www.fda.gov/media/145712/download"
+      }
+    },
+    "admilparant": {
+      "name": "Admilparant",
+      "aliases": [
+        "BMS-986278"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-10",
+          "text": "Journal of Medicinal Chemistry 发表从临床化合物 BMS-986020 优化到 BMS-986278 的过程，人 LPA1 的 Kb 为 6.9 nM",
+          "url": "https://doi.org/10.1021/acs.jmedchem.1c01256"
+        },
+        {
+          "date": "2026-10",
+          "text": "American Journal of Respiratory and Critical Care Medicine 发表 2 期：60 mg 相对安慰剂，26 周预计肺活量百分比的下降在特发性肺纤维化少 1.4 个百分点，在进展性肺纤维化少 3.2 个百分点",
+          "url": "https://doi.org/10.1164/rccm.202405-0977oc"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Peter T. W. Cheng"
+        },
+        {
+          "name": "Toby M. Maher"
+        }
+      ],
+      "basis": "本公司上一代 LPA1 拮抗剂 BMS-986020。2 期论文称，它能减慢肺活量下降，但因化合物本身的肝胆不良反应停止开发，与拮抗 LPA1 无关",
+      "brief": {
+        "intro": "口服 LPA1 拮抗剂，治肺纤维化。",
+        "problem": "肺功能持续下降",
+        "problemNote": "现有药不能逆转",
+        "what": "它拮抗 LPA1。溶血磷脂酸通过这个受体参与肺纤维化。公司称，挡住受体是为了减少纤维化、减慢肺活量下降。",
+        "design": [
+          "论文从已进入临床的 LPA1 拮抗剂 BMS-986020 做结构优化。",
+          "得到氧代环己基酸化合物 BMS-986278，人 LPA1 的 Kb 为 6.9 nM。"
+        ],
+        "innovation": "公司称它有望成为同类首个口服 LPA1 拮抗剂。分子是从本公司上一款临床化合物 BMS-986020 改出来的。",
+        "summary": "2 期 NCT04308681 把特发性肺纤维化 278 人和进展性肺纤维化 125 人随机分到 30 mg、60 mg 或安慰剂，每天 2 次，共 26 周。论文报告，60 mg 相对安慰剂，预计肺活量百分比的下降速度在特发性肺纤维化少 1.4 个百分点，在进展性肺纤维化少 3.2 个百分点，后者 95% 置信区间 0.7 到 5.7。可以合用已有的抗纤维化药。论文称这支持进入 3 期。",
+        "indication": "特发性肺纤维化",
+        "indications": [
+          {
+            "en": "Idiopathic pulmonary fibrosis",
+            "zh": "特发性肺纤维化"
+          },
+          {
+            "en": "Progressive pulmonary fibrosis",
+            "zh": "进展性肺纤维化"
+          }
+        ]
+      }
+    },
+    "mezigdomide": {
+      "name": "Mezigdomide",
+      "aliases": [
+        "CC-92480",
+        "BMS-986348"
+      ],
+      "kind": "收购得来",
+      "from": "新基的 cereblon 调节剂 CC-92480。2019 年 1 月 3 日百时美施贵宝宣布收购新基，股权价值大约 740 亿美元。新基股东每股获得 1 股百时美施贵宝股票和 50 美元现金，另加一份或有价值权；完成交割的新闻稿写这份权利在里程碑达成时支付 9 美元。2019 年 11 月 20 日完成。这笔钱买的是整家新基，不是这一支药单独的首付。",
+      "history": [
+        {
+          "date": "2019-01",
+          "text": "百时美施贵宝宣布以大约 740 亿美元股权价值收购新基，CELMoD 平台随之归入",
+          "url": "https://news.bms.com/news/details/2019/Bristol-Myers-Squibb-to-Acquire-Celgene-to-Create-a-Premier-Innovative-Biopharma-Company/default.aspx"
+        },
+        {
+          "date": "2020-03",
+          "text": "Journal of Medicinal Chemistry 在线发表 CC-92480 的发现。论文称它是第一个按快速、高效降解来设计并进入临床的 CELMoD",
+          "url": "https://doi.org/10.1021/acs.jmedchem.9b01928"
+        },
+        {
+          "date": "2023-08",
+          "text": "New England Journal of Medicine 发表加地塞米松的 1/2 期：三类药耐药的 101 人总缓解率 41%",
+          "url": "https://doi.org/10.1056/NEJMoa2303194"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "J. D. Hansen"
+        },
+        {
+          "name": "A. Lopez-Girona"
+        }
+      ],
+      "basis": "来那度胺和泊马度胺。它们也结合 cereblon，降解 Ikaros 和 Aiolos，但在耐药骨髓瘤里不够",
+      "sources": [
+        "https://www.bms.com/research-and-development/pipeline.html"
+      ],
+      "brief": {
+        "intro": "口服 CELMoD，治复发骨髓瘤。",
+        "problem": "多线后仍然耐药",
+        "problemNote": "来那度胺耐药后药少",
+        "what": "它结合 E3 连接酶上的 cereblon，让转录因子 Ikaros 和 Aiolos 被送去降解。这两个因子撑着骨髓瘤细胞，也压制 T 细胞。降解以后，瘤细胞更易凋亡，免疫也更活跃。论文称，它对来那度胺和泊马度胺耐药的模型仍有作用。",
+        "design": [
+          "新基在来那度胺耐药的背景下做新的 cereblon 调节剂。",
+          "论文称，优化不只看降解有多强，还看降解效率和速度。",
+          "用表型和蛋白降解数据筛出一系列分子，得到 CC-92480。"
+        ],
+        "innovation": "论文称，这是第一个专门按快速、高效的蛋白降解来设计、并进入临床的 CELMoD。",
+        "summary": "2 期扩展纳入 101 名三类药耐药的患者。推荐剂量 1.0 mg，每 28 天周期里每天 1 次、连服 21 天，再加地塞米松。总缓解率 41%，95% 置信区间 31 到 51。中位缓解持续 7.6 个月，中位无进展生存 4.4 个月，中位随访 7.5 个月。没有对照。2026 年 10 月 29 日的公司管线把它标在美国、欧盟和日本的注册阶段，还没有写成已获批。",
+        "indication": "复发或难治多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory multiple myeloma",
+            "zh": "复发或难治多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "cc97540": {
+      "name": "CC-97540",
+      "aliases": [
+        "BMS-986353"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-03",
+          "text": "会议摘要报告，CC-97540 使用 liso-cel 的 CD19 CAR 结构、截短 EGFR 安全开关和 NEX-T 工艺。截至 2023 年 3 月 20 日，复发淋巴瘤 1 期入组 18 人、治疗 16 人",
+          "url": "https://clinicaltrials.gov/study/NCT04231747"
+        }
+      ],
+      "basis": "已上市的 CD19 CAR-T liso-cel。这支药沿用它的识别结构，改了制造工艺，并转到自身免疫病",
+      "brief": {
+        "intro": "CD19 CAR-T，治严重自身免疫病。",
+        "problem": "自身抗体反复伤器官",
+        "problemNote": "现有药难把 B 细胞清干净",
+        "what": "它是自体 T 细胞，装上识别 CD19 的嵌合抗原受体。摘要写，结构来自 liso-cel，含 4-1BB 共刺激和截短的 EGFR 安全开关。CD19 在 B 细胞上。清掉这些 B 细胞，是为了打断产生自身抗体的那一环。制造用 NEX-T，体外扩增做得更短。",
+        "design": [
+          "沿用 liso-cel 的 CD19 单链抗体和 4-1BB 共刺激。",
+          "加上截短 EGFR 作为安全开关。",
+          "用 NEX-T 工艺纯化 T 细胞后少做体外扩增。"
+        ],
+        "innovation": "摘要称，同样的 CD19 结构换了 NEX-T 工艺。淋巴瘤病人在较低剂量就出现免疫球蛋白下降，作者因此把它拿去试严重自身免疫病。",
+        "summary": "",
+        "indication": "系统性红斑狼疮等自身免疫病",
+        "indications": [
+          {
+            "en": "Systemic lupus erythematosus",
+            "zh": "系统性红斑狼疮"
+          },
+          {
+            "en": "Lupus nephritis",
+            "zh": "狼疮肾炎"
+          },
+          {
+            "en": "Systemic sclerosis",
+            "zh": "系统性硬化症"
+          }
+        ]
+      }
+    },
+    "rhuph20": {
+      "name": "rHuPH20",
+      "skip": "不是在研新药。NCT05625399 比较纳武利尤单抗加瑞拉利单抗的皮下和静脉固定剂量组合，皮下组才加重组人透明质酸酶 rHuPH20，用来帮助皮下给药。它是 Halozyme 的辅料，不是百时美施贵宝的候选药。"
+    },
+    "bms986470": {
+      "name": "BMS-986470",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-07",
+          "text": "1/2a 期开始，在健康志愿者和镰状细胞病患者中找剂量",
+          "url": "https://clinicaltrials.gov/study/NCT06481306"
+        }
+      ],
+      "basis": "胎儿血红蛋白升高可以减轻镰状细胞病。公司管线把这支药归在激活胎儿血红蛋白的 CELMoD",
+      "sources": [
+        "https://www.bms.com/research-and-development/pipeline.html"
+      ],
+      "brief": {
+        "intro": "口服 CELMoD，治镰状细胞病。",
+        "problem": "溶血和疼痛反复",
+        "problemNote": "升胎儿血红蛋白手段少",
+        "what": "公司管线把它写成激活胎儿血红蛋白的口服 CELMoD。胎儿血红蛋白一多，含镰状血红蛋白的红细胞就不那么容易绞在一起。试验在健康人和镰状细胞病患者里看安全和药效。",
+        "design": [],
+        "innovation": "公司管线把它列为激活胎儿血红蛋白的口服 CELMoD。",
+        "summary": "",
+        "indication": "镰状细胞病",
+        "indications": [
+          {
+            "en": "Sickle cell disease",
+            "zh": "镰状细胞病"
+          }
+        ]
+      }
+    },
+    "imzokitug": {
+      "name": "Imzokitug",
+      "aliases": [
+        "BMS-986340"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "1/2 期 CA052-002 仍在评估 imzokitug 单药，以及与纳武利尤单抗、多西他赛或 pumitamig 的联合",
+          "url": "https://clinicaltrials.gov/study/NCT04895709"
+        }
+      ],
+      "basis": "调节性 T 细胞抑制抗肿瘤免疫。CCR8 相对选择性地出现在肿瘤里最能抑制的那群调节性 T 细胞上",
+      "brief": {
+        "intro": "抗 CCR8 抗体，治实体瘤。",
+        "problem": "免疫治疗会耐药",
+        "problemNote": "抑制性 T 细胞难清",
+        "what": "它是不去岩藻糖的抗 CCR8 单抗。CCR8 主要在肿瘤微环境里抑制性最强的调节性 T 细胞上。摘要称，抗体选择性地耗掉这群细胞，效应 T 细胞更容易干活。",
+        "design": [],
+        "innovation": "摘要称，它耗的是肿瘤里 CCR8 阳性的调节性 T 细胞，不是外周所有 T 细胞。公司管线里它也在和 pumitamig 或纳武利尤单抗联用。",
+        "summary": "首次人体 1/2 期 NCT04895709 仍在进行，看单药以及和纳武利尤单抗、多西他赛或 pumitamig 的联合。登记里没有疗效结果。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "Solid tumors",
+            "zh": "实体瘤"
+          },
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "bms986554": {
+      "name": "BMS-986554",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-12",
+          "text": "1/2 期登记为健康供者来源的异体 CD19×CD70 双靶 CAR-T，用于复发或难治非霍奇金淋巴瘤，尚未开始招募",
+          "url": "https://clinicaltrials.gov/study/NCT07967778"
+        }
+      ],
+      "basis": "已上市的自体 CD19 CAR-T。这支药改成现成的异体细胞，并同时识别 CD19 和 CD70",
+      "brief": {
+        "intro": "异体 CD19×CD70 CAR-T，治淋巴瘤。",
+        "problem": "自体细胞不好等",
+        "problemNote": "现成的细胞来源少",
+        "what": "试验登记写，它是健康供者来源的异体 T 细胞，一个受体同时识别 CD19 和 CD70。CD19 在 B 细胞淋巴瘤上。输注前用氟达拉滨和环磷酰胺清淋巴细胞。",
+        "design": [],
+        "innovation": "登记写它用健康供者的细胞，并做成 CD19 和 CD70 双靶，用来区别于每位病人单做的自体 CD19 CAR-T。",
+        "summary": "",
+        "indication": "复发或难治非霍奇金淋巴瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory non-Hodgkin lymphoma",
+            "zh": "复发或难治非霍奇金淋巴瘤"
+          }
+        ]
+      }
+    },
+    "bms986517": {
+      "name": "BMS-986517",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "晚期实体瘤的首次人体 1/2a 期登记，可以单用，也可以联合用药",
+          "url": "https://clinicaltrials.gov/study/NCT07160725"
+        }
+      ],
+      "sources": [
+        "https://www.bms.com/research-and-development/pipeline.html"
+      ],
+      "brief": {
+        "intro": "在研药，试用于晚期实体瘤。",
+        "problem": "标准治疗后仍进展",
+        "problemNote": "后线选择很少",
+        "what": "试验在晚期实体瘤里第一次给人使用。可以单用，也可以和其他治疗一起用。登记要看的是安全。公司管线把它放在实体瘤的 1 期。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Solid tumors",
+            "zh": "实体瘤"
+          }
+        ]
+      }
+    },
+    "bms986525": {
+      "name": "BMS-986525",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-01",
+          "text": "1/2 期登记为复发或难治小细胞肺癌的单药，以及与 pumitamig 的联合",
+          "url": "https://clinicaltrials.gov/study/NCT07325136"
+        }
+      ],
+      "basis": "铂类化疗之后的小细胞肺癌缺少有效后线。试验把 pumitamig 设成联合用药",
+      "sources": [
+        "https://www.bms.com/research-and-development/pipeline.html"
+      ],
+      "brief": {
+        "intro": "在研药，试用于复发小细胞肺癌。",
+        "problem": "铂类之后选择少",
+        "problemNote": "后线缓解通常不长",
+        "what": "试验在至少用过一种含铂化疗的复发或难治小细胞肺癌里评估它。可以单用，也可以和 PD-L1×VEGF-A 双抗 pumitamig 一起用。登记没有写出靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "复发或难治小细胞肺癌",
+        "indications": [
+          {
+            "en": "Relapsed or refractory small cell lung cancer",
+            "zh": "复发或难治小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "bms986511": {
+      "name": "BMS-986511",
+      "aliases": [
+        "Evifacotrep"
+      ],
+      "kind": "收购得来",
+      "from": "Goldfinch Bio 的 TRPC4/5 抑制剂 GFB-887。2023 年 1 月 31 日 Karuna 与 Goldfinch 资产受让人 GFB (ABC) 签订独家许可，获得包括 GFB-887 在内的 TRPC4/5 候选药的全球开发、生产和商业化权利。首付款 1500 万美元；每个许可化合物的开发、注册和商业里程碑合计最高 5.2 亿美元，其中 4.1 亿美元与注册和销售有关。Karuna 季报称这支临床候选药为 KAR-2618。2023 年 12 月 22 日百时美施贵宝宣布以每股 330 美元、股权价值 140 亿美元收购 Karuna，扣除预计现金后约 127 亿美元。这笔收购对价买的是整家 Karuna，主资产是 KarXT，不是这一支药单独的价格。试验登记把 BMS-986511 也称为 Evifacotrep，关键词是 TRPC4/5 抑制剂。",
+      "history": [
+        {
+          "date": "2023-01",
+          "text": "Karuna 从 Goldfinch 的受让人许可 GFB-887 等 TRPC4/5 候选药，首付款 1500 万美元，每个化合物里程碑最高 5.2 亿美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1771917/000095017023001635/krtx-20230131.htm"
+        },
+        {
+          "date": "2023-12",
+          "text": "百时美施贵宝宣布以股权价值 140 亿美元收购 Karuna",
+          "url": "https://news.bms.com/news/details/2023/Bristol-Myers-Squibb-Strengthens-Neuroscience-Portfolio-with-Acquisition-of-Karuna-Therapeutics/default.aspx"
+        }
+      ],
+      "basis": "TRPC4 和 TRPC5 是和情绪有关的离子通道。Goldfinch 先把 GFB-887 做进肾病试验，Karuna 改到心境和焦虑障碍",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1771917/000095017023037555/R17.htm",
+        "https://clinicaltrials.gov/study/NCT07772531"
+      ],
+      "brief": {
+        "intro": "口服 TRPC4/5 抑制剂，治抑郁症。",
+        "problem": "抑郁反复难缓解",
+        "problemNote": "现有抗抑郁药不够",
+        "what": "试验登记把它标成 TRPC4/5 抑制剂。这两个通道和神经兴奋有关。Karuna 获许可时写，准备先在心境和焦虑障碍里评估原代号 GFB-887。现在的 2 期看的是成人抑郁症。",
+        "design": [],
+        "innovation": "Karuna 在许可公告里称，这是一批 TRPC4/5 小分子，打算用于精神疾病，而不是 Goldfinch 原来的肾病。",
+        "summary": "2 期 NCT07772531 仍在招募，单药对照安慰剂，主要终点是 HDRS-17 到第 57 天的变化。登记里没有疗效结果。",
+        "indication": "抑郁症",
+        "indications": [
+          {
+            "en": "Major depressive disorder",
+            "zh": "抑郁症"
+          }
+        ]
+      }
+    },
+    "bms986528": {
+      "name": "BMS-986528",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "难治类风湿关节炎的首次人体 1/2a 期开始招募",
+          "url": "https://clinicaltrials.gov/study/NCT07412704"
+        }
+      ],
+      "basis": "多种改善病情抗风湿药之后仍然活动的类风湿关节炎",
+      "brief": {
+        "intro": "在研药，试用于难治类风湿关节炎。",
+        "problem": "难治关节仍肿痛",
+        "problemNote": "多种药之后仍活动",
+        "what": "试验在难治、难以控制的类风湿关节炎里首次给人使用。登记要看的是安全、药代、药效，以及有没有改善病情的迹象。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "类风湿关节炎",
+        "indications": [
+          {
+            "en": "Refractory rheumatoid arthritis",
+            "zh": "难治类风湿关节炎"
+          }
+        ]
+      }
+    },
+    "bms986158": {
+      "name": "BMS-986158",
+      "skip": "2023 年 9 月 14 日研发日把 BMS-986158 写成用于骨髓纤维化的 BET 抑制剂。2024 年 4 月 25 日业绩电话会上，公司首席医学官说代号 158 在骨髓纤维化里数据不错，但达不到公司要求的增长驱动门槛，这个项目不再继续。2026 年 10 月 29 日的管线已没有这个药。"
+    }
+  }
+}

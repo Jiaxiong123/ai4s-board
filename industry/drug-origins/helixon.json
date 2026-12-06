@@ -1,0 +1,103 @@
+{
+  "helixon": {
+    "hxn6005": {
+      "name": "HXN6005",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "皮下生物药，治中重度特应性皮炎。",
+        "problem": "",
+        "problemNote": "",
+        "what": "它皮下注射，用于健康人和中重度特应性皮炎。1/2 期要看安全性、耐受性、药代、药效和初步疗效，并检测抗药抗体。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic Dermatitis",
+            "zh": "特应性皮炎"
+          }
+        ],
+        "sources": [
+          "NCT07449741",
+          "NCT07782476"
+        ]
+      }
+    },
+    "hxn1013": {
+      "name": "HXN-1013",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "抗 TSLP/IL-33 双抗，治哮喘。",
+        "problem": "",
+        "problemNote": "",
+        "what": "登记写它是重组人源化双特异性抗体，同时靶向 TSLP 和 IL-33。1 期单次皮下注射，先在健康人里从低剂量加到高剂量，再用已经评估过的剂量给轻中度哮喘患者。",
+        "design": [],
+        "innovation": "登记把它写成同时靶向 TSLP 和 IL-33 的人源化双抗。",
+        "summary": "",
+        "indication": "哮喘",
+        "indications": [
+          {
+            "en": "Asthma",
+            "zh": "哮喘"
+          }
+        ],
+        "sources": [
+          "NCT07900568"
+        ]
+      }
+    },
+    "hxn5003": {
+      "name": "HXN5003",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "皮下生物药，治中重度特应性皮炎。",
+        "problem": "",
+        "problemNote": "",
+        "what": "它皮下注射。健康人做单次剂量爬坡，中重度特应性皮炎患者做多次给药，看安全性、耐受性、药代、免疫原性和初步疗效。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic Dermatitis",
+            "zh": "特应性皮炎"
+          }
+        ],
+        "sources": [
+          "NCT07549750",
+          "NCT07801612"
+        ]
+      }
+    },
+    "hx15001": {
+      "name": "HX15001",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "注射用生物药，治溃疡性结肠炎。",
+        "problem": "",
+        "problemNote": "",
+        "what": "它是注射用生物药。健康人 1 期既做单次剂量爬坡，也做多次给药，皮下和静脉都有。另一项开放标签 1 期打算在中重度活动性溃疡性结肠炎里，把它和 etrasimod 片合用。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "溃疡性结肠炎",
+        "indications": [
+          {
+            "en": "Ulcerative Colitis",
+            "zh": "溃疡性结肠炎"
+          }
+        ],
+        "sources": [
+          "NCT06999720",
+          "NCT07768254"
+        ]
+      }
+    }
+  }
+}

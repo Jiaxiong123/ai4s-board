@@ -1,0 +1,460 @@
+{
+  "insilico": [
+    {
+      "date": "2014",
+      "kind": "公司",
+      "title": "在美国成立",
+      "url": "https://insilico.com/blog/fih"
+    },
+    {
+      "date": "2021-11-30",
+      "kind": "药物",
+      "title": "抗纤维化候选药启动首次人体试验",
+      "url": "https://insilico.com/blog/fih"
+    },
+    {
+      "date": "2023-02-08",
+      "kind": "药物",
+      "title": "肺纤维化候选药获FDA孤儿药资格",
+      "url": "https://www.eurekalert.org/news-releases/979045"
+    },
+    {
+      "date": "2023-06-27",
+      "kind": "药物",
+      "title": "肺纤维化候选药进入2期并首例给药",
+      "url": "https://www.eurekalert.org/news-releases/993844"
+    },
+    {
+      "date": "2023-09-12",
+      "kind": "合作",
+      "title": "将USP1抑制剂全球权益授出",
+      "url": "https://ir.exelixis.com/node/25061/pdf"
+    },
+    {
+      "date": "2024-03-08",
+      "kind": "技术",
+      "title": "TNIK抑制剂论文发表于《自然·生物技术》",
+      "url": "https://www.nature.com/articles/s41587-024-02143-0"
+    },
+    {
+      "date": "2024-11-12",
+      "kind": "药物",
+      "title": "公布肺纤维化2a期顶线结果",
+      "url": "https://insilico.com/news/tnik-ipf-phase2a"
+    },
+    {
+      "date": "2025-06-03",
+      "kind": "药物",
+      "title": "2a期结果发表于《自然·医学》",
+      "url": "https://insilico.com/news/tnrecuxsc1-insilico-announces-nature-medicine-publi"
+    },
+    {
+      "date": "2025-12-30",
+      "kind": "公司",
+      "title": "在港交所主板上市",
+      "url": "https://www.hkstp.org/-/media/corpsite/assets/park-life/news-and-events/news/2025/20251231/insilico-medicine/en_insilico_medicine_ipo.pdf"
+    },
+    {
+      "date": "2026-03-29",
+      "kind": "合作",
+      "title": "与礼来达成最高约27.5亿美元合作",
+      "url": "https://insilico.com/news/uiy12zcjg1-insilico-medicine-announces-global-rampd"
+    },
+    {
+      "date": "2026-07-07",
+      "kind": "药物",
+      "title": "肺纤维化候选药启动3期临床",
+      "url": "https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr"
+    },
+    {
+      "date": "2026-09-10",
+      "kind": "药物",
+      "title": "肺纤维化3期完成首例患者给药",
+      "url": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3"
+    }
+  ],
+  "xtalpi": [
+    {
+      "date": "2015",
+      "kind": "公司",
+      "title": "由三名MIT物理学家创立",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1105/2025110501768.pdf"
+    },
+    {
+      "date": "2023-05-30",
+      "kind": "合作",
+      "title": "与礼来合作设计候选药",
+      "url": "https://www.prnewswire.com/news-releases/xtalpi-announces-collaboration-with-lilly-using-ai--robotics-to-uncover-first-in-class-therapeutics-301837142.html"
+    },
+    {
+      "date": "2024-01-30",
+      "kind": "技术",
+      "title": "推出大分子发现平台Ailux",
+      "url": "https://ailuxbio.com/introducing-ailux-by-xtalpi/"
+    },
+    {
+      "date": "2024-06-13",
+      "kind": "公司",
+      "title": "在港交所主板上市",
+      "url": "https://www.sidley.com/en/newslanding/newsannouncements/2024/06/sidley-advises-quantumpharm-in-the-first-successful-chapter-18c-listing-in-hong-kong"
+    },
+    {
+      "date": "2025-06",
+      "kind": "合作",
+      "title": "与DoveTree签署药物发现合作",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0805/2025080500993.pdf"
+    },
+    {
+      "date": "2025-11-05",
+      "kind": "合作",
+      "title": "子公司与礼来合作开发双抗",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1105/2025110501768.pdf"
+    },
+    {
+      "date": "2026-10-06",
+      "kind": "技术",
+      "title": "发布siRNA设计平台Kodexia",
+      "url": "https://www.prnewswire.com/news-releases/xtalpi-debuts-kodexia-the-worlds-first-closed-loop-sirna-platform-combining-generative-ai-with-first-principles-modeling-302899940.html"
+    },
+    {
+      "date": "2026-10-15",
+      "kind": "药物",
+      "title": "提名IgA肾病siRNA临床前候选药",
+      "url": "https://en.xtalpi.com/xtalpi-nominates-its-first-sirna-preclinical-candidate-for-iga-nephropathy-nine-months-after-program-initiation/"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "药物",
+      "title": "肠道限制性泛TRK抑制剂获FDA临床许可",
+      "url": "https://en.xtalpi.com/xtalpi-receives-fda-ind-clearance-for-gut-restricted-pan-trk-inhibitor/"
+    }
+  ],
+  "metis": [
+    {
+      "date": "2020",
+      "kind": "公司",
+      "title": "由陈红敏、赖才达、王文首创立",
+      "url": "https://www.metistechbio.com/qyxw/143.html"
+    },
+    {
+      "date": "2023",
+      "kind": "技术",
+      "title": "建立mRNA序列设计平台AiRNA",
+      "url": "https://www.metistechbio.com/about.html"
+    },
+    {
+      "date": "2023",
+      "kind": "药物",
+      "title": "首个自研管线启动3期临床",
+      "url": "https://www.metistechbio.com/about.html"
+    },
+    {
+      "date": "2025",
+      "kind": "技术",
+      "title": "发布纳米递送平台NanoForge",
+      "url": "https://www.metistechbio.com/about.html"
+    },
+    {
+      "date": "2025-09-12",
+      "kind": "合作",
+      "title": "将MTS-004中国权益许可给引安",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092901026_c.pdf"
+    },
+    {
+      "date": "2025-10-22",
+      "kind": "药物",
+      "title": "口崩片MTS-004达到3期主要终点",
+      "url": "https://www.metistechbio.com/qyxw/143.html"
+    },
+    {
+      "date": "2026-05-13",
+      "kind": "公司",
+      "title": "在港交所上市",
+      "url": "https://metistechbio.com/en/qyxw/244.html"
+    },
+    {
+      "date": "2026-06-30",
+      "kind": "合作",
+      "title": "将三特异性T细胞衔接器全球权益授出",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0630/2026063000679.pdf"
+    },
+    {
+      "date": "2026-08-03",
+      "kind": "合作",
+      "title": "制剂平台在恒瑞医药本地部署",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0803/2026080300633.pdf"
+    },
+    {
+      "date": "2026-10-19",
+      "kind": "合作",
+      "title": "与礼来合作开发组织特异性脂质纳米粒",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1019/2026101900041.pdf"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "合作",
+      "title": "与渤健合作开发肌肉靶向脂质纳米粒",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113000812.pdf"
+    }
+  ],
+  "dp-tech": [
+    {
+      "date": "2018",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://www.dp.tech/about"
+    },
+    {
+      "date": "2021-08-05",
+      "kind": "公司",
+      "title": "完成数千万美元A轮融资",
+      "url": "https://finance.sina.cn/tech/2021-08-05/detail-ikqcfncc1101970.d.html"
+    },
+    {
+      "date": "2023-02-01",
+      "kind": "技术",
+      "title": "三维分子表征模型Uni-Mol发表",
+      "url": "https://openreview.net/pdf?id=6K2RM6wVqKu"
+    },
+    {
+      "date": "2023-08",
+      "kind": "公司",
+      "title": "完成超7亿元融资",
+      "url": "https://news.qq.com/rain/a/20230818A0ABBH00"
+    },
+    {
+      "date": "2025-12-24",
+      "kind": "公司",
+      "title": "完成超8亿元C轮融资",
+      "url": "https://view.inews.qq.com/a/20251224A04ZMV00"
+    }
+  ],
+  "biomap": [
+    {
+      "date": "2020",
+      "kind": "公司",
+      "title": "由李彦宏与刘维创立",
+      "url": "https://www.biospace.com/biomap-establishes-a-strategic-collaboration-with-sanofi-to-co-develop-ai-modules-to-accelerate-drug-discovery-for-biotherapeutics"
+    },
+    {
+      "date": "2021-07",
+      "kind": "公司",
+      "title": "完成超1亿美元A轮融资",
+      "url": "https://tech.ifeng.com/c/8agJLDb2ZBG"
+    },
+    {
+      "date": "2023-10-10",
+      "kind": "合作",
+      "title": "与赛诺菲共建生物药发现模块",
+      "url": "https://www.biospace.com/biomap-establishes-a-strategic-collaboration-with-sanofi-to-co-develop-ai-modules-to-accelerate-drug-discovery-for-biotherapeutics"
+    },
+    {
+      "date": "2024-06-24",
+      "kind": "公司",
+      "title": "港投公司领投新一轮融资",
+      "url": "https://bydrug.pharmcube.com/news/detail/c44a11fe7384ef86691c5979b3116048"
+    },
+    {
+      "date": "2024-10-27",
+      "kind": "技术",
+      "title": "发布2100亿参数模型xTrimo V3",
+      "url": "https://www.qbitai.com/2024/10/212376.html"
+    },
+    {
+      "date": "2026-06-15",
+      "kind": "合作",
+      "title": "与和铂医药发起管线公司MegaStream",
+      "url": "https://www.prnasia.com/story/537230-1.shtml"
+    }
+  ],
+  "helixon": [
+    {
+      "date": "2025-04-17",
+      "kind": "合作",
+      "title": "两款双抗全球权益授给赛诺菲",
+      "url": "https://www.biopharmadive.com/news/sanofi-earendil-immune-drug-deal-tl1a-il23/745616/"
+    },
+    {
+      "date": "2026-01-05",
+      "kind": "合作",
+      "title": "与赛诺菲扩大自免双抗发现合作",
+      "url": "https://www.prnewswire.com/news-releases/earendil-labs-announces-strategic-collaboration-with-sanofi-to-discover-bispecific-antibodies-for-autoimmune-diseases-302652305.html"
+    },
+    {
+      "date": "2026-02-27",
+      "kind": "合作",
+      "title": "与药明合联合作开发抗体偶联药物",
+      "url": "https://www.prnewswire.com/news-releases/wuxi-xdc-enters-strategic-collaboration-with-earendil-labs-on-wuxitecan-2-payload-linker-technology-platform-302699471.html"
+    },
+    {
+      "date": "2026-03-20",
+      "kind": "公司",
+      "title": "完成7.87亿美元融资",
+      "url": "https://www.prnewswire.com/news-releases/earendil-labs-announces-787-million-in-financing-to-scale-ai-driven-biologics-discovery-and-development-302719748.html"
+    },
+    {
+      "date": "2026-04-02",
+      "kind": "药物",
+      "title": "抗TL1A抗体启动溃疡性结肠炎2a期",
+      "url": "https://en.prnasia.com/releases/global/earendil-labs-announces-first-patient-dosed-in-a-phase-iia-trial-of-a-half-life-extended-anti-tl1a-antibody-hxn-1001-in-patients-with-ulcerative-colitis-527921.shtml"
+    },
+    {
+      "date": "2026-09-24",
+      "kind": "合作",
+      "title": "与基因泰克合作发现肿瘤双抗",
+      "url": "https://en.prnasia.com/releases/global/earendil-labs-announces-research-collaboration-with-genentech-to-discover-and-develop-therapeutic-bispecific-antibodies-in-oncology-549481.shtml"
+    }
+  ],
+  "molecule-mind": [
+    {
+      "date": "2022",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://www.thepaper.cn/newsDetail_forward_28743721"
+    },
+    {
+      "date": "2024-09",
+      "kind": "公司",
+      "title": "完成数亿元A轮融资",
+      "url": "https://www.thepaper.cn/newsDetail_forward_28743721"
+    },
+    {
+      "date": "2026-06",
+      "kind": "公司",
+      "title": "完成逾亿美元融资",
+      "url": "https://www.vbdata.cn/1519081341"
+    }
+  ],
+  "pharmolix": [
+    {
+      "date": "2023-06",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://cj.sina.com.cn/articles/view/5901272611/15fbe462301902apc0"
+    },
+    {
+      "date": "2023-08",
+      "kind": "技术",
+      "title": "开源百亿参数模型BioMedGPT-10B",
+      "url": "https://cj.sina.com.cn/articles/view/5901272611/15fbe462301902apc0"
+    },
+    {
+      "date": "2023-09-21",
+      "kind": "技术",
+      "title": "发布对话式药物研发助手ChatDD",
+      "url": "https://air.tsinghua.edu.cn/info/1007/2093.htm"
+    },
+    {
+      "date": "2024-08-14",
+      "kind": "公司",
+      "title": "完成近亿元融资",
+      "url": "https://news.pedaily.cn/202408/538547.shtml"
+    }
+  ],
+  "stonewise": [
+    {
+      "date": "2018",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://stonewise.cn/gywm"
+    },
+    {
+      "date": "2025-03",
+      "kind": "药物",
+      "title": "SWA1211获中美临床许可",
+      "url": "https://www.stonewise.cn/en/pipeline-2"
+    },
+    {
+      "date": "2025-05-16",
+      "kind": "合作",
+      "title": "与齐鲁制药合作搭建分子设计平台",
+      "url": "https://www.stonewise.cn/172.html"
+    },
+    {
+      "date": "2025-06",
+      "kind": "药物",
+      "title": "SWA1211完成1期首例给药",
+      "url": "https://www.stonewise.cn/en/pipeline-2"
+    },
+    {
+      "date": "2025-11-19",
+      "kind": "合作",
+      "title": "向微芯生物提供分子生成平台",
+      "url": "https://www.stonewise.cn/233.html"
+    },
+    {
+      "date": "2026-05-20",
+      "kind": "合作",
+      "title": "与广药集团和华为签署生态合作",
+      "url": "https://www.stonewise.cn/244.html"
+    }
+  ],
+  "mindrank": [
+    {
+      "date": "2020-11",
+      "kind": "公司",
+      "title": "在杭州成立",
+      "url": "https://www.mindrank.ai/zh-CN/news/detail/1"
+    },
+    {
+      "date": "2021-05-24",
+      "kind": "公司",
+      "title": "完成4500万元天使轮融资",
+      "url": "https://www.mindrank.ai/zh-CN/news/detail/1"
+    },
+    {
+      "date": "2022-12",
+      "kind": "药物",
+      "title": "口服GLP-1激动剂获美国临床批件",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2023-04",
+      "kind": "药物",
+      "title": "口服GLP-1激动剂获中国临床许可",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2023-06",
+      "kind": "药物",
+      "title": "GLP-1激动剂1期完成首例给药",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2025-03",
+      "kind": "药物",
+      "title": "WEE1/YES1抑制剂获FDA临床批件",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2025-06",
+      "kind": "药物",
+      "title": "口服GLP-1激动剂完成2b期",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2025-12",
+      "kind": "药物",
+      "title": "口服GLP-1激动剂启动3期",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2026-02",
+      "kind": "药物",
+      "title": "3期研究完成首例受试者给药",
+      "url": "https://www.mindrank.ai/news/detail/191"
+    },
+    {
+      "date": "2026-07",
+      "kind": "公司",
+      "title": "完成5200万美元B轮融资",
+      "url": "https://www.mindrank.ai/en/about"
+    },
+    {
+      "date": "2026-09-28",
+      "kind": "合作",
+      "title": "与三生蔓迪达成商业化合作",
+      "url": "https://www.mindrank.ai/zh-CN/news/detail/180"
+    }
+  ]
+}

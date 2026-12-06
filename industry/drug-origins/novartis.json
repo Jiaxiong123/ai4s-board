@@ -1,0 +1,739 @@
+{
+  "novartis": {
+    "pelacarsen": {
+      "name": "Pelacarsen",
+      "aliases": [
+        "TQJ230"
+      ],
+      "skip": "2026 年 9 月 4 日公司宣布 3 期 Lp(a)HORIZON 没有达到减少心血管事件的主要终点。2026 年 10 月 16 日公司写给患者组织的信称，因此停止 pelacarsen 用于动脉粥样硬化性心血管疾病的临床开发，包括正在进行的研究和同情用药。三季度材料也写美国不再申报。"
+    },
+    "ianalumab": {
+      "name": "Ianalumab",
+      "aliases": [
+        "VAY736",
+        "NOV-5"
+      ],
+      "kind": "合作开发",
+      "from": "诺华 2025 年 8 月 11 日新闻稿称，ianalumab 来自与 MorphoSys 的早期合作。抗体用 MorphoSys 的 HuCAL 噬菌体展示库做出，开发由诺华推进。MorphoSys 2024 年半年报写，获批和商业化后 MorphoSys 还有里程碑和提成。没有查到这项早期合作单独公布的首付。2024 年诺华以每股 68 欧元、合计 27 亿欧元收购 MorphoSys，新闻稿列的主要在研资产是 pelabresib 和 tulmimetostat，不是把 ianalumab 当作这次收购的标的。",
+      "history": [
+        {
+          "date": "2025-08",
+          "text": "公司称两项干燥综合征 3 期都达到主要终点，疾病活动有统计学显著改善",
+          "url": "https://www.novartis.com/news/media-releases/novartis-announces-both-ianalumab-phase-iii-clinical-trials-met-primary-endpoint-patients-sjogrens-disease"
+        },
+        {
+          "date": "2026-01",
+          "text": "FDA 给予干燥综合征突破性治疗认定。公司称准备从 2026 年初起向各国申报",
+          "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-receives-fda-breakthrough-therapy-designation-sjogrens-disease"
+        },
+        {
+          "date": "2026-10",
+          "text": "New England Journal of Medicine 发表 NEPTUNUS-1 和 NEPTUNUS-2。每月 300 mg 在 48 周降低 ESSDAI，症状评分没有显著差别",
+          "url": "https://doi.org/10.1056/NEJMoa2601088"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司公布延长研究到 108 周的数据，并称美国 FDA 的决定预计在 2026 年内，当时尚未获批",
+          "url": "https://www.novartis.com/news/media-releases/novartis-ianalumab-two-year-data-acr-show-further-improvements-sjogrens-disease-activity"
+        }
+      ],
+      "basis": "BAFF 通过 BAFF-R 维持 B 细胞存活。论文称干燥综合征还没有获批的靶向治疗。抗体来自 MorphoSys 的 HuCAL 库",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5058633/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6373734/",
+        "https://www.sec.gov/Archives/edgar/data/1340243/000162828024038816/exhibit_991.htm"
+      ],
+      "brief": {
+        "intro": "抗 BAFF-R 抗体，治干燥综合征。",
+        "problem": "口干眼干累及全身",
+        "problemNote": "没有获批的对因药",
+        "what": "它是全人 IgG1 抗体，结合 B 细胞上的 BAFF-R。BAFF-R 负责 B 细胞的活化和存活。抗体一方面挡住这条信号，一方面用 ADCC 把 B 细胞清除。Blood Advances 论文称，Fc 做过去岩藻糖改造，用来增强 ADCC。",
+        "design": [
+          "MorphoSys 用 HuCAL 噬菌体展示库做出抗 BAFF-R 抗体，诺华在早期合作里推进，代号 VAY736，也叫 NOV-5。",
+          "做成全人 IgG1。Blood Advances 论文称 Fc 去岩藻糖，加强对效应细胞的结合。",
+          "诺华称它同时有 B 细胞清除和 BAFF-R 阻断两种作用。"
+        ],
+        "innovation": "论文称干燥综合征还没有获批的靶向治疗。公司称这是同时清除 B 细胞并阻断 BAFF-R 的抗体。",
+        "summary": "NEPTUNUS-1 把 275 人按 1 比 1 分到每月 300 mg 或安慰剂，ianalumab 组 137 人、安慰剂 138 人。48 周 ESSDAI 比安慰剂多降 1.3 分，95% 置信区间 -2.6 到 0.0，P=0.0496。NEPTUNUS-2 共 504 人，每月组 168 人比安慰剂 169 人多降 1.0 分，95% 置信区间 -2.0 到 0.0，P=0.04。两项试验里 ESSDAI 应答率和症状评分都没有显著差别。差值只有 1 分左右，而且贴着统计界限。公司 2026 年 11 月仍称 FDA 决定预计在当年。",
+        "indication": "干燥综合征",
+        "indications": [
+          {
+            "en": "Sjögren's disease",
+            "zh": "干燥综合征"
+          }
+        ]
+      }
+    },
+    "pelabresib": {
+      "name": "Pelabresib",
+      "aliases": [
+        "CPI-0610",
+        "DAK539"
+      ],
+      "kind": "收购得来",
+      "from": "Constellation Pharmaceuticals 的 BET 抑制剂 CPI-0610。2021 年 6 月 2 日 MorphoSys 宣布收购 Constellation，每股现金 34 美元，股权价值 17 亿美元，管线里同时有 pelabresib 和 CPI-0209。2024 年 2 月 5 日诺华宣布要约收购 MorphoSys，每股 68 欧元，合计 27 亿欧元。要约 2024 年 4 月 11 日公布。MorphoSys 半年报写，收购于 2024 年 5 月 23 日完成。这笔钱买的是整家公司，同一交易还包括 tulmimetostat，不是 pelabresib 单独的首付。",
+      "history": [
+        {
+          "date": "2021-06",
+          "text": "MorphoSys 宣布以每股 34 美元、股权价值 17 亿美元收购 Constellation，从而得到 pelabresib",
+          "url": "https://www.sec.gov/Archives/edgar/data/1434418/000119312521179995/d104870dex991.htm"
+        },
+        {
+          "date": "2024-02",
+          "text": "诺华宣布以每股 68 欧元、合计 27 亿欧元现金要约收购 MorphoSys，新闻稿点名 pelabresib 和 tulmimetostat",
+          "url": "https://www.novartis.com/news/media-releases/novartis-strengthen-oncology-pipeline-agreement-acquire-morphosys-ag-eur-68-share-or-aggregate-eur-27bn-cash"
+        },
+        {
+          "date": "2024-05",
+          "text": "MorphoSys 半年报写，诺华于 2024 年 5 月 23 日完成收购",
+          "url": "https://www.sec.gov/Archives/edgar/data/1340243/000162828024038816/exhibit_991.htm"
+        },
+        {
+          "date": "2025-03",
+          "text": "Nature Medicine 发表 MANIFEST-2 主要分析：脾脏终点达到，症状总分没有达到预设显著性",
+          "url": "https://doi.org/10.1038/s41591-025-03572-3"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "John Mascarenhas"
+        },
+        {
+          "name": "Claire N. Harrison"
+        }
+      ],
+      "basis": "芦可替尼等 JAK 抑制剂是初治骨髓纤维化的标准治疗。Constellation 年报称 BET 蛋白会打开在癌细胞里异常表达的基因，包括 MYC 和 NF-κB 靶基因",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1434418/000156459021007783/cnst-10k_20201231.htm"
+      ],
+      "brief": {
+        "intro": "口服 BET 抑制剂，治骨髓纤维化。",
+        "problem": "脾大并伴有贫血",
+        "problemNote": "单用 JAK 抑制剂不够",
+        "what": "它抑制 BET 蛋白的溴结构域。Constellation 年报称，BET 蛋白读取染色质上的标记、打开异常表达的基因。抑制以后，MYC 和 NF-κB 靶基因的表达下降。临床把它和芦可替尼一起用于初治骨髓纤维化。",
+        "design": [
+          "Constellation 用自己的表观遗传平台设计小分子 CPI-0610，选择性抑制 BET 溴结构域。",
+          "年报称，临床前看到对 NF-κB 驱动的肿瘤有活性，再结合首次人体试验的转化数据，把开发集中到骨髓纤维化。"
+        ],
+        "innovation": "论文称 JAK 抑制剂对骨髓纤维化的缓解深度和持久性有限。这项 3 期把 pelabresib 加到芦可替尼上，脾脏缩小更深，症状总分的差别没有达到预设显著性。",
+        "summary": "加 pelabresib 的 214 人里，24 周脾体积缩小至少 35% 的比例是 65.9%，单用芦可替尼的 216 人是 35.2%，相差 30.4 个百分点，95% 置信区间 21.6 到 39.3。症状总分平均变化是 -15.99 对 -14.05，差 -1.94，95% 置信区间 -3.92 到 0.04，P=0.0545。症状终点没有跨过显著性阈值。论文称长期缓解和生存数据当时还不成熟。公司三季报写，欧盟已在 2026 年三季度申报。",
+        "indication": "骨髓纤维化",
+        "indications": [
+          {
+            "en": "Myelofibrosis",
+            "zh": "骨髓纤维化"
+          }
+        ]
+      }
+    },
+    "votoplam": {
+      "name": "Votoplam",
+      "aliases": [
+        "PTC518",
+        "HTT227"
+      ],
+      "kind": "引进",
+      "from": "PTC Therapeutics 的亨廷顿病剪接调节项目 PTC518，也包括相关分子。2024 年 11 月 27 日签订许可与合作，2024 年 12 月 2 日宣布。首付 10 亿美元，开发、注册和销售里程碑最高 19 亿美元。美国利润和亏损 PTC 占 40%、诺华占 60%，美国以外是分级两位数提成。PTC 继续做完正在进行的 2a 期和开放标签延伸，诺华负责其余的全球开发、生产和商业化。宣布时这笔交易还等反垄断等常规交割条件，公司预计 2025 年一季度生效。",
+      "history": [
+        {
+          "date": "2021-12",
+          "text": "Nature Communications 发表 PTC 的口服剪接调节剂：促使 HTT 假外显子纳入，从而降低 HTT。通讯作者是 Stuart W. Peltz",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674292/"
+        },
+        {
+          "date": "2024-12",
+          "text": "诺华宣布引进 PTC518，首付 10 亿美元，里程碑最高 19 亿美元",
+          "url": "https://www.novartis.com/news/novartis-bolsters-neuroscience-pipeline-licensing-ptc518-huntingtons-disease"
+        },
+        {
+          "date": "2024-12",
+          "text": "PTC 称 2024 年 6 月的 PIVOT-HD 中期结果显示，血液和脑脊液里的突变 HTT 呈剂量依赖性、持久下降，12 个月临床测量有早期剂量相关信号",
+          "url": "https://ir.ptcbio.com/news-releases/news-release-details/ptc-therapeutics-enters-global-license-and-collaboration"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Stuart W. Peltz"
+        },
+        {
+          "name": "Anuradha Bhattacharyya"
+        },
+        {
+          "name": "Christopher R. Trotta"
+        }
+      ],
+      "basis": "论文称，降低 HTT 蛋白可以减轻亨廷顿病动物模型的运动和病理异常。以往降低 HTT 的办法要侵入性给药，也不能在整个中枢均匀分布",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674292/",
+        "https://ir.ptcbio.com/node/17071/html"
+      ],
+      "brief": {
+        "intro": "口服 HTT 剪接调节剂，治亨廷顿病。",
+        "problem": "突变蛋白损伤全脑",
+        "problemNote": "现有办法难及全脑",
+        "what": "它是口服小分子，调节 HTT 前体 mRNA 的剪接。论文称，化合物促使第 49 内含子里的一段序列变成假外显子。假外显子带提前终止密码子，mRNA 被无义介导的降解清掉，HTT 蛋白因此下降。",
+        "design": [
+          "PTC 的剪接平台筛选口服小分子，要求能在中枢和外周都降低 HTT。",
+          "论文称，分子促使 HTT 第 49 内含子纳入带终止密码子的假外显子，mRNA 随后降解。",
+          "公司称 PTC518 来自这一平台。"
+        ],
+        "innovation": "论文称，以往降低 HTT 的办法要侵入性给药，也不能在整个中枢均匀分布。这是口服、全身分布的剪接调节剂。",
+        "summary": "PTC 称，2024 年 6 月公布的 PIVOT-HD 中期结果显示，血液和脑脊液里的突变 HTT 呈剂量依赖性下降，12 个月的临床测量有早期剂量相关信号。新闻稿没有给出下降幅度。公司三季度材料写，3 期 INVEST-HD 已在 2026 年一季度启动，登记号 NCT07326709。",
+        "indication": "亨廷顿病",
+        "indications": [
+          {
+            "en": "Huntington's disease",
+            "zh": "亨廷顿病"
+          }
+        ]
+      }
+    },
+    "pacibekitug": {
+      "name": "Pacibekitug",
+      "aliases": [
+        "TOUR006",
+        "PF-04236921",
+        "PAC001"
+      ],
+      "kind": "收购得来",
+      "from": "辉瑞的抗 IL-6 抗体 PF-04236921。2022 年 5 月 3 日 Tourmaline 取得全球许可，首付 500 万美元，并向辉瑞发行 712.5 万份 A 系列优先单位。诺华 2025 年 9 月 9 日宣布收购 Tourmaline，每股现金 48 美元，完全稀释后大约 14 亿美元。2025 年 10 月 28 日完成。这笔钱买的是整家公司，不是这一支抗体单独的标价。",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "Tourmaline 公布 2 期 TRANQUILITY 90 天结果，后来写进诺华的收购新闻稿",
+          "url": "https://www.novartis.com/news/media-releases/novartis-acquire-tourmaline-bio-complementing-cardiovascular-pipeline-pacibekitug-treatment-atherosclerotic-cardiovascular-disease-ascvd"
+        },
+        {
+          "date": "2025-09",
+          "text": "诺华宣布以每股 48 美元收购 Tourmaline，完全稀释后大约 14 亿美元",
+          "url": "https://www.novartis.com/news/media-releases/novartis-acquire-tourmaline-bio-complementing-cardiovascular-pipeline-pacibekitug-treatment-atherosclerotic-cardiovascular-disease-ascvd"
+        },
+        {
+          "date": "2025-10",
+          "text": "诺华完成收购 Tourmaline",
+          "url": "https://www.novartis.com/news/media-releases/novartis-completes-acquisition-tourmaline-bio"
+        }
+      ],
+      "basis": "已有抗 IL-6 或 IL-6 受体抗体用于自身免疫病。Tourmaline 年报称，这类抗体在美国已有四款获批。公司把同一条细胞因子用于动脉粥样硬化的残余炎症",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1827506/000182750625000027/trml-20241231.htm"
+      ],
+      "brief": {
+        "intro": "抗 IL-6 抗体，治动脉粥样硬化。",
+        "problem": "残余炎症仍促事件",
+        "problemNote": "抗炎治疗尚未普及",
+        "what": "它是全人 IgG2 抗体，选择性结合 IL-6。公司称 IL-6 是上游细胞因子，推动全身炎症，而这层残余炎症会单独增加心血管风险。新闻稿写，针对心血管风险、已被广泛使用的抗炎治疗还没有。",
+        "design": [
+          "辉瑞做成全人抗 IL-6 抗体 PF-04236921。",
+          "Tourmaline 取得许可后称为 pacibekitug，改用于动脉粥样硬化的残余炎症，并比较每月一次和每季度一次。"
+        ],
+        "innovation": "公司称，针对心血管风险降低、已被广泛使用的抗炎治疗还没有。这款抗体瞄准 IL-6，新闻稿强调可以每季度给药一次。",
+        "summary": "公司称，2 期 TRANQUILITY 在 90 天时，15 mg 每月一次把 hs-CRP 中位数降低 85%，50 mg 每季度一次降低 86%，不良事件和严重不良事件的发生率与安慰剂相当。看的是炎症标志物，不是心血管事件，也没有在这篇新闻稿里写每组人数。公司 2026 年 11 月的管理层材料写，动脉粥样硬化的 3 期已在四季度启动。",
+        "indication": "动脉粥样硬化性心血管病",
+        "indications": [
+          {
+            "en": "Atherosclerotic cardiovascular disease",
+            "zh": "动脉粥样硬化性心血管病"
+          }
+        ]
+      }
+    },
+    "zigakibart": {
+      "name": "Zigakibart",
+      "aliases": [
+        "BION-1301",
+        "FUB523"
+      ],
+      "kind": "收购得来",
+      "from": "Chinook 的抗 APRIL 抗体 BION-1301。2023 年 8 月 11 日诺华完成收购 Chinook，每股现金 40 美元，首付合计 32 亿美元，或有价值权每股最高再付 4 美元、合计最高 3 亿美元，交易总价最高约 35 亿美元。这笔钱同时买下 atrasentan 和 zigakibart，不是这一支抗体单独的标价。更早的鼠源抗体是怎么筛出来的，打开的材料里没有写。",
+      "history": [
+        {
+          "date": "2023-08",
+          "text": "诺华完成收购 Chinook，首付 32 亿美元，管线包括 atrasentan 和 zigakibart",
+          "url": "https://www.novartis.com/news/media-releases/novartis-completes-acquisition-chinook-therapeutics"
+        },
+        {
+          "date": "2025-06",
+          "text": "Kidney International 发表 1/2 期：40 名 IgA 肾病患者 600 mg 每两周皮下一次，100 周蛋白尿减少 60%",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40482854/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jonathan Barratt"
+        },
+        {
+          "name": "Andrea van Elsas"
+        },
+        {
+          "name": "Hans van Eenennaam"
+        }
+      ],
+      "basis": "论文称 APRIL 是 IgA 肾病发病里的关键因子。健康人用药后游离 APRIL、IgA 和 IgM 下降，IgG 下降少一些",
+      "brief": {
+        "intro": "抗 APRIL 抗体，治 IgA 肾病。",
+        "problem": "致病抗体沉积伤肾",
+        "problemNote": "很少有对因的药",
+        "what": "它是人源化 IgG4 抗体，结合细胞因子 APRIL。论文称 APRIL 是 IgA 肾病发病里的关键因子。健康人用药后，游离 APRIL、IgA 和 IgM 下降，IgG 下降少一些。患者用的是皮下注射。",
+        "design": [
+          "做成结合 APRIL 的人源化 IgG4 抗体，代号 BION-1301。"
+        ],
+        "innovation": "论文称它有可能从发病环节改变 IgA 肾病，而不只是降尿蛋白。1/2 期看到蛋白尿下降，滤过率保持稳定。",
+        "summary": "1/2 期 NCT03945318 有 40 名 IgA 肾病患者。600 mg 每两周皮下一次，100 周时蛋白尿减少 60%，估算肾小球滤过率保持稳定，没有人因不良事件停药或死亡。健康志愿者一共 63 人。这是开放、单臂，没有对照。3 期 BEYOND 登记号 NCT05852938 还在做。",
+        "indication": "IgA 肾病",
+        "indications": [
+          {
+            "en": "IgA nephropathy",
+            "zh": "IgA 肾病"
+          }
+        ]
+      }
+    },
+    "opnurasib": {
+      "name": "Opnurasib",
+      "aliases": [
+        "JDQ443"
+      ],
+      "skip": "公司 2024 年三季度投资者材料写，一线非小细胞肺癌的 2/3 期已停止，以便把资源留给管线里的其他项目。"
+    },
+    "qvm149": {
+      "name": "Enerzair Breezhaler",
+      "aliases": [
+        "QVM149",
+        "indacaterol/glycopyrronium/mometasone"
+      ],
+      "approved": {
+        "date": "2020-07-03",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enerzair-breezhaler"
+      }
+    },
+    "klu156": {
+      "name": "KLU156",
+      "aliases": [
+        "GanLum",
+        "ganaplacide/lumefantrine"
+      ],
+      "kind": "合作开发",
+      "from": "ganaplacide 由诺华在圣地亚哥的实验室筛选得到。公司称，咪唑并哌嗪类是在筛了 230 万个分子之后找到的。诺华与疟疾药物风险投资基金一起开发，基金提供科学和经费支持，并放在 WANECAM2 合作里。没有查到这项合作单独公布的许可首付。",
+      "history": [
+        {
+          "date": "2025-11",
+          "text": "公司称 3 期 KALUMA 达到非劣于复方蒿甲醚的主要终点，PCR 校正治愈率 97.4% 对 94.0%",
+          "url": "https://www.novartis.com/news/media-releases/novartis-phase-iii-trial-next-generation-malaria-treatment-klu156-ganlum-meets-primary-endpoint-potential-combat-antimalarial-resistance"
+        }
+      ],
+      "basis": "复方蒿甲醚是现行标准治疗。公司称青蒿素部分耐药已在非洲出现，需要不依赖青蒿素的新复方",
+      "brief": {
+        "intro": "口服抗疟复方，治非重症恶性疟。",
+        "problem": "青蒿素耐药在扩散",
+        "problemNote": "标准治疗依赖青蒿素",
+        "what": "它含两个成分。ganaplacide 是新结构的抗疟药，公司称它扰乱疟原虫在红细胞里的蛋白运输。苯芴醇是已有的长效抗疟药，这里做成每天一次的颗粒。两药连用 3 天。",
+        "design": [
+          "公司称，在圣地亚哥的实验室筛了 230 万个分子，从中找到咪唑并哌嗪类。",
+          "ganaplacide 属于这一类，公司称它扰乱疟原虫红细胞内的蛋白运输。",
+          "和疟疾药物风险投资基金把它与新的每天一次苯芴醇做成复方 KLU156。"
+        ],
+        "innovation": "公司称，ganaplacide 的机制和青蒿素不同。如果获批，这将是 1999 年以来疟疾治疗的一次主要更新。",
+        "summary": "KALUMA 比较 KLU156 和复方蒿甲醚，达到非劣效主要终点。估算框架下 PCR 校正治愈率是 97.4%，对照 94.0%。按常规符合方案集是 99.2% 和 96.7%。试验在非洲 12 个国家的 34 个地点进行。公司三季报写，2026 年三季度已向美国申报，并获得优先审评，当时还没有获批。",
+        "indication": "非重症恶性疟",
+        "indications": [
+          {
+            "en": "Uncomplicated Plasmodium falciparum malaria",
+            "zh": "非重症恶性疟"
+          }
+        ]
+      }
+    },
+    "aaa817": {
+      "name": "AAA817",
+      "aliases": [
+        "225Ac-PSMA-617",
+        "[225Ac]Ac-PSMA-617"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-01",
+          "text": "PSMAcTION 登记比较 AAA817 和研究者选择的标准治疗，对象是镥-177 PSMA 之后仍进展的患者",
+          "url": "https://clinicaltrials.gov/study/NCT06780670"
+        }
+      ],
+      "basis": "登记要求患者已经用过雄激素受体通路抑制剂、紫杉类化疗，并且在镥-177 PSMA 治疗之后进展。配体名是 PSMA-617",
+      "brief": {
+        "intro": "锕-225 的 PSMA 配体，治前列腺癌。",
+        "problem": "镥治疗后仍会进展",
+        "problemNote": "还要换一种核素",
+        "what": "登记写它也叫 [225Ac]Ac-PSMA-617，静脉给药。配体是 PSMA-617，核素是锕-225。试验收的是 PSMA 阳性、已经用过雄激素受体通路抑制剂和紫杉类、并且在镥-177 PSMA 之后仍进展的转移性去势抵抗前列腺癌。",
+        "design": [
+          "把 PSMA-617 配体标上锕-225。",
+          "给药方式是静脉输注，用于已经接受过镥-177 PSMA 的患者。"
+        ],
+        "innovation": "它把已有的 PSMA-617 配体换成锕-225，登记专门收镥-177 PSMA 之后仍进展的患者。",
+        "summary": "PSMAcTION 登记号 NCT06780670，比较 AAA817 和研究者选择的标准治疗，还在招募。AcTFirst 登记号 NCT06855277。打开的登记里没有疗效数字。",
+        "indication": "转移性去势抵抗前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic castration-resistant prostate cancer",
+            "zh": "转移性去势抵抗前列腺癌"
+          }
+        ]
+      }
+    },
+    "onasemnogeneabeparvovecxioi": {
+      "name": "Onasemnogene Abeparvovec-xioi",
+      "aliases": [
+        "AVXS-101",
+        "Zolgensma"
+      ],
+      "approved": {
+        "date": "2019-05-24",
+        "where": "美国",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-innovative-gene-therapy-treat-pediatric-patients-spinal-muscular-atrophy-rare-disease"
+      }
+    },
+    "tisagenlecleucel": {
+      "name": "Tisagenlecleucel",
+      "aliases": [
+        "CTL019",
+        "CTL019 T-cells",
+        "Kymriah"
+      ],
+      "approved": {
+        "date": "2017-08-30",
+        "where": "美国",
+        "url": "https://www.fda.gov/media/106989/download"
+      }
+    },
+    "abelacimab": {
+      "name": "Abelacimab",
+      "aliases": [
+        "MAA868"
+      ],
+      "kind": "收购得来",
+      "from": "抗体原在诺华发现。2019 年 Blackstone Life Sciences 和诺华成立 Anthos，从诺华取得 abelacimab 的全球开发、生产和商业化独占许可。2025 年 2 月 11 日诺华宣布收购 Anthos，新闻稿写交割时首付 9.25 亿美元，监管和销售里程碑最高再付 21.5 亿美元。诺华后来交给美国证监会的报表写，2025 年 4 月 3 日交割，入账的现金对价是 9 亿美元，潜在里程碑最高 21 亿美元。这笔钱买的是 Anthos 及其手里的 abelacimab 项目。",
+      "history": [
+        {
+          "date": "2025-01",
+          "text": "New England Journal of Medicine 发表 AZALEA-TIMI 71：abelacimab 比利伐沙班出血更少，试验因出血降幅大于预期而提前停止",
+          "url": "https://doi.org/10.1056/NEJMoa2406674"
+        },
+        {
+          "date": "2025-02",
+          "text": "诺华宣布收购 Anthos，首付 9.25 亿美元，里程碑最高 21.5 亿美元",
+          "url": "https://www.novartis.com/news/media-releases/novartis-bolsters-late-stage-cardiovascular-pipeline-agreement-acquire-anthos-therapeutics-usd-925-million-upfront"
+        },
+        {
+          "date": "2025-04",
+          "text": "诺华给美国证监会的报表写，收购于 2025 年 4 月 3 日交割，现金对价 9 亿美元，潜在里程碑最高 21 亿美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000004/R10.htm"
+        }
+      ],
+      "basis": "论文把它和直接口服抗凝药利伐沙班比较出血。抗体结合没有活性的因子 XI，并阻止因子 XI 被激活",
+      "brief": {
+        "intro": "抗因子 XI 抗体，预防房颤卒中。",
+        "problem": "抗凝容易引起出血",
+        "problemNote": "现有口服抗凝出血多",
+        "what": "它是全人单抗，结合没有活性的因子 XI，阻止因子 XI 被激活。论文拿它和利伐沙班比，看房颤患者的出血是不是更少。",
+        "design": [
+          "诺华做成全人单抗，只结合因子 XI 的无活性形式。",
+          "2019 年把全球开发交给 Anthos，诺华 2025 年把项目买回来。"
+        ],
+        "innovation": "论文称，它锁住的是尚未活化的因子 XI。2 期里出血少于利伐沙班，试验因此提前停止。",
+        "summary": "AZALEA-TIMI 71 随机了 1287 名房颤患者。150 mg 组主要或临床相关非主要出血是每 100 人年 3.2 件，利伐沙班是 8.4 件，风险比 0.38，95% 置信区间 0.24 到 0.60。150 mg 在 3 个月时游离因子 XI 的中位降幅是 99%。独立数据监查委员会因为出血降幅大于预期，建议提前停止。这是 2 期安全性比较，还没有证明能预防卒中。公司把房颤 3 期的读出写在 2027 年中。",
+        "indication": "房颤",
+        "indications": [
+          {
+            "en": "Atrial fibrillation",
+            "zh": "心房颤动"
+          }
+        ]
+      }
+    },
+    "onasemnogeneabeparvovec": {
+      "name": "onasemnogene abeparvovec",
+      "aliases": [],
+      "skip": "和 onasemnogeneabeparvovecxioi 是同一个药。通用名 onasemnogene abeparvovec，美国采用名加后缀 -xioi，商品名 Zolgensma，已在美国上市。"
+    },
+    "68gagadotatate": {
+      "name": "[68Ga]Ga-DOTA-TATE",
+      "aliases": [
+        "Netspot",
+        "gallium Ga 68 dotatate"
+      ],
+      "approved": {
+        "date": "2016-06-01",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/208547Orig1s000Approv.pdf"
+      }
+    },
+    "vhb937": {
+      "name": "VHB937",
+      "aliases": [
+        "lifonebart"
+      ],
+      "skip": "公司 2026 年三季报写，阿尔茨海默病项目因数据监查委员会对生物标志物的预定评估而停止；肌萎缩侧索硬化在 2 期读出后停止。"
+    },
+    "arumakimig": {
+      "name": "Arumakimig",
+      "aliases": [
+        "MAS825"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-11",
+          "text": "斯蒂尔病 2 期 NCT07203001 开始，诺华申办，计划约 30 人，单臂",
+          "url": "https://www.novartis.com/clinicaltrials/study/nct07203001"
+        }
+      ],
+      "basis": "试验收入对 IL-1 和/或 IL-6 或其他现有治疗反应不够的斯蒂尔病患者，也可以包括合并肺病或巨噬细胞活化综合征的人",
+      "brief": {
+        "intro": "抗 IL-1β 和 IL-18，治斯蒂尔病。",
+        "problem": "全身炎症反复发作",
+        "problemNote": "IL-1 或 IL-6 药不够",
+        "what": "欧盟试验登记写，它是针对人 IL-1β 和 IL-18 的人 IgG1 抗体。公司管线把它标成 IL-1β/IL-18 抑制剂，用于斯蒂尔病。试验收的是对 IL-1 和/或 IL-6 或其他现有治疗反应不够的患者。",
+        "design": [],
+        "innovation": "公司管线把它和只针对一条细胞因子的抗体分开列，一个分子同时对 IL-1β 和 IL-18。",
+        "summary": "2 期 NCT07203001 在招募，诺华页面写计划 30 人，单臂、开放，主要看疗效、安全性和耐受性。登记里没有疗效结果。公司 2026 年 11 月的材料还把它列在斯蒂尔病和 VEXAS 综合征，读出写在 2027 年以后。",
+        "indication": "斯蒂尔病",
+        "indications": [
+          {
+            "en": "Still's disease",
+            "zh": "斯蒂尔病"
+          }
+        ]
+      }
+    },
+    "ddy391": {
+      "name": "DDY391",
+      "aliases": [
+        "MRT-6160"
+      ],
+      "kind": "引进",
+      "from": "Monte Rosa Therapeutics 的 VAV1 分子胶降解剂 MRT-6160，也包括其他 VAV1 分子胶。2024 年 12 月 11 日许可交割。首付 1.5 亿美元。开发、注册和销售里程碑最高 21 亿美元，从启动 2 期起算。Monte Rosa 分担 3 期费用，并分享美国制造和商业化的损益，美国以外有分级提成。诺华从 2 期起负责临床开发和商业化，Monte Rosa 做完正在进行的 1 期。",
+      "history": [
+        {
+          "date": "2024-12",
+          "text": "Monte Rosa 宣布与诺华的 VAV1 分子胶全球许可交割，首付 1.5 亿美元",
+          "url": "https://ir.monterosatx.com/news-releases/news-release-details/monte-rosa-therapeutics-announces-closing-global-license/"
+        }
+      ],
+      "basis": "VAV1 是 T 细胞受体和 B 细胞受体下游的信号蛋白，表达主要在血液和免疫细胞。Monte Rosa 称，降解它可以同时调制两条受体通路",
+      "brief": {
+        "intro": "口服 VAV1 降解剂，治自身免疫病。",
+        "problem": "两条免疫通路失控",
+        "problemNote": "",
+        "what": "它是口服分子胶，把 VAV1 拉去降解。VAV1 位于 T 细胞受体和 B 细胞受体的下游。Monte Rosa 称，降解以后细胞因子分泌下降，而临床前没有测到对其他蛋白的影响。",
+        "design": [
+          "Monte Rosa 用分子胶平台做出口服的 VAV1 降解剂 MRT-6160。",
+          "公司称，临床前降解深，对其他蛋白没有可测影响，并在自身免疫模型里减慢病程。"
+        ],
+        "innovation": "公司称，一个口服分子同时调制 T 细胞和 B 细胞受体下游，而不是只挡一条细胞因子。",
+        "summary": "干燥综合征 2 期登记号 NCT07737743，银屑病关节炎 2 期登记号 NCT07801495。公司材料把读出分别写在 2029 年和 2028 年。还没有公布患者疗效。",
+        "indication": "干燥综合征",
+        "indications": [
+          {
+            "en": "Sjögren's disease",
+            "zh": "干燥综合征"
+          },
+          {
+            "en": "Psoriatic arthritis",
+            "zh": "银屑病关节炎"
+          }
+        ]
+      }
+    },
+    "fwy003": {
+      "name": "FWY003",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-03",
+          "text": "地图状萎缩 2 期 NCT07441642 开始，诺华申办，计划 272 人，比较不同剂量和安慰剂",
+          "url": "https://www.novartis.com/clinicaltrials/study/nct07441642"
+        }
+      ],
+      "basis": "公司管线把它标为因子 B 抑制剂。眼科综述称它是口服药，用来减轻与年龄相关性黄斑变性有关的慢性炎症",
+      "sources": [
+        "https://www.reviewofophthalmology.com/article/the-next-wave-for-ga-treatment"
+      ],
+      "brief": {
+        "intro": "因子 B 抑制剂，治地图状萎缩。",
+        "problem": "黄斑萎缩持续扩大",
+        "problemNote": "",
+        "what": "公司管线写它抑制补体因子 B。因子 B 是替代途径里放大补体反应的蛋白。眼科综述称，FWY003 是口服药，阻断免疫里的一个蛋白，从而减轻与黄斑变性有关的慢性炎症。试验用它治疗年龄相关性黄斑变性继发的地图状萎缩。",
+        "design": [],
+        "innovation": "综述把它写成口服。试验是剂量范围研究，要找出地图状萎缩上的剂量反应。",
+        "summary": "2 期 NCT07441642 在招募，诺华页面写计划 272 人，双盲、比较不同剂量和安慰剂。主要目的是描述剂量反应。还没有疗效结果。",
+        "indication": "地图状萎缩",
+        "indications": [
+          {
+            "en": "Geographic atrophy secondary to age-related macular degeneration",
+            "zh": "年龄相关性黄斑变性继发的地图状萎缩"
+          }
+        ]
+      }
+    },
+    "gia632": {
+      "name": "GIA632",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司管理层材料把 GIA632 列为高亲和力抗 IL-15 抗体，白癜风 2b 期在招募，皮肤扁平苔藓 2b 期也在招募",
+          "url": "https://www.novartis.com/sites/novartis_com/files/meet-novartis-management-2026-presentation.pdf"
+        }
+      ],
+      "basis": "公司材料称，抗 IL-15 会抑制 T 细胞活化和干扰素 γ 释放，白癜风和乳糜泻里这个靶点已有验证",
+      "brief": {
+        "intro": "高亲和抗 IL-15 抗体，治白癜风。",
+        "problem": "色素被免疫持续攻击",
+        "problemNote": "",
+        "what": "公司称它是高亲和力抗 IL-15 抗体。同一页写，抗 IL-15 会抑制 T 细胞活化，并减少干扰素 γ 释放。白癜风和皮肤扁平苔藓被写成主要开发方向。",
+        "design": [],
+        "innovation": "公司称 IL-15 在白癜风和乳糜泻里是已有验证的靶点，这款抗体亲和力高，并同时开发白癜风和扁平苔藓。",
+        "summary": "公司 2026 年 11 月材料写，白癜风 2b 期在招募，读出预计 2027 年下半年。皮肤扁平苔藓 2b 期在招募，读出写在 2028 年。没有疗效数字。",
+        "indication": "白癜风",
+        "indications": [
+          {
+            "en": "Nonsegmental vitiligo",
+            "zh": "非节段型白癜风"
+          },
+          {
+            "en": "Cutaneous lichen planus",
+            "zh": "皮肤扁平苔藓"
+          }
+        ]
+      }
+    },
+    "jsb462": {
+      "name": "Luxdegalutamide",
+      "aliases": [
+        "JSB462",
+        "ARV-766"
+      ],
+      "kind": "引进",
+      "from": "Arvinas 的第二代 PROTAC 雄激素受体降解剂 ARV-766。2024 年 4 月 11 日宣布全球独占许可，同一交易还包括把 Arvinas 临床前的 AR-V7 项目卖给诺华。两笔加在一起的首付是 1.5 亿美元，不是 ARV-766 单独的标价。许可协议下，ARV-766 另有开发、注册和商业里程碑最高 10.1 亿美元，以及分级提成。诺华负责全球临床开发和商业化。宣布时还等反垄断审查。",
+      "history": [
+        {
+          "date": "2024-04",
+          "text": "Arvinas 宣布把 ARV-766 许可给诺华，并出售临床前 AR-V7 项目，合计首付 1.5 亿美元",
+          "url": "https://ir.arvinas.com/news-releases/news-release-details/arvinas-enters-transaction-novartis-including-global-license/"
+        }
+      ],
+      "basis": "雄激素受体抑制剂用于前列腺癌。Arvinas 称，受体突变或扩增是对现有雄激素受体靶向治疗耐药的常见机制",
+      "brief": {
+        "intro": "口服 AR 降解剂，治前列腺癌。",
+        "problem": "抗雄激素治疗后耐药",
+        "problemNote": "突变受体仍能驱动癌",
+        "what": "它是口服 PROTAC，把雄激素受体拉到蛋白酶体里降解。Arvinas 称，临床前对野生型受体、以及突变或扩增的受体模型都有活性。降解的是蛋白本身，不是只挡住受体的配体结合部位。",
+        "design": [
+          "Arvinas 用 PROTAC 平台做第二代雄激素受体降解剂 ARV-766。",
+          "公司称临床前覆盖野生型，也覆盖突变或扩增的受体。",
+          "2024 年把全球开发交给诺华，诺华代号 JSB462。"
+        ],
+        "innovation": "Arvinas 称它有望成为前列腺癌里同类第一个药，并且针对现有雄激素受体抑制剂耐药时常见的突变和扩增。",
+        "summary": "公司 2026 年 11 月的肿瘤管线材料把读出写在 2027 年，适应症是前列腺癌。没有在已打开的公司新闻稿里看到可引用的缓解率。",
+        "indication": "前列腺癌",
+        "indications": [
+          {
+            "en": "Prostate cancer",
+            "zh": "前列腺癌"
+          }
+        ]
+      }
+    },
+    "sabatolimab": {
+      "name": "Sabatolimab",
+      "aliases": [
+        "MBG453"
+      ],
+      "skip": "公司在公布 2023 年全年业绩时写明，3 期 STIMULUS-MDS2 没有达到主要终点，停止 sabatolimab，以便优先推进其他项目。"
+    },
+    "qcz484": {
+      "name": "QCZ484",
+      "aliases": [
+        "BW-00163"
+      ],
+      "kind": "引进",
+      "from": "上海舶望制药的 siRNA BW-00163。2025 年 6 月 5 日舶望称，它也叫 QCZ484，属于与诺华的独占许可，并已进入高血压 2 期。许可来自 2024 年 1 月 7 日宣布的两项心血管 RNAi 协议：一项是全球权利的 1 期项目，一项是大中华区以外权利的 1/2a 期项目，另有最多两个额外靶点的选择权。两项临床项目合计首付 1.85 亿美元，潜在总价最高 41.65 亿美元。新闻稿没有把这一支的首付单独拆出。",
+      "history": [
+        {
+          "date": "2024-01",
+          "text": "舶望宣布与诺华签订两项心血管 RNAi 许可，合计首付 1.85 亿美元",
+          "url": "https://www.argobiopharma.com/news/103.html"
+        },
+        {
+          "date": "2025-06",
+          "text": "舶望称 BW-00163（QCZ484）进入高血压 2 期，并因此收到里程碑",
+          "url": "https://www.argobiopharma.com/news/111.html"
+        }
+      ],
+      "basis": "血管紧张素原由肝脏产生，是肾素血管紧张素系统的上游底物。公司管线把 QCZ484 标成 AGT siRNA",
+      "brief": {
+        "intro": "肝脏 AGT 的 siRNA，治高血压。",
+        "problem": "血压长期控制不住",
+        "problemNote": "",
+        "what": "公司管线写它是靶向 AGT 的 siRNA。AGT 编码血管紧张素原，主要由肝脏产生，是血管紧张素 II 的前体。沉默它以后，这条升压通路的底物减少。舶望称分子来自 RADS 平台。",
+        "design": [
+          "舶望用 RADS 平台做出 siRNA BW-00163。",
+          "2024 年放进与诺华的心血管 RNAi 许可。"
+        ],
+        "innovation": "公司管线把它放在 siRNA 心血管管线里，靶的是肝脏产生的血管紧张素原，而不是每天口服的受体阻滞药。",
+        "summary": "2 期登记号 NCT06857955。舶望 2025 年 6 月称已进入 2 期，没有公布降压幅度。公司 2026 年 11 月的材料写，3 期计划在 2027 年下半年启动。",
+        "indication": "高血压",
+        "indications": [
+          {
+            "en": "Hypertension",
+            "zh": "高血压"
+          }
+        ]
+      }
+    },
+    "dii235": {
+      "name": "DII235",
+      "aliases": [
+        "BW-20829"
+      ],
+      "kind": "引进",
+      "from": "上海舶望制药的 siRNA BW-20829，诺华代号 DII235。2026 年 1 月 26 日舶望称，诺华申办的全球 2b 期已给首例患者给药，分子属于与诺华的独占许可，舶望因此收到里程碑。2024 年 1 月 7 日两项心血管 RNAi 协议的合计首付是 1.85 亿美元，新闻稿没有写明 BW-20829 是其中哪一项，也没有单独的首付。",
+      "history": [
+        {
+          "date": "2024-01",
+          "text": "舶望宣布与诺华签订两项心血管 RNAi 许可，合计首付 1.85 亿美元",
+          "url": "https://www.argobiopharma.com/news/103.html"
+        },
+        {
+          "date": "2026-01",
+          "text": "舶望称 BW-20829（DII235）的全球 2b 期已由诺华完成首例患者给药",
+          "url": "https://www.argobiopharma.com/news/159.html"
+        }
+      ],
+      "basis": "脂蛋白(a) 由肝脏合成。公司 2026 年 9 月宣布，反义药 pelacarsen 的 3 期没有减少心血管事件",
+      "sources": [
+        "https://www.novartis.com/news/media-releases/novartis-announces-lpahorizon-phase-iii-topline-results-pelacarsen-patients-elevated-lpa-and-established-cardiovascular-disease-cvd"
+      ],
+      "brief": {
+        "intro": "肝脏 Lp(a) 的 siRNA，降脂蛋白(a)。",
+        "problem": "脂蛋白遗传性升高",
+        "problemNote": "反义药没减少事件",
+        "what": "舶望称它是 siRNA，用 RADS 平台做成，经肝脏递送，用来持久沉默基因。试验对象是脂蛋白(a) 升高并已有动脉粥样硬化的成人。公司管线把它标成 Lp(a) siRNA。",
+        "design": [
+          "舶望用 RADS 平台设计经肝脏递送的 siRNA BW-20829。"
+        ],
+        "innovation": "它换成 siRNA，而不是 pelacarsen 那种反义寡核苷酸。pelacarsen 的 3 期已经说明，只降低脂蛋白(a) 不一定减少心血管事件。",
+        "summary": "2b 期登记号 NCT07235046，2026 年 1 月已给首例患者给药。公司三季报写，HORIZON 结果出来后这个项目仍在评估。还没有疗效数字。",
+        "indication": "脂蛋白(a) 升高",
+        "indications": [
+          {
+            "en": "Elevated lipoprotein(a) with atherosclerotic cardiovascular disease",
+            "zh": "脂蛋白(a) 升高合并动脉粥样硬化性心血管病"
+          }
+        ]
+      }
+    }
+  }
+}

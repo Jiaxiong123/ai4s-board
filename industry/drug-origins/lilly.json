@@ -1,0 +1,637 @@
+{
+  "lilly": {
+    "brenipatide": {
+      "name": "Brenipatide",
+      "aliases": [
+        "LY3537031"
+      ],
+      "kind": "自研",
+      "basis": "同一公司已经上市的 tirzepatide 也激动 GIP 受体和 GLP-1 受体。Brenipatide 的代号是 LY3537031，不是 tirzepatide 的 LY3298176",
+      "sources": [
+        "https://web.archive.org/web/20261203010700id_/https://www.lilly.com/science/research-development/pipeline"
+      ],
+      "brief": {
+        "intro": "GIP 和 GLP-1 双激动剂，研究抑郁和酒瘾。",
+        "problem": "抑郁和酒瘾易反复",
+        "problemNote": "",
+        "what": "它同时激动 GIP 受体和 GLP-1 受体。公司管线把它列为大分子新分子实体。正在研究的病包括重性抑郁、酒精使用障碍和阿片使用障碍。",
+        "design": [],
+        "innovation": "公司把它标成新分子实体。公开材料没有写出它和 tirzepatide 在分子上差在哪。",
+        "summary": "",
+        "indication": "重性抑郁障碍",
+        "indications": [
+          {
+            "en": "Major Depressive Disorder",
+            "zh": "重性抑郁障碍"
+          },
+          {
+            "en": "Alcohol Use Disorder",
+            "zh": "酒精使用障碍"
+          },
+          {
+            "en": "Opioid Use Disorder",
+            "zh": "阿片使用障碍"
+          }
+        ]
+      }
+    },
+    "eloralintide": {
+      "name": "Eloralintide",
+      "aliases": [
+        "LY3841136"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-10",
+          "text": "Molecular Metabolism 发表从分子设计到 1 期的研究。论文称它选择性激动人 AMY1R，1 期 NCT05295940 给了 48 名健康人",
+          "url": "https://doi.org/10.1016/j.molmet.2025.102271"
+        },
+        {
+          "date": "2025-11",
+          "text": "公司公布 2 期结果并同期发表在 The Lancet：263 名没有 2 型糖尿病的肥胖或超重成人，48 周，9 mg 组体重平均下降 20.1%，安慰剂组下降 0.4%",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-selective-amylin-agonist-eloralintide-demonstrated"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Daniel A. Briere"
+        },
+        {
+          "name": "Hongchang Qu"
+        }
+      ],
+      "basis": "胰淀素类似物。论文拿非选择性胰淀素受体激动剂 cagrilintide 做对照，称 eloralintide 在大鼠里引起的条件性味觉厌恶更轻",
+      "sources": [
+        "https://doi.org/10.1016/S0140-6736(25)02155-5"
+      ],
+      "brief": {
+        "intro": "选择性胰淀素受体激动剂，治肥胖。",
+        "problem": "肥胖难长期减下来",
+        "problemNote": "肠胃不耐受常让人停药",
+        "what": "它激动胰淀素 1 型受体。论文称，这个受体管饱腹感。激动以后食物摄入下降，体重主要掉的是脂肪。它对人降钙素受体和胰淀素 3 型受体弱得多。",
+        "design": [
+          "以胰淀素为骨架做一条单链类似物，主链 37 个氨基酸，第 11、15、22 位用了非编码氨基酸。",
+          "天然二硫键改成亚甲基硫缩醛，提高化学稳定性。",
+          "第 26 位赖氨酸接上 C20 脂肪酸，靠结合白蛋白延长半衰期，做成每周一次。",
+          "论文称，它对人 AMY1R 的效力大约是降钙素受体的 12 倍，是 AMY3R 的 11 倍。"
+        ],
+        "innovation": "论文称，已有的 cagrilintide 不挑选胰淀素受体亚型。这款药偏向 AMY1R，并想减轻肠胃不适。",
+        "summary": "2 期 NCT06230523 纳入 263 名没有 2 型糖尿病的肥胖或超重成人，每周皮下注射，看 48 周。按疗效估计量，9 mg 组体重平均下降 20.1%，安慰剂组下降 0.4%。各剂量组大约 24 到 54 人，还不是 3 期。下一步看正在进行的 ENLIGHTEN 3 期。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Overweight",
+            "zh": "超重"
+          }
+        ]
+      }
+    },
+    "tersolisib": {
+      "name": "Tersolisib",
+      "aliases": [
+        "LY4064809",
+        "STX-478"
+      ],
+      "kind": "收购得来",
+      "from": "Scorpion Therapeutics 的突变选择性 PI3Kα 抑制剂项目 STX-478，原代号 ST-814。2025 年 1 月 13 日礼来宣布收购该项目。Scorpion 股东最多可获得 25 亿美元现金，包含首付款以及监管和销售里程碑。非 PI3Kα 管线和员工拆到新公司，礼来只持有少数股权。公司新闻稿没有把首付款单独写出",
+      "history": [
+        {
+          "date": "2023-08",
+          "text": "Cancer Discovery 在线发表临床前研究：变构、突变选择性 PI3Kα 抑制剂，在异种移植模型里有效，且不像 alpelisib 那样引起代谢紊乱。作者披露专利 WO2022265993 归 Scorpion",
+          "url": "https://doi.org/10.1158/2159-8290.CD-23-0396"
+        },
+        {
+          "date": "2025-01",
+          "text": "礼来宣布收购 STX-478。对价最高 25 亿美元现金，含首付款和里程碑",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-scorpion-therapeutics-mutant-selective-pi3ka"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Leonard Buckbinder"
+        },
+        {
+          "name": "David St. Jean Jr."
+        }
+      ],
+      "basis": "已上市的 PI3Kα 抑制剂 alpelisib。论文称它对野生型和突变型酶效力相当，抑制野生型会带来高血糖",
+      "brief": {
+        "intro": "突变选择性 PI3Kα 抑制剂，治乳腺癌。",
+        "problem": "PIK3CA 突变驱动肿瘤",
+        "problemNote": "旧药伤到正常 PI3Kα",
+        "what": "它变构抑制 PI3Kα，偏向激酶区突变，尤其是常见的 H1047R。PI3Kα 把信号传到 AKT，推动肿瘤细胞生长。论文称，少碰野生型酶，是为了减轻高血糖这类毒性。",
+        "design": [
+          "Scorpion 用自己的发现平台找苗头，具体筛选另文再写。",
+          "晶体结构显示，化合物占住一个隐秘变构位点，这个口袋要等 936 到 940 位残基挪开才出现。",
+          "论文作者 David St. Jean Jr. 负责设计和合成。"
+        ],
+        "innovation": "论文称，这是变构、突变选择性的 PI3Kα 抑制剂，想避开 alpelisib 抑制野生型酶带来的代谢紊乱。",
+        "summary": "",
+        "indication": "PIK3CA 突变乳腺癌",
+        "indications": [
+          {
+            "en": "PIK3CA-mutant breast cancer",
+            "zh": "PIK3CA 突变乳腺癌"
+          },
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "olomorasib": {
+      "name": "Olomorasib",
+      "aliases": [
+        "LY3537982"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-03",
+          "text": "Nature Communications 发表 1 期 LOXO-RAS-20001：195 人，没有剂量限制性毒性，单药推荐 2 期剂量为每天 2 次 150 mg",
+          "url": "https://doi.org/10.1038/s41467-026-69943-7"
+        },
+        {
+          "date": "2026-05",
+          "text": "Nature Communications 发表分子表征：共价结合 GDP 状态的 KRAS G12C，并比较了对耐药位点的结合",
+          "url": "https://doi.org/10.1038/s41467-026-72650-y"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Xueqian Gong"
+        },
+        {
+          "name": "James R. Henry"
+        }
+      ],
+      "basis": "第一代共价 KRAS G12C 抑制剂 sotorasib 和 adagrasib，以及公司更早的内部化合物，论文写在专利 WO2020081282",
+      "brief": {
+        "intro": "口服 KRAS G12C 共价抑制剂，治肺癌。",
+        "problem": "KRAS 突变肿瘤难靶",
+        "problemNote": "第一代药毒性和耐药",
+        "what": "它共价结合处于 GDP 结合状态的 KRAS G12C，把开关区锁在失活构象，从而压低下游 ERK 信号。KRAS G12C 让这条生长信号停不下来。论文称，抑制以后肿瘤生长变慢。",
+        "design": [
+          "在公司早先的 KRAS G12C 化合物上做基于结构的设计，并优化成药性。",
+          "丙烯酰胺弹头和 12 位半胱氨酸成共价键，伸进开关 II 区。",
+          "苯并噻吩基团和 D69、E63 形成氢键。",
+          "晶体结构用结合 GDP 的 KRAS G12C（PDB 4L8G）做分子置换。"
+        ],
+        "innovation": "论文称，它是下一代抑制剂，按低暴露就能占住靶点来设计，以便和免疫治疗合用，并仍能结合一部分继发突变。",
+        "summary": "1 期 NCT04956640 治疗 195 名 KRAS G12C 突变晚期实体瘤患者。剂量爬坡没有出现剂量限制性毒性，单药推荐剂量定为每天 2 次 150 mg。疗效可评估的非结直肠肿瘤客观缓解率 37.4%，结直肠癌 10.3%。这是单臂 1 期，中位既往治疗 3 线。下一步看和 pembrolizumab 或化疗合用的 3 期。",
+        "indication": "KRAS G12C 突变非小细胞肺癌",
+        "indications": [
+          {
+            "en": "KRAS G12C-mutant non-small cell lung cancer",
+            "zh": "KRAS G12C 突变非小细胞肺癌"
+          },
+          {
+            "en": "KRAS G12C-mutant solid tumors",
+            "zh": "KRAS G12C 突变实体瘤"
+          }
+        ]
+      }
+    },
+    "sofetabartmipitecan": {
+      "name": "Sofetabart mipitecan",
+      "aliases": [
+        "LY4170156",
+        "MBK-103",
+        "Sofe-M"
+      ],
+      "kind": "收购得来",
+      "from": "法国 Mablink Bioscience 的抗体偶联药物，代号 MBK-103，用的是该公司的 PSARLink 接头。2023 年 10 月 18 日礼来宣布收购 Mablink。交易还要法国经济部批准。公司新闻稿没有写出收购对价",
+      "history": [
+        {
+          "date": "2023-10",
+          "text": "Mablink 宣布同意被礼来收购，核心是 PSARLink 接头和当时的临床前管线",
+          "url": "https://www.globenewswire.com/news-release/2023/10/18/2762713/0/en/mablink-bioscience-enters-an-agreement-to-be-acquired-by-lilly.html"
+        }
+      ],
+      "basis": "已上市的叶酸受体 α 抗体偶联药物 mirvetuximab soravtansine，载荷是 DM4。ESMO 2024 壁报把 LY4170156 写成它的下一代，代号 MBK-103",
+      "sources": [
+        "https://web.archive.org/web/20261203010700id_/https://www.lilly.com/science/research-development/pipeline",
+        "https://assets.ctfassets.net/mpejy6umgthp/3jND3al5Bo8FaEKcqZeH1E/56a0d2fc18de45573778cc9af3305516/ESMO2024_DV-022757_RAY-COQUARD_795TiP.pdf"
+      ],
+      "brief": {
+        "intro": "叶酸受体 α 抗体偶联药物，治卵巢癌。",
+        "problem": "铂耐药卵巢癌选择少",
+        "problemNote": "已有 ADC 只覆盖高表达",
+        "what": "它是靶向叶酸受体 α 的抗体偶联药物。叶酸受体 α 在一部分卵巢癌等肿瘤上高表达，抗体进去后释放拓扑异构酶 I 抑制剂 exatecan，杀死肿瘤细胞。",
+        "design": [
+          "Mablink 用聚肌氨酸臂做成亲水接头 PSARLink，用来遮住疏水的细胞毒载荷。",
+          "先导药 MBK-103 选择叶酸受体 α，载荷用 exatecan。",
+          "ESMO 2024 壁报写，LY4170156 是 Fc 沉默的人源化 IgG1，用可切割的聚肌氨酸接头，药物抗体比是均一的 8。"
+        ],
+        "innovation": "壁报称，已获批的 mirvetuximab soravtansine 用的是 DM4，主要覆盖叶酸受体 α 高表达的铂耐药卵巢癌。这款药改用 exatecan 和聚肌氨酸接头，并在高表达和中低表达模型里都做过临床前实验。",
+        "summary": "",
+        "indication": "铂耐药卵巢癌",
+        "indications": [
+          {
+            "en": "Platinum-resistant ovarian cancer",
+            "zh": "铂耐药卵巢癌"
+          },
+          {
+            "en": "Platinum-sensitive ovarian cancer",
+            "zh": "铂敏感卵巢癌"
+          }
+        ]
+      }
+    },
+    "vepugratinib": {
+      "name": "Vepugratinib",
+      "aliases": [
+        "LY3866288",
+        "LOXO-435"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-10",
+          "text": "Loxo Oncology at Lilly 在 AACR-NCI-EORTC 报告 LOXO-435 的临床前数据，称是高亚型选择性 FGFR3 抑制剂，并计划 2022 年提交 IND",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/loxo-oncology-lilly-announces-details-presentations-2021-aacr"
+        },
+        {
+          "date": "2025-02",
+          "text": "FORAGER-1 剂量爬坡的初步结果在 ASCO 泌尿肿瘤会议公布：截至 2024 年 8 月 27 日治疗 101 人",
+          "url": "https://doi.org/10.1200/JCO.2025.43.5_suppl.662"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Joshua Ballard"
+        }
+      ],
+      "basis": "已获批的泛 FGFR 抑制剂 erdafitinib。摘要称它的剂量限制性毒性来自脱靶抑制 FGFR1、FGFR2 和 FGFR4",
+      "brief": {
+        "intro": "口服选择性 FGFR3 抑制剂，治尿路上皮癌。",
+        "problem": "FGFR3 变异肿瘤会耐药",
+        "problemNote": "泛 FGFR 药脱靶毒性大",
+        "what": "它抑制 FGFR3。FGFR3 活化后打开 MAPK 等生长信号。摘要称，转移性尿路上皮癌里大约 15% 到 20% 有 FGFR3 活化改变。抑制突变或融合的 FGFR3，是为了压住肿瘤生长，同时少碰 FGFR1 和 FGFR2。",
+        "design": [
+          "Loxo Oncology at Lilly 的发现团队按亚型选择性做分子，要求保留对 FGFR3 守门人耐药突变的活性。"
+        ],
+        "innovation": "公司称，已有的泛 FGFR 抑制剂会因抑制 FGFR1 和 FGFR2 出现高磷血症等毒性。这款药做成 FGFR3 亚型选择性，并保留对守门人突变的活性。",
+        "summary": "1 期 FORAGER-1（NCT05614739）截至 2024 年 8 月 27 日治疗 101 人，剂量从每天 6 mg 到每天 2 次 400 mg，没有观察到剂量限制性毒性。在每天 2 次至少 200 mg、带活化突变或融合的转移性尿路上皮癌患者中，客观缓解率 42%（14/33）。其中 10 例当时已确认。这是剂量爬坡，不是随机对照。",
+        "indication": "FGFR3 改变的尿路上皮癌",
+        "indications": [
+          {
+            "en": "FGFR3-altered urothelial carcinoma",
+            "zh": "FGFR3 改变的尿路上皮癌"
+          }
+        ]
+      }
+    },
+    "lepodisiran": {
+      "name": "Lepodisiran",
+      "aliases": [
+        "LY3819469",
+        "DCR-CM2"
+      ],
+      "kind": "合作开发",
+      "from": "Dicerna Pharmaceuticals 的 GalXC RNAi 平台，靶向肝细胞里的 LPA。2018 年 10 月 25 日签约，2018 年 10 月 29 日宣布。礼来付首付 1 亿美元，并溢价认购 1 亿美元股票。每个靶点的开发和商业化里程碑最高约 3.5 亿美元，销售提成从中个位数到低两位数",
+      "history": [
+        {
+          "date": "2018-10",
+          "text": "礼来和 Dicerna 宣布全球 RNAi 许可和合作，首付 1 亿美元，股权投资 1 亿美元",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-and-dicerna-announce-rnai-licensing-and-research"
+        },
+        {
+          "date": "2025-03",
+          "text": "NEJM 发表 ALPACA 2 期：320 人，400 mg 组从第 60 天到第 180 天脂蛋白(a) 的安慰剂校正降幅是 93.9 个百分点",
+          "url": "https://doi.org/10.1056/NEJMoa2415818"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Steven E. Nissen"
+        }
+      ],
+      "basis": "Dicerna 的 GalXC 肝靶向 RNAi 平台。NEJM 称，升高的脂蛋白(a) 和动脉粥样硬化性心血管病相关",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1399529/000119312518309783/d647013d8k.htm"
+      ],
+      "brief": {
+        "intro": "靶向 LPA 的 siRNA，降低脂蛋白(a)。",
+        "problem": "脂蛋白(a) 遗传性升高",
+        "problemNote": "",
+        "what": "它是长效小干扰 RNA，抑制肝脏合成脂蛋白(a)。脂蛋白(a) 由载脂蛋白(a) 和低密度脂蛋白组装。少合成载脂蛋白(a)，血液里的脂蛋白(a) 就下降。",
+        "design": [
+          "2018 年合作用 Dicerna 的 GalXC 平台做肝靶向 RNAi，礼来选靶点。",
+          "NEJM 称，lepodisiran 抑制肝脏合成脂蛋白(a)，皮下给药后作用时间长。"
+        ],
+        "innovation": "公司称，一次皮下注射可以长时间压低脂蛋白(a)。它不靠每天口服小分子，而是隔很久打一针。",
+        "summary": "ALPACA（NCT05565742）随机 320 人，基线脂蛋白(a) 中位数 253.9 nmol/L。合并的 400 mg 组，第 60 天到第 180 天时间平均降幅比安慰剂多 93.9 个百分点，95% 置信区间 92.5 到 95.1。严重不良事件 35 人，研究者认为都与药物或安慰剂无关。还没有心血管事件结果。下一步看 3 期结局试验。",
+        "indication": "脂蛋白(a) 升高的动脉粥样硬化性心血管病",
+        "indications": [
+          {
+            "en": "Elevated lipoprotein(a)",
+            "zh": "脂蛋白(a) 升高"
+          },
+          {
+            "en": "Atherosclerotic cardiovascular disease",
+            "zh": "动脉粥样硬化性心血管病"
+          }
+        ]
+      }
+    },
+    "muvalaplin": {
+      "name": "Muvalaplin",
+      "aliases": [
+        "LY3473329"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-05",
+          "text": "Nature 发表小分子阻断脂蛋白(a) 组装的发现，并把三价分子 LY3473329 定为临床候选",
+          "url": "https://doi.org/10.1038/s41586-024-07387-z"
+        },
+        {
+          "date": "2024-11",
+          "text": "JAMA 发表 2 期：233 人、12 周，每天 240 mg 用完整脂蛋白(a) 测定法，安慰剂校正下降 85.8%",
+          "url": "https://doi.org/10.1001/jama.2024.24017"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Nuria Diaz"
+        },
+        {
+          "name": "Laura F. Michael"
+        }
+      ],
+      "basis": "载脂蛋白(a) 的 Kringle IV 7 和 8 先非共价结合低密度脂蛋白上的载脂蛋白 B-100，之后才形成二硫键。论文打断的是第一步",
+      "brief": {
+        "intro": "口服小分子，阻止脂蛋白(a) 组装。",
+        "problem": "脂蛋白(a) 遗传性升高",
+        "problemNote": "现有降脂药几乎不动它",
+        "what": "它结合载脂蛋白(a) 的 Kringle IV 7 和 8，挡住这一步去贴低密度脂蛋白上的载脂蛋白 B-100。脂蛋白(a) 因此组不起来，血液里的水平下降。",
+        "design": [
+          "先找能结合载脂蛋白(a) Kringle IV 7 到 8 的小分子。",
+          "做成多价分子，让一个分子同时贴住多个 Kringle 结构域。",
+          "合成三价分子 LY3473329。论文称，盐酸盐对 Kringle IV 8 的结合效力是 22 nM，体外抑制脂蛋白(a) 形成的 IC50 是 0.09 nM。"
+        ],
+        "innovation": "论文称，这是口服小分子，打断脂蛋白(a) 的组装，而不是像 siRNA 那样在肝脏里沉默 LPA。",
+        "summary": "2 期纳入 233 名脂蛋白(a) 至少 175 nmol/L、且有动脉粥样硬化、糖尿病或家族性高胆固醇血症的人，口服 12 周。每天 240 mg 的 68 人，用完整脂蛋白(a) 测定法，安慰剂校正下降 85.8%，95% 置信区间 83.1% 到 88.0%。每天 10 mg 和 60 mg 分别是 47.6% 和 81.7%。只看了 12 周的血脂标志物，还没有心血管事件结果。",
+        "indication": "脂蛋白(a) 升高",
+        "indications": [
+          {
+            "en": "Elevated lipoprotein(a)",
+            "zh": "脂蛋白(a) 升高"
+          }
+        ]
+      }
+    },
+    "remternetug": {
+      "name": "Remternetug",
+      "aliases": [
+        "LY3372993"
+      ],
+      "kind": "自研",
+      "basis": "同一公司已上市的 donanemab 也结合沉积在脑内的淀粉样斑块。公司管线把 remternetug 写成可能可以皮下给药的后续抗体",
+      "sources": [
+        "https://web.archive.org/web/20261203010700id_/https://www.lilly.com/science/research-development/pipeline"
+      ],
+      "brief": {
+        "intro": "抗淀粉样斑块抗体，研究阿尔茨海默病。",
+        "problem": "斑块清除靠输液",
+        "problemNote": "已有抗体要静脉给药",
+        "what": "它结合已经沉积在脑内的淀粉样斑块。公司管线写，正在研究用于没有认知损害或只有轻度认知障碍的阿尔茨海默病，并考虑皮下给药。",
+        "design": [],
+        "innovation": "公司管线强调它可能皮下给药。公开页面没有写出和 donanemab 的表位差异。",
+        "summary": "",
+        "indication": "阿尔茨海默病",
+        "indications": [
+          {
+            "en": "Alzheimer's disease",
+            "zh": "阿尔茨海默病"
+          }
+        ]
+      }
+    },
+    "retatrutide": {
+      "name": "Retatrutide",
+      "aliases": [
+        "LY3437943"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-08",
+          "text": "Cell Metabolism 发表从 GIP 骨架设计三受体激动剂到 1 期单次给药的研究",
+          "url": "https://doi.org/10.1016/j.cmet.2022.07.013"
+        },
+        {
+          "date": "2023-08",
+          "text": "NEJM 发表肥胖 2 期：338 名成人，每周一次，48 周。主要终点是 24 周体重变化",
+          "url": "https://doi.org/10.1056/NEJMoa2301972"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Tamer Coskun"
+        },
+        {
+          "name": "Kyle W. Sloop"
+        }
+      ],
+      "basis": "同一公司的 GIP/GLP-1 双激动剂 tirzepatide，以及更早的 GLP-1 受体单激动剂。论文称，再加上胰高血糖素受体，是为了在少吃之外增加能量消耗",
+      "brief": {
+        "intro": "胰高血糖素、GIP、GLP-1 三激动剂，治肥胖。",
+        "problem": "肥胖减重容易反弹",
+        "problemNote": "单靶点减重常常不够",
+        "what": "它同时激动胰高血糖素受体、GIP 受体和 GLP-1 受体。GLP-1 和 GIP 减少进食，胰高血糖素增加能量消耗。论文称，三个作用做在同一条肽上，体重下降比只靠少吃更多。",
+        "design": [
+          "论文称，这条肽从 GIP 骨架改造，同时激动三个受体。",
+          "体外对 GIP 受体更强，对胰高血糖素受体和 GLP-1 受体相对均衡。",
+          "脂肪酸酰化用来结合白蛋白、延长半衰期。药代支持每周给药一次。"
+        ],
+        "innovation": "论文称，在 tirzepatide 的两个肠促胰素受体之外加上胰高血糖素受体，肥胖小鼠的减重大于 tirzepatide，多出来的一份来自能量消耗。",
+        "summary": "肥胖 2 期纳入 338 名成人，每周皮下注射，最长 48 周。主要终点是 24 周体重变化：1 mg 组下降 7.2%，合并的 4 mg 组下降 12.9%，合并的 8 mg 组下降 17.3%，12 mg 组下降 17.5%，安慰剂组下降 1.6%。这是 2 期剂量探索，不是 3 期。下一步看正在进行的 3 期。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Type 2 diabetes",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "clazakizumab": {
+      "name": "Clazakizumab",
+      "aliases": [
+        "LY5724886"
+      ],
+      "kind": "引进",
+      "from": "CSL 的抗 IL-6 单克隆抗体。2026 年 2 月 18 日 CSL 与礼来签独家许可。礼来获得除终末期肾病患者预防心血管事件以外适应症的开发、注册和商业化权。CSL 保留该适应症的独家权利，并继续做 POSIBIL6ESKD 3 期 NCT05485961。首付 1 亿美元，另有临床、注册和商业里程碑，以及全球净销售额提成。CSL 称该抗体由 Vitaeris 开发，CSL 于 2020 年收购 Vitaeris 时获得",
+      "history": [
+        {
+          "date": "2026-02",
+          "text": "CSL 宣布把 clazakizumab 的部分权利许可给礼来，首付 1 亿美元。CSL 保留终末期肾病心血管预防",
+          "url": "https://finance.yahoo.com/news/csl-licenses-eli-lillys-clazakizumab-214536448.html"
+        }
+      ],
+      "sources": [
+        "https://www.cooley.com/news/coverage/2026/2026-02-18-csl-and-lilly-enter-licensing-agreement-for-clazakizumab",
+        "https://announcements.asx.com.au/asxpdf/20260218/pdf/06wf72xk22qflf.pdf"
+      ],
+      "brief": {
+        "intro": "抗 IL-6 抗体，研究心血管炎症。",
+        "problem": "慢性炎症推高心血管风险",
+        "problemNote": "降脂药不管这路炎症",
+        "what": "它是抗白细胞介素 6 的单克隆抗体。CSL 称，IL-6 参与免疫、造血和血管炎症，挡住它与受体结合，可以打断下游炎症级联。礼来正在研究的是终末期肾病以外的适应症。",
+        "design": [],
+        "innovation": "这不是礼来发现的抗体。礼来 2026 年拿到的是 CSL 保留终末期肾病心血管预防之后的其他适应症。",
+        "summary": "礼来发起的 2b 期 NCT07783802 仍在招募，目的是看它能否降低高敏 C 反应蛋白。登记里还没有疗效结果。",
+        "indication": "动脉粥样硬化性心血管风险",
+        "indications": [
+          {
+            "en": "Elevated hsCRP with cardiovascular risk",
+            "zh": "高敏 C 反应蛋白升高的心血管风险"
+          }
+        ]
+      }
+    },
+    "ly3457263": {
+      "name": "Nisotirostide",
+      "aliases": [
+        "LY3457263"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "Molecular Metabolism 发表从 PYY 类似物设计到 1 期的研究。1 期 NCT04641312 纳入 65 人",
+          "url": "https://doi.org/10.1016/j.molmet.2026.102452"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Daniel A. Briere"
+        },
+        {
+          "name": "Jorge Alsina-Fernandez"
+        }
+      ],
+      "basis": "肠道激素 PYY3-36。它选择性激动 NPY2 受体，但半衰期很短。论文在此基础上加脂肪酸以结合白蛋白",
+      "brief": {
+        "intro": "NPY2 受体激动剂，配合 GLP-1 药治糖尿病。",
+        "problem": "GLP-1 药后仍有缺口",
+        "problemNote": "单用 GLP-1 减重有限",
+        "what": "它选择性激动 NPY2 受体。PYY3-36 吃完饭后升高，通过这个受体减少进食。论文称，在已经使用 GLP-1 受体激动剂的人身上再激动 NPY2，进食和血糖还可以再降一截。",
+        "design": [
+          "以 PYY3-36 为模板合成类似物，在礼来用自动多肽合成仪制备。",
+          "接上脂肪酸，可逆结合血清白蛋白，把很短的半衰期拉长到可以每周一次。",
+          "论文称主链大约保留天然序列的 80%，并保持对 NPY2 受体的选择性。"
+        ],
+        "innovation": "论文称，它不是又一条 GLP-1 药，而是准备加在已有 GLP-1 受体激动剂上面的 NPY2 激动剂。",
+        "summary": "1 期 NCT04641312 给 65 人单次皮下注射，剂量 0.025 mg 到 1 mg。单用 1 mg，体重比安慰剂平均少 0.75 kg，差异不显著。加在每周 1.5 mg dulaglutide 上时，比单用 dulaglutide 最多再少 2.58 kg。只有单次给药，人数也少。小鼠里单药体重最多降 12%，和 GLP-1 受体激动剂合用最多降 31%。",
+        "indication": "2 型糖尿病",
+        "indications": [
+          {
+            "en": "Type 2 diabetes",
+            "zh": "2 型糖尿病"
+          },
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          }
+        ]
+      }
+    },
+    "ly3537021": {
+      "name": "LY3537021",
+      "aliases": [],
+      "kind": "自研",
+      "sources": [
+        "https://web.archive.org/web/20261203010700id_/https://www.lilly.com/science/research-development/pipeline"
+      ],
+      "brief": {
+        "intro": "长效 GIP 受体激动剂，预防化疗呕吐。",
+        "problem": "化疗恶心呕吐难控",
+        "problemNote": "",
+        "what": "它激动 GIP 受体。公司管线把它列为长效大分子，正在研究用于预防化疗引起的恶心和呕吐。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "化疗引起的恶心和呕吐",
+        "indications": [
+          {
+            "en": "Chemotherapy-induced nausea and vomiting",
+            "zh": "化疗引起的恶心和呕吐"
+          }
+        ]
+      }
+    },
+    "ly4065967": {
+      "name": "LY4065967",
+      "aliases": [],
+      "kind": "自研",
+      "sources": [
+        "https://web.archive.org/web/20261203010700id_/https://www.lilly.com/science/research-development/pipeline"
+      ],
+      "brief": {
+        "intro": "AT2R 拮抗剂，研究慢性疼痛。",
+        "problem": "慢性疼痛长期难压",
+        "problemNote": "想避开阿片类镇痛",
+        "what": "它拮抗血管紧张素 II 的 2 型受体。公司管线把它列为小分子，作为非阿片途径研究慢性疼痛。",
+        "design": [],
+        "innovation": "公司把它放在非阿片镇痛这条路上。公开页面没有写出它和以前的 AT2R 拮抗剂差在哪。",
+        "summary": "",
+        "indication": "慢性疼痛",
+        "indications": [
+          {
+            "en": "Chronic pain",
+            "zh": "慢性疼痛"
+          }
+        ]
+      }
+    },
+    "ly4086940": {
+      "name": "LY4086940",
+      "aliases": [],
+      "kind": "自研",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07890376"
+      ],
+      "brief": {
+        "intro": "在研药物，研究肥胖或超重。",
+        "problem": "肥胖难减下来",
+        "problemNote": "",
+        "what": "礼来发起 2 期 NCT07890376，在没有 2 型糖尿病的肥胖或超重成人里，把它和安慰剂比较，看体重管理。登记和公司管线页面都没有写出靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity or overweight without type 2 diabetes",
+            "zh": "没有 2 型糖尿病的肥胖或超重"
+          }
+        ]
+      }
+    },
+    "mazdutide": {
+      "name": "Mazdutide",
+      "aliases": [
+        "LY3305677"
+      ],
+      "approved": {
+        "date": "2025-06",
+        "where": "中国",
+        "url": "https://en.innoventbio.com/InvestorsAndMedia/PressReleaseDetail?key=546"
+      }
+    }
+  }
+}

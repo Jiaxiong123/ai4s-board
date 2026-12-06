@@ -1,0 +1,106 @@
+{
+  "hengrui": [
+    { "date": "1970", "kind": "公司", "title": "公司成立", "url": "https://www.merck.com/news/merck-enters-exclusive-license-agreement-for-hrs-5346-an-investigational-oral-lipoproteina-inhibitor-for-cardiovascular-disease-from-jiangsu-hengrui-pharmaceuticals-co-ltd/" },
+    { "date": "2000-10-18", "kind": "公司", "title": "上交所挂牌上市", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600034_c.pdf" },
+    { "date": "2014-10", "kind": "药物", "title": "阿帕替尼获批治疗晚期胃癌", "en": ["Apatinib", "Rivoceranib"], "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" },
+    { "date": "2018", "kind": "药物", "title": "吡咯替尼附条件获批治疗乳腺癌", "en": ["Pyrotinib"], "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" },
+    { "date": "2019-05", "kind": "药物", "title": "卡瑞利珠单抗获批上市", "en": ["Camrelizumab", "SHR-1210"], "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" },
+    { "date": "2023-01", "kind": "药物", "title": "卡瑞利珠联合阿帕替尼获批肝癌一线", "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" },
+    { "date": "2024-05", "kind": "合作", "title": "四款代谢药海外权益许可Kailera", "url": "https://investors.kailera.com/news-releases/news-release-details/kailera-therapeutics-launches-400-million-series-financing" },
+    { "date": "2025-03-25", "kind": "合作", "title": "口服Lp(a)抑制剂许可给默沙东", "url": "https://www.hengrui.com/media/detail-743.html" },
+    { "date": "2025-05", "kind": "药物", "title": "瑞康曲妥珠单抗获批治疗肺癌", "en": ["Trastuzumab rezetecan", "SHR-A1811"], "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" },
+    { "date": "2025-05", "kind": "药物", "title": "法米替尼获批联合治疗复发宫颈癌", "en": ["Famitinib"], "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" },
+    { "date": "2025-05-23", "kind": "公司", "title": "港交所挂牌上市", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600034_c.pdf" },
+    { "date": "2025-07-15", "kind": "药物", "title": "HRS9531三期减重达到主要终点", "url": "https://investors.kailera.com/news-releases/news-release-details/hengrui-pharma-and-kailera-therapeutics-report-positive-topline" },
+    { "date": "2025-07-27", "kind": "合作", "title": "与GSK合作开发至多12个项目", "url": "https://www.placera.se/pressmeddelanden/hengrui-pharma-and-gsk-enter-agreements-to-develop-up-to-12-innovative-medicines-across-respiratory-immunology-inflammation-and-oncology-20250728" },
+    { "date": "2026-01", "kind": "药物", "title": "瑞拉芙普α获批胃癌一线", "url": "https://www.hengrui.com/product/innovativeMedicine.html?type=1" }
+  ],
+  "beigene": [
+    { "date": "2010", "kind": "公司", "title": "公司成立", "url": "https://www.beonemedicines.com.cn/wp-content/uploads/2025/07/%E3%80%90%E7%94%B5%E5%AD%90%E7%89%88%E3%80%91%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E%E4%BC%81%E4%B8%9A%E5%AE%A3%E4%BC%A0%E5%86%8C_2025.05%E7%89%88.pdf" },
+    { "date": "2016-02-08", "kind": "公司", "title": "纳斯达克挂牌上市", "url": "https://www.beonemedicines.com.cn/wp-content/uploads/2025/07/%E3%80%90%E7%94%B5%E5%AD%90%E7%89%88%E3%80%91%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E%E4%BC%81%E4%B8%9A%E5%AE%A3%E4%BC%A0%E5%86%8C_2025.05%E7%89%88.pdf" },
+    { "date": "2018-08-08", "kind": "公司", "title": "港交所挂牌上市", "url": "https://www.beonemedicines.com.cn/wp-content/uploads/2025/07/%E3%80%90%E7%94%B5%E5%AD%90%E7%89%88%E3%80%91%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E%E4%BC%81%E4%B8%9A%E5%AE%A3%E4%BC%A0%E5%86%8C_2025.05%E7%89%88.pdf" },
+    { "date": "2019-11-14", "kind": "药物", "title": "泽布替尼获FDA加速批准治疗套细胞淋巴瘤", "en": ["Zanubrutinib"], "url": "https://www.globenewswire.com/news-release/2019/11/14/1947617/0/en/u-s-fda-grants-beigene-s-brukinsa-zanubrutinib-accelerated-approval-to-treat-adult-patients-with-mantle-cell-lymphoma-who-received-at-least-one-prior-therapy.html" },
+    { "date": "2019-12", "kind": "药物", "title": "替雷利珠单抗在中国附条件获批", "en": ["Tislelizumab"], "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0615/2021061500067_c.pdf" },
+    { "date": "2021-12-15", "kind": "公司", "title": "科创板挂牌上市", "url": "https://www.beonemedicines.com.cn/wp-content/uploads/2025/07/%E3%80%90%E7%94%B5%E5%AD%90%E7%89%88%E3%80%91%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E%E4%BC%81%E4%B8%9A%E5%AE%A3%E4%BC%A0%E5%86%8C_2025.05%E7%89%88.pdf" },
+    { "date": "2023", "kind": "药物", "title": "泽布替尼三期PFS优于伊布替尼", "url": "https://www.beonemedicines.com.cn/wp-content/uploads/2025/07/%E3%80%90%E7%94%B5%E5%AD%90%E7%89%88%E3%80%91%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E%E4%BC%81%E4%B8%9A%E5%AE%A3%E4%BC%A0%E5%86%8C_2025.05%E7%89%88.pdf" },
+    { "date": "2024-03-13", "kind": "药物", "title": "替雷利珠单抗获FDA批准治疗食管鳞癌", "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2024" },
+    { "date": "2025-05-27", "kind": "公司", "title": "英文名改为BeOne并迁册瑞士", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1017/2025101701486.pdf" }
+  ],
+  "innovent": [
+    { "date": "2011-04-28", "kind": "公司", "title": "公司成立", "url": "https://investor.innoventbio.com/media/1093/annual-results-announcement-for-the-year-ended-31-december-2018-c.pdf" },
+    { "date": "2018-10-31", "kind": "公司", "title": "港交所挂牌上市", "url": "https://investor.innoventbio.com/media/1093/annual-results-announcement-for-the-year-ended-31-december-2018-c.pdf" },
+    { "date": "2018-12-24", "kind": "药物", "title": "信迪利单抗获批治疗霍奇金淋巴瘤", "en": ["Sintilimab"], "url": "https://investor.innoventbio.com/media/1074/%E7%AE%80%E4%BD%93-innoventplus2018plusannualplusresultspluspresentation_2plussection.pdf" },
+    { "date": "2025-06-24", "kind": "药物", "title": "玛仕度肽获批用于成人减重", "en": ["Mazdutide"], "url": "https://img.innoventbio.com/product/S5LGV8EM_SMS_24mg.pdf" },
+    { "date": "2025-11-25", "kind": "药物", "title": "玛仕度肽9毫克三期减重达到主要终点", "url": "https://www.prnasia.com/story/513449-1.shtml" }
+  ],
+  "cspc": [
+    { "date": "1994", "kind": "公司", "title": "港交所挂牌上市", "url": "https://www.cspc.com.hk/sc/about/profile.php" },
+    { "date": "2005", "kind": "药物", "title": "恩必普获批治疗缺血性卒中", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2018/0311/ltn20180311028_c.pdf" },
+    { "date": "2023-03", "kind": "药物", "title": "新冠mRNA疫苗度恩泰纳入紧急使用", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042503808_c.pdf" },
+    { "date": "2023-09", "kind": "药物", "title": "纳鲁索拜单抗获批治疗骨巨细胞瘤", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042503808_c.pdf" },
+    { "date": "2023-12-01", "kind": "药物", "title": "二价新冠mRNA疫苗纳入紧急使用", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2023/1201/2023120102460.pdf" },
+    { "date": "2024-02", "kind": "药物", "title": "替奈普酶获批用于急性缺血性卒中", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0425/2024042503808_c.pdf" },
+    { "date": "2026-01-30", "kind": "合作", "title": "长效多肽与AI平台授权阿斯利康", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0130/2026013000102_c.pdf" },
+    { "date": "2026-05-29", "kind": "药物", "title": "安尼妥单抗获批治疗胃癌", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0529/2026052901053_c.pdf" }
+  ],
+  "sino-biopharm": [
+    { "date": "2000", "kind": "公司", "title": "港交所挂牌上市", "url": "https://www.sbpgroup.com/about/profile/" },
+    { "date": "2018-05", "kind": "药物", "title": "安罗替尼获批治疗晚期肺癌三线", "en": ["Anlotinib"], "url": "https://www.sbpgroup.com/news-center/dynamic/24493.html" },
+    { "date": "2024-05-09", "kind": "药物", "title": "贝莫苏拜单抗首个适应症获批", "url": "https://www.sbpgroup.com/news-center/media-coverage/24538.html" },
+    { "date": "2025-12-25", "kind": "药物", "title": "安罗替尼联合派安普利获批肝癌一线", "en": ["Penpulimab"], "url": "https://www.cttq.com/news/579358.htm" }
+  ],
+  "hansoh": [
+    { "date": "1995", "kind": "公司", "title": "公司成立", "url": "https://www.gsk.com/media/noylth5o/gsk-enters-exclusive-license-agreement-with-hansoh-for-hs-20093-press-release.pdf" },
+    { "date": "2019-06", "kind": "公司", "title": "港交所挂牌上市", "url": "https://cn.hspharm.com/news/news-detail-513413.htm" },
+    { "date": "2020-03", "kind": "药物", "title": "阿美替尼获批治疗EGFR突变肺癌", "en": ["Aumolertinib", "Almonertinib"], "url": "https://tc.hspharm.com/news/news-detail-513401.htm" },
+    { "date": "2023-10", "kind": "合作", "title": "B7-H4 ADC海外权益许可给GSK", "url": "https://www.gsk.com/media/noylth5o/gsk-enters-exclusive-license-agreement-with-hansoh-for-hs-20093-press-release.pdf" },
+    { "date": "2023-12-20", "kind": "合作", "title": "B7-H3 ADC海外权益许可给GSK", "url": "https://www.gsk.com/media/noylth5o/gsk-enters-exclusive-license-agreement-with-hansoh-for-hs-20093-press-release.pdf" },
+    { "date": "2025-06-04", "kind": "药物", "title": "阿美替尼在英国获批治疗肺癌", "url": "https://cn.hspharm.com/news/news-detail-513413.htm" },
+    { "date": "2025-12-16", "kind": "合作", "title": "阿美替尼多区域权益许可给Glenmark", "url": "https://tc.hspharm.com/news/news-detail-513401.htm" },
+    { "date": "2026-02-12", "kind": "药物", "title": "阿美替尼在欧盟获批治疗肺癌", "url": "https://cn.hspharm.com/news/news-detail-513413.htm" },
+    { "date": "2026-11-25", "kind": "合作", "title": "EGFR/c-Met ADC海外权益许可拜耳", "url": "https://cn.hspharm.com/news/news-detail-513545.htm" },
+    { "date": "2026-12-01", "kind": "药物", "title": "B7-H3 ADC三期总生存达到主要终点", "url": "https://cn.hspharm.com/news/news-detail-513549.htm" }
+  ],
+  "fosun-pharma": [
+    { "date": "1994-01-14", "kind": "公司", "title": "公司成立", "url": "https://www.fosunpharma.com/other/about.html" },
+    { "date": "1998-08-07", "kind": "公司", "title": "上交所挂牌上市", "url": "https://www.fosunpharma.com/other/about.html" },
+    { "date": "2009", "kind": "公司", "title": "成立生物药平台复宏汉霖", "url": "https://www.fosunpharma.com/other/about.html" },
+    { "date": "2010", "kind": "药物", "title": "注射用青蒿琥酯通过WHO预认证", "url": "https://www.fosunpharma.com/other/about.html" },
+    { "date": "2017", "kind": "合作", "title": "与Kite成立合资引进CAR-T", "url": "https://www.fosunpharma.com/other/about.html" },
+    { "date": "2021-06-23", "kind": "药物", "title": "阿基仑赛获批治疗大B细胞淋巴瘤", "en": ["Axicabtagene ciloleucel"], "url": "https://www.fosunpharma.com/uploads/2021062374453.pdf" },
+    { "date": "2023-10", "kind": "技术", "title": "国产达芬奇Xi手术系统获批", "url": "https://www.fosunpharma.com/other/about.html" }
+  ],
+  "junshi": [
+    { "date": "2012-12", "kind": "公司", "title": "公司在上海成立", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2018-12", "kind": "公司", "title": "港交所挂牌上市", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2018-12", "kind": "药物", "title": "特瑞普利单抗获批治疗黑色素瘤", "en": ["Toripalimab"], "url": "https://www.junshipharma.com/about/" },
+    { "date": "2020-07", "kind": "公司", "title": "科创板挂牌上市", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2021-02", "kind": "合作", "title": "与Coherus合作在美加开发特瑞普利单抗", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2021-02", "kind": "药物", "title": "埃特司韦单抗组合获FDA紧急使用授权", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2023-01", "kind": "药物", "title": "氘瑞米德韦获批治疗新冠", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2023-10", "kind": "药物", "title": "特瑞普利单抗获FDA批准上市", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2024-09", "kind": "药物", "title": "特瑞普利单抗获欧盟批准上市", "url": "https://www.junshipharma.com/about/" },
+    { "date": "2024-10", "kind": "药物", "title": "昂戈瑞西单抗获批治疗高胆固醇血症", "url": "https://www.junshipharma.com/about/" }
+  ],
+  "akeso": [
+    { "date": "2012", "kind": "公司", "title": "公司成立", "url": "https://www.akesobio.com/cn/media/akeso-news/20260913-1/" },
+    { "date": "2015", "kind": "合作", "title": "CTLA-4单抗权益许可给默沙东", "url": "https://www.akesobio.com/cn/media/akeso-news/20260913-1/" },
+    { "date": "2022-06", "kind": "药物", "title": "PD-1/CTLA-4双抗卡度尼利获批", "en": ["Cadonilimab"], "url": "https://www.akesobio.com/cn/media/akeso-news/20260330/" },
+    { "date": "2022-12", "kind": "合作", "title": "依沃西海外权益许可给Summit", "url": "https://www.akesobio.com/cn/media/akeso-news/20260913-1/" },
+    { "date": "2024-05", "kind": "药物", "title": "依沃西获批用于TKI进展后肺癌", "en": ["Ivonescimab"], "url": "https://www.akesobio.com/cn/media/akeso-news/20260330/" },
+    { "date": "2024-05", "kind": "药物", "title": "依沃西三期PFS优于帕博利珠单抗", "url": "https://www.akesobio.com/cn/media/akeso-news/20260913-1/" },
+    { "date": "2025-04", "kind": "药物", "title": "依沃西获批一线治疗PD-L1阳性肺癌", "url": "https://www.akesobio.com/cn/media/akeso-news/20260330/" },
+    { "date": "2025-04", "kind": "药物", "title": "派安普利单抗鼻咽癌适应症获FDA批准", "url": "https://www.akesobio.com/cn/media/akeso-news/20260330/" },
+    { "date": "2026-09-13", "kind": "药物", "title": "依沃西三期总生存优于帕博利珠单抗", "url": "https://www.akesobio.com/cn/media/akeso-news/20260913-1/" }
+  ],
+  "wuxi-apptec": [
+    { "date": "2000-12", "kind": "公司", "title": "公司成立", "url": "https://www.wuxiapptec.cn/zh-hk/news/wuxi-news/3130" },
+    { "date": "2008", "kind": "合作", "title": "收购美国AppTec并更名", "url": "https://www.wuxiapptec.com/about/history" },
+    { "date": "2016", "kind": "合作", "title": "收购德国Crelux扩充结构药物发现", "url": "https://www.wuxiapptec.com/about/history" },
+    { "date": "2018-05-08", "kind": "公司", "title": "上交所挂牌上市", "url": "https://www.wuxiapptec.cn/zh-hk/news/wuxi-news/3130" },
+    { "date": "2018-12-13", "kind": "公司", "title": "港交所挂牌上市", "url": "https://officialsite-static.wuxiapptec.com/upload/63/20190430/2019-04-30-603259.SH-603259%E8%8D%AF%E6%98%8E%E5%BA%B7%E5%BE%B7%EF%BC%9A%E5%8D%8E%E6%B3%B0%E8%81%94%E5%90%88%E8%AF%81%E5%88%B8%E6%9C%89%E9%99%90%E8%B4%A3%E4%BB%BB%E5%85%AC%E5%8F%B8%E5%85%B3%E4%BA%8E%E6%97%A0%E9%94%A1%E8%8D%AF%E6%98%8E%E5%BA%B7%E5%BE%B7%E6%96%B0%E8%8D%AF%E5%BC%80%E5%8F%91%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E9%99%90%E5%94%AE%E8%82%A1%E4%BB%BD%E4%B8%8A%E5%B8%82%E6%B5%81%E9%80%9A%E4%BA%8B%E9%A1%B9%E7%9A%84%E6%A0%B8%E6%9F%A5%E6%84%8F%E8%A7%81.pdf" },
+    { "date": "2021", "kind": "合作", "title": "收购瑞士库威制剂生产基地", "url": "https://www.wuxiapptec.com/about/history" },
+    { "date": "2021", "kind": "公司", "title": "宣布在特拉华建设制剂基地", "url": "https://www.wuxiapptec.com/about/history" },
+    { "date": "2024", "kind": "公司", "title": "新加坡原料药基地开工", "url": "https://www.wuxiapptec.com/about/history" }
+  ]
+}

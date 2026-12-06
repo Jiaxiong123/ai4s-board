@@ -1,0 +1,864 @@
+{
+  "roche": {
+    "afimkibart": {
+      "name": "Afimkibart",
+      "aliases": [
+        "RO7790121",
+        "RG6631",
+        "RVT-3101",
+        "PF-06480605"
+      ],
+      "kind": "收购得来",
+      "from": "辉瑞的全人源抗 TL1A 抗体 PF-06480605。2022 年 12 月 1 日辉瑞和 Roivant 成立 Telavant 来开发它，美国和日本的商业权在 Telavant，辉瑞持股 25% 并保留美日以外的商业权。这笔安排没有单独写出现金首付。2023 年 10 月 23 日罗氏宣布收购 Telavant，首付 71 亿美元，启动溃疡性结肠炎 3 期后再付 1.5 亿美元。买的是 Telavant 及其美日权利，不是这一个分子在全球的全部权利。2023 年 12 月 14 日交割。",
+      "history": [
+        {
+          "date": "2022-12",
+          "text": "辉瑞和 Roivant 把 PF-06480605 改称 RVT-3101，交给新公司 Telavant。当时 TUSCANY-2 的维持期还在进行",
+          "url": "https://investor.roivant.com/news-releases/news-release-details/roivant-and-pfizer-form-new-vant-company-focused-developing-tl1a/"
+        },
+        {
+          "date": "2023-10",
+          "text": "罗氏宣布收购 Telavant。公司称 TUSCANY-2 共 245 人，拟用于 3 期的皮下剂量在 56 周临床缓解 36%、内镜改善 50%",
+          "url": "https://www.roche.com/media/releases/med-cor-2023-10-23"
+        },
+        {
+          "date": "2023-12",
+          "text": "收购交割，现金对价约 71 亿美元。溃疡性结肠炎 3 期启动后再付 1.5 亿美元",
+          "url": "https://investor.roivant.com/static-files/b79b32ee-6332-4b41-9df0-ad3f70d58327"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Silvio Danese"
+        }
+      ],
+      "basis": "TL1A 会推动 TH1、TH17 并激活成纤维细胞。这款抗体原来是辉瑞的 PF-06480605",
+      "sources": [
+        "https://investor.roivant.com/news-releases/news-release-details/roivant-and-pfizer-form-new-vant-company-focused-developing-tl1a/"
+      ],
+      "brief": {
+        "intro": "抗 TL1A 抗体，治炎症性肠病。",
+        "problem": "缓解很难维持",
+        "problemNote": "多数人不能长期缓解",
+        "what": "它阻断细胞因子 TL1A。公司称，TL1A 既推动 TH1 和 TH17 炎症，也激活成纤维细胞。阻断以后，炎症和纤维化两条路一起被压住。",
+        "design": [
+          "辉瑞做成全人源单克隆抗体 PF-06480605，用来阻断 TL1A。"
+        ],
+        "innovation": "公司称，它同时打炎症和纤维化，而且维持期可以在家皮下注射。美日权利来自收购 Telavant，美日以外仍在辉瑞。",
+        "summary": "罗氏称，TUSCANY-2 共 245 人。拟用于 3 期的剂量，56 周临床缓解 36%，内镜改善 50%。更早的 TUSCANY 只有 50 人。这是公司新闻稿里的维持期数字，还不是完整论文。3 期仍在进行，药还没获批。",
+        "indication": "溃疡性结肠炎",
+        "indications": [
+          {
+            "en": "Ulcerative colitis",
+            "zh": "溃疡性结肠炎"
+          },
+          {
+            "en": "Crohn's disease",
+            "zh": "克罗恩病"
+          }
+        ]
+      }
+    },
+    "nxt007": {
+      "name": "Zemocimig",
+      "aliases": [
+        "NXT007",
+        "RG6512"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-11",
+          "text": "Journal of Thrombosis and Haemostasis 发表 NXT007 的非临床研究。它沿用 emicizumab 的重链，换上各自优化的轻链",
+          "url": "https://doi.org/10.1016/j.jtha.2023.09.034"
+        },
+        {
+          "date": "2025-12",
+          "text": "公司称 1/2 期多次给药数据在 ASH 2025 公布。3 期 ZEBRHA 1 和 ZEBRHA 2 于 2026 年第二季度给药",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Tomoyuki Igawa"
+        },
+        {
+          "name": "Takehisa Kitazawa"
+        },
+        {
+          "name": "Hikaru Koga"
+        }
+      ],
+      "basis": "中外制药的 emicizumab。它也是因子 IXa 和因子 X 的双特异性抗体，用来模仿因子 VIIIa",
+      "sources": [
+        "https://www.nature.com/articles/s41467-023-38030-6"
+      ],
+      "brief": {
+        "intro": "因子 IXa/X 双抗，治血友病 A。",
+        "problem": "预防后仍会出血",
+        "problemNote": "emicizumab 效力有限",
+        "what": "它同时结合因子 IXa 和因子 X，把两者拉到一起，代替缺失的因子 VIIIa。论文称，这样可以在没有因子 VIII 时也能生成凝血酶。活性做高以后，血药浓度可以更低，给药可以更疏。",
+        "design": [
+          "以 emicizumab 的两条重链为模板。共同轻链限制了优化，所以改用静电引导，让重链和轻链正确配对。",
+          "用噬菌体库给每条重链另筛轻链，选出先导抗体 NXT000。",
+          "对互补决定区逐个换氨基酸，提高辅因子活性，同时避免抑制因子 X 本身的功能。",
+          "在 Fc 上增强对 FcRn 的结合以降低清除，得到临床候选药 NXT007。"
+        ],
+        "innovation": "论文称，组织因子触发时，它的体外凝血酶生成接近因子 VIII 100 IU/dL，高于 emicizumab。猴模型里大约 30 倍更低的血药浓度就有止血作用。",
+        "summary": "已发表的是非临床数据：体外活性接近正常因子 VIII 的 100 IU/dL，猴的获得性血友病模型里止血所需浓度大约只有 emicizumab 历史数据的三十分之一。人的 3 期 2026 年才开始，还没有疗效结果，也还没获批。",
+        "indication": "血友病 A",
+        "indications": [
+          {
+            "en": "Hemophilia A",
+            "zh": "血友病 A"
+          }
+        ]
+      }
+    },
+    "prasinezumab": {
+      "name": "Prasinezumab",
+      "aliases": [
+        "PRX002",
+        "RG7935"
+      ],
+      "kind": "合作开发",
+      "from": "Prothena 的抗 α-突触核蛋白抗体 PRX002，鼠源亲本是 9E4。2013 年 12 月 11 日签订许可、开发和商业化协议，2014 年 1 月 17 日生效。首付 3000 万美元，2014 年 2 月到账。协议另写首付加上一项近期临床里程碑合计 4500 万美元。PRX002 的开发、注册和首次销售里程碑最高 3.8 亿美元，美国以外销售里程碑最高 1.75 亿美元。美国的费用和利润罗氏占 70%、Prothena 占 30%。",
+      "history": [
+        {
+          "date": "2013-12",
+          "text": "罗氏与 Prothena 签订全球合作，开发包括 PRX002 在内的抗 α-突触核蛋白抗体",
+          "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905313000016/form8-krocheagreement.htm"
+        },
+        {
+          "date": "2014-01",
+          "text": "协议生效并触发 3000 万美元首付，2014 年 2 月到账",
+          "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905314000007/prta201310-k.htm"
+        },
+        {
+          "date": "2016-11",
+          "text": "Movement Disorders 发表 1 期：40 名健康人，单次 0.3 到 30 mg/kg，没有严重不良事件",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5324684/"
+        },
+        {
+          "date": "2025-03",
+          "text": "公司管线称 2b 期 PADOVA 没有达到主要终点，运动进展有数值上的推迟",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Dale B. Schenk"
+        },
+        {
+          "name": "Gene G. Kinney"
+        }
+      ],
+      "basis": "鼠源抗体 9E4。论文称，针对 α-突触核蛋白羧基端的抗体在免疫实验里最能减少病理",
+      "sources": [],
+      "brief": {
+        "intro": "抗 α-突触核蛋白抗体，治帕金森病。",
+        "problem": "病程持续进展",
+        "problemNote": "现有治疗难改病程",
+        "what": "它优先结合聚集的 α-突触核蛋白。这种蛋白是帕金森病包涵体的主要成分，也能在细胞之间传播。论文称，抗体挡住它，是想减少病理、减慢神经退化，而不只是补多巴胺。",
+        "design": [
+          "免疫实验显示，针对 α-突触核蛋白羧基端的抗体最能减少神经元堆积和行为恶化。",
+          "据此做出鼠源抗体 9E4，再人源化成 PRX002。",
+          "Prothena 在转基因小鼠里看到 9E4 能减少病理、保护突触。"
+        ],
+        "innovation": "论文称，它想减少致病蛋白本身，从而改变病程。分子来自 Prothena，罗氏负责 1 期之后的全球开发。",
+        "summary": "1 期给了 40 名健康人，单次 0.3、1、3、10 或 30 mg/kg，没有严重不良事件。论文称，血清游离 α-突触核蛋白在给药后 1 小时内就下降。这只是健康人的单次给药。公司管线称 2b 期 PADOVA 没有达到主要终点。3 期 PARAISO 的登记号是 NCT07174310。",
+        "indication": "帕金森病",
+        "indications": [
+          {
+            "en": "Parkinson's disease",
+            "zh": "帕金森病"
+          }
+        ]
+      }
+    },
+    "ro7204239": {
+      "name": "Emugrobart",
+      "aliases": [
+        "RO7204239",
+        "GYM329",
+        "RG6237"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-01",
+          "text": "Scientific Reports 发表 GYM329。它只结合潜伏形式的 myostatin，并用扫除抗体技术把抗原从血液和肌肉里清掉",
+          "url": "https://www.nature.com/articles/s41598-021-81669-8"
+        },
+        {
+          "date": "2026-03",
+          "text": "中外制药称，罗氏停止 emugrobart 用于脊髓性肌萎缩症和面肩肱型肌营养不良的临床开发",
+          "url": "https://www.chugai-pharm.co.jp/english/news/detail/20260928160000_1289.html"
+        },
+        {
+          "date": "2026-09",
+          "text": "中外制药称，罗氏停止肥胖开发，并把先前许可的全部权利退回。中外制药准备重启脊髓性肌萎缩症，也在考虑再对外许可",
+          "url": "https://www.chugai-pharm.co.jp/english/news/detail/20260928160000_1289.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Hiroyasu Muramatsu"
+        },
+        {
+          "name": "Tomoyuki Igawa"
+        },
+        {
+          "name": "Junichi Nezu"
+        }
+      ],
+      "basis": "myostatin 抑制肌肉生长。论文称，只中和成熟 myostatin 的抗体，在肌肉局部清得不够",
+      "sources": [],
+      "brief": {
+        "intro": "抗潜伏 myostatin 抗体，想增加肌力。",
+        "problem": "肌肉无力持续加重",
+        "problemNote": "旧抗体难清局部靶点",
+        "what": "Myostatin 会抑制肌肉生长。它平时以潜伏形式分泌，被切开后才有活性。这款抗体只结合潜伏形式，阻止它被激活，再借助酸性条件和 Fc 受体把抗原带进细胞清掉。",
+        "design": [
+          "用人和小鼠的潜伏 myostatin 交替免疫兔子，筛只结合潜伏形式、不结合成熟形式的克隆。",
+          "用报告基因实验挑出能挡住 BMP1 激活的先导抗体 MST1032。",
+          "人源化，并改成酸性条件下更容易松开抗原，好做扫除。",
+          "Fc 增强对 FcγRIIb 和酸性条件下 FcRn 的结合，得到 GYM329。"
+        ],
+        "innovation": "论文称，它比常规抗 myostatin 抗体更能提高三种小鼠疾病模型的肌力，优势来自只打潜伏形式加上扫除。食蟹猴里肌肉增加，没有明显毒性。",
+        "summary": "已发表的是动物数据，还没有人体疗效论文。中外制药称，罗氏 2026 年 3 月停止脊髓性肌萎缩症和面肩肱型肌营养不良的开发，9 月又因肥胖 2 期不太可能达到预设的减重目标而停掉，并把许可退回。药没有获批。",
+        "indication": "脊髓性肌萎缩症",
+        "indications": [
+          {
+            "en": "Spinal muscular atrophy",
+            "zh": "脊髓性肌萎缩症"
+          },
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          }
+        ]
+      },
+      "skip": "2026 年 9 月罗氏停止开发并退回许可"
+    },
+    "zna1041": {
+      "name": "ZN-A-1041",
+      "aliases": [
+        "RO7771950",
+        "bizrolertinib",
+        "RG6596"
+      ],
+      "kind": "引进",
+      "from": "赞荣医药（Zion Pharma）的口服 HER2 酪氨酸激酶抑制剂 ZN-A-1041，设计目标是穿过血脑屏障。2023 年 5 月罗氏取得全球权利。赞荣可获得的首付和近期里程碑合计最高 7000 万美元，另外开发、注册和销售里程碑最高 6.1 亿美元，另有分级销售提成。过渡期之后由罗氏负责全球开发、生产和商业化。",
+      "history": [
+        {
+          "date": "2023-05",
+          "text": "赞荣宣布罗氏取得 ZN-A-1041 的全球权利。当时美国和中国的 1 期还在进行",
+          "url": "https://www.biopharmadive.com/news/roche-oral-HER2-breast-cancer-drug-brain-Zion-Pharma/649773/"
+        },
+        {
+          "date": "2026-04",
+          "text": "公司管线把这款药称为 bizrolertinib，HER2 阳性转移性乳腺癌 2/3 期 BREnnA 于 2026 年第二季度给药",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "basis": "HER2 阳性乳腺癌的激酶抑制剂。赞荣称，要让药穿过血脑屏障，才能碰到脑转移",
+      "sources": [
+        "https://dev.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=13741"
+      ],
+      "brief": {
+        "intro": "口服 HER2 抑制剂，针对脑转移。",
+        "problem": "脑转移药难到达",
+        "problemNote": "药要进到脑转移灶",
+        "what": "它抑制 HER2 的酪氨酸激酶。HER2 信号会推动这部分乳腺癌生长。公司称，分子被做成能穿过血脑屏障，所以有机会作用到脑里的转移灶。",
+        "design": [
+          "赞荣把它设计成能穿过血脑屏障的口服选择性 HER2 酪氨酸激酶抑制剂。"
+        ],
+        "innovation": "公司称，HER2 阳性转移性乳腺癌里最多一半的人会出现脑转移。这款小分子想靠穿过血脑屏障碰到这些病灶。",
+        "summary": "公开材料还没有疗效数字。赞荣在 2023 年说美国和中国的 1 期正在进行。罗氏管线里的 2/3 期 BREnnA 于 2026 年第二季度才开始给药。药没有获批。",
+        "indication": "HER2 阳性乳腺癌",
+        "indications": [
+          {
+            "en": "HER2-positive metastatic breast cancer",
+            "zh": "HER2 阳性转移性乳腺癌"
+          }
+        ]
+      }
+    },
+    "pegozafermin": {
+      "name": "Pegozafermin",
+      "aliases": [
+        "RG6881",
+        "BIO89-100",
+        "TEV-47948"
+      ],
+      "kind": "收购得来",
+      "from": "梯瓦的糖基聚乙二醇化 FGF21 项目，分子原名 TEV-47948。2018 年 4 月 16 日 89bio 与梯瓦签订资产转让和许可。首付 600 万美元，这笔钱同时覆盖 FGF21 和另一个 FASN 协议，不是这一支药单独的首付。2025 年 9 月 18 日罗氏宣布收购 89bio，每股现金 14.50 美元，股权价值约 24 亿美元，另有不可交易的或有价值权，每股最高再付 6 美元，交易总价最高约 35 亿美元。2025 年 10 月 30 日完成收购。这笔钱买的是整家公司。",
+      "history": [
+        {
+          "date": "2018-04",
+          "text": "89bio 从梯瓦取得糖基聚乙二醇化 FGF21，包括 TEV-47948。首付 600 万美元同时买下 FGF21 和 FASN 两个项目",
+          "url": "https://www.sec.gov/Archives/edgar/data/1785173/000119312519266760/d743471dex1011.htm"
+        },
+        {
+          "date": "2023-06",
+          "text": "New England Journal of Medicine 发表 ENLIVEN：随机 222 人，30 mg 每周组纤维化改善 26%，安慰剂 7%",
+          "url": "https://doi.org/10.1056/NEJMoa2304286"
+        },
+        {
+          "date": "2025-09",
+          "text": "罗氏宣布收购 89bio。每股 14.50 美元，股权价值约 24 亿美元，或有价值权使总价最高约 35 亿美元",
+          "url": "https://www.roche.com/media/releases/med-cor-2025-09-18"
+        },
+        {
+          "date": "2025-10",
+          "text": "要约收购完成，89bio 成为罗氏全资子公司",
+          "url": "https://www.roche.com/media/releases/med-cor-2025-10-30"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Rohit Loomba"
+        },
+        {
+          "name": "Hank Mansbach"
+        }
+      ],
+      "basis": "天然 FGF21。梯瓦用糖基聚乙二醇化延长半衰期。89bio 的主项目就是这条分子",
+      "sources": [],
+      "brief": {
+        "intro": "长效 FGF21 类似物，治脂肪性肝炎。",
+        "problem": "肝纤维化会进展",
+        "problemNote": "天然 FGF21 不持久",
+        "what": "FGF21 是调节糖脂代谢的激素，天然分子半衰期很短。这款药是它的类似物，用糖基聚乙二醇化延长作用时间。公司称，这样可以隔周甚至每周皮下给药，并改善肝脏脂肪和代谢指标。",
+        "design": [
+          "梯瓦做糖基聚乙二醇化的长效 FGF21，代号 TEV-47948，靶点是 FGFR1、FGFR2 和 FGFR3。",
+          "2018 年 4 月 89bio 买下这个项目，改称 BIO89-100。",
+          "89bio 称，糖基聚乙二醇化用来延长半衰期，并调整天然 FGF21 的生物活性。"
+        ],
+        "innovation": "公司称，位点特异的糖基聚乙二醇化让 FGF21 类似物可以每周或每两周给药。后来的 3 期同时做中重度纤维化和代偿期肝硬化。",
+        "summary": "ENLIVEN 随机了 222 人，219 人用药，看 24 周。纤维化至少改善 1 级且 NASH 不加重的比例，30 mg 每周组 26%，44 mg 每两周组 27%，安慰剂 7%。30 mg 组和安慰剂的差是 19 个百分点，95% 置信区间 5 到 32。人数不多，只看了一次 24 周活检。3 期还没有结果。",
+        "indication": "代谢相关脂肪性肝炎",
+        "indications": [
+          {
+            "en": "Metabolic dysfunction-associated steatohepatitis",
+            "zh": "代谢相关脂肪性肝炎"
+          }
+        ]
+      }
+    },
+    "fenebrutinib": {
+      "name": "Fenebrutinib",
+      "aliases": [
+        "GDC-0853",
+        "RG7845"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-09",
+          "text": "FDA 受理新药申请并给予优先审评，适应症是复发型和原发进展型多发性硬化。公司称还是在研药",
+          "url": "https://www.gene.com/media/press-releases/15130/2026-09-29/genentechs-fenebrutinib-is-the-first-btk"
+        }
+      ],
+      "basis": "已有的 BTK 抑制剂多是共价、不可逆的。这款药改成非共价、可逆，并要求能进中枢",
+      "sources": [],
+      "brief": {
+        "intro": "口服 BTK 抑制剂，治多发性硬化。",
+        "problem": "复发和进展并存",
+        "problemNote": "高效药多要输液",
+        "what": "它可逆地抑制 BTK。BTK 参与 B 细胞和髓系细胞的激活。公司称，药能进中枢，外周的 B 细胞对应复发，脑内的小胶质细胞对应持续的残疾进展。",
+        "design": [
+          "Genentech 寻找非共价、可逆的 BTK 抑制剂，得到 GDC-0853。",
+          "公司称，它被做成能穿过血脑屏障，同时抑制 B 细胞和小胶质细胞。"
+        ],
+        "innovation": "公司称，多数 BTK 抑制剂共价且不可逆，这款药结合后再松开。它也是第一款同时被 FDA 受理复发型和原发进展型申请的 BTK 抑制剂。",
+        "summary": "FENhance 1 的年化复发率比特立氟胺低 51.1%，FENhance 2 低 58.5%，都看了 96 周。FENtrepid 对 Ocrevus 的 12 周确认残疾进展风险比是 0.88，95% 置信区间 0.75 到 1.03，只达到非劣效。FENhance 2 的严重不良事件是 11% 对 6%，三期里死亡人数也不平衡。FDA 已受理，还没批准。",
+        "indication": "多发性硬化",
+        "indications": [
+          {
+            "en": "Relapsing multiple sclerosis",
+            "zh": "复发型多发性硬化"
+          },
+          {
+            "en": "Primary progressive multiple sclerosis",
+            "zh": "原发进展型多发性硬化"
+          }
+        ]
+      }
+    },
+    "trontinemab": {
+      "name": "Trontinemab",
+      "aliases": [
+        "RO7126209",
+        "RG6102"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-09",
+          "text": "Brainshuttle AD 研究第 1 部分的快照：1.8 和 3.6 mg/kg 治疗 28 周后，多数人的淀粉样蛋白 PET 降到阴性",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12740976/"
+        },
+        {
+          "date": "2025-07",
+          "text": "公司称 3 期 TRONTIER 1 和 TRONTIER 2 于 2025 年第三季度给药，2026 年第三季度完成入组",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "basis": "抗淀粉样蛋白抗体。Brainshuttle 用来增加抗体进入脑内的量",
+      "sources": [],
+      "brief": {
+        "intro": "脑穿梭抗淀粉样蛋白抗体，治阿尔茨海默病。",
+        "problem": "淀粉样蛋白沉积",
+        "problemNote": "抗体要送到脑内",
+        "what": "它结合淀粉样蛋白。公司称，分子带有 Brainshuttle，格式是 2+1 双特异性抗体，用来把更多抗体送进脑内。脑内斑块减少以后，是否能减慢认知下降还要看 3 期。",
+        "design": [],
+        "innovation": "公司称，这是带 Brainshuttle 的 2+1 抗淀粉样蛋白抗体。会议摘要称，较高剂量在 28 周就让大多数人的淀粉样蛋白 PET 转阴，ARIA 很少。",
+        "summary": "1.8 和 3.6 mg/kg 治疗 28 周后，有 PET 的人里 67% 到 75% 降到 24 centiloid 及以下。第 1 部分 60 人里，截至 2024 年 9 月 2 日各有 1 例 ARIA 水肿和 1 例含铁血黄素沉积。这是早期药代和影像数据，还没有认知评分结果。3 期 TRONTIER 已完成入组。",
+        "indication": "阿尔茨海默病",
+        "indications": [
+          {
+            "en": "Alzheimer's disease",
+            "zh": "阿尔茨海默病"
+          }
+        ]
+      }
+    },
+    "astegolimab": {
+      "name": "Astegolimab",
+      "aliases": [
+        "MSTT1041A",
+        "RG6149",
+        "AMG 282"
+      ],
+      "kind": "引进",
+      "from": "Amgen 的抗 ST2 抗体 AMG 282。2016 年 1 月 Genentech 取得全球独家权利，打算用于哮喘和慢阻肺。抗体阻止 IL-33 结合 ST2。",
+      "history": [
+        {
+          "date": "2016-01",
+          "text": "Genentech 从 Amgen 取得 AMG 282 的全球独家权利",
+          "url": "https://www.biocentury.com/article/276925/genentech-in-licenses-amgen-s-amg-282"
+        },
+        {
+          "date": "2025-07",
+          "text": "Genentech 公布 ALIENTO 达到主要终点，急性加重年化率降低 15.4%；ARNASA 只降低 14.5%，没有达到主要终点",
+          "url": "https://www.gene.com/media/press-releases/15071/2025-07-20/genentech-provides-update-on-astegolimab"
+        }
+      ],
+      "basis": "IL-33 与受体 ST2。这款抗体原来是 Amgen 的 AMG 282",
+      "sources": [],
+      "brief": {
+        "intro": "抗 ST2 抗体，治慢阻肺。",
+        "problem": "急性加重反复发生",
+        "problemNote": "不管嗜酸粒细胞高低",
+        "what": "它以高亲和力结合 ST2，挡住 IL-33。IL-33 是上皮受损后放出的警报素，会推动气道炎症。公司称，阻断这条通路不按血嗜酸粒细胞高低来选人。",
+        "design": [],
+        "innovation": "公司称，这是第一组在吸烟者和已戒烟者、且不论嗜酸粒细胞的慢阻肺人群里做的注册研究。分子来自 Amgen。",
+        "summary": "ALIENTO 有 1301 人，每 2 周给药，52 周中重度急性加重年化率比安慰剂低 15.4%，达到主要终点。ARNASA 有 1375 人，同样比较只低 14.5%，没有达到主要终点。两个试验的急性加重次数都少于预先估计。公司说要和监管机构讨论下一步，药还没获批。",
+        "indication": "慢阻肺",
+        "indications": [
+          {
+            "en": "Chronic obstructive pulmonary disease",
+            "zh": "慢性阻塞性肺疾病"
+          }
+        ]
+      }
+    },
+    "cevostamab": {
+      "name": "Cevostamab",
+      "aliases": [
+        "RG6160"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2016-12",
+          "text": "美国血液学会摘要报告抗 FcRH5/CD3 双抗。摘要称骨髓瘤广泛表达 FcRH5，近膜表位有利于 T 细胞杀伤",
+          "url": "https://doi.org/10.1182/blood.v128.22.4475.4475"
+        },
+        {
+          "date": "2026-04",
+          "text": "公司称 3 期 CEVOLUTION 于 2026 年第二季度给药，对照是现有标准治疗",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Teemu T. Junttila"
+        },
+        {
+          "name": "Ji Li"
+        }
+      ],
+      "basis": "FcRH5 在浆细胞和骨髓瘤上保留，不像 CD20 那样在浆细胞阶段丢失。格式沿用 Genentech 的全长 T 细胞双特异性抗体",
+      "sources": [],
+      "brief": {
+        "intro": "FcRH5/CD3 双抗，治多发性骨髓瘤。",
+        "problem": "骨髓瘤容易复发",
+        "problemNote": "CD20 在浆细胞丢失",
+        "what": "它一头结合骨髓瘤上的 FcRH5，一头结合 T 细胞上的 CD3，把 T 细胞拉到肿瘤细胞旁边。论文称，靶点聚拢并挤走 CD45 后，T 细胞受体被激活，从而杀死骨髓瘤细胞。",
+        "design": [
+          "选用在浆细胞阶段仍然表达的 B 细胞标志 FcRH5。",
+          "做成全长双特异性抗体，两条半抗体用 knob-hole 组装。",
+          "论文称，靠近细胞膜的表位更容易形成突触、排除 CD45，所以杀伤更有效。",
+          "在食蟹猴里看到 B 细胞和骨髓浆细胞被清除。"
+        ],
+        "innovation": "论文称，多发性骨髓瘤广泛表达 FcRH5，很低的拷贝数也够杀伤。近膜表位是这款双抗能形成有效突触的条件。",
+        "summary": "已发表的是临床前研究，没有人体疗效数字。3 期 CEVOLUTION 的登记号是 NCT07555938，2026 年才开始。药没有获批。",
+        "indication": "多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Multiple myeloma",
+            "zh": "多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "tominersen": {
+      "name": "Tominersen",
+      "aliases": [
+        "RO7234292",
+        "RG6042",
+        "IONIS-HTTRx"
+      ],
+      "kind": "引进",
+      "from": "Ionis（当时叫 Isis）的亨廷顿病反义寡核苷酸项目，降低全部形式的 huntingtin。2013 年 4 月 8 日合作，首付 3000 万美元。许可费以及许可前后的里程碑合计最高 3.62 亿美元，其中商业里程碑最高 8000 万美元。罗氏有权在第一次 1 期完成前行使许可。2017 年 12 月 18 日反垄断等待期结束，Ionis 收到许可费 4500 万美元，此后全球开发由罗氏负责。CHDI 基金会资助过早期发现，签约时从里程碑里分到 150 万美元。",
+      "history": [
+        {
+          "date": "2013-04",
+          "text": "罗氏与 Isis 合作开发降低 huntingtin 的反义药，首付 3000 万美元",
+          "url": "https://ir.ionis.com/news-releases/news-release-details/roche-and-isis-pharmaceuticals-form-alliance-huntingtons-disease"
+        },
+        {
+          "date": "2017-12",
+          "text": "罗氏行使许可，Ionis 收到 4500 万美元许可费。药后来定名 tominersen",
+          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-license-agreement-huntingtons-disease-drug-ionis-htt-rx"
+        },
+        {
+          "date": "2019-05",
+          "text": "New England Journal of Medicine 发表 1/2a 期：46 名早期患者，脑脊液突变 huntingtin 随剂量下降",
+          "url": "https://doi.org/10.1056/NEJMoa1900907"
+        },
+        {
+          "date": "2021-03",
+          "text": "Ionis 年报称，罗氏根据独立数据监测委员会的审查，停止 3 期 GENERATION HD1 给药",
+          "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401522000168/R14.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "C. Frank Bennett"
+        },
+        {
+          "name": "Sarah J. Tabrizi"
+        },
+        {
+          "name": "Don Cleveland"
+        }
+      ],
+      "basis": "HTT 基因上 CAG 重复扩增产生有毒的突变 huntingtin。Ionis 的反义技术用来降低它的信使 RNA。早期临床前有 Don Cleveland 和 David Corey 参加",
+      "sources": [],
+      "brief": {
+        "intro": "鞘内 HTT 反义寡核苷酸，治亨廷顿病。",
+        "problem": "神经损伤不可逆",
+        "problemNote": "现有药只管症状",
+        "what": "亨廷顿病来自 HTT 基因的 CAG 重复扩增，突变 huntingtin 逐渐损伤神经元。这款反义寡核苷酸结合 HTT 信使 RNA，减少各种形式 huntingtin 的生成。它经腰穿打进脊髓腔。",
+        "design": [
+          "Ionis 用反义技术做降低全部 huntingtin 的药，这样不挑具体突变、可以覆盖所有患者。",
+          "CHDI 资助早期发现。Isis 和 CHDI 在动物里看到可以降低脑和外周的 huntingtin。"
+        ],
+        "innovation": "公司称，它直接减少致病蛋白，而不是只处理症状。1/2a 期论文称，脑脊液里的突变 huntingtin 随剂量下降。",
+        "summary": "1/2a 期 46 人，34 人用药、12 人安慰剂，剂量 10 到 120 mg，各打 4 次。脑脊液突变 huntingtin 的平均变化，安慰剂组是上升 10%，90 mg 组下降 42%，120 mg 组下降 38%。没有药物组的严重不良事件。这只说明蛋白下降。2021 年 3 月 3 期 GENERATION HD1 停止给药，不能把蛋白下降当成临床获益。",
+        "indication": "亨廷顿病",
+        "indications": [
+          {
+            "en": "Huntington's disease",
+            "zh": "亨廷顿病"
+          }
+        ]
+      }
+    },
+    "humancoagulationfactorviii": {
+      "name": "Human Coagulation Factor VIII",
+      "skip": "NCT07416526 是 zemocimig 的 3 期 ZEBRHA 1，凝血因子 VIII 是对照臂的标准预防治疗，不是罗氏的在研药。"
+    },
+    "sefaxersen": {
+      "name": "Sefaxersen",
+      "aliases": [
+        "RO7434656",
+        "RG6299",
+        "IONIS-FB-LRx"
+      ],
+      "kind": "引进",
+      "from": "Ionis 的因子 B 反义寡核苷酸 IONIS-FB-LRx，用 LICA 技术降低肝脏产生的因子 B。2018 年 10 月 10 日合作，首付 7500 万美元。开发、注册、销售里程碑和许可费最高 6.84 亿美元，提成从高十几到 20%。Ionis 先做 2 期，罗氏有许可选择权。2022 年 7 月罗氏为 IgA 肾病取得许可，Ionis 称因此收到 5500 万美元，包含许可费和一项开发里程碑。Ionis 后来的年报把这项合作的许可费写作 3500 万美元，IgA 肾病路径合计最高 4.3 亿美元，其中开发里程碑最高 2500 万美元、注册里程碑最高 9000 万美元、销售里程碑最高 2.8 亿美元。",
+      "history": [
+        {
+          "date": "2018-10",
+          "text": "Ionis 与罗氏合作开发 IONIS-FB-LRx，首付 7500 万美元。第一个适应症是地图样萎缩",
+          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-enters-new-collaboration-partner-develop-ionis-fb-l-rx"
+        },
+        {
+          "date": "2022-07",
+          "text": "罗氏许可 IONIS-FB-LRx 用于 IgA 肾病并推进 3 期。Ionis 收到 5500 万美元，含许可费和一项开发里程碑",
+          "url": "https://ir.ionis.com/static-files/3dd0e05b-f2ed-4c53-8a01-b4750879a7eb"
+        },
+        {
+          "date": "2024-12",
+          "text": "Ionis 年报称，罗氏在 2024 年停止地图样萎缩开发，因为 2 期安全性和靶点结合可以，效力不够进入 3 期",
+          "url": "https://www.sec.gov/Archives/edgar/data/874015/000087401526000115/R14.htm"
+        },
+        {
+          "date": "2026-07",
+          "text": "公司管线称 IgA 肾病 3 期 IMAGINATION 的中期分析在 2026 年第三季度达到主要终点",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Brett P. Monia"
+        }
+      ],
+      "basis": "补体旁路里的因子 B。Ionis 用配体偶联反义技术降低它在肝脏的产生",
+      "sources": [],
+      "brief": {
+        "intro": "因子 B 反义寡核苷酸，治 IgA 肾病。",
+        "problem": "蛋白尿持续伤肾",
+        "problemNote": "过度补体伤组织",
+        "what": "因子 B 在肝脏产生，是补体旁路的关键蛋白。这款反义药减少它的生成，从而减弱过度激活的补体。公司称，1 期里血浆因子 B 下降。它皮下给药。",
+        "design": [
+          "Ionis 用 LICA 配体偶联反义技术做降低因子 B 的药。",
+          "2018 年先和罗氏做地图样萎缩，后来把许可转到 IgA 肾病。"
+        ],
+        "innovation": "公司称，这是第一个在临床里持续、随剂量降低因子 B 的反义药。地图样萎缩后来停了，IgA 肾病还在 3 期。",
+        "summary": "1 期 54 名健康人里血浆因子 B 下降，新闻稿没有写出下降幅度。Ionis 称地图样萎缩 2 期效力不够，2024 年停止。公司 2026 年管线称 IgA 肾病 3 期 IMAGINATION 的中期分析达到主要终点，没有公布蛋白尿下降了多少。药没有获批。",
+        "indication": "IgA 肾病",
+        "indications": [
+          {
+            "en": "IgA nephropathy",
+            "zh": "IgA 肾病"
+          }
+        ]
+      }
+    },
+    "divarasib": {
+      "name": "Divarasib",
+      "aliases": [
+        "GDC-6036",
+        "RG6330"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-08",
+          "text": "New England Journal of Medicine 发表单药 1 期：137 人，非小细胞肺癌确认缓解率 53.4%",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37611121/"
+        },
+        {
+          "date": "2026-03",
+          "text": "Journal of Medicinal Chemistry 发表发现过程：从喹唑啉骨架填 switch II 口袋，接到丙烯酰胺弹头",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12990036/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Hans E. Purkey"
+        },
+        {
+          "name": "Adrian Sacher"
+        }
+      ],
+      "basis": "已有的 KRAS G12C 共价抑制剂和 switch II 口袋。论文从口袋最深处的后袋做起，保留与 Asp69 的氢键",
+      "sources": [],
+      "brief": {
+        "intro": "口服 KRAS G12C 抑制剂，治肺癌。",
+        "problem": "突变肿瘤会耐药",
+        "problemNote": "已有抑制剂还不够强",
+        "what": "KRAS G12C 把信号锁在促生长状态。这款药共价结合突变位点 Cys12，把 KRAS 留在关闭构象。论文称，它还有一块不依赖共价反应的结合，所以活性和烷基化速度都比较高。",
+        "design": [
+          "先优化 switch II 口袋最深处的后袋，并保持与 Asp69 的氢键。",
+          "比较多种芳香核心后选定喹唑啉。C4 经哌嗪接上丙烯酰胺，对准 Cys12。",
+          "后袋从异喹啉改到取代氨基吡啶，用来填疏水空腔。",
+          "论文称，最终分子的效力里有明显的非共价结合成分。"
+        ],
+        "innovation": "论文称，和已有的 KRAS G12C 抑制剂比，它的效力和烷基化速度更高，一部分来自非共价结合。",
+        "summary": "1 期 137 人，每天口服 50 到 400 mg，没有剂量限制性毒性。非小细胞肺癌确认缓解率 53.4%，95% 置信区间 39.9 到 66.7，中位无进展生存 13.1 个月。结直肠癌确认缓解率 29.1%，中位无进展生存 5.6 个月。治疗相关 3 级事件 15 人，占 11%。这是单臂 1 期，没有对照。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Colorectal cancer",
+            "zh": "结直肠癌"
+          }
+        ]
+      }
+    },
+    "tiragolumab": {
+      "name": "Tiragolumab",
+      "aliases": [
+        "RG6058",
+        "MTIG7192A"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-05",
+          "text": "CITYSCAPE 2 期论文在线发表。同期罗氏称 3 期 SKYSCRAPER-01 没有达到无进展生存的共同主要终点",
+          "url": "https://doi.org/10.1016/S1470-2045(22)00226-1"
+        },
+        {
+          "date": "2022-05",
+          "text": "罗氏称 SKYSCRAPER-01 的总生存当时还不成熟，研究继续",
+          "url": "https://www.roche.com/media/releases/med-cor-2022-05-11"
+        },
+        {
+          "date": "2024-11",
+          "text": "罗氏称 SKYSCRAPER-01 最终分析没有达到总生存的主要终点",
+          "url": "https://www.roche.com/media/releases/med-cor-2024-11-26"
+        }
+      ],
+      "basis": "TIGIT 是 T 细胞上的抑制受体。这款抗体和罗氏已有的抗 PD-L1 抗体 atezolizumab 联用",
+      "sources": [],
+      "brief": {
+        "intro": "抗 TIGIT 抗体，联合治肺癌。",
+        "problem": "免疫治疗会失效",
+        "problemNote": "单用 PD-L1 不够",
+        "what": "TIGIT 是免疫细胞上的抑制受体。这款抗体挡住 TIGIT。公司把它和抗 PD-L1 的 atezolizumab 一起用，想同时松开两道刹车。",
+        "design": [],
+        "innovation": "2 期 CITYSCAPE 在 PD-L1 阳性、未用过化疗的非小细胞肺癌里，把 TIGIT 抗体加到 PD-L1 抗体上。论文称缓解率和无进展生存都更好。",
+        "summary": "CITYSCAPE 随机了 135 人。加 tiragolumab 的客观缓解率 31.3%，单用 atezolizumab 是 16.2%。中位无进展生存 5.4 个月对 3.6 个月，风险比 0.57，95% 置信区间 0.37 到 0.90。中位随访只有 5.9 个月。3 期 SKYSCRAPER-01 共 534 人，无进展生存和最终的总生存都没有达到主要终点。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "atezolizumabanengineeredantipdl1antibody": {
+      "name": "Atezolizumab",
+      "aliases": [
+        "MPDL3280A",
+        "Tecentriq"
+      ],
+      "approved": {
+        "date": "2016-05",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2016/761034Orig1s000Approv.pdf"
+      }
+    },
+    "intravitrealranibizumab": {
+      "name": "Ranibizumab",
+      "aliases": [
+        "Lucentis"
+      ],
+      "approved": {
+        "date": "2006-06",
+        "where": "美国",
+        "url": "https://www.nejm.org/doi/10.1056/NEJMp068185"
+      }
+    },
+    "vamikibart": {
+      "name": "Vamikibart",
+      "aliases": [
+        "RO7200220",
+        "RG6179"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "公司管线称 MEERKAT 在 2025 年第一季度达到主要终点，SANDCAT 在 2025 年第三季度没有达到，但主要和关键次要终点有名义上的改善",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        },
+        {
+          "date": "2026-07",
+          "text": "公司管线称已于 2026 年第三季度向美国和欧盟申报",
+          "url": "https://assets.roche.com/f/176343/x/c1ca231e2d/pharmaq326.pdf"
+        }
+      ],
+      "basis": "IL-6 是葡萄膜炎黄斑水肿里的炎症介质。这款抗体做成玻璃体内注射，直接打在眼内",
+      "sources": [],
+      "brief": {
+        "intro": "玻璃体内抗 IL-6 抗体，治葡萄膜炎黄斑水肿。",
+        "problem": "黄斑水肿伤视力",
+        "problemNote": "炎症直接伤黄斑",
+        "what": "IL-6 是眼内炎症的介质，和葡萄膜炎引起的黄斑水肿有关。这款人源化抗体在玻璃体内结合 IL-6，减少黄斑肿胀。摘要称它不是激素。",
+        "design": [],
+        "innovation": "它是打进玻璃体的抗 IL-6 抗体。公司的两个 3 期都用假注射作对照。",
+        "summary": "两个 3 期分别纳入 245 人和 256 人。主要终点是 16 周时视力提高至少 15 个字母的比例。公司称 MEERKAT 达到了，SANDCAT 没有达到，但后一个试验的主要和关键次要终点仍有名义上的改善。已经向美国和欧盟申报，还没获批。",
+        "indication": "葡萄膜炎黄斑水肿",
+        "indications": [
+          {
+            "en": "Uveitic macular edema",
+            "zh": "葡萄膜炎黄斑水肿"
+          }
+        ]
+      }
+    },
+    "autogenecevumeran": {
+      "name": "Autogene cevumeran",
+      "aliases": [
+        "RO7198457",
+        "BNT122"
+      ],
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2016-09",
+          "text": "BioNTech 与基因泰克合作开发个体化 mRNA 新抗原疫苗。基因泰克支付 3.1 亿美元的首付和近期里程碑，双方平分部分项目的费用和利润。平台是 BioNTech 的 IVAC MUTANOME",
+          "url": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2016/09/biontech-enter-worldwide-strategic-collaboration-genentech.html"
+        },
+        {
+          "date": "2023-05",
+          "text": "Nature 发表胰腺癌 1 期：16 人里 8 人出现疫苗扩增的 T 细胞，有反应者 18 个月时无复发生存中位数还没达到",
+          "url": "https://doi.org/10.1038/s41586-023-06063-y"
+        },
+        {
+          "date": "2025-02",
+          "text": "Nature 发表 3.2 年随访：有反应的 8 人无复发生存中位数仍未达到，没反应的 8 人是 13.4 个月",
+          "url": "https://doi.org/10.1038/s41586-024-08508-4"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Ugur Sahin"
+        },
+        {
+          "name": "Özlem Türeci"
+        },
+        {
+          "name": "Vinod P. Balachandran"
+        }
+      ],
+      "basis": "BioNTech 的 IVAC MUTANOME：给每个病人的肿瘤测序，挑新抗原，做成个体化 mRNA 疫苗。胰腺癌试验用的就是这个平台",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT05968326"
+      ],
+      "brief": {
+        "intro": "个体化 mRNA 新抗原疫苗，治可切除胰腺癌。",
+        "problem": "切除后容易复发",
+        "problemNote": "辅助治疗仍会复发",
+        "what": "它按每个病人肿瘤里的突变来做。mRNA 最多编码 20 个新抗原，包在脂质复合物里静脉给。抗原呈递细胞把它翻译出来，激活针对这些突变的 T 细胞。",
+        "design": [
+          "手术标本做测序，对照正常组织，找出肿瘤特有的突变。",
+          "从这些突变里挑选新抗原，一份疫苗最多放 20 个。",
+          "编进优化过的尿苷 mRNA，做成脂质复合物纳米颗粒。"
+        ],
+        "innovation": "论文称，疫苗诱导的 CD8 T 细胞在接种前检测不到。有反应的人里，这些克隆的平均估算寿命是 7.7 年。",
+        "summary": "16 名接种的人里，8 人产生疫苗扩增的 T 细胞。中位随访 3.2 年时，这 8 人的无复发生存中位数还没达到，另外 8 人是 13.4 个月，P 值 0.007。只有 16 人，而且同时用了 PD-L1 抗体和化疗，不能单算疫苗的功劳。下一步看 2 期 NCT05968326。",
+        "indication": "可切除胰腺导管腺癌",
+        "indications": [
+          {
+            "en": "Pancreatic ductal adenocarcinoma",
+            "zh": "胰腺导管腺癌"
+          }
+        ]
+      }
+    }
+  }
+}

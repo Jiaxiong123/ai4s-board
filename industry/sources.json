@@ -1,0 +1,2657 @@
+{
+  "$comment": "AI4S 信源。publishedAfter 只收 2026-12-02 00:00（北京时间）之后的条目，控制第一次导入的模型调用。综合源用 ingestNoiseFilter：dropMarkers 里的空字符串丢掉全部，keepIfMatches 再留下标题或摘要里命中的。已有库不会被这份文件覆盖。",
+  "sources": [
+    {
+      "id": "rss-deepmind",
+      "name": "Google DeepMind",
+      "kind": "rss",
+      "tier": "T1",
+      "owner_entity_id": "google",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "feedUrl": "https://deepmind.google/blog/rss.xml",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "crispr",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "catalyst",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "antibody",
+            "peptide",
+            "enzyme",
+            "alphafold",
+            "science",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学",
+            "分子",
+            "心血管",
+            "实验"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-google-research",
+      "name": "Google Research",
+      "kind": "rss",
+      "tier": "T1",
+      "owner_entity_id": "google",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "feedUrl": "https://research.google/blog/rss/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "crispr",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "catalyst",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "antibody",
+            "peptide",
+            "enzyme",
+            "alphafold",
+            "science",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学",
+            "分子",
+            "心血管",
+            "实验"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nvidia-blog",
+      "name": "NVIDIA Blog",
+      "kind": "rss",
+      "tier": "T1",
+      "owner_entity_id": "nvidia",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "feedUrl": "https://blogs.nvidia.com/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "healthcare",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nvidia-dev",
+      "name": "NVIDIA Developer",
+      "kind": "rss",
+      "tier": "T1",
+      "owner_entity_id": "nvidia",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "feedUrl": "https://developer.nvidia.com/blog/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "healthcare",
+            "bionemo",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-openai",
+      "name": "OpenAI",
+      "kind": "rss",
+      "tier": "T1",
+      "owner_entity_id": "openai",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "feedUrl": "https://openai.com/news/rss.xml",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "biolog",
+            "science",
+            "healthcare",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-huggingface",
+      "name": "Hugging Face",
+      "kind": "rss",
+      "tier": "T1",
+      "owner_entity_id": "hugging-face",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "feedUrl": "https://huggingface.co/blog/feed.xml",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nature-ml",
+      "name": "Nature：机器学习",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/subjects/machine-learning.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "crispr",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "catalyst",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "antibody",
+            "peptide",
+            "enzyme",
+            "science",
+            "medical",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学",
+            "分子"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nat-mach-intell",
+      "name": "Nature Machine Intelligence",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/natmachintell.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "medical",
+            "lab",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nat-methods",
+      "name": "Nature Methods",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/nmeth.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "alphafold",
+            "人工智能",
+            "机器学习",
+            "深度学习",
+            "大模型"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nat-biotech",
+      "name": "Nature Biotechnology",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/nbt.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "alphafold",
+            "人工智能",
+            "机器学习",
+            "深度学习"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nat-comput-sci",
+      "name": "Nature Computational Science",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/natcomputsci.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "machine learning",
+            "deep learning",
+            "neural",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-npj-digit-med",
+      "name": "npj Digital Medicine",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/npjdigitalmed.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      }
+    },
+    {
+      "id": "rss-science-news",
+      "name": "Science 新闻",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.science.org/rss/news_current.xml",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "人工智能",
+            "机器学习",
+            "深度学习"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-mit-news-ai",
+      "name": "MIT News：人工智能",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "机构"
+      ],
+      "config": {
+        "feedUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "health",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-mit-tech-review",
+      "name": "MIT Technology Review",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.technologyreview.com/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "health",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-stat",
+      "name": "STAT",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.statnews.com/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "人工智能",
+            "机器学习"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-decoding-bio",
+      "name": "Decoding Bio",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://decodingbio.substack.com/feed",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "foundation model",
+            "neural",
+            "人工智能",
+            "机器学习"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-phys-org-ai",
+      "name": "Phys.org：机器学习",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://phys.org/rss-feed/technology-news/machine-learning-ai/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "cell",
+            "clinical",
+            "medic",
+            "material",
+            "chemistr",
+            "molecule",
+            "biolog",
+            "science",
+            "health",
+            "lab",
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-quanta",
+      "name": "Quanta Magazine",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.quantamagazine.org/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "人工智能",
+            "机器学习"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-qbitai",
+      "name": "量子位",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.qbitai.com/feed",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "蛋白",
+            "药物",
+            "基因",
+            "细胞",
+            "临床",
+            "材料",
+            "化学",
+            "分子",
+            "心血管",
+            "冠脉",
+            "实验",
+            "制药",
+            "生物",
+            "医学",
+            "protein",
+            "drug",
+            "genom",
+            "cell"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-arxiv-qbio-ai",
+      "name": "arXiv q-bio：机器学习",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "预印本"
+      ],
+      "config": {
+        "feedUrl": "https://export.arxiv.org/api/query?search_query=cat:q-bio*+AND+%28all:%22machine+learning%22+OR+all:%22deep+learning%22+OR+all:%22artificial+intelligence%22%29&sortBy=submittedDate&sortOrder=descending&max_results=10",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      }
+    },
+    {
+      "id": "rss-biorxiv-bioinfo",
+      "name": "bioRxiv：生物信息",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "预印本"
+      ],
+      "config": {
+        "feedUrl": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "alphafold",
+            "transformer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-biopharmatrend",
+      "name": "BioPharmaTrend",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.biopharmatrend.com/rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "foundation model",
+            "neural",
+            "人工智能"
+          ]
+        }
+      }
+    },
+    {
+      "id": "web-isomorphic",
+      "name": "Isomorphic Labs",
+      "kind": "web_list",
+      "tier": "T1",
+      "owner_entity_id": "isomorphic",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "官方"
+      ],
+      "config": {
+        "url": "https://www.isomorphiclabs.com/news",
+        "parseMode": "html",
+        "itemSelector": ".w-dyn-item",
+        "linkSelector": "a[href*='/articles/']",
+        "titleSelector": "a[href*='/articles/']",
+        "allowUrlPrefixes": [
+          "https://www.isomorphiclabs.com/articles/"
+        ],
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "detail": {
+          "maxFetches": 4,
+          "publishedAtSelector": "time"
+        }
+      }
+    },
+    {
+      "id": "json-pubmed-protein-drug",
+      "name": "PubMed：AI 与蛋白/药物",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "论文"
+      ],
+      "config": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE:%22machine%20learning%22%20OR%20TITLE:%22deep%20learning%22%20OR%20TITLE:%22artificial%20intelligence%22%20OR%20TITLE:%22language%20model%22)%20AND%20(TITLE:protein%20OR%20TITLE:drug%20OR%20TITLE:molecule)%20AND%20SRC:MED&format=json&pageSize=25&sort=FIRST_IDATE_D%20desc&resultType=core",
+        "mode": "json_api",
+        "itemsPath": "resultList.result",
+        "titlePaths": [
+          "title"
+        ],
+        "urlTemplate": "https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+        "publishedAtPath": "firstIndexDate",
+        "externalIdPath": "pmid",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "summaryPaths": [
+          "abstractText"
+        ],
+        "summaryIsBody": true
+      }
+    },
+    {
+      "id": "json-pubmed-genome",
+      "name": "PubMed：AI 与基因组/单细胞",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "论文"
+      ],
+      "config": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE:%22machine%20learning%22%20OR%20TITLE:%22deep%20learning%22%20OR%20TITLE:%22artificial%20intelligence%22%20OR%20TITLE:%22language%20model%22)%20AND%20(TITLE:genomic%20OR%20TITLE:genome%20OR%20TITLE:%22single-cell%22%20OR%20TITLE:transcriptomic%20OR%20TITLE:transcriptomics)%20AND%20SRC:MED&format=json&pageSize=25&sort=FIRST_IDATE_D%20desc&resultType=core",
+        "mode": "json_api",
+        "itemsPath": "resultList.result",
+        "titlePaths": [
+          "title"
+        ],
+        "urlTemplate": "https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+        "publishedAtPath": "firstIndexDate",
+        "externalIdPath": "pmid",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "summaryPaths": [
+          "abstractText"
+        ],
+        "summaryIsBody": true
+      }
+    },
+    {
+      "id": "json-pubmed-materials",
+      "name": "PubMed：AI 与材料/化学",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "论文"
+      ],
+      "config": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE:%22machine%20learning%22%20OR%20TITLE:%22deep%20learning%22%20OR%20TITLE:%22artificial%20intelligence%22)%20AND%20(TITLE:materials%20OR%20TITLE:chemistry%20OR%20TITLE:catalyst%20OR%20TITLE:catalysis)%20AND%20SRC:MED&format=json&pageSize=25&sort=FIRST_IDATE_D%20desc&resultType=core",
+        "mode": "json_api",
+        "itemsPath": "resultList.result",
+        "titlePaths": [
+          "title"
+        ],
+        "urlTemplate": "https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+        "publishedAtPath": "firstIndexDate",
+        "externalIdPath": "pmid",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "summaryPaths": [
+          "abstractText"
+        ],
+        "summaryIsBody": true
+      }
+    },
+    {
+      "id": "json-pubmed-cardio",
+      "name": "PubMed：AI 与心血管",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "论文"
+      ],
+      "config": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(TITLE:%22machine%20learning%22%20OR%20TITLE:%22deep%20learning%22%20OR%20TITLE:%22artificial%20intelligence%22)%20AND%20(TITLE:cardiac%20OR%20TITLE:cardiovascular%20OR%20TITLE:coronary%20OR%20TITLE:heart)%20AND%20SRC:MED&format=json&pageSize=25&sort=FIRST_IDATE_D%20desc&resultType=core",
+        "mode": "json_api",
+        "itemsPath": "resultList.result",
+        "titlePaths": [
+          "title"
+        ],
+        "urlTemplate": "https://pubmed.ncbi.nlm.nih.gov/{pmid}/",
+        "publishedAtPath": "firstIndexDate",
+        "externalIdPath": "pmid",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "summaryPaths": [
+          "abstractText"
+        ],
+        "summaryIsBody": true
+      }
+    },
+    {
+      "id": "json-rsshub-36kr-pharma",
+      "name": "36氪：制药",
+      "kind": "json_list",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/36kr/search/articles/%E5%88%B6%E8%8D%AF",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "description"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "人工智能",
+            "机器学习",
+            "AI制药"
+          ]
+        }
+      }
+    },
+    {
+      "id": "json-rsshub-cls-company",
+      "name": "财联社电报：公司",
+      "kind": "json_list",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/cls/telegraph/announcement",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "description"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "人工智能",
+            "机器学习",
+            "AI制药"
+          ]
+        }
+      }
+    },
+    {
+      "id": "json-rsshub-stcn",
+      "name": "证券时报：要闻",
+      "kind": "json_list",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/stcn/article/list/yw",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "description"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "人工智能",
+            "机器学习",
+            "AI制药"
+          ]
+        }
+      }
+    },
+    {
+      "id": "json-rsshub-medsci",
+      "name": "梅斯医学",
+      "kind": "json_list",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/medsci",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "description"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "人工智能",
+            "机器学习",
+            "AI制药",
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "json-cninfo-hengrui",
+      "name": "巨潮：恒瑞医药",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "公告"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/cninfo/announcement/sse/600276/gssh0600276",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "title"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "临床试验",
+            "上市许可",
+            "药品注册",
+            "获批",
+            "新药",
+            "授权",
+            "并购",
+            "收购",
+            "人工智能",
+            "机器学习",
+            "临床研究",
+            "突破性",
+            "优先审评"
+          ]
+        },
+        "summaryIsBody": true
+      },
+      "owner_entity_id": "hengrui"
+    },
+    {
+      "id": "json-cninfo-beigene",
+      "name": "巨潮：百济神州",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "公告"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/cninfo/announcement/sse/688235/9900037454",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "title"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "临床试验",
+            "上市许可",
+            "药品注册",
+            "获批",
+            "新药",
+            "授权",
+            "并购",
+            "收购",
+            "人工智能",
+            "机器学习",
+            "临床研究",
+            "突破性",
+            "优先审评"
+          ]
+        },
+        "summaryIsBody": true
+      },
+      "owner_entity_id": "beigene"
+    },
+    {
+      "id": "json-cninfo-fosun",
+      "name": "巨潮：复星医药",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "公告"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/cninfo/announcement/sse/600196/gssh0600196",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "title"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "临床试验",
+            "上市许可",
+            "药品注册",
+            "获批",
+            "新药",
+            "授权",
+            "并购",
+            "收购",
+            "人工智能",
+            "机器学习",
+            "临床研究",
+            "突破性",
+            "优先审评"
+          ]
+        },
+        "summaryIsBody": true
+      },
+      "owner_entity_id": "fosun-pharma"
+    },
+    {
+      "id": "json-cninfo-junshi",
+      "name": "巨潮：君实生物",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "公告"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/cninfo/announcement/sse/688180/gfbj0833330",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "title"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "临床试验",
+            "上市许可",
+            "药品注册",
+            "获批",
+            "新药",
+            "授权",
+            "并购",
+            "收购",
+            "人工智能",
+            "机器学习",
+            "临床研究",
+            "突破性",
+            "优先审评"
+          ]
+        },
+        "summaryIsBody": true
+      },
+      "owner_entity_id": "junshi"
+    },
+    {
+      "id": "json-cninfo-wuxi",
+      "name": "巨潮：药明康德",
+      "kind": "json_list",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "公告"
+      ],
+      "config": {
+        "url": "http://127.0.0.1:1200/cninfo/announcement/sse/603259/9900035584",
+        "mode": "json_api",
+        "itemsPath": "item",
+        "titlePaths": [
+          "title"
+        ],
+        "summaryPaths": [
+          "title"
+        ],
+        "urlTemplate": "{raw:link}",
+        "publishedAtPath": "pubDate",
+        "sortByPublishedAt": true,
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "临床试验",
+            "上市许可",
+            "药品注册",
+            "获批",
+            "新药",
+            "授权",
+            "并购",
+            "收购",
+            "人工智能",
+            "机器学习",
+            "临床研究",
+            "突破性",
+            "优先审评"
+          ]
+        },
+        "summaryIsBody": true
+      },
+      "owner_entity_id": "wuxi-apptec"
+    },
+    {
+      "id": "rss-prn-biotech",
+      "name": "PR Newswire：生物技术",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.prnewswire.com/rss/health-latest-news/biotechnology-list.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "Hengrui",
+            "BeiGene",
+            "BeOne",
+            "Innovent",
+            "CSPC",
+            "Sino Biopharm",
+            "Hansoh",
+            "Fosun Pharma",
+            "Junshi",
+            "Akeso",
+            "WuXi AppTec",
+            "Insilico",
+            "XtalPi",
+            "METiS",
+            "BioMap",
+            "Helixon",
+            "MoleculeMind",
+            "PharMolix",
+            "StoneWise",
+            "MindRank",
+            "Eli Lilly",
+            "Novo Nordisk",
+            "Pfizer",
+            "Merck",
+            "Johnson & Johnson",
+            "Roche",
+            "Novartis",
+            "AstraZeneca",
+            "Sanofi",
+            "GlaxoSmithKline",
+            "GSK",
+            "Bristol Myers",
+            "AbbVie",
+            "Amgen",
+            "Bayer",
+            "Takeda",
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-prn-pharma",
+      "name": "PR Newswire：制药",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.prnewswire.com/rss/health-latest-news/pharmaceuticals-list.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "Hengrui",
+            "BeiGene",
+            "BeOne",
+            "Innovent",
+            "CSPC",
+            "Sino Biopharm",
+            "Hansoh",
+            "Fosun Pharma",
+            "Junshi",
+            "Akeso",
+            "WuXi AppTec",
+            "Insilico",
+            "XtalPi",
+            "METiS",
+            "BioMap",
+            "Helixon",
+            "MoleculeMind",
+            "PharMolix",
+            "StoneWise",
+            "MindRank",
+            "Eli Lilly",
+            "Novo Nordisk",
+            "Pfizer",
+            "Merck",
+            "Johnson & Johnson",
+            "Roche",
+            "Novartis",
+            "AstraZeneca",
+            "Sanofi",
+            "GlaxoSmithKline",
+            "GSK",
+            "Bristol Myers",
+            "AbbVie",
+            "Amgen",
+            "Bayer",
+            "Takeda",
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-biopharma-dive",
+      "name": "BioPharma Dive",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.biopharmadive.com/feeds/news/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "Hengrui",
+            "BeiGene",
+            "BeOne",
+            "Innovent",
+            "CSPC",
+            "Sino Biopharm",
+            "Hansoh",
+            "Fosun Pharma",
+            "Junshi",
+            "Akeso",
+            "WuXi AppTec",
+            "Insilico",
+            "XtalPi",
+            "METiS",
+            "BioMap",
+            "Helixon",
+            "MoleculeMind",
+            "PharMolix",
+            "StoneWise",
+            "MindRank",
+            "Eli Lilly",
+            "Novo Nordisk",
+            "Pfizer",
+            "Merck",
+            "Johnson & Johnson",
+            "Roche",
+            "Novartis",
+            "AstraZeneca",
+            "Sanofi",
+            "GlaxoSmithKline",
+            "GSK",
+            "Bristol Myers",
+            "AbbVie",
+            "Amgen",
+            "Bayer",
+            "Takeda",
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-fda-press",
+      "name": "FDA 新闻稿",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "监管"
+      ],
+      "config": {
+        "feedUrl": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "Hengrui",
+            "BeiGene",
+            "BeOne",
+            "Innovent",
+            "CSPC",
+            "Sino Biopharm",
+            "Hansoh",
+            "Fosun Pharma",
+            "Junshi",
+            "Akeso",
+            "WuXi AppTec",
+            "Insilico",
+            "XtalPi",
+            "METiS",
+            "BioMap",
+            "Helixon",
+            "MoleculeMind",
+            "PharMolix",
+            "StoneWise",
+            "MindRank",
+            "Eli Lilly",
+            "Novo Nordisk",
+            "Pfizer",
+            "Merck",
+            "Johnson & Johnson",
+            "Roche",
+            "Novartis",
+            "AstraZeneca",
+            "Sanofi",
+            "GlaxoSmithKline",
+            "GSK",
+            "Bristol Myers",
+            "AbbVie",
+            "Amgen",
+            "Bayer",
+            "Takeda",
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-biospace",
+      "name": "BioSpace",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.biospace.com/all-news.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "Hengrui",
+            "BeiGene",
+            "BeOne",
+            "Innovent",
+            "CSPC",
+            "Sino Biopharm",
+            "Hansoh",
+            "Fosun Pharma",
+            "Junshi",
+            "Akeso",
+            "WuXi AppTec",
+            "Insilico",
+            "XtalPi",
+            "METiS",
+            "BioMap",
+            "Helixon",
+            "MoleculeMind",
+            "PharMolix",
+            "StoneWise",
+            "MindRank",
+            "Eli Lilly",
+            "Novo Nordisk",
+            "Pfizer",
+            "Merck",
+            "Johnson & Johnson",
+            "Roche",
+            "Novartis",
+            "AstraZeneca",
+            "Sanofi",
+            "GlaxoSmithKline",
+            "GSK",
+            "Bristol Myers",
+            "AbbVie",
+            "Amgen",
+            "Bayer",
+            "Takeda",
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-gen",
+      "name": "Genetic Engineering News",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "媒体"
+      ],
+      "config": {
+        "feedUrl": "https://www.genengnews.com/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "恒瑞医药",
+            "百济神州",
+            "信达生物",
+            "石药集团",
+            "中国生物制药",
+            "翰森制药",
+            "复星医药",
+            "君实生物",
+            "康方生物",
+            "药明康德",
+            "英矽智能",
+            "晶泰科技",
+            "剂泰科技",
+            "深势科技",
+            "百图生科",
+            "华深智药",
+            "分子之心",
+            "水木分子",
+            "望石智慧",
+            "德睿智药",
+            "礼来",
+            "诺和诺德",
+            "辉瑞",
+            "默沙东",
+            "强生",
+            "罗氏",
+            "诺华",
+            "阿斯利康",
+            "赛诺菲",
+            "葛兰素史克",
+            "百时美施贵宝",
+            "艾伯维",
+            "安进",
+            "拜耳",
+            "武田",
+            "Hengrui",
+            "BeiGene",
+            "BeOne",
+            "Innovent",
+            "CSPC",
+            "Sino Biopharm",
+            "Hansoh",
+            "Fosun Pharma",
+            "Junshi",
+            "Akeso",
+            "WuXi AppTec",
+            "Insilico",
+            "XtalPi",
+            "METiS",
+            "BioMap",
+            "Helixon",
+            "MoleculeMind",
+            "PharMolix",
+            "StoneWise",
+            "MindRank",
+            "Eli Lilly",
+            "Novo Nordisk",
+            "Pfizer",
+            "Merck",
+            "Johnson & Johnson",
+            "Roche",
+            "Novartis",
+            "AstraZeneca",
+            "Sanofi",
+            "GlaxoSmithKline",
+            "GSK",
+            "Bristol Myers",
+            "AbbVie",
+            "Amgen",
+            "Bayer",
+            "Takeda",
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences",
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-gnews-cn-pharma",
+      "name": "Google 新闻：中国药企",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "检索"
+      ],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%28%E6%81%92%E7%91%9E%E5%8C%BB%E8%8D%AF%20OR%20%E7%99%BE%E6%B5%8E%E7%A5%9E%E5%B7%9E%20OR%20%E4%BF%A1%E8%BE%BE%E7%94%9F%E7%89%A9%20OR%20%E7%9F%B3%E8%8D%AF%E9%9B%86%E5%9B%A2%20OR%20%E4%B8%AD%E5%9B%BD%E7%94%9F%E7%89%A9%E5%88%B6%E8%8D%AF%20OR%20%E7%BF%B0%E6%A3%AE%E5%88%B6%E8%8D%AF%20OR%20%E5%A4%8D%E6%98%9F%E5%8C%BB%E8%8D%AF%20OR%20%E5%90%9B%E5%AE%9E%E7%94%9F%E7%89%A9%20OR%20%E5%BA%B7%E6%96%B9%E7%94%9F%E7%89%A9%20OR%20%E8%8D%AF%E6%98%8E%E5%BA%B7%E5%BE%B7%29%20%28%E8%8E%B7%E6%89%B9%20OR%20%E6%89%B9%E5%87%86%20OR%20%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C%20OR%20%E4%B8%8A%E5%B8%82%E8%AE%B8%E5%8F%AF%20OR%20%E6%8E%88%E6%9D%83%20OR%20%E5%B9%B6%E8%B4%AD%20OR%20%E6%94%B6%E8%B4%AD%20OR%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20OR%20%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%29%20-%E6%B6%A8%E5%81%9C%20-%E7%9B%AE%E6%A0%87%E4%BB%B7%20-%E8%AF%84%E7%BA%A7&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        }
+      }
+    },
+    {
+      "id": "rss-gnews-cn-stars",
+      "name": "Google 新闻：中国明星公司",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "检索"
+      ],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%28%E8%8B%B1%E7%9F%BD%E6%99%BA%E8%83%BD%20OR%20%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%20OR%20%E5%89%82%E6%B3%B0%E7%A7%91%E6%8A%80%20OR%20%E6%B7%B1%E5%8A%BF%E7%A7%91%E6%8A%80%20OR%20%E7%99%BE%E5%9B%BE%E7%94%9F%E7%A7%91%20OR%20%E5%8D%8E%E6%B7%B1%E6%99%BA%E8%8D%AF%20OR%20%E5%88%86%E5%AD%90%E4%B9%8B%E5%BF%83%20OR%20%E6%B0%B4%E6%9C%A8%E5%88%86%E5%AD%90%20OR%20%E6%9C%9B%E7%9F%B3%E6%99%BA%E6%85%A7%20OR%20%E5%BE%B7%E7%9D%BF%E6%99%BA%E8%8D%AF%29%20%28%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20OR%20AI%20OR%20%E8%8E%B7%E6%89%B9%20OR%20%E6%89%B9%E5%87%86%20OR%20%E4%B8%B4%E5%BA%8A%20OR%20%E6%8E%88%E6%9D%83%20OR%20%E5%B9%B6%E8%B4%AD%20OR%20%E6%94%B6%E8%B4%AD%20OR%20%E8%9E%8D%E8%B5%84%29&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        }
+      }
+    },
+    {
+      "id": "rss-gnews-os-pharma",
+      "name": "Google 新闻：海外药企",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "检索"
+      ],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%28%22Eli%20Lilly%22%20OR%20%22Novo%20Nordisk%22%20OR%20Pfizer%20OR%20%22Merck%20%26%20Co%22%20OR%20%22Johnson%20%26%20Johnson%22%20OR%20Roche%20OR%20Novartis%20OR%20AstraZeneca%20OR%20Sanofi%20OR%20%22GlaxoSmithKline%22%20OR%20%22Bristol%20Myers%22%20OR%20AbbVie%20OR%20Amgen%20OR%20Bayer%20OR%20Takeda%29%20%28%22FDA%20approval%22%20OR%20%22FDA%20approves%22%20OR%20%22phase%203%22%20OR%20%22Phase%20III%22%20OR%20%22to%20acquire%22%20OR%20%22acquisition%20of%22%20OR%20%22license%20agreement%22%20OR%20%22artificial%20intelligence%22%20OR%20%22machine%20learning%22%29&hl=en-US&gl=US&ceid=US:en",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        }
+      }
+    },
+    {
+      "id": "rss-gnews-os-stars",
+      "name": "Google 新闻：海外明星公司",
+      "kind": "rss",
+      "tier": "T2",
+      "participation_mode": "editorial",
+      "interval_minutes": 180,
+      "tags": [
+        "检索"
+      ],
+      "config": {
+        "feedUrl": "https://news.google.com/rss/search?q=%28%22Isomorphic%20Labs%22%20OR%20Recursion%20OR%20Schrodinger%20OR%20Xaira%20OR%20%22Generate%20Biomedicines%22%20OR%20%22Chai%20Discovery%22%20OR%20EvolutionaryScale%20OR%20Absci%20OR%20Iambic%20OR%20insitro%20OR%20%22Lila%20Sciences%22%29&hl=en-US&gl=US&ceid=US:en",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "Isomorphic",
+            "Recursion",
+            "Schrodinger",
+            "Schrödinger",
+            "Xaira",
+            "Generate Biomedicines",
+            "Generate:Biomedicines",
+            "Chai Discovery",
+            "EvolutionaryScale",
+            "Absci",
+            "Iambic",
+            "insitro",
+            "Lila Sciences"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-medrxiv-informatics",
+      "name": "medRxiv：健康信息学",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "预印本"
+      ],
+      "config": {
+        "feedUrl": "https://connect.medrxiv.org/medrxiv_xml.php?subject=health_informatics",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-arxiv-cslg-bio",
+      "name": "arXiv cs.LG：药物与分子",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "预印本"
+      ],
+      "config": {
+        "feedUrl": "https://export.arxiv.org/api/query?search_query=cat:cs.LG+AND+%28all:drug+OR+all:protein+OR+all:genome+OR+all:genomic+OR+all:molecule%29&sortBy=submittedDate&sortOrder=descending&max_results=8",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "protein",
+            "drug",
+            "genom",
+            "molecule",
+            "clinical",
+            "biolog",
+            "antibody",
+            "chemistr",
+            "catalyst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-arxiv-chem-ml",
+      "name": "arXiv：化学与机器学习",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "预印本"
+      ],
+      "config": {
+        "feedUrl": "https://export.arxiv.org/api/query?search_query=cat:physics.chem-ph+AND+%28all:%22machine+learning%22+OR+all:%22deep+learning%22%29&sortBy=submittedDate&sortOrder=descending&max_results=8",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        }
+      }
+    },
+    {
+      "id": "rss-lancet-digital",
+      "name": "The Lancet Digital Health",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.thelancet.com/rssfeed/landig_current.xml",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nature-medicine",
+      "name": "Nature Medicine",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.nature.com/nm.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-cell",
+      "name": "Cell",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.cell.com/cell/current.rss",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-science-toc",
+      "name": "Science 目录",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rss-nejm-ai",
+      "name": "NEJM AI",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "期刊"
+      ],
+      "config": {
+        "feedUrl": "https://ai.nejm.org/action/showFeed?type=etoc&feed=rss&jc=ai",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        }
+      }
+    },
+    {
+      "id": "rss-embl-news",
+      "name": "EMBL 新闻",
+      "kind": "rss",
+      "tier": "T1",
+      "participation_mode": "editorial",
+      "interval_minutes": 360,
+      "tags": [
+        "机构"
+      ],
+      "config": {
+        "feedUrl": "https://www.embl.org/news/feed/",
+        "publishedAfter": "2026-12-01T16:00:00.000Z",
+        "sortByPublishedAt": true,
+        "_aihot": {
+          "initialBackfillLimit": 4
+        },
+        "ingestNoiseFilter": {
+          "dropMarkers": [
+            ""
+          ],
+          "keepIfMatches": [
+            "artificial intelligence",
+            "machine learning",
+            "deep learning",
+            "neural network",
+            "foundation model",
+            "language model",
+            "large language",
+            "protein",
+            "drug",
+            "genom",
+            "molecule",
+            "clinical",
+            "biolog",
+            "antibody",
+            "chemistr",
+            "catalyst"
+          ]
+        }
+      }
+    }
+  ]
+}

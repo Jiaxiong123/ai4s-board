@@ -1,0 +1,1844 @@
+{
+  "lilly": [
+    {
+      "date": "1876-05-10",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://www.lilly.com/about/history"
+    },
+    {
+      "date": "1923",
+      "kind": "药物",
+      "title": "推出全球首个商业化胰岛素",
+      "url": "https://www.lilly.com/about/history"
+    },
+    {
+      "date": "1982",
+      "kind": "药物",
+      "title": "推出首个重组人胰岛素",
+      "url": "https://www.lilly.com/about/history"
+    },
+    {
+      "date": "1986",
+      "kind": "药物",
+      "title": "氟西汀在比利时上市",
+      "url": "https://www.lilly.com/about/history"
+    },
+    {
+      "date": "2014-04-21",
+      "kind": "药物",
+      "title": "Cyramza（ramucirumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125477"
+    },
+    {
+      "date": "2014-09-18",
+      "kind": "药物",
+      "title": "Trulicity（dulaglutide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125469"
+    },
+    {
+      "date": "2015-11-24",
+      "kind": "药物",
+      "title": "Portrazza（necitumumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125547"
+    },
+    {
+      "date": "2016-03-22",
+      "kind": "药物",
+      "title": "Taltz（ixekizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125521"
+    },
+    {
+      "date": "2016-10-19",
+      "kind": "药物",
+      "title": "Lartruvo（olaratumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761038"
+    },
+    {
+      "date": "2017-09-28",
+      "kind": "药物",
+      "title": "Verzenio（abemaciclib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208716"
+    },
+    {
+      "date": "2018-05-31",
+      "kind": "药物",
+      "title": "Olumiant（baricitinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207924"
+    },
+    {
+      "date": "2018-09-27",
+      "kind": "药物",
+      "title": "Emgality（galcanezumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761063"
+    },
+    {
+      "date": "2019-10-11",
+      "kind": "药物",
+      "title": "Reyvow（lasmiditan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211280"
+    },
+    {
+      "date": "2020-05-08",
+      "kind": "药物",
+      "title": "Retevmo（selpercatinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213246"
+    },
+    {
+      "date": "2022-05-13",
+      "kind": "药物",
+      "title": "替尔泊肽获批治疗2型糖尿病",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-mounjarotm-tirzepatide-injection-first-and"
+    },
+    {
+      "date": "2023-01-27",
+      "kind": "药物",
+      "title": "Jaypirca（pirtobrutinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216059"
+    },
+    {
+      "date": "2023-10-26",
+      "kind": "药物",
+      "title": "Omvoh（mirikizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761279"
+    },
+    {
+      "date": "2023-11-08",
+      "kind": "药物",
+      "title": "替尔泊肽获批用于慢性体重管理",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management"
+    },
+    {
+      "date": "2024-06-25",
+      "kind": "合作",
+      "title": "与OpenAI合作寻找抗菌药",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-collaborates-openai-discover-novel-medicines-treat-drug"
+    },
+    {
+      "date": "2024-07-02",
+      "kind": "药物",
+      "title": "多奈单抗获批治疗早期阿尔茨海默病",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-kisunlatm-donanemab-azbt-approved-fda-treatment-early"
+    },
+    {
+      "date": "2024-09-13",
+      "kind": "药物",
+      "title": "Ebglyss（lebrikizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761306"
+    },
+    {
+      "date": "2025-09-25",
+      "kind": "药物",
+      "title": "Inluriyo（imlunestrant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218881"
+    },
+    {
+      "date": "2026-04-01",
+      "kind": "药物",
+      "title": "口服GLP-1片获批用于减重",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill"
+    },
+    {
+      "date": "2026-09-23",
+      "kind": "药物",
+      "title": "Onswik（insulin efsitora alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761408"
+    }
+  ],
+  "novo-nordisk": [
+    {
+      "date": "1923-03",
+      "kind": "药物",
+      "title": "在丹麦开始用胰岛素治疗患者",
+      "url": "https://www.novonordisk.com/about/our-heritage.html"
+    },
+    {
+      "date": "1985",
+      "kind": "技术",
+      "title": "推出首支胰岛素注射笔",
+      "url": "https://www.novonordisk.com/about/our-heritage.html"
+    },
+    {
+      "date": "1987",
+      "kind": "技术",
+      "title": "用基因工程酵母生产人胰岛素",
+      "url": "https://www.novonordisk.com/about/our-heritage.html"
+    },
+    {
+      "date": "1989",
+      "kind": "合作",
+      "title": "两家前身公司合并",
+      "url": "https://www.novonordisk.com/about/our-heritage.html"
+    },
+    {
+      "date": "1996",
+      "kind": "药物",
+      "title": "凝血因子VIIa用于抑制物血友病",
+      "url": "https://www.novonordisk.com/about/our-heritage.html"
+    },
+    {
+      "date": "2010-01-25",
+      "kind": "药物",
+      "title": "Victoza（liraglutide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022341"
+    },
+    {
+      "date": "2015-09-25",
+      "kind": "药物",
+      "title": "Tresiba（insulin degludec）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203314"
+    },
+    {
+      "date": "2017-12-05",
+      "kind": "药物",
+      "title": "Ozempic（semaglutide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209637"
+    },
+    {
+      "date": "2019-09-20",
+      "kind": "药物",
+      "title": "口服司美格鲁肽获批治糖尿病",
+      "url": "https://www.globenewswire.com/news-release/2019/09/20/1918585/0/en/Rybelsus-semaglutide-tablets-the-first-GLP-1-in-a-tablet-approved-in-the-US.html"
+    },
+    {
+      "date": "2020-08-28",
+      "kind": "药物",
+      "title": "Sogroya（somapacitan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761156"
+    },
+    {
+      "date": "2023-08-08",
+      "kind": "药物",
+      "title": "司美格鲁肽使心血管事件降20%",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=166301"
+    },
+    {
+      "date": "2023-09-29",
+      "kind": "药物",
+      "title": "Rivfloza（nedosiran）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215842"
+    },
+    {
+      "date": "2024-12-18",
+      "kind": "合作",
+      "title": "完成收购三座生产基地",
+      "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915081"
+    },
+    {
+      "date": "2024-12-20",
+      "kind": "药物",
+      "title": "Alhemo（concizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761315"
+    },
+    {
+      "date": "2025-12-22",
+      "kind": "药物",
+      "title": "口服司美格鲁肽获批用于减重",
+      "url": "https://www.globenewswire.com/news-release/2025/12/22/3209605/0/en/novo-nordisk-a-s-wegovy-pill-approved-in-the-us-as-first-oral-glp-1-for-chronic-weight-management.html"
+    },
+    {
+      "date": "2026-03-26",
+      "kind": "药物",
+      "title": "Awiqli Flextouch（insulin icodec）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761326"
+    }
+  ],
+  "pfizer": [
+    {
+      "date": "1849",
+      "kind": "公司",
+      "title": "在纽约布鲁克林成立",
+      "url": "https://www.pfizer.com/about/history"
+    },
+    {
+      "date": "1944",
+      "kind": "技术",
+      "title": "深罐发酵成为最大青霉素生产商",
+      "url": "https://www.pfizer.com/about/history"
+    },
+    {
+      "date": "1998",
+      "kind": "药物",
+      "title": "西地那非上市治疗勃起障碍",
+      "url": "https://www.pfizer.com/about/history"
+    },
+    {
+      "date": "2000",
+      "kind": "合作",
+      "title": "与华纳-兰伯特合并",
+      "url": "https://www.pfizer.com/about/history"
+    },
+    {
+      "date": "2012-05-01",
+      "kind": "药物",
+      "title": "Elelyso（taliglucerase alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022458"
+    },
+    {
+      "date": "2015-02-03",
+      "kind": "药物",
+      "title": "Ibrance（palbociclib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207103"
+    },
+    {
+      "date": "2018-09-27",
+      "kind": "药物",
+      "title": "Vizimpro（dacomitinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211288"
+    },
+    {
+      "date": "2018-10-16",
+      "kind": "药物",
+      "title": "Talzenna（talazoparib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211651"
+    },
+    {
+      "date": "2018-11-02",
+      "kind": "药物",
+      "title": "Lorbrena（lorlatinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210868"
+    },
+    {
+      "date": "2018-11-21",
+      "kind": "药物",
+      "title": "Daurismo（glasdegib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210656"
+    },
+    {
+      "date": "2020-02-27",
+      "kind": "药物",
+      "title": "Nurtec Odt（rimegepant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212728"
+    },
+    {
+      "date": "2020-04-17",
+      "kind": "药物",
+      "title": "Tukysa（tucatinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213411"
+    },
+    {
+      "date": "2020-12-11",
+      "kind": "药物",
+      "title": "新冠mRNA疫苗获紧急使用授权",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-biontech-covid-19-vaccine-comirnatyr-receives-full"
+    },
+    {
+      "date": "2021-08-23",
+      "kind": "药物",
+      "title": "新冠mRNA疫苗获FDA批准",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-biontech-covid-19-vaccine-comirnatyr-receives-full"
+    },
+    {
+      "date": "2021-09-20",
+      "kind": "药物",
+      "title": "Tivdak（tisotumab vedotin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761208"
+    },
+    {
+      "date": "2022-01-14",
+      "kind": "药物",
+      "title": "Cibinqo（abrocitinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213871"
+    },
+    {
+      "date": "2023-03-09",
+      "kind": "药物",
+      "title": "Zavzpret（zavegepant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216386"
+    },
+    {
+      "date": "2023-05-25",
+      "kind": "药物",
+      "title": "Paxlovid (Copackaged)（nirmatrelvir + ritonavir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217188"
+    },
+    {
+      "date": "2023-06-23",
+      "kind": "药物",
+      "title": "Litfulo（ritlecitinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215830"
+    },
+    {
+      "date": "2023-06-27",
+      "kind": "药物",
+      "title": "Ngenla（somatrogon）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761184"
+    },
+    {
+      "date": "2023-08-14",
+      "kind": "药物",
+      "title": "Elrexfio（elranatamab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761345"
+    },
+    {
+      "date": "2023-10-12",
+      "kind": "药物",
+      "title": "Velsipity（etrasimod）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216956"
+    },
+    {
+      "date": "2023-12-14",
+      "kind": "合作",
+      "title": "完成收购抗体偶联药公司",
+      "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-acquisition-seagen"
+    },
+    {
+      "date": "2024-10-11",
+      "kind": "药物",
+      "title": "Hympavzi（marstacimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761369"
+    }
+  ],
+  "merck": [
+    {
+      "date": "2006-06-08",
+      "kind": "药物",
+      "title": "四价HPV疫苗获批预防宫颈癌",
+      "url": "https://web.archive.org/web/20060610055707/http://www.fda.gov/bbs/topics/NEWS/2006/NEW01385.html"
+    },
+    {
+      "date": "2011-05-13",
+      "kind": "药物",
+      "title": "Victrelis（boceprevir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202258"
+    },
+    {
+      "date": "2014-08-13",
+      "kind": "药物",
+      "title": "Belsomra（suvorexant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204569"
+    },
+    {
+      "date": "2014-09-04",
+      "kind": "药物",
+      "title": "帕博利珠单抗获批治疗黑色素瘤",
+      "url": "https://www.merck.com/news/merck-receives-accelerated-approval-of-keytruda-pembrolizumab-the-first-fda-approved-anti-pd-1-therapy/"
+    },
+    {
+      "date": "2015-12-15",
+      "kind": "药物",
+      "title": "Bridion（sugammadex）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022225"
+    },
+    {
+      "date": "2016-01-28",
+      "kind": "药物",
+      "title": "Zepatier（elbasvir + grazoprevir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208261"
+    },
+    {
+      "date": "2016-10-21",
+      "kind": "药物",
+      "title": "Zinplava（bezlotoxumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761046"
+    },
+    {
+      "date": "2017-11-08",
+      "kind": "药物",
+      "title": "Prevymis（letermovir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209939"
+    },
+    {
+      "date": "2017-12-19",
+      "kind": "药物",
+      "title": "Steglatro（ertugliflozin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209803"
+    },
+    {
+      "date": "2018-08-30",
+      "kind": "药物",
+      "title": "Pifeltro（doravirine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210806"
+    },
+    {
+      "date": "2019-07-16",
+      "kind": "药物",
+      "title": "Recarbrio（cilastatin + imipenem + relebactam）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212819"
+    },
+    {
+      "date": "2021-01-19",
+      "kind": "药物",
+      "title": "Verquvo（vericiguat）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214377"
+    },
+    {
+      "date": "2021-08-13",
+      "kind": "药物",
+      "title": "Welireg（belzutifan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215383"
+    },
+    {
+      "date": "2024-03-26",
+      "kind": "药物",
+      "title": "激活素抑制剂获批治疗肺高压",
+      "url": "https://www.merck.com/news/fda-approves-mercks-winrevair-sotatercept-csrk-a-first-in-class-treatment-for-adults-with-pulmonary-arterial-hypertension-pah-who-group-1/"
+    },
+    {
+      "date": "2024-06-26",
+      "kind": "药物",
+      "title": "Ohtuvayre（ensifentrine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217389"
+    },
+    {
+      "date": "2025-06-09",
+      "kind": "药物",
+      "title": "Enflonsia（clesrovimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761432"
+    },
+    {
+      "date": "2026-04-20",
+      "kind": "药物",
+      "title": "Idvynso（doravirine + islatravir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216964"
+    },
+    {
+      "date": "2026-07-15",
+      "kind": "药物",
+      "title": "Lipfendra（enlicitide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220848"
+    },
+    {
+      "date": "2026-07-16",
+      "kind": "药物",
+      "title": "口服PCSK9抑制剂获批降脂",
+      "url": "https://www.merck.com/news/mercks-lipfendra-enlicitide-is-the-first-and-only-once-daily-oral-pcsk9-inhibitor-approved-by-the-u-s-fda-to-reduce-ldl-c-in-adults-with-hypercholesterolemia/"
+    }
+  ],
+  "jnj": [
+    {
+      "date": "1886",
+      "kind": "公司",
+      "title": "在新泽西新不伦瑞克成立",
+      "url": "https://www.jnj.com/CH/our-company-history"
+    },
+    {
+      "date": "2011-04-28",
+      "kind": "药物",
+      "title": "Zytiga（abiraterone）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202379"
+    },
+    {
+      "date": "2011-05-20",
+      "kind": "药物",
+      "title": "Edurant（rilpivirine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202022"
+    },
+    {
+      "date": "2011-07-01",
+      "kind": "药物",
+      "title": "Xarelto（rivaroxaban）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022406"
+    },
+    {
+      "date": "2012-12-28",
+      "kind": "药物",
+      "title": "Sirturo（bedaquiline）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204384"
+    },
+    {
+      "date": "2013-03-29",
+      "kind": "药物",
+      "title": "Invokana（canagliflozin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204042"
+    },
+    {
+      "date": "2013-11-22",
+      "kind": "药物",
+      "title": "Olysio（simeprevir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205123"
+    },
+    {
+      "date": "2015-10-23",
+      "kind": "药物",
+      "title": "Yondelis（trabectedin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207953"
+    },
+    {
+      "date": "2015-11-16",
+      "kind": "药物",
+      "title": "达雷妥尤单抗获批治疗骨髓瘤",
+      "url": "https://www.investor.jnj.com/investor-news/news-details/2015/DARZALEX-daratumumab-Approved-by-U.S.-FDA-First-Human-Anti-CD38-Monoclonal-Antibody-Available-for-the-Treatment-of-Multiple-Myeloma-11-16-2015/default.aspx"
+    },
+    {
+      "date": "2017-07-13",
+      "kind": "药物",
+      "title": "Tremfya（guselkumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761061"
+    },
+    {
+      "date": "2018-02-14",
+      "kind": "药物",
+      "title": "Erleada（apalutamide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210951"
+    },
+    {
+      "date": "2019-04-12",
+      "kind": "药物",
+      "title": "Balversa（erdafitinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212018"
+    },
+    {
+      "date": "2021-05-21",
+      "kind": "药物",
+      "title": "Rybrevant（amivantamab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761210"
+    },
+    {
+      "date": "2022-10-25",
+      "kind": "药物",
+      "title": "Tecvayli（teclistamab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761291"
+    },
+    {
+      "date": "2023-08-09",
+      "kind": "药物",
+      "title": "Talvey（talquetamab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761342"
+    },
+    {
+      "date": "2024-08-19",
+      "kind": "药物",
+      "title": "Lazcluze（lazertinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219008"
+    },
+    {
+      "date": "2025-04",
+      "kind": "药物",
+      "title": "FcRn抑制剂获批治疗重症肌无力",
+      "url": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+    },
+    {
+      "date": "2025-04-29",
+      "kind": "药物",
+      "title": "Imaavy（nipocalimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761430"
+    },
+    {
+      "date": "2026-03-17",
+      "kind": "药物",
+      "title": "Icotyde（icotrokinra）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220149"
+    },
+    {
+      "date": "2026-08-24",
+      "kind": "药物",
+      "title": "FcRn抑制剂获批治疗溶血性贫血",
+      "url": "https://www.jnj.com/media-center/press-releases/fda-approves-imaavy-nipocalimab-aahu-as-first-ever-treatment-for-warm-autoimmune-hemolytic-anemia-waiha-representing-a-landmark-advancement-for-patients"
+    }
+  ],
+  "roche": [
+    {
+      "date": "1896-10-01",
+      "kind": "公司",
+      "title": "在巴塞尔成立",
+      "url": "https://www.roche.com/about/history"
+    },
+    {
+      "date": "1990",
+      "kind": "合作",
+      "title": "购入基因泰克六成股份",
+      "url": "https://www.roche.com/about/history"
+    },
+    {
+      "date": "2009",
+      "kind": "合作",
+      "title": "完成收购基因泰克剩余股份",
+      "url": "https://www.roche.com/about/history"
+    },
+    {
+      "date": "2010-01-08",
+      "kind": "药物",
+      "title": "Actemra（tocilizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125276"
+    },
+    {
+      "date": "2011-08-17",
+      "kind": "药物",
+      "title": "Zelboraf（vemurafenib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202429"
+    },
+    {
+      "date": "2012-01-30",
+      "kind": "药物",
+      "title": "Erivedge（vismodegib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203388"
+    },
+    {
+      "date": "2012-06-08",
+      "kind": "药物",
+      "title": "Perjeta（pertuzumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125409"
+    },
+    {
+      "date": "2013-02-22",
+      "kind": "药物",
+      "title": "Kadcyla（ado-trastuzumab emtansine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125427"
+    },
+    {
+      "date": "2013-11-01",
+      "kind": "药物",
+      "title": "Gazyva（obinutuzumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486"
+    },
+    {
+      "date": "2015-11-10",
+      "kind": "药物",
+      "title": "Cotellic（cobimetinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206192"
+    },
+    {
+      "date": "2015-12-11",
+      "kind": "药物",
+      "title": "Alecensa（alectinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208434"
+    },
+    {
+      "date": "2016-05-18",
+      "kind": "药物",
+      "title": "Tecentriq（atezolizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761034"
+    },
+    {
+      "date": "2017-03-28",
+      "kind": "药物",
+      "title": "Ocrevus（ocrelizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761053"
+    },
+    {
+      "date": "2017-03-29",
+      "kind": "药物",
+      "title": "CD20抗体获批治疗多发性硬化",
+      "url": "https://www.roche.com/media/releases/med-cor-2017-03-29"
+    },
+    {
+      "date": "2017-11-16",
+      "kind": "药物",
+      "title": "Hemlibra（emicizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761083"
+    },
+    {
+      "date": "2018-10-24",
+      "kind": "药物",
+      "title": "Xofluza（baloxavir marboxil）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210854"
+    },
+    {
+      "date": "2019-06-10",
+      "kind": "药物",
+      "title": "Polivy（polatuzumab vedotin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761121"
+    },
+    {
+      "date": "2019-08-15",
+      "kind": "药物",
+      "title": "Rozlytrek（entrectinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212725"
+    },
+    {
+      "date": "2020-08-07",
+      "kind": "药物",
+      "title": "Evrysdi（risdiplam）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213535"
+    },
+    {
+      "date": "2020-08-14",
+      "kind": "药物",
+      "title": "Enspryng（satralizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761149"
+    },
+    {
+      "date": "2022-01-28",
+      "kind": "药物",
+      "title": "Vabysmo（faricimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761235"
+    },
+    {
+      "date": "2022-12-22",
+      "kind": "药物",
+      "title": "Lunsumio Velo（mosunetuzumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761263"
+    },
+    {
+      "date": "2023-06-15",
+      "kind": "药物",
+      "title": "Columvi（glofitamab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761309"
+    },
+    {
+      "date": "2024-06-20",
+      "kind": "药物",
+      "title": "Piasky（crovalimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761388"
+    },
+    {
+      "date": "2024-10-10",
+      "kind": "药物",
+      "title": "Itovebi（inavolisib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219249"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "药物",
+      "title": "Wilserdly（giredestrant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220791"
+    }
+  ],
+  "novartis": [
+    {
+      "date": "1996-12-20",
+      "kind": "合作",
+      "title": "两家前身公司完成合并",
+      "url": "https://www.novartis.com/sites/novartis_com/files/novartis-20-f-2007.pdf"
+    },
+    {
+      "date": "2001-05-10",
+      "kind": "药物",
+      "title": "伊马替尼获批治疗慢性髓性白血病",
+      "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=140100"
+    },
+    {
+      "date": "2010-09-21",
+      "kind": "药物",
+      "title": "Gilenya（fingolimod）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022527"
+    },
+    {
+      "date": "2011-07-01",
+      "kind": "药物",
+      "title": "Arcapta Neohaler（indacaterol）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022383"
+    },
+    {
+      "date": "2013-05-29",
+      "kind": "药物",
+      "title": "Mekinist（trametinib dimethyl sulfoxide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204114"
+    },
+    {
+      "date": "2013-05-29",
+      "kind": "药物",
+      "title": "Tafinlar（dabrafenib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202806"
+    },
+    {
+      "date": "2014-04-29",
+      "kind": "药物",
+      "title": "Zykadia（ceritinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205755"
+    },
+    {
+      "date": "2015-01-21",
+      "kind": "药物",
+      "title": "Cosentyx（secukinumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125504"
+    },
+    {
+      "date": "2015-07-07",
+      "kind": "药物",
+      "title": "Entresto（sacubitril + valsartan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207620"
+    },
+    {
+      "date": "2016-06-01",
+      "kind": "药物",
+      "title": "Netspot（gallium dotatate ga-68）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208547"
+    },
+    {
+      "date": "2017-03-13",
+      "kind": "药物",
+      "title": "Kisqali（ribociclib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209092"
+    },
+    {
+      "date": "2017-04-28",
+      "kind": "药物",
+      "title": "Rydapt（midostaurin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207997"
+    },
+    {
+      "date": "2017-08-30",
+      "kind": "药物",
+      "title": "首个CAR-T疗法获批治疗白血病",
+      "url": "https://www.novartis.com/news/media-releases/novartis-receives-first-ever-fda-approval-car-t-cell-therapy-kymriahtm-ctl019-children-and-young-adults-b-cell-all-refractory-or-has-relapsed-least-twice"
+    },
+    {
+      "date": "2019-02-13",
+      "kind": "药物",
+      "title": "Egaten（triclabendazole）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208711"
+    },
+    {
+      "date": "2019-03-26",
+      "kind": "药物",
+      "title": "Mayzent（siponimod）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209884"
+    },
+    {
+      "date": "2019-05-24",
+      "kind": "药物",
+      "title": "脊髓性肌萎缩基因疗法获批",
+      "url": "https://www.novartis.com/us-en/news/media-releases/avexis-receives-fda-approval-zolgensma-first-and-only-gene-therapy-pediatric-patients-spinal-muscular-atrophy-sma"
+    },
+    {
+      "date": "2019-10-07",
+      "kind": "药物",
+      "title": "Beovu（brolucizumab-dbll）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761125"
+    },
+    {
+      "date": "2019-11-15",
+      "kind": "药物",
+      "title": "Adakveo（crizanlizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761128"
+    },
+    {
+      "date": "2020-05-06",
+      "kind": "药物",
+      "title": "Tabrecta（capmatinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213591"
+    },
+    {
+      "date": "2021-10-29",
+      "kind": "药物",
+      "title": "Scemblix（asciminib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215358"
+    },
+    {
+      "date": "2021-12-22",
+      "kind": "药物",
+      "title": "Leqvio（inclisiran）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214012"
+    },
+    {
+      "date": "2022-03-23",
+      "kind": "药物",
+      "title": "Pluvicto（lutetium lu-177 vipivotide tetraxetan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215833"
+    },
+    {
+      "date": "2023-12-05",
+      "kind": "药物",
+      "title": "Fabhalta（iptacopan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218276"
+    },
+    {
+      "date": "2025-04-02",
+      "kind": "药物",
+      "title": "Vanrafia（atrasentan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219208"
+    },
+    {
+      "date": "2025-09-30",
+      "kind": "药物",
+      "title": "Rhapsido（remibrutinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218436"
+    }
+  ],
+  "astrazeneca": [
+    {
+      "date": "1999-04-06",
+      "kind": "公司",
+      "title": "两家前身公司合并后成立",
+      "url": "https://www.astrazeneca.com/investor-relations/faqs.html"
+    },
+    {
+      "date": "2011-02-28",
+      "kind": "药物",
+      "title": "Daliresp（roflumilast）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022522"
+    },
+    {
+      "date": "2011-07-20",
+      "kind": "药物",
+      "title": "Brilinta（ticagrelor）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022433"
+    },
+    {
+      "date": "2014-01-08",
+      "kind": "药物",
+      "title": "Farxiga（dapagliflozin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202293"
+    },
+    {
+      "date": "2014-12-19",
+      "kind": "药物",
+      "title": "Lynparza（olaparib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206162"
+    },
+    {
+      "date": "2015-10-23",
+      "kind": "药物",
+      "title": "Strensiq（asfotase alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125513"
+    },
+    {
+      "date": "2015-11-13",
+      "kind": "药物",
+      "title": "奥希替尼获批治疗EGFR突变肺癌",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2015/TAGRISSO-AZD9291-approved-by-the-US-FDA-for-patients-with-EGFR-T790M-mutation-positive-metastatic-non-small-cell-lung-cancer-13112015.html"
+    },
+    {
+      "date": "2015-12-08",
+      "kind": "药物",
+      "title": "Kanuma（sebelipase alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125561"
+    },
+    {
+      "date": "2017-05-01",
+      "kind": "药物",
+      "title": "Imfinzi（durvalumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761069"
+    },
+    {
+      "date": "2017-10-31",
+      "kind": "药物",
+      "title": "Calquence（acalabrutinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210259"
+    },
+    {
+      "date": "2017-11-14",
+      "kind": "药物",
+      "title": "Fasenra（benralizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761070"
+    },
+    {
+      "date": "2018-05-18",
+      "kind": "药物",
+      "title": "Lokelma（zirconium cyclosilicate）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207078"
+    },
+    {
+      "date": "2018-12-21",
+      "kind": "药物",
+      "title": "Ultomiris（ravulizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761108"
+    },
+    {
+      "date": "2019-12-20",
+      "kind": "药物",
+      "title": "德曲妥珠单抗获批治疗乳腺癌",
+      "url": "https://daiichisankyo.us/press-releases/-/article/enhertu"
+    },
+    {
+      "date": "2020-04-10",
+      "kind": "药物",
+      "title": "Koselugo（selumetinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213756"
+    },
+    {
+      "date": "2021-07-21",
+      "kind": "合作",
+      "title": "完成收购罕见病公司",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/acquisition-of-alexion-completed.html"
+    },
+    {
+      "date": "2021-07-30",
+      "kind": "药物",
+      "title": "Saphnelo（anifrolumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761123"
+    },
+    {
+      "date": "2021-12-17",
+      "kind": "药物",
+      "title": "Tezspire（tezepelumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761224"
+    },
+    {
+      "date": "2022-10-21",
+      "kind": "药物",
+      "title": "Imjudo（tremelimumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761289"
+    },
+    {
+      "date": "2023-07-17",
+      "kind": "药物",
+      "title": "Beyfortus（nirsevimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761328"
+    },
+    {
+      "date": "2023-11-16",
+      "kind": "药物",
+      "title": "Truqap（capivasertib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218197"
+    },
+    {
+      "date": "2023-12-21",
+      "kind": "药物",
+      "title": "Wainua (Autoinjector)（eplontersen）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217388"
+    },
+    {
+      "date": "2024-03-29",
+      "kind": "药物",
+      "title": "Voydeya（danicopan）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218037"
+    },
+    {
+      "date": "2026-05-15",
+      "kind": "药物",
+      "title": "Baxfendy（baxdrostat）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219878"
+    },
+    {
+      "date": "2026-09-04",
+      "kind": "药物",
+      "title": "Etcamah（camizestrant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220359"
+    },
+    {
+      "date": "2026-11-13",
+      "kind": "药物",
+      "title": "Klygefa（gefurulimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488"
+    }
+  ],
+  "sanofi": [
+    {
+      "date": "1973",
+      "kind": "公司",
+      "title": "前身公司成立",
+      "url": "https://web.archive.org/web/20120702185657/http://en.sanofi.com/our_company/history/history.aspx"
+    },
+    {
+      "date": "2004-12-31",
+      "kind": "合作",
+      "title": "完成收购安万特",
+      "url": "https://web.archive.org/web/20120702185657/http://en.sanofi.com/our_company/history/history.aspx"
+    },
+    {
+      "date": "2010-05-24",
+      "kind": "药物",
+      "title": "Lumizyme（alglucosidase alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125291"
+    },
+    {
+      "date": "2011-04-08",
+      "kind": "合作",
+      "title": "完成收购健赞",
+      "url": "https://www.prnewswire.com/news-releases/sanofi-aventis-completes-acquisition-of-genzyme-corporation-119496769.html"
+    },
+    {
+      "date": "2012-08-03",
+      "kind": "药物",
+      "title": "Zaltrap（ziv-aflibercept）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125418"
+    },
+    {
+      "date": "2012-09-12",
+      "kind": "药物",
+      "title": "Aubagio（teriflunomide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202992"
+    },
+    {
+      "date": "2014-08-19",
+      "kind": "药物",
+      "title": "Cerdelga（eliglustat）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205494"
+    },
+    {
+      "date": "2016-07-27",
+      "kind": "药物",
+      "title": "Adlyxin（lixisenatide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208471"
+    },
+    {
+      "date": "2017-03-28",
+      "kind": "药物",
+      "title": "度普利尤单抗获批治疗特应性皮炎",
+      "url": "https://www.sanofi.com/assets/dotcom/content-app/events/investor-presentation/2017/Dupixent_FDA_Approval_Investor_call_FINAL.pdf"
+    },
+    {
+      "date": "2020-03-02",
+      "kind": "药物",
+      "title": "Sarclisa（isatuximab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761113"
+    },
+    {
+      "date": "2021-07-16",
+      "kind": "药物",
+      "title": "Fexinidazole在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214429"
+    },
+    {
+      "date": "2021-08-06",
+      "kind": "药物",
+      "title": "Nexviazyme（avalglucosidase alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761194"
+    },
+    {
+      "date": "2022-08-31",
+      "kind": "药物",
+      "title": "Xenpozyme（olipudase alfa）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761261"
+    },
+    {
+      "date": "2025-03-28",
+      "kind": "药物",
+      "title": "Qfitlia（fitusiran）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219019"
+    },
+    {
+      "date": "2025-06-20",
+      "kind": "药物",
+      "title": "度普利尤单抗获批治疗大疱性类天疱疮",
+      "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2025/2025-06-20-05-00-00-3102518-en.pdf"
+    },
+    {
+      "date": "2025-08-29",
+      "kind": "药物",
+      "title": "Wayrilz（rilzabrutinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219685"
+    },
+    {
+      "date": "2025-12-23",
+      "kind": "药物",
+      "title": "BTK抑制剂获欧盟批准治疗ITP",
+      "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2025/2025-12-23-14-06-58-3209943-en.pdf"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "药物",
+      "title": "Infilbray（venglustat）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221144"
+    }
+  ],
+  "gsk": [
+    {
+      "date": "2011-06-10",
+      "kind": "药物",
+      "title": "Potiga（ezogabine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022345"
+    },
+    {
+      "date": "2013-05-10",
+      "kind": "药物",
+      "title": "Breo Ellipta（fluticasone furoate + vilanterol trifenatate）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204275"
+    },
+    {
+      "date": "2013-12-18",
+      "kind": "药物",
+      "title": "Anoro Ellipta（umeclidinium bromide + vilanterol trifenatate）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203975"
+    },
+    {
+      "date": "2014-04-15",
+      "kind": "药物",
+      "title": "Tanzeum（albiglutide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125431"
+    },
+    {
+      "date": "2015-11-04",
+      "kind": "药物",
+      "title": "Nucala（mepolizumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125526"
+    },
+    {
+      "date": "2017-03-27",
+      "kind": "药物",
+      "title": "Zejula（niraparib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208447"
+    },
+    {
+      "date": "2017-10-20",
+      "kind": "药物",
+      "title": "重组带状疱疹疫苗获批",
+      "url": "https://www.prnewswire.com/news-releases/shingrix-approved-in-the-us-for-prevention-of-shingles-in-adults-aged-50-and-over-300540796.html"
+    },
+    {
+      "date": "2018-07-20",
+      "kind": "药物",
+      "title": "Krintafel（tafenoquine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210795"
+    },
+    {
+      "date": "2021-04-22",
+      "kind": "药物",
+      "title": "Jemperli（dostarlimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761174"
+    },
+    {
+      "date": "2021-06-01",
+      "kind": "药物",
+      "title": "Brexafemme（ibrexafungerp）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214900"
+    },
+    {
+      "date": "2023-02-01",
+      "kind": "药物",
+      "title": "Jesduvroq（daprodustat）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216951"
+    },
+    {
+      "date": "2023-05-03",
+      "kind": "药物",
+      "title": "全球首个老年人RSV疫苗获批",
+      "url": "https://jp.gsk.com/ja-jp/news/press-releases/20230509-us-fda-approves-gsks-arexvy-the-worlds-first-respiratory-syncytial-virus-rsv-vaccine-for-older-adults/"
+    },
+    {
+      "date": "2023-09-15",
+      "kind": "药物",
+      "title": "Ojjaara（momelotinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216873"
+    },
+    {
+      "date": "2025-03-25",
+      "kind": "药物",
+      "title": "Blujepa（gepotidacin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218230"
+    },
+    {
+      "date": "2025-12-16",
+      "kind": "药物",
+      "title": "Exdensur（depemokimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761458"
+    },
+    {
+      "date": "2026-06-17",
+      "kind": "药物",
+      "title": "Utebzi（tebipenem pivoxil）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215960"
+    },
+    {
+      "date": "2026-10-20",
+      "kind": "药物",
+      "title": "Hibsago（bepirovirsen）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221276"
+    }
+  ],
+  "bms": [
+    {
+      "date": "1989-10-04",
+      "kind": "合作",
+      "title": "两家前身公司完成合并",
+      "url": "https://investors.bms.com/iframes/stock-split-history/default.aspx"
+    },
+    {
+      "date": "2011-03-25",
+      "kind": "药物",
+      "title": "Yervoy（ipilimumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125377"
+    },
+    {
+      "date": "2011-06-15",
+      "kind": "药物",
+      "title": "Nulojix（belatacept）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125288"
+    },
+    {
+      "date": "2012-12-28",
+      "kind": "药物",
+      "title": "Eliquis（apixaban）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202155"
+    },
+    {
+      "date": "2013-02-08",
+      "kind": "药物",
+      "title": "Pomalyst（pomalidomide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204026"
+    },
+    {
+      "date": "2014-12-22",
+      "kind": "药物",
+      "title": "纳武利尤单抗获批治疗黑色素瘤",
+      "url": "https://wayback.archive-it.org/7993/20170111160834/http://www.fda.gov/NewsEvents/Newsroom/PressAnnouncements/ucm427716.htm"
+    },
+    {
+      "date": "2015-07-24",
+      "kind": "药物",
+      "title": "Daklinza（daclatasvir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206843"
+    },
+    {
+      "date": "2015-11-30",
+      "kind": "药物",
+      "title": "Empliciti（elotuzumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761035"
+    },
+    {
+      "date": "2017-08-01",
+      "kind": "药物",
+      "title": "Idhifa（enasidenib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209606"
+    },
+    {
+      "date": "2019-08-16",
+      "kind": "药物",
+      "title": "Inrebic（fedratinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212327"
+    },
+    {
+      "date": "2019-11-08",
+      "kind": "药物",
+      "title": "Reblozyl（luspatercept）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761136"
+    },
+    {
+      "date": "2019-11-20",
+      "kind": "合作",
+      "title": "完成收购Celgene",
+      "url": "https://news.bms.com/press-release/corporatefinancial-news/bristol-myers-squibb-company-announces-final-results-exchange-"
+    },
+    {
+      "date": "2020-03-25",
+      "kind": "药物",
+      "title": "Zeposia（ozanimod）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209899"
+    },
+    {
+      "date": "2022-03-18",
+      "kind": "药物",
+      "title": "Opdualag（nivolumab + relatlimab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761234"
+    },
+    {
+      "date": "2022-04-28",
+      "kind": "药物",
+      "title": "Camzyos（mavacamten）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214998"
+    },
+    {
+      "date": "2022-09-09",
+      "kind": "药物",
+      "title": "Sotyktu（deucravacitinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214958"
+    },
+    {
+      "date": "2022-12-12",
+      "kind": "药物",
+      "title": "Krazati（adagrasib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216340"
+    },
+    {
+      "date": "2023-11-15",
+      "kind": "药物",
+      "title": "Augtyro（repotrectinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218213"
+    },
+    {
+      "date": "2024-09-26",
+      "kind": "药物",
+      "title": "毒蕈碱激动剂获批治疗精神分裂症",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/216158Orig1s000Approv.pdf"
+    },
+    {
+      "date": "2026-08-13",
+      "kind": "药物",
+      "title": "Zenbexus（iberdomide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221075"
+    }
+  ],
+  "abbvie": [
+    {
+      "date": "2010-07-28",
+      "kind": "药物",
+      "title": "Lastacaft（alcaftadine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022134"
+    },
+    {
+      "date": "2010-10-29",
+      "kind": "药物",
+      "title": "Teflaro（ceftaroline fosamil）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=200327"
+    },
+    {
+      "date": "2011-01-21",
+      "kind": "药物",
+      "title": "Viibryd（vilazodone）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022567"
+    },
+    {
+      "date": "2012-08-30",
+      "kind": "药物",
+      "title": "Linzess（linaclotide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202811"
+    },
+    {
+      "date": "2013-01-01",
+      "kind": "公司",
+      "title": "从雅培分拆并独立",
+      "url": "https://www.sec.gov/Archives/edgar/data/1551152/000110465913062262/R10.htm"
+    },
+    {
+      "date": "2014-05-23",
+      "kind": "药物",
+      "title": "Dalvance（dalbavancin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021883"
+    },
+    {
+      "date": "2014-12-19",
+      "kind": "药物",
+      "title": "Viekira Pak (Copackaged)（dasabuvir + ombitasvir, paritaprevir, ritonavir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206619"
+    },
+    {
+      "date": "2015-02-25",
+      "kind": "药物",
+      "title": "Avycaz（avibactam + ceftazidime）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206494"
+    },
+    {
+      "date": "2015-04-29",
+      "kind": "药物",
+      "title": "Kybella（deoxycholic acid）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206333"
+    },
+    {
+      "date": "2015-05-27",
+      "kind": "药物",
+      "title": "Viberzi（eluxadoline）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206940"
+    },
+    {
+      "date": "2015-09-17",
+      "kind": "药物",
+      "title": "Vraylar（cariprazine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204370"
+    },
+    {
+      "date": "2016-04-11",
+      "kind": "药物",
+      "title": "Venclexta（venetoclax）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208573"
+    },
+    {
+      "date": "2017-08-03",
+      "kind": "药物",
+      "title": "Mavyret（glecaprevir + pibrentasvir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209394"
+    },
+    {
+      "date": "2018-07-23",
+      "kind": "药物",
+      "title": "Orilissa（elagolix）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210450"
+    },
+    {
+      "date": "2019-04-23",
+      "kind": "药物",
+      "title": "IL-23抑制剂获批治疗银屑病",
+      "url": "https://news.abbvie.com/2019-04-23-AbbVie-Expands-Immunology-Portfolio-in-the-U-S-with-FDA-Approval-of-SKYRIZI-TM-risankizumab-rzaa-for-Moderate-to-Severe-Plaque-Psoriasis"
+    },
+    {
+      "date": "2019-08-16",
+      "kind": "药物",
+      "title": "乌帕替尼获批治疗类风湿关节炎",
+      "url": "https://news.abbvie.com/2019-08-16-AbbVie-Receives-FDA-Approval-of-RINVOQ-TM-upadacitinib-an-Oral-JAK-Inhibitor-For-The-Treatment-of-Moderate-to-Severe-Rheumatoid-Arthritis"
+    },
+    {
+      "date": "2019-12-23",
+      "kind": "药物",
+      "title": "Ubrelvy（ubrogepant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211765"
+    },
+    {
+      "date": "2021-09-28",
+      "kind": "药物",
+      "title": "Qulipta（atogepant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215206"
+    },
+    {
+      "date": "2025-05-14",
+      "kind": "药物",
+      "title": "Emrelis（telisotuzumab vedotin）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761384"
+    },
+    {
+      "date": "2026-05-27",
+      "kind": "药物",
+      "title": "Decnupaz（pivekimab sunirine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761460"
+    },
+    {
+      "date": "2026-09-25",
+      "kind": "药物",
+      "title": "Juvmo（tavapadon）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220415"
+    }
+  ],
+  "amgen": [
+    {
+      "date": "1980-04-08",
+      "kind": "公司",
+      "title": "在加州千橡市成立",
+      "url": "https://www.amgen.com/about/amgen-history"
+    },
+    {
+      "date": "1989-06-01",
+      "kind": "药物",
+      "title": "依泊汀α获批上市",
+      "url": "https://www.amgen.com/about/amgen-history"
+    },
+    {
+      "date": "2010-06-01",
+      "kind": "药物",
+      "title": "Prolia（denosumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125320"
+    },
+    {
+      "date": "2014-03-21",
+      "kind": "药物",
+      "title": "Otezla（apremilast）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205437"
+    },
+    {
+      "date": "2014-12-03",
+      "kind": "药物",
+      "title": "Blincyto（blinatumomab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125557"
+    },
+    {
+      "date": "2015-04-15",
+      "kind": "药物",
+      "title": "Corlanor（ivabradine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206143"
+    },
+    {
+      "date": "2015-08-27",
+      "kind": "药物",
+      "title": "Repatha（evolocumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125522"
+    },
+    {
+      "date": "2018-05-17",
+      "kind": "药物",
+      "title": "Aimovig（erenumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761077"
+    },
+    {
+      "date": "2019-04-09",
+      "kind": "药物",
+      "title": "Evenity（romosozumab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761062"
+    },
+    {
+      "date": "2021-05-28",
+      "kind": "药物",
+      "title": "首个KRAS抑制剂获批治疗肺癌",
+      "url": "https://web.archive.org/web/20210528171655/https://www.fda.gov/news-events/press-announcements/fda-approves-first-targeted-therapy-lung-cancer-mutation-previously-considered-resistant-drug"
+    },
+    {
+      "date": "2024-05-16",
+      "kind": "药物",
+      "title": "Imdelltra（tarlatamab）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761344"
+    }
+  ],
+  "bayer": [
+    {
+      "date": "1863-08-01",
+      "kind": "公司",
+      "title": "在巴门成立",
+      "url": "https://www.bayer.com/en/about-us/history/history-timeline"
+    },
+    {
+      "date": "1899",
+      "kind": "药物",
+      "title": "阿司匹林粉剂上市",
+      "url": "https://www.bayer.com/en/about-us/history/history-timeline"
+    },
+    {
+      "date": "2010-05-06",
+      "kind": "药物",
+      "title": "Natazia（dienogest + estradiol valerate）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022252"
+    },
+    {
+      "date": "2011-03-14",
+      "kind": "药物",
+      "title": "Gadavist（gadobutrol）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=201277"
+    },
+    {
+      "date": "2011-07",
+      "kind": "药物",
+      "title": "利伐沙班在美国获批预防血栓",
+      "url": "https://www.bayer.com/sites/default/files/2020-04/ab-q3-2011.pdf"
+    },
+    {
+      "date": "2012-09-27",
+      "kind": "药物",
+      "title": "Stivarga（regorafenib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203085"
+    },
+    {
+      "date": "2013-05-15",
+      "kind": "药物",
+      "title": "Xofigo（radium ra-223 dichloride）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203971"
+    },
+    {
+      "date": "2013-10-08",
+      "kind": "药物",
+      "title": "Adempas（riociguat）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204819"
+    },
+    {
+      "date": "2017-09-14",
+      "kind": "药物",
+      "title": "Aliqopa（copanlisib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209936"
+    },
+    {
+      "date": "2018",
+      "kind": "合作",
+      "title": "完成收购孟山都",
+      "url": "https://www.bayer.com/en/switzerland/about-us/company-history"
+    },
+    {
+      "date": "2018-11-26",
+      "kind": "药物",
+      "title": "Vitrakvi（larotrectinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210861"
+    },
+    {
+      "date": "2019-07-30",
+      "kind": "药物",
+      "title": "Nubeqa（darolutamide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212099"
+    },
+    {
+      "date": "2020-08-06",
+      "kind": "药物",
+      "title": "Lampit（nifurtimox）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213464"
+    },
+    {
+      "date": "2021-07-09",
+      "kind": "药物",
+      "title": "Kerendia（finerenone）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215341"
+    },
+    {
+      "date": "2025-10-24",
+      "kind": "药物",
+      "title": "Lynkuet（elinzanetant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219469"
+    },
+    {
+      "date": "2025-11-19",
+      "kind": "药物",
+      "title": "Hyrnuo（sevabertinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219972"
+    },
+    {
+      "date": "2026-06-12",
+      "kind": "药物",
+      "title": "Ambelvist（gadoquatrane）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219627"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "药物",
+      "title": "Sunharbo（asundexian）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221291"
+    }
+  ],
+  "takeda": [
+    {
+      "date": "1781-06-12",
+      "kind": "公司",
+      "title": "公司创立",
+      "url": "https://www.takeda.com/about/our-company/"
+    },
+    {
+      "date": "2011-08-25",
+      "kind": "药物",
+      "title": "Firazyr（icatibant）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022150"
+    },
+    {
+      "date": "2012-03-27",
+      "kind": "药物",
+      "title": "Omontys（peginesatide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=202799"
+    },
+    {
+      "date": "2012-12-14",
+      "kind": "药物",
+      "title": "Iclusig（ponatinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203469"
+    },
+    {
+      "date": "2012-12-21",
+      "kind": "药物",
+      "title": "Gattex Kit（teduglutide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=203441"
+    },
+    {
+      "date": "2013-01-25",
+      "kind": "药物",
+      "title": "Nesina（alogliptin benzoate）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022271"
+    },
+    {
+      "date": "2013-09-30",
+      "kind": "药物",
+      "title": "Trintellix（vortioxetine）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204447"
+    },
+    {
+      "date": "2014-05-20",
+      "kind": "药物",
+      "title": "维得利珠单抗获批治疗肠病",
+      "url": "https://www.takeda.com/newsroom/newsreleases/2014/fda-approves-takedas-entyvio-vedolizumab-for-the-treatment-of-adults/"
+    },
+    {
+      "date": "2015-11-20",
+      "kind": "药物",
+      "title": "Ninlaro（ixazomib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208462"
+    },
+    {
+      "date": "2017-04-28",
+      "kind": "药物",
+      "title": "Alunbrig（brigatinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208772"
+    },
+    {
+      "date": "2018-12-14",
+      "kind": "药物",
+      "title": "Motegrity（prucalopride）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210166"
+    },
+    {
+      "date": "2019-01-08",
+      "kind": "合作",
+      "title": "完成收购夏尔",
+      "url": "https://www.takeda.com/newsroom/newsreleases/2019/takeda-completes-acquisition-of-shire-becoming-a-global-values-based-rd-driven-biopharmaceutical-leader/"
+    },
+    {
+      "date": "2021-09-15",
+      "kind": "药物",
+      "title": "Exkivity（mobocertinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215310"
+    },
+    {
+      "date": "2021-11-23",
+      "kind": "药物",
+      "title": "Livtencity（maribavir）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215596"
+    },
+    {
+      "date": "2023-11-08",
+      "kind": "药物",
+      "title": "Fruzaqla（fruquintinib）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217564"
+    },
+    {
+      "date": "2026-08-05",
+      "kind": "药物",
+      "title": "Orzeyful（oveporexton）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220860"
+    },
+    {
+      "date": "2026-08-28",
+      "kind": "药物",
+      "title": "Mimrylo（rusfertide）在美国获批",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220605"
+    }
+  ]
+}

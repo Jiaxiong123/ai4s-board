@@ -1,0 +1,708 @@
+{
+  "isomorphic": [
+    {
+      "date": "2021-11-01",
+      "kind": "公司",
+      "title": "作为Alphabet公司成立",
+      "url": "https://www.isomorphiclabs.com/articles/introducing-isomorphic-labs"
+    },
+    {
+      "date": "2024-01-07",
+      "kind": "合作",
+      "title": "与礼来、诺华启动药物发现合作",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-kicks-off-2024-with-two-pharmaceutical-collaborations"
+    },
+    {
+      "date": "2024-05-08",
+      "kind": "技术",
+      "title": "与DeepMind发布AlphaFold 3",
+      "url": "https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/"
+    },
+    {
+      "date": "2024-11-11",
+      "kind": "技术",
+      "title": "AlphaFold 3代码向学术界开放",
+      "url": "https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/"
+    },
+    {
+      "date": "2025-02-18",
+      "kind": "合作",
+      "title": "扩大与诺华合作，至多再加三项",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-novartis-collaboration-expansion"
+    },
+    {
+      "date": "2025-03-31",
+      "kind": "公司",
+      "title": "完成6亿美元首轮外部融资",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-600m-external-investment-round"
+    },
+    {
+      "date": "2026-01-20",
+      "kind": "合作",
+      "title": "与强生开展跨模态多靶点合作",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-enters-into-a-research-collaboration-with-johnson-johnson"
+    },
+    {
+      "date": "2026-05-12",
+      "kind": "公司",
+      "title": "完成21亿美元B轮融资",
+      "url": "https://www.isomorphiclabs.com/press/isomorphic-labs-funding"
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "公司",
+      "title": "完成50亿美元C轮融资",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "合作",
+      "title": "与默沙东达成药物设计合作",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-enters-into-a-research-collaboration-with-msd"
+    }
+  ],
+  "recursion": [
+    {
+      "date": "2013-11-05",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://www.recursion.com/our-story"
+    },
+    {
+      "date": "2018-07-10",
+      "kind": "药物",
+      "title": "首个IND获批，启动临床试验",
+      "url": "https://www.recursion.com/our-story"
+    },
+    {
+      "date": "2020-09-09",
+      "kind": "合作",
+      "title": "与拜耳合作开发纤维化药物",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/bayer-collaborates-recursion-strengthen-digital-drug-discovery"
+    },
+    {
+      "date": "2021-04-16",
+      "kind": "公司",
+      "title": "在纳斯达克开始交易",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-pharmaceuticals-announces-closing-initial-public"
+    },
+    {
+      "date": "2021-12-07",
+      "kind": "合作",
+      "title": "与罗氏、基因泰克合作发现药物",
+      "url": "https://www.prnewswire.com/news-releases/recursion-announces-transformational-collaboration-with-roche-and-genentech-in-neuroscience-and-oncology-advancing-novel-medicines-to-patients-using-machine-learning-and-high-content-screening-methods-at-scale-to-map-complex-biol-301438560.html"
+    },
+    {
+      "date": "2022-09-13",
+      "kind": "药物",
+      "title": "启动家族性息肉病二期试验",
+      "url": "https://www.recursion.com/our-story"
+    },
+    {
+      "date": "2023-05-08",
+      "kind": "合作",
+      "title": "签约收购Cyclica与Valence",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-enters-agreements-acquire-cyclica-and-valence-bolster"
+    },
+    {
+      "date": "2023-07-12",
+      "kind": "合作",
+      "title": "获英伟达5000万美元投资",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-announces-collaboration-and-50-million-investment"
+    },
+    {
+      "date": "2024-11-20",
+      "kind": "合作",
+      "title": "完成与Exscientia合并",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-and-exscientia-two-leaders-ai-drug-discovery-space"
+    },
+    {
+      "date": "2025-12-08",
+      "kind": "药物",
+      "title": "REC-4881二期降低息肉负荷",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/positive-phase-1b2-results-ongoing-rec-4881-tupelo-trial-0"
+    }
+  ],
+  "schrodinger": [
+    {
+      "date": "1990",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2024/Schrdinger-Highlights-Discovery-of-SGR-1505-Clinical-Stage-MALT1-Inhibitor-at-American-Chemical-Society-National-Meeting/default.aspx"
+    },
+    {
+      "date": "2020-01-08",
+      "kind": "合作",
+      "title": "与拜耳合作开发从头设计",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2020/Schrdinger-and-Bayer-Collaborate-to-Co-Develop-de-novo-Design-Technology-to-Accelerate-Drug-Discovery-01-08-2020/default.aspx"
+    },
+    {
+      "date": "2020-02-06",
+      "kind": "公司",
+      "title": "在纳斯达克开始交易",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2020/Schrdinger-Announces-Closing-of-Initial-Public-Offering-02-10-2020/default.aspx"
+    },
+    {
+      "date": "2022-10-06",
+      "kind": "合作",
+      "title": "与礼来合作设计小分子药物",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2022/Schrdinger-Hosts-Platform-Day-10-06-2022/default.aspx"
+    },
+    {
+      "date": "2024-03-20",
+      "kind": "药物",
+      "title": "披露SGR-1505已进入一期",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2024/Schrdinger-Highlights-Discovery-of-SGR-1505-Clinical-Stage-MALT1-Inhibitor-at-American-Chemical-Society-National-Meeting/default.aspx"
+    },
+    {
+      "date": "2025-06-12",
+      "kind": "药物",
+      "title": "SGR-1505一期见到肿瘤活性",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2025/Schrdinger-Reports-Encouraging-Initial-Phase-1-Clinical-Data-for-SGR-1505-at-EHA-Annual-Congress/default.aspx"
+    },
+    {
+      "date": "2025-06-27",
+      "kind": "药物",
+      "title": "SGR-1505获FDA快速通道",
+      "url": "https://www.nasdaq.com/press-release/schrodinger-receives-fast-track-designation-sgr-1505-treatment-relapsed-refractory"
+    },
+    {
+      "date": "2025-08-14",
+      "kind": "药物",
+      "title": "停止SGR-2921临床开发",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2025/Schrdinger-Announces-Discontinuation-of-SGR-2921-Program/default.aspx"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "合作",
+      "title": "收购ENPICOM补强生物药平台",
+      "url": "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Acquires-ENPICOM-to-Establish-End-to-End-Computational-Platform-for-Biologics-Discovery/default.aspx"
+    }
+  ],
+  "xaira": [
+    {
+      "date": "2024-04-23",
+      "kind": "公司",
+      "title": "成立并获逾10亿美元承诺资本",
+      "url": "https://www.biospace.com/xaira-therapeutics-launches-to-deliver-transformative-medicines-by-advancing-and-harnessing-ai-for-drug-discovery-and-development"
+    },
+    {
+      "date": "2025-06-17",
+      "kind": "技术",
+      "title": "公开最大规模扰动转录组集",
+      "url": "https://www.xaira.com/news/x-atlas-orion-xaira-therapeutics-unveils-largest-publicly-available-genome-wide-perturb-seq-dataset-to-power-next-generation-ai-for-biology"
+    },
+    {
+      "date": "2026-03-17",
+      "kind": "技术",
+      "title": "发布虚拟细胞模型X-Cell",
+      "url": "https://www.xaira.com/news/xaira-therapeutics-launches-x-cell-its-first-virtual-cell-model-trained-on-the-largest-ever-genome-wide-perturbation-dataset-x-atlas-pisces"
+    }
+  ],
+  "generate": [
+    {
+      "date": "2018",
+      "kind": "公司",
+      "title": "由Flagship创立",
+      "url": "https://generatebiomedicines.com/news-releases/generatebiomedicines-announces-multi-target-collaboration-with-novartis/"
+    },
+    {
+      "date": "2020",
+      "kind": "公司",
+      "title": "由Flagship正式推出",
+      "url": "https://generatebiomedicines.com/news-releases/series-c-financing-announcement/"
+    },
+    {
+      "date": "2023-09-14",
+      "kind": "公司",
+      "title": "完成2.73亿美元C轮融资",
+      "url": "https://generatebiomedicines.com/news-releases/series-c-financing-announcement/"
+    },
+    {
+      "date": "2023-11-15",
+      "kind": "技术",
+      "title": "Chroma论文发表于《自然》",
+      "url": "https://generatebiomedicines.com/news-releases/generatebiomedicines-announces-publication-of-its-chroma-model-in-nature/"
+    },
+    {
+      "date": "2024-09-24",
+      "kind": "合作",
+      "title": "与诺华合作发现蛋白药物",
+      "url": "https://generatebiomedicines.com/news-releases/generatebiomedicines-announces-multi-target-collaboration-with-novartis/"
+    },
+    {
+      "date": "2025-09-25",
+      "kind": "药物",
+      "title": "GB-0895一期显示长效活性",
+      "url": "https://generatebiomedicines.com/news-releases/generatebiomedicines-to-present-phase-1-results/"
+    },
+    {
+      "date": "2025-12-01",
+      "kind": "药物",
+      "title": "宣布拟启动GB-0895两项三期",
+      "url": "https://generatebiomedicines.com/news-releases/generatebiomedicines-to-initiate-global-phase-3-studies-of-gb-0895-a-long-acting-anti-tslp-antibody-for-severe-asthma-engineered-with-ai/"
+    },
+    {
+      "date": "2026-10-01",
+      "kind": "药物",
+      "title": "GB-5267卵巢癌试验首例给药",
+      "url": "https://generatebiomedicines.com/news-releases/roswell-park-generate-biomedicines-launch-exclusive-clinical-trial-of-armored-car-t-therapy-for-ovarian-cancer/"
+    },
+    {
+      "date": "2026-10-13",
+      "kind": "合作",
+      "title": "与Zealand合作开发代谢药",
+      "url": "https://generatebiomedicines.com/news-releases/generate-biomedicines-and-zealand-pharma-enter-collaboration-and-license-agreement-to-develop-protein-therapeutics-engineered-with-ai-for-metabolic-diseases/"
+    }
+  ],
+  "chai": [
+    {
+      "date": "2024-09-09",
+      "kind": "公司",
+      "title": "完成约3000万美元种子轮",
+      "url": "https://www.chaidiscovery.com/news/seed-announcement"
+    },
+    {
+      "date": "2024-09-09",
+      "kind": "技术",
+      "title": "开源发布结构模型Chai-1",
+      "url": "https://www.chaidiscovery.com/news/introducing-chai-1"
+    },
+    {
+      "date": "2025-06-30",
+      "kind": "技术",
+      "title": "发布抗体设计模型Chai-2",
+      "url": "https://www.chaidiscovery.com/news/introducing-chai-2"
+    },
+    {
+      "date": "2025-08-06",
+      "kind": "公司",
+      "title": "完成7000万美元A轮融资",
+      "url": "https://www.chaidiscovery.com/news/series-a-announcement"
+    },
+    {
+      "date": "2025-12-15",
+      "kind": "公司",
+      "title": "完成1.3亿美元B轮融资",
+      "url": "https://www.chaidiscovery.com/news/series-b"
+    }
+  ],
+  "evolutionaryscale": [
+    {
+      "date": "2024-06-25",
+      "kind": "技术",
+      "title": "发布蛋白质生成模型ESM3",
+      "url": "https://www.evolutionaryscale.ai/blog/esm3-release"
+    },
+    {
+      "date": "2024-06-25",
+      "kind": "公司",
+      "title": "完成1.42亿美元种子融资",
+      "url": "https://techcrunch.com/2024/06/25/evolutionaryscale-backed-by-amazon-and-nvidia-raises-142m-for-protein-generating-ai/"
+    },
+    {
+      "date": "2025-01",
+      "kind": "技术",
+      "title": "ESM3论文发表于《科学》",
+      "url": "https://www.evolutionaryscale.ai/blog/esm3-release"
+    }
+  ],
+  "absci": [
+    {
+      "date": "2011",
+      "kind": "公司",
+      "title": "以药物发现为目标起步",
+      "url": "https://www.absci.com/about-us/"
+    },
+    {
+      "date": "2021-07-22",
+      "kind": "公司",
+      "title": "在纳斯达克开始交易",
+      "url": "https://investors.absci.com/news-releases/news-release-details/absci-announces-closing-public-offering-and-full-exercise/"
+    },
+    {
+      "date": "2023-12-04",
+      "kind": "合作",
+      "title": "与阿斯利康合作设计肿瘤抗体",
+      "url": "https://investors.absci.com/news-releases/news-release-details/absci-announces-collaboration-astrazeneca-advance-ai-driven/"
+    },
+    {
+      "date": "2025-12-04",
+      "kind": "药物",
+      "title": "ABS-201一期开始给药",
+      "url": "https://investors.absci.com/node/10086/pdf"
+    }
+  ],
+  "iambic": [
+    {
+      "date": "2019-10",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://www.iambic.ai/about"
+    },
+    {
+      "date": "2026-06-22",
+      "kind": "合作",
+      "title": "与拜耳合作发现小分子",
+      "url": "https://www.iambic.ai/post/bayer-and-iambic-collab"
+    },
+    {
+      "date": "2026-09-21",
+      "kind": "技术",
+      "title": "发布药物模型Enchant v3",
+      "url": "https://www.iambic.ai/post/iambic-launches-enchant-v3---molecular-superintelligence-designed-to-advance-end-to-end-drug-discovery-development"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "药物",
+      "title": "提交IAM217的IND",
+      "url": "https://www.iambic.ai/post/iambic-submits-ind-for-a-potentially-brain-penetrant-kif18a-inhibitor-iam217-its-second-wholly-owned-ai-discovered-candidate"
+    },
+    {
+      "date": "2026-10-14",
+      "kind": "公司",
+      "title": "IPO定价每股16美元",
+      "url": "https://ir.iambic.ai/news-releases/news-release-details/iambic-announces-pricing-initial-public-offering"
+    }
+  ],
+  "insitro": [
+    {
+      "date": "2020-10-28",
+      "kind": "合作",
+      "title": "与百时美施贵宝合作攻ALS",
+      "url": "https://www.insitro.com/news/insitro-announces-five-year-discovery-collaboration-with-bristol-myers-squibb-to-discover-and-develop-novel-treatments-for-amyotrophic-lateral-sclerosis-and-frontotemporal-dementia-2/"
+    },
+    {
+      "date": "2025-09-09",
+      "kind": "合作",
+      "title": "与礼来合作训练小分子模型",
+      "url": "https://www.insitro.com/news/insitro-partners-with-lilly-to-build-first-in-kind-machine-learning-models-to-advance-small-molecule-drug-discovery/"
+    },
+    {
+      "date": "2025-10-14",
+      "kind": "合作",
+      "title": "延长与BMS的ALS药物合作",
+      "url": "https://www.insitro.com/news/insitro-extends-research-collaboration-with-bristol-myers-squibb-leveraging-insitros-chemml-discovery-platform/"
+    }
+  ],
+  "lila": [
+    {
+      "date": "2023",
+      "kind": "公司",
+      "title": "在Flagship实验室创立",
+      "url": "https://www.flagshippioneering.com/news/press-release/flagship-pioneering-unveils-lila-sciences-to-build-superintelligence-in-science"
+    },
+    {
+      "date": "2025-03-10",
+      "kind": "公司",
+      "title": "公开亮相并获2亿美元种子资金",
+      "url": "https://www.flagshippioneering.com/news/press-release/flagship-pioneering-unveils-lila-sciences-to-build-superintelligence-in-science"
+    },
+    {
+      "date": "2025-09-15",
+      "kind": "公司",
+      "title": "A轮首关融资2.35亿美元",
+      "url": "https://www.lila.ai/news/series-a-235-million"
+    },
+    {
+      "date": "2025-10-15",
+      "kind": "公司",
+      "title": "A轮收官，累计融资5.5亿美元",
+      "url": "https://www.lila.ai/news/series-a-235-million"
+    }
+  ],
+  "google": [
+    {
+      "date": "2020-11-30",
+      "kind": "技术",
+      "title": "AlphaFold 2在CASP达到原子精度",
+      "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/"
+    },
+    {
+      "date": "2022-07",
+      "kind": "技术",
+      "title": "公布近乎全部已知蛋白结构",
+      "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/"
+    },
+    {
+      "date": "2023-09-19",
+      "kind": "技术",
+      "title": "发布AlphaMissense错义突变目录",
+      "url": "https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases/"
+    },
+    {
+      "date": "2024-05-08",
+      "kind": "技术",
+      "title": "发布AlphaFold 3并开放服务器",
+      "url": "https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/"
+    },
+    {
+      "date": "2024-09-05",
+      "kind": "技术",
+      "title": "发布蛋白结合设计系统AlphaProteo",
+      "url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/"
+    },
+    {
+      "date": "2024-11-11",
+      "kind": "技术",
+      "title": "向学术界开放AlphaFold 3代码",
+      "url": "https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/"
+    },
+    {
+      "date": "2025-06-25",
+      "kind": "技术",
+      "title": "发布基因组模型AlphaGenome",
+      "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/"
+    },
+    {
+      "date": "2026-01-28",
+      "kind": "技术",
+      "title": "AlphaGenome论文发表于《自然》",
+      "url": "https://www.nature.com/articles/s41586-025-10014-0"
+    },
+    {
+      "date": "2026-11-11",
+      "kind": "技术",
+      "title": "发布基因组模型AlphaGenome 2",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "技术",
+      "title": "发布细胞响应模型CellGemma",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+  ],
+  "nvidia": [
+    {
+      "date": "1993",
+      "kind": "公司",
+      "title": "公司成立",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-large-language-model-cloud-services-to-advance-ai-and-digital-biology"
+    },
+    {
+      "date": "1999",
+      "kind": "技术",
+      "title": "发明GPU",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-large-language-model-cloud-services-to-advance-ai-and-digital-biology"
+    },
+    {
+      "date": "2022-09-20",
+      "kind": "技术",
+      "title": "推出BioNeMo生物分子模型服务",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-large-language-model-cloud-services-to-advance-ai-and-digital-biology"
+    },
+    {
+      "date": "2023-07-12",
+      "kind": "合作",
+      "title": "投资Recursion并合作训练模型",
+      "url": "https://ir.recursion.com/news-releases/news-release-details/recursion-announces-collaboration-and-50-million-investment"
+    },
+    {
+      "date": "2023-11-21",
+      "kind": "合作",
+      "title": "与基因泰克合作加速药物发现",
+      "url": "https://blogs.nvidia.com/blog/genentech-drug-discovery-bionemo/"
+    },
+    {
+      "date": "2024-11-18",
+      "kind": "技术",
+      "title": "开源BioNeMo生物分子框架",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-opens-bionemo-to-scale-digital-biology-for-global-biopharma-and-scientific-industry"
+    }
+  ],
+  "openai": [
+    {
+      "date": "2015-12-11",
+      "kind": "公司",
+      "title": "以非营利研究机构成立",
+      "url": "https://openai.com/index/introducing-openai/"
+    },
+    {
+      "date": "2023-03-14",
+      "kind": "技术",
+      "title": "发布多模态模型GPT-4",
+      "url": "https://openai.com/index/gpt-4-research/"
+    },
+    {
+      "date": "2024-09-12",
+      "kind": "技术",
+      "title": "发布推理模型o1",
+      "url": "https://openai.com/index/learning-to-reason-with-llms/"
+    }
+  ],
+  "anthropic": [
+    {
+      "date": "2021",
+      "kind": "公司",
+      "title": "年初成立",
+      "url": "https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai"
+    },
+    {
+      "date": "2023-03-14",
+      "kind": "技术",
+      "title": "推出Claude助手",
+      "url": "https://www.anthropic.com/news/introducing-claude"
+    },
+    {
+      "date": "2023-07-11",
+      "kind": "技术",
+      "title": "发布Claude 2",
+      "url": "https://www.anthropic.com/news/claude-2"
+    },
+    {
+      "date": "2024-03-04",
+      "kind": "技术",
+      "title": "发布Claude 3模型系列",
+      "url": "https://www.anthropic.com/news/claude-3-family"
+    },
+    {
+      "date": "2024-06-21",
+      "kind": "技术",
+      "title": "发布Claude 3.5 Sonnet",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet"
+    },
+    {
+      "date": "2024-10-22",
+      "kind": "技术",
+      "title": "开放计算机操作能力测试",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    },
+    {
+      "date": "2024-11-25",
+      "kind": "技术",
+      "title": "开源MCP协议",
+      "url": "https://www.anthropic.com/news/model-context-protocol"
+    },
+    {
+      "date": "2025-02-24",
+      "kind": "技术",
+      "title": "发布Claude 3.7与Claude Code",
+      "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
+    },
+    {
+      "date": "2025-05-05",
+      "kind": "合作",
+      "title": "启动AI for Science资助计划",
+      "url": "https://www.anthropic.com/news/ai-for-science-program"
+    },
+    {
+      "date": "2025-05-22",
+      "kind": "技术",
+      "title": "发布Claude 4",
+      "url": "https://www.anthropic.com/news/claude-4"
+    },
+    {
+      "date": "2025-10-20",
+      "kind": "技术",
+      "title": "推出Claude生命科学版",
+      "url": "https://www.anthropic.com/news/claude-for-life-sciences"
+    },
+    {
+      "date": "2025-11-24",
+      "kind": "技术",
+      "title": "发布Claude Opus 4.5",
+      "url": "https://www.anthropic.com/news/claude-opus-4-5"
+    },
+    {
+      "date": "2026-02-05",
+      "kind": "技术",
+      "title": "发布Claude Opus 4.6",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6"
+    },
+    {
+      "date": "2026-04-16",
+      "kind": "技术",
+      "title": "发布Claude Opus 4.7",
+      "url": "https://www.anthropic.com/news/claude-opus-4-7"
+    },
+    {
+      "date": "2026-06-09",
+      "kind": "技术",
+      "title": "发布Claude Fable 5与Mythos 5",
+      "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+    },
+    {
+      "date": "2026-06-30",
+      "kind": "技术",
+      "title": "推出科研工作台Claude Science",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench"
+    },
+    {
+      "date": "2026-07-24",
+      "kind": "技术",
+      "title": "发布Claude Opus 5",
+      "url": "https://www.anthropic.com/news/claude-opus-5"
+    },
+    {
+      "date": "2026-09-22",
+      "kind": "技术",
+      "title": "发布Claude Opus 5.5",
+      "url": "https://www.anthropic.com/news/claude-opus-5-5"
+    },
+    {
+      "date": "2026-09-28",
+      "kind": "技术",
+      "title": "发布Claude Sonnet 5.5",
+      "url": "https://www.anthropic.com/news/claude-sonnet-5-5"
+    },
+    {
+      "date": "2026-10-07",
+      "kind": "技术",
+      "title": "发布Claude Haiku 5.5",
+      "url": "https://www.anthropic.com/news/claude-haiku-5-5"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "公司",
+      "title": "在纳斯达克开始交易",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    }
+  ],
+  "hugging-face": [
+    {
+      "date": "2020-11-19",
+      "kind": "技术",
+      "title": "发布Transformers 4候选版",
+      "url": "https://huggingface.co/blog/transformers-v5"
+    },
+    {
+      "date": "2022-07-12",
+      "kind": "技术",
+      "title": "发布开源多语模型BLOOM",
+      "url": "https://huggingface.co/blog/bloom"
+    },
+    {
+      "date": "2025-12-01",
+      "kind": "技术",
+      "title": "发布Transformers第5版",
+      "url": "https://huggingface.co/blog/transformers-v5"
+    }
+  ],
+  "arc": [
+    {
+      "date": "2021",
+      "kind": "公司",
+      "title": "成立并与三所大学合作",
+      "url": "https://arcinstitute.org/about"
+    },
+    {
+      "date": "2024-02-27",
+      "kind": "技术",
+      "title": "发布基因组基础模型Evo",
+      "url": "https://arcinstitute.org/news/evo"
+    },
+    {
+      "date": "2025-02-19",
+      "kind": "技术",
+      "title": "与英伟达发布DNA模型Evo 2",
+      "url": "https://arcinstitute.org/news/evo2"
+    },
+    {
+      "date": "2026-03-04",
+      "kind": "技术",
+      "title": "Evo 2论文发表于《自然》",
+      "url": "https://arcinstitute.org/news/evo-2-one-year-later"
+    }
+  ]
+}

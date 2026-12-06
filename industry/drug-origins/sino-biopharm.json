@@ -1,0 +1,724 @@
+{
+  "sino-biopharm": {
+    "tqb2868": {
+      "name": "TQB2868",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "公司公布一线转移性胰腺导管腺癌 2 期初步数据：入组 40 人，36 人可评估，客观缓解率 63.9%，疾病控制率 100%，6 个月无进展生存率 86%",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24940.html"
+        },
+        {
+          "date": "2025-06",
+          "text": "联合安罗替尼和化疗一线治疗转移性胰腺导管腺癌的 3 期获批",
+          "url": "https://www.cttq.com/news/579280.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "虞先濬"
+        },
+        {
+          "name": "施思"
+        }
+      ],
+      "basis": "公司称，全球还没有 PD-1/TGF-β 双功能融合蛋白获批。转移性胰腺癌一线目前主要靠化疗",
+      "sources": [
+        "https://www.sbpgroup.com/news-center/dynamic/24943.html"
+      ],
+      "brief": {
+        "intro": "PD-1/TGF-β融合蛋白，治转移性胰腺癌。",
+        "problem": "生存期很短",
+        "problemNote": "单用免疫或抗血管不够",
+        "what": "它是正大天晴自研的双功能融合蛋白。公司称，它阻断 PD-1/PD-L1，并中和肿瘤微环境里的 TGF-β。两条通路一起挡住，抗肿瘤免疫应答比只挡一条更强。",
+        "design": [
+          "做成同时阻断 PD-1、并中和 TGF-β 的双功能融合蛋白。"
+        ],
+        "innovation": "公司称，它是全球研发进度最快的 PD-1/TGF-β 双功能融合蛋白，并和安罗替尼、化疗组成免疫、靶向、化疗的联合方案。",
+        "summary": "单臂 2 期入组 40 名转移性胰腺导管腺癌患者，36 人可评估。客观缓解率 63.9%，疾病控制率 100%，6 个月无进展生存率 86%。中位无进展生存和总生存都还没到。没有对照。3 期正在做。",
+        "indication": "转移性胰腺导管腺癌",
+        "indications": [
+          {
+            "en": "metastatic pancreatic ductal adenocarcinoma",
+            "zh": "转移性胰腺导管腺癌"
+          }
+        ]
+      }
+    },
+    "tqa3605": {
+      "name": "TQA3605",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-01",
+          "text": "公司称 2 期达到主要终点。122 名经治低病毒血症患者加药 24 周后，各剂量组 HBV DNA 低于 20 IU/mL 的比例都接近 90%，优于单用核苷类药",
+          "url": "https://www.cttq.com/news/579366.htm"
+        },
+        {
+          "date": "2026-10",
+          "text": "CDE 纳入突破性治疗，用于慢性乙型肝炎低病毒血症。公司称 3 期已经启动",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/25105.html"
+        }
+      ],
+      "basis": "核苷类药能压低乙肝病毒，但仍有人停留在低病毒血症。核心蛋白变构调节剂是另一条抑制核衣壳组装的路",
+      "brief": {
+        "intro": "口服乙肝核心蛋白调节剂，治低病毒血症。",
+        "problem": "病毒仍在肝内复制",
+        "problemNote": "核苷类药清不干净",
+        "what": "它是口服的乙肝核心蛋白变构调节剂。公司称，它结合 HBcAg，阻断核衣壳形成，从而抑制病毒复制，并间接影响 cccDNA。它和核苷类药没有交叉耐药。",
+        "design": [
+          "做成口服小分子，靶向 HBcAg，要求能抑制多种基因型的乙肝病毒。"
+        ],
+        "innovation": "公司称，它针对的是核苷类药治疗后仍有低病毒血症的人，而不是直接追求表面抗原清除。",
+        "summary": "2 期纳入 122 名已经用核苷类药至少 12 个月、仍有低病毒血症的患者，在原治疗上加 TQA3605 或安慰剂。治疗 24 周后，各剂量组 HBV DNA 低于 20 IU/mL 的比例都接近 90%，优于单用核苷类药，p 小于 0.0001。不良事件大多是 1 到 2 级。3 期已启动。",
+        "indication": "慢性乙型肝炎低病毒血症",
+        "indications": [
+          {
+            "en": "chronic hepatitis B with low-level viremia",
+            "zh": "慢性乙型肝炎低病毒血症"
+          }
+        ]
+      }
+    },
+    "tqh2722": {
+      "name": "TQH2722",
+      "aliases": [
+        "BSI-045A"
+      ],
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2025-07",
+          "text": "健康人 1 期药代论文发表。单次剂量 46 人，多次剂量 20 人，没有严重或重度不良事件",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40221092/"
+        },
+        {
+          "date": "2026-09",
+          "text": "成人中重度特应性皮炎上市申请获受理。3 期入组 500 人，第 16 周两个共同主要终点达到",
+          "url": "https://www.cttq.com/news/579463.htm"
+        }
+      ],
+      "basis": "IL-4 和 IL-13 共用受体亚基 IL-4Rα。博奥信项目号是 BSI-045A，正大天晴拥有这款单抗的全球权益",
+      "sources": [
+        "https://cn.biosion.com/pd100154238.html",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0916/2026091600033.pdf"
+      ],
+      "brief": {
+        "intro": "抗 IL-4Rα 抗体，治特应性皮炎。",
+        "problem": "皮炎又痒又复发",
+        "problemNote": "外用药控制不住",
+        "what": "它是靶向 IL-4Rα 的单抗。IL-4 和 IL-13 共用这个受体亚基。公司称，抗体结合 IL-4Rα 后，两条 2 型炎症信号一起被挡住。",
+        "design": [
+          "博奥信与正大天晴合作，做成靶向 IL-4Rα 的单抗。"
+        ],
+        "innovation": "博奥信称，正大天晴拥有这款单抗的全球权益。上市申请针对外用药控制不佳的成人中重度特应性皮炎。",
+        "summary": "特应性皮炎 3 期入组 500 人，随机、双盲、安慰剂对照。公司称，第 16 周 EASI-75 和 IGA 0/1 两个共同主要终点都达到，第 52 周疗效仍在，最长给药 52 周没有新的安全性信号。上市申请已受理。健康人 1 期单次组 46 人、多次组 20 人，没有严重不良事件。",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "moderate-to-severe atopic dermatitis",
+            "zh": "中重度特应性皮炎"
+          }
+        ]
+      }
+    },
+    "tqb2102": {
+      "name": "TQB2102",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-09",
+          "text": "HER2 低表达乳腺癌上市申请获受理。该适应症此前已纳入突破性治疗",
+          "url": "https://www.cttq.com/news/579463.htm"
+        },
+        {
+          "date": "2026-10",
+          "text": "ESMO 公布 3 期：543 人，中位无进展生存 16.4 个月对化疗 5.5 个月，风险比 0.29；客观缓解率 68.8% 对 31.0%",
+          "url": "https://www.caiwennews.com/article/1666698.shtml"
+        }
+      ],
+      "basis": "公司称，传统 HER2 单抗或单表位抗体偶联药盖不住 HER2 低表达肿瘤",
+      "sources": [
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0916/2026091600030_c.pdf",
+        "https://www.sbpgroup.com/userfiles/files/Anno-Equity/C26106284-Sino%20Bio-PA.pdf"
+      ],
+      "brief": {
+        "intro": "HER2 双表位抗体偶联药，治低表达乳腺癌。",
+        "problem": "低表达乳腺癌缺少靶向药",
+        "problemNote": "单表位偶联药覆盖不够",
+        "what": "它是 HER2 双表位抗体偶联药。抗体同时结合 HER2 胞外第 II 和第 IV 结构域，带上可酶切连接子和拓扑异构酶 I 抑制剂。公司称，双表位让内吞更强，旁观者效应能杀到旁边低表达的肿瘤细胞。",
+        "design": [
+          "抗体做成非对称结构，同时结合 HER2 的 ECD II 和 ECD IV。",
+          "接上可酶切连接子和拓扑异构酶 I 抑制剂，药物抗体比大约 5.8 到 6.0。"
+        ],
+        "innovation": "公司称，这是第一个在 HER2 低表达乳腺癌 3 期里取得阳性结果的 HER2 双表位抗体偶联药。",
+        "summary": "3 期入组 543 名既往未接受晚期化疗的 HER2 低表达乳腺癌患者，对照研究者选择的化疗。公司在 ESMO 报告，中位无进展生存 16.4 个月，化疗组 5.5 个月，风险比 0.29。客观缓解率 68.8%，化疗组 31.0%。这是开放标签的 3 期。上市申请已受理。",
+        "indication": "HER2 低表达乳腺癌",
+        "indications": [
+          {
+            "en": "HER2-low unresectable or metastatic breast cancer",
+            "zh": "不可切除或转移性 HER2 低表达乳腺癌"
+          }
+        ]
+      }
+    },
+    "tqc2731": {
+      "name": "Bosakitug",
+      "aliases": [
+        "TQC2731",
+        "BSI-045B"
+      ],
+      "kind": "引进",
+      "from": "2017年自博奥信引进 BSI-045B 的大中华区开发和商业化权",
+      "history": [
+        {
+          "date": "2017",
+          "text": "正大天晴与博奥信签合作协议，获得 TQC2731 大中华区的开发和商业化权",
+          "url": "https://www.cttq.com/news/579305.htm"
+        },
+        {
+          "date": "2024-12",
+          "text": "博奥信把大中华区以外的权益授给 Aclaris。正大天晴继续做中国的 3 期",
+          "url": "https://www.cttq.com/news/579179.htm"
+        },
+        {
+          "date": "2026-09",
+          "text": "慢性鼻窦炎伴鼻息肉 2 期结果在欧洲呼吸学会展示：80 人，210 mg 与 420 mg 的鼻息肉评分都优于安慰剂",
+          "url": "https://bydrug.pharmcube.com/news/detail/6e5f76264dca49aea735e9714837c8bf"
+        }
+      ],
+      "basis": "已上市的 TSLP 抗体 tezepelumab。博奥信称，Bosakitug 的体外细胞活性比 tezepelumab 高 50 倍以上",
+      "sources": [
+        "https://cn.biosion.com/pd199054238.html",
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1021/2026102100048_c.pdf"
+      ],
+      "brief": {
+        "intro": "抗 TSLP 抗体，治慢性鼻窦炎伴鼻息肉。",
+        "problem": "息肉切了还会长",
+        "problemNote": "下游抗体盖不住非 2 型",
+        "what": "它是人源化抗 TSLP 抗体。TSLP 由上皮在感染、过敏或损伤时放出，是炎症上游的警报素。抗体挡住 TSLP 后，下游 IL-4、IL-5、IL-13 等促炎因子减少。公司称，它也能影响非 2 型炎症。",
+        "design": [
+          "博奥信做成高亲和力人源化抗 TSLP 抗体，项目号 BSI-045B。",
+          "2017 年把大中华区开发和商业化权给正大天晴。"
+        ],
+        "innovation": "公司称，它是第一个进入 3 期的国产 TSLP 单抗。博奥信称，体外活性比 tezepelumab 高 50 倍以上。",
+        "summary": "慢性鼻窦炎伴鼻息肉 2 期纳入 80 人，都用糠酸莫米松鼻喷剂。210 mg 组 30 人、420 mg 组 30 人、安慰剂 20 人，每 4 周皮下注射，共 24 周。第 24 周鼻息肉评分相对安慰剂的最小二乘均值差，210 mg 为 -1.77，420 mg 为 -1.76。每组只有 30 人。重度哮喘和这一适应症的 3 期都在做。",
+        "indication": "慢性鼻窦炎伴鼻息肉",
+        "indications": [
+          {
+            "en": "chronic rhinosinusitis with nasal polyps",
+            "zh": "慢性鼻窦炎伴鼻息肉"
+          },
+          {
+            "en": "severe asthma",
+            "zh": "重度哮喘"
+          }
+        ]
+      }
+    },
+    "tqc3721": {
+      "name": "TQC3721",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-03",
+          "text": "Chest 在线发表慢阻肺 2 期 PACER-II：240 人治疗 4 周，6 mg 组第 4 周峰 FEV1 比安慰剂高 147 mL",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41812987/"
+        },
+        {
+          "date": "2026-10",
+          "text": "吸入混悬液用于慢阻肺维持治疗的 3 期 PACER-III 完成全部入组",
+          "url": "https://www.sbpgroup.com/userfiles/files/C26106167-Sino%20Bio-PA.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Li-Xiu He"
+        }
+      ],
+      "basis": "已有的吸入 PDE3/4 抑制剂思路。公司称，国内还没有同靶点药获批",
+      "sources": [
+        "https://www.cttq.com/news/579137.htm"
+      ],
+      "brief": {
+        "intro": "吸入 PDE3/4 抑制剂，治慢阻肺。",
+        "problem": "气流阻塞加气道炎症",
+        "problemNote": "支气管扩张药抗炎不够",
+        "what": "它是吸入的 PDE3/PDE4 双抑制剂。PDE3 在气道平滑肌里多，抑制后支气管扩张。PDE4 在炎症细胞里多，抑制后炎症减轻。公司称，一个分子想同时做这两件事。",
+        "design": [
+          "做成吸入小分子，同时抑制 PDE3 和 PDE4。",
+          "做成雾化混悬液和干粉两种剂型。"
+        ],
+        "innovation": "公司称，它是国内进度最快的国产吸入 PDE3/4 抑制剂，并已被纳入突破性治疗。",
+        "summary": "2 期 PACER-II 在 27 家中心入组 240 名已用长效支气管扩张药的中重度慢阻肺患者，加 3 mg、6 mg 或安慰剂，每天两次，共 4 周。第 4 周峰 FEV1，6 mg 比安慰剂高 147 mL，95% 置信区间 93 到 201；3 mg 高 100 mL，区间 41 到 159。只看了 4 周。吸入混悬液的 3 期已完成入组。",
+        "indication": "慢性阻塞性肺疾病",
+        "indications": [
+          {
+            "en": "moderate to severe chronic obstructive pulmonary disease",
+            "zh": "中重度慢性阻塞性肺疾病"
+          }
+        ]
+      }
+    },
+    "tqh3906": {
+      "name": "TQH3906",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "斑块状银屑病 2 期达到主要终点。209 人治疗 12 周，推荐剂量下 PASI 75 超过 90%，PASI 90 超过 70%",
+          "url": "https://www.cttq.com/news/579359.htm"
+        },
+        {
+          "date": "2026-10",
+          "text": "公司称分子依托 AI 辅助设计，并获得正大集团董事长奖",
+          "url": "https://www.cttq.com/news/579474.htm"
+        }
+      ],
+      "basis": "3 期用已上市的 TYK2 抑制剂 deucravacitinib 做阳性对照",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07724366"
+      ],
+      "brief": {
+        "intro": "口服 TYK2 变构抑制剂，治斑块状银屑病。",
+        "problem": "皮损反反复复",
+        "problemNote": "口服药疗效常常不够",
+        "what": "它是口服的 TYK2 变构抑制剂，结合假激酶域 JH2。公司称，这样可以挡住 IL-12、IL-23 和 I 型干扰素信号，同时少碰 JAK2 和 JAK3。",
+        "design": [
+          "公司称，用 AI 辅助设计，做成只结合 TYK2 假激酶域 JH2 的变构抑制剂。"
+        ],
+        "innovation": "公司称，它相对结合活性激酶域的 JAK 抑制剂选择性更高，2 期推荐剂量的皮损改善接近 IL-17 或 IL-23 抗体。",
+        "summary": "2 期入组 209 名中重度斑块状银屑病患者，含安慰剂和 5 个剂量组，每天口服 12 周。公司称，推荐剂量下 PASI 75 超过 90%，PASI 90 超过 70%，不良事件发生率和安慰剂相当。详细分组数字还没在论文里发表。3 期正在招募，对照安慰剂和 deucravacitinib。",
+        "indication": "斑块状银屑病",
+        "indications": [
+          {
+            "en": "moderate to severe plaque psoriasis",
+            "zh": "中重度斑块状银屑病"
+          }
+        ]
+      }
+    },
+    "tqb3909": {
+      "name": "TQB3909",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-08",
+          "text": "复发难治 CLL/SLL 上市申请获受理，并在 7 月纳入优先审评。ASH 上 23 名可评估患者总缓解率 82.6%",
+          "url": "https://www.cttq.com/news/579441.htm"
+        }
+      ],
+      "basis": "多种血液肿瘤靠 BCL-2 过表达逃避凋亡。公司把它用在接受过 BTK 抑制剂的复发 CLL/SLL",
+      "sources": [
+        "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0804/2026080401049_c.pdf"
+      ],
+      "brief": {
+        "intro": "口服 BCL-2 抑制剂，治复发 CLL/SLL。",
+        "problem": "BTK 抑制剂后选择少",
+        "problemNote": "复发后生存期变短",
+        "what": "它是口服的选择性 BCL-2 抑制剂。BCL-2 把促凋亡蛋白 BAK、BAX、BAD 拽住，肿瘤细胞就不死。公司称，药结合 BCL-2 后这些蛋白被放开，线粒体放出细胞色素 c，caspase 通路打开，肿瘤细胞走向凋亡。",
+        "design": [
+          "正大天晴做成化学结构不同于已有药的口服 BCL-2 抑制剂。"
+        ],
+        "innovation": "公司称化学结构是新的。1 期摘要称，它对 BTK 抑制剂难治的 B 细胞淋巴瘤仍有缓解。",
+        "summary": "2024 年 ASH 数据里，27 名复发难治 CLL/SLL 患者中 23 人可评估，总缓解率 82.6%（19/23），完全缓解率 26.1%（6/23）。这是 1b/2 期，人数少。上市申请依据另一项单臂注册 2 期，公司称疗效积极、安全性可控。申请已受理，并纳入优先审评。",
+        "indication": "慢性淋巴细胞白血病或小淋巴细胞淋巴瘤",
+        "indications": [
+          {
+            "en": "relapsed or refractory chronic lymphocytic leukemia/small lymphocytic lymphoma",
+            "zh": "复发或难治性慢性淋巴细胞白血病或小淋巴细胞淋巴瘤"
+          }
+        ]
+      }
+    },
+    "tqb3454": {
+      "name": "TQB3454",
+      "aliases": [
+        "CT-2755"
+      ],
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2023-04",
+          "text": "CDE 纳入突破性治疗，用于 IDH1 突变晚期胆道癌",
+          "url": "https://www.cttq.com/news/579428.htm"
+        },
+        {
+          "date": "2026-04",
+          "text": "首药控股年报把 CT-2755/TQ-B3454 列为与正大天晴合作研发的 IDH1 项目",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-04-18/1225117873.PDF"
+        },
+        {
+          "date": "2026-07",
+          "text": "晚期胆道癌上市申请获受理。公司称 3 期里无进展生存和总生存都优于安慰剂，并在 5 月纳入优先审评",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0710/2026071000419_c.pdf"
+        }
+      ],
+      "basis": "突变的 IDH1 会累积 2-HG，造成 DNA 和组蛋白高甲基化。先行的 IDH1 抑制剂已在国外用于胆道癌，公司称国内还没有同靶点药获批用于这个病",
+      "brief": {
+        "intro": "口服 IDH1 抑制剂，治突变型胆道癌。",
+        "problem": "标准化疗失败后难治",
+        "problemNote": "国内没有同靶点药",
+        "what": "它是口服的 IDH1 抑制剂。突变的 IDH1 把 α-酮戊二酸做成 2-HG。2-HG 堆高后，DNA 和组蛋白过度甲基化，细胞分化停住。公司称，抑制突变酶、压低 2-HG 后，细胞可以重新分化。",
+        "design": [
+          "首药控股做早期发现，正大天晴推进后期临床。项目代号 CT-2755。"
+        ],
+        "innovation": "公司称，这是国内第一个在胆道癌取得阳性 3 期结果的 IDH1 抑制剂，全球则是第二个。",
+        "summary": "公司称，在含吉西他滨和氟尿嘧啶类方案失败的 IDH1 突变晚期胆道癌患者中，和安慰剂比，无进展生存和总生存都显著延长，没有新的安全性信号。试验是随机、双盲、安慰剂对照的 3 期。上市申请已受理。",
+        "indication": "IDH1 突变晚期胆道癌",
+        "indications": [
+          {
+            "en": "advanced biliary tract cancer with an IDH1 mutation",
+            "zh": "IDH1 突变的晚期胆道癌"
+          }
+        ]
+      }
+    },
+    "lm302": {
+      "name": "维特柯妥拜单抗",
+      "aliases": [
+        "LM-302"
+      ],
+      "kind": "收购得来",
+      "history": [
+        {
+          "date": "2022-05",
+          "text": "礼新把大中华区和韩国以外的权益授给 Turning Point，首付 2500 万美元，研发里程碑 1.95 亿美元",
+          "url": "https://www.lanovamedicines.com/news-center/press-release/18.html"
+        },
+        {
+          "date": "2025-07",
+          "text": "中国生物制药宣布收购礼新 95.09% 股权，对价不超过 9.5 亿美元，扣除现金后净额约 5 亿美元",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24905.html"
+        },
+        {
+          "date": "2026-05",
+          "text": "纳入优先审评，用于至少两线治疗后的 CLDN18.2 阳性晚期胃或胃食管交界处腺癌",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/25038.html"
+        }
+      ],
+      "basis": "公司称，约 38.4% 的胃癌患者 CLDN18.2 高表达。全球已获批的是 CLDN18.2 单抗，这款是抗体偶联药",
+      "brief": {
+        "intro": "CLDN18.2 抗体偶联药，治晚期胃癌。",
+        "problem": "多线治疗后仍进展",
+        "problemNote": "低表达患者盖不住",
+        "what": "它是礼新研发的 CLDN18.2 抗体偶联药，人源化抗体接上 MMAE。CLDN18.2 在胃癌细胞表面出现。公司称，MMAE 有旁观者效应，能杀到旁边低表达的细胞，还能引起免疫原性细胞死亡。",
+        "design": [
+          "礼新做人源化抗 CLDN18.2 抗体，偶联 MMAE。"
+        ],
+        "innovation": "公司称，它对 CLDN18.2 低表达的胃癌也有活性，并已纳入优先审评。2025 年中国生物制药收购礼新后，这款药进入集团管线。",
+        "summary": "单药 1.8 mg/kg、每 2 周一次，52 名 CLDN18.2 阳性、可评估的晚期胃癌患者，客观缓解率 32.7%，疾病控制率 76.9%，中位缓解持续时间 6.4 个月，中位无进展生存 4.9 个月，中位总生存 10.9 个月。这是单臂数据。一线 2 期 71 人里，联合 PD-1 的中位无进展生存 10.68 个月，再加化疗是 12.55 个月，中位总生存都还没到。",
+        "indication": "CLDN18.2 阳性胃癌",
+        "indications": [
+          {
+            "en": "CLDN18.2-positive locally advanced or metastatic gastric or gastroesophageal junction adenocarcinoma",
+            "zh": "CLDN18.2 阳性局部晚期或转移性胃或胃食管交界处腺癌"
+          }
+        ]
+      }
+    },
+    "recombinanthumanactivatedcoagulationfactorviii": {
+      "name": "注射用重组人凝血因子Ⅷ",
+      "aliases": [
+        "安恒吉"
+      ],
+      "approved": {
+        "date": "2023-08-31",
+        "where": "中国",
+        "url": "https://www.cttq.com/news/579026.htm"
+      }
+    },
+    "tqb3234": {
+      "name": "TQ-B3234",
+      "aliases": [
+        "CT-034"
+      ],
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2025-10",
+          "text": "纳入突破性治疗，用于有症状、不能手术的成人 1 型神经纤维瘤病相关丛状神经纤维瘤。证券时报转述 ASCO：30 名可评估患者中 96.7% 肿瘤缩小",
+          "url": "https://stcn.com/article/detail/3374696.html"
+        },
+        {
+          "date": "2026-04",
+          "text": "3 期完成首例入组。公司新闻写 50 mg 每天一次的客观缓解率 68.4%，计划入组 177 人",
+          "url": "https://www.cttq.com/news/579386.htm"
+        }
+      ],
+      "basis": "公司称，MEK 抑制剂在儿童丛状神经纤维瘤已经有药在中国获批，成人患者仍然没有药",
+      "sources": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1015/2025101500840_c.pdf",
+        "https://static.cninfo.com.cn/finalpage/2026-04-18/1225117873.PDF"
+      ],
+      "brief": {
+        "intro": "口服 MEK1/2 抑制剂，治成人丛状神经纤维瘤。",
+        "problem": "成人瘤没法开刀",
+        "problemNote": "儿童有药，成人没有",
+        "what": "它是口服的选择性 MEK1/2 抑制剂。NF1 突变后 RAS 通路容易开着。MEK 是这条通路里 ERK 的上游。公司称，抑制 MEK 就能压住 RAF/MEK/ERK，从而抑制肿瘤生长。",
+        "design": [
+          "首药控股做早期发现，代号 CT-034，正大天晴做后期临床。"
+        ],
+        "innovation": "公司称，国内获批的 MEK 抑制剂用于儿童丛状神经纤维瘤，这款药做的是有症状、不能手术的成人。",
+        "summary": "公司 2026 年 4 月的新闻写，50 mg 每天一次的客观缓解率 68.4%。证券时报转述 2025 年 ASCO：30 名可评估患者里 96.7% 肿瘤缩小，36.7% 按 REiNS 标准达到部分缓解，最大缩小 37.7%。两个口径不一样。3 期计划入组 177 人，对照安慰剂。",
+        "indication": "1 型神经纤维瘤病相关丛状神经纤维瘤",
+        "indications": [
+          {
+            "en": "symptomatic, inoperable plexiform neurofibroma associated with neurofibromatosis type 1",
+            "zh": "有症状、不能手术的 1 型神经纤维瘤病相关丛状神经纤维瘤"
+          }
+        ]
+      }
+    },
+    "tqb2934": {
+      "name": "TQB2934",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "ASH 更新 1 期。公司随后的稿写，60 名复发难治骨髓瘤患者中 57 人可评估，客观缓解率 63.2%",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24962.html"
+        },
+        {
+          "date": "2026-08",
+          "text": "复发难治多发性骨髓瘤 3 期完成首例入组，计划 260 人",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/25078.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "刘澎"
+        }
+      ],
+      "basis": "恶性浆细胞高表达 BCMA。已有的 BCMA 和 CD3 双抗把 T 细胞拉到浆细胞旁边",
+      "brief": {
+        "intro": "BCMA×CD3 双抗，治复发难治骨髓瘤。",
+        "problem": "多线治疗后仍复发",
+        "problemNote": "三药都用过后选择少",
+        "what": "它是 BCMA×CD3 双特异性抗体。一头结合骨髓瘤细胞上的 BCMA，一头结合 T 细胞上的 CD3，把 T 细胞拉过来。激活的 T 细胞释放穿孔素和颗粒酶，杀死 BCMA 阳性细胞。",
+        "design": [
+          "做成 2+1 构型：两个结合臂对 BCMA，一个结合臂对 CD3。",
+          "公司称，CD3 只做单价，是为了让 T 细胞激活温和一些。"
+        ],
+        "innovation": "公司称，2+1 构型用来兼顾对骨髓瘤细胞的结合和对细胞因子释放的控制。",
+        "summary": "1 期纳入 60 名复发难治多发性骨髓瘤患者，既往中位 3 线。57 人可评估，客观缓解率 63.2%，非常好的部分缓解及以上 54.4%。40 mg 组客观缓解率 77.4%。细胞因子释放综合征以 1 到 2 级为主。这是单臂 1 期。3 期计划 260 人，对照研究者选择的方案。",
+        "indication": "复发难治多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "relapsed or refractory multiple myeloma",
+            "zh": "复发或难治性多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "tqb3616": {
+      "name": "Culmerciclib",
+      "aliases": [
+        "TQB3616",
+        "库莫西利",
+        "赛坦欣"
+      ],
+      "approved": {
+        "date": "2025-12-09",
+        "where": "中国",
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600424/YPSW202600424.pdf"
+      }
+    },
+    "al2846": {
+      "name": "Vilzemetkib",
+      "aliases": [
+        "AL2846"
+      ],
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2016-01",
+          "text": "爱德程称 AL2846 于 2016 年初获得临床批件。它抑制 c-Met，也抑制 Flt4、VEGFR 和 Ron",
+          "url": "http://www.advenchen.com.cn/xnews.asp?newsid=368"
+        },
+        {
+          "date": "2016-08",
+          "text": "晚期肿瘤 1 期 CTR20160537 的申请人是南京爱德程宁欣和正大天晴",
+          "url": "http://www.changbaicao.cn/trialsdetail-id-12347.html"
+        },
+        {
+          "date": "2026-04",
+          "text": "Clinical Cancer Research 发表放射性碘难治分化型甲状腺癌 1b 期：33 人，客观缓解率 12.12%",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41954613/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Feng Shi"
+        }
+      ],
+      "basis": "论文收的是放射性碘难治、而且已经在 VEGFR 靶向治疗后进展的分化型甲状腺癌。爱德程称它抑制 c-Met，也抑制 VEGFR、Flt4 和 Ron",
+      "sources": [
+        "https://www.sbpgroup.com/rd-innovation/"
+      ],
+      "brief": {
+        "intro": "口服多激酶抑制剂，治难治甲状腺癌。",
+        "problem": "碘难治后又耐药",
+        "problemNote": "VEGFR 药进展后少药",
+        "what": "它是口服多激酶抑制剂。爱德程称，它抑制 c-Met，也抑制 VEGFR、Flt4 和 Ron。公司管线写的是 AXL/MET。论文把它用于放射性碘难治、而且 VEGFR 靶向治疗已经失败的分化型甲状腺癌。",
+        "design": [
+          "爱德程做成 c-Met 多激酶抑制剂，同时也抑制 VEGFR、Flt4 和 Ron。"
+        ],
+        "innovation": "论文把它用在已经接受过 VEGFR 靶向治疗的放射性碘难治分化型甲状腺癌，而不是初治患者。",
+        "summary": "1b 期入组 33 人，90 mg 21 人、120 mg 12 人，都在一到两种 VEGFR 靶向治疗后进展。客观缓解率 12.12%。90 mg 组中位无进展生存 18.33 个月，95% 置信区间 10.97 到无法估计。单臂，没有对照。对照安慰剂的 3 期正在做。",
+        "indication": "放射性碘难治的分化型甲状腺癌",
+        "indications": [
+          {
+            "en": "radioiodine-refractory differentiated thyroid cancer",
+            "zh": "放射性碘难治的分化型甲状腺癌"
+          }
+        ]
+      }
+    },
+    "rovadicitinib": {
+      "name": "Rovadicitinib",
+      "aliases": [
+        "罗伐昔替尼",
+        "TQ05105",
+        "安煦"
+      ],
+      "approved": {
+        "date": "2026-02-28",
+        "where": "中国",
+        "url": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20260228160142126.html"
+      }
+    },
+    "tqb2825": {
+      "name": "TQB2825",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-09",
+          "text": "获批开展联合免疫化疗治疗 B 细胞非霍奇金淋巴瘤的 1 期",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24612.html"
+        },
+        {
+          "date": "2025-06",
+          "text": "EHA 公布复发难治滤泡性淋巴瘤 1 期：34 人可评估，客观缓解率 71%，完全缓解率 53%",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24922.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "宋玉琴"
+        }
+      ],
+      "basis": "公司称，国内已上市的 CD3×CD20 双抗都是进口药。CD20 是 B 细胞淋巴瘤的既有靶点",
+      "brief": {
+        "intro": "CD3×CD20 双抗，治复发滤泡性淋巴瘤。",
+        "problem": "复发后化疗效果差",
+        "problemNote": "进口双抗负担重",
+        "what": "它是 CD3×CD20 双特异性抗体。一头结合淋巴瘤细胞的 CD20，一头结合 T 细胞的 CD3，把 T 细胞拉到肿瘤细胞旁边。激活的 T 细胞形成溶细胞突触，释放穿孔素和颗粒酶。",
+        "design": [
+          "做成 2:1 结构：对 CD20 亲和力高，对 CD3 亲和力适中。",
+          "公司称，这样是为了认准肿瘤细胞，同时减少 T 细胞被过度激活。"
+        ],
+        "innovation": "公司称，2:1 的亲和力搭配用来降低细胞因子释放。用利妥昔单抗预处理后，细胞因子释放综合征更轻。",
+        "summary": "1 期报道 41 名复发难治滤泡性淋巴瘤患者，既往中位三线。34 人可评估，客观缓解率 71%，完全缓解率 53%。50 mg 组 20 人可评估，客观缓解率 80%，完全缓解率 60%。细胞因子释放综合征 35.9%，其中 3 级 4.9%，没有 4 到 5 级。这是单臂 1 期。3 期已启动。",
+        "indication": "复发难治滤泡性淋巴瘤",
+        "indications": [
+          {
+            "en": "relapsed or refractory follicular lymphoma",
+            "zh": "复发或难治性滤泡性淋巴瘤"
+          }
+        ]
+      }
+    },
+    "tqb3473": {
+      "name": "TQB3473",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-12",
+          "text": "ASH 首次公布免疫性血小板减少症 1 期：36 人，总应答率 58.3%",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24680.html"
+        },
+        {
+          "date": "2025-04",
+          "text": "成人原发免疫性血小板减少症 3 期启动，计划入组 199 人",
+          "url": "https://www.sbpgroup.com/news-center/dynamic/24775.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "周虎"
+        }
+      ],
+      "basis": "公司称，全球只有福坦替尼这款 SYK 抑制剂获批治疗原发免疫性血小板减少症",
+      "sources": [
+        "https://www.cttq.com/news/579168.htm"
+      ],
+      "brief": {
+        "intro": "口服 SYK 抑制剂，治免疫性血小板减少。",
+        "problem": "血小板反复被破坏",
+        "problemNote": "已获批的 SYK 药很少",
+        "what": "它是口服的选择性 SYK 抑制剂。公司称，巨噬细胞里的 SYK 接到 Fcγ 受体信号后会吞噬血小板；SYK 也经 B 细胞受体让 B 细胞产生相关抗体。抑制 SYK 磷酸化后，血小板计数上升。",
+        "design": [
+          "正大天晴做成口服、高选择性的 SYK 抑制剂。"
+        ],
+        "innovation": "公司称，全球获批治疗这个病的 SYK 抑制剂只有福坦替尼，TQB3473 是在做中国患者的 3 期。",
+        "summary": "1 期截至 2024 年 5 月 28 日入组 36 名复发难治成人，58.3% 获得血小板应答。400 mg 每天一次组应答率是 0，600 mg 组 63%，800 mg 组 66.7%。人数少，没有对照。3 期计划入组 199 人，每天一次，治疗 24 周，主要看持续有效率。",
+        "indication": "原发免疫性血小板减少症",
+        "indications": [
+          {
+            "en": "primary immune thrombocytopenia",
+            "zh": "原发免疫性血小板减少症"
+          }
+        ]
+      }
+    },
+    "ak105": {
+      "name": "Penpulimab",
+      "aliases": [
+        "AK105",
+        "派安普利单抗",
+        "安尼可"
+      ],
+      "approved": {
+        "date": "2021-08-05",
+        "where": "中国",
+        "url": "https://www.akesobio.com/cn/media/akeso-news/2021-8-5/"
+      }
+    },
+    "chemotherapydrug": {
+      "name": "Chemotherapy drug",
+      "skip": "不是具体药物，是试验里的化疗对照"
+    },
+    "d1553": {
+      "name": "Garsorasib",
+      "aliases": [
+        "D-1553",
+        "格索雷塞",
+        "安方宁"
+      ],
+      "approved": {
+        "date": "2024-11-08",
+        "where": "中国",
+        "url": "https://www.inventisbio.com/2024/11/11/%e6%ad%a3%e5%bc%8f%e8%8e%b7%e6%89%b9%ef%bc%81%e5%ae%89%e6%96%b9%e5%ae%81%ef%bc%88kras-g12c%e6%8a%91%e5%88%b6%e5%89%82%e6%a0%bc%e7%b4%a2%e9%9b%b7%e5%a1%9e%ef%bc%89%e8%8e%b7%e5%be%97%e4%b8%ad/"
+      }
+    },
+    "oftqh2722": {
+      "name": "of TQH2722",
+      "skip": "登记名是截断的 of TQH2722，与 tqh2722 是同一药物"
+    },
+    "tq05105": {
+      "name": "TQ05105",
+      "skip": "与 rovadicitinib 是同一药品，通用名罗伐昔替尼"
+    }
+  }
+}

@@ -1,0 +1,816 @@
+{
+  "jnj": {
+    "bleximenib": {
+      "name": "Bleximenib",
+      "aliases": [
+        "JNJ-75276617"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-09",
+          "text": "Blood 发表临床前研究。论文称化合物按专利 WO2021121327 制备",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38905635/"
+        },
+        {
+          "date": "2024-10",
+          "text": "FDA 给予急性髓系白血病孤儿药资格，当时尚未按该资格批准",
+          "url": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=1035624"
+        },
+        {
+          "date": "2024-12",
+          "text": "ASH 报告复发难治急性白血病 1 期剂量优化，推荐 2 期剂量为每天 2 次 100 mg",
+          "url": "https://doi.org/10.1182/blood-2024-207106"
+        }
+      ],
+      "patent": {
+        "id": "WO2021121327A1",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38905635/",
+        "applicant": "Janssen Pharmaceutica NV；Johnson & Johnson China Investment Ltd",
+        "date": "2019-12"
+      },
+      "inventors": [
+        "Wei Cai",
+        "Xuedong Dai",
+        "Olivier Querolle",
+        "Johannes Wilhelmus John F. Thuring",
+        "Vineet Pande",
+        "Nicolas Darville",
+        "Gregor Urbanietz"
+      ],
+      "scientists": [
+        {
+          "name": "Ulrike Philippar"
+        }
+      ],
+      "basis": "论文称 menin 与 KMT2A 的结合是 KMT2A 重排或 NPM1 突变白血病的依赖点，并引用先行 menin 抑制剂 revumenib。论文称 bleximenib 的结合方式与 revumenib 不同，对 revumenib 耐药相关的 MEN1 M327I、MEN1 T349M 仍有抗增殖活性",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38905635/",
+        "https://doi.org/10.1182/blood-2024-207106"
+      ],
+      "brief": {
+        "intro": "口服 menin 抑制剂，治特定急性白血病。",
+        "problem": "这两种白血病易复发",
+        "problemNote": "化疗常常清不掉病种",
+        "what": "它挡住 menin 和 KMT2A 结合。论文称，这个结合维持 KMT2A 重排或 NPM1 突变白血病里 MEIS1 等基因的表达。挡住以后，这些基因下降，白血病细胞增殖变慢，并走向分化。",
+        "design": [
+          "论文称试过几类骨架，三嗪骨架同时有 menin 结合力和体外心血管安全性。",
+          "再装上带额外碱性中心的柔性尾，得到 JNJ-75276617。",
+          "论文称它对人 menin 的平均半数抑制浓度是 0.1 nM。",
+          "晶体结构显示结合方式与 revumenib 不同。"
+        ],
+        "innovation": "论文称它是口服、选择性的 menin-KMT2A 抑制剂，结合方式与 revumenib 不同，对 revumenib 耐药突变 MEN1 M327I 和 MEN1 T349M 仍有抗增殖活性。",
+        "summary": "截至 2024 年 7 月，121 名复发难治急性白血病患者接受治疗。每天 2 次 90 或 100 mg 的 20 人里，总缓解率 50%（10/20），复合完全缓解 40%（8/20），中位缓解时间 6.4 个月。这是单臂 1 期。推荐剂量是先每天 2 次 50 mg 再升到 100 mg。分化综合征有过致死。3 期还在做。",
+        "indication": "急性髓系白血病",
+        "indications": [
+          {
+            "en": "Acute myeloid leukemia",
+            "zh": "急性髓系白血病"
+          }
+        ]
+      }
+    },
+    "jnj90301900": {
+      "name": "Hensify",
+      "aliases": [
+        "NBTXR3",
+        "JNJ-90301900",
+        "JNJ-1900"
+      ],
+      "approved": {
+        "date": "2019-04-04",
+        "where": "欧盟",
+        "url": "https://www.globenewswire.com/news-release/2019/04/04/1797273/0/en/nanobiotix-announces-first-ever-radioenhancer-to-receive-european-market-approval.html"
+      }
+    },
+    "aticaprant": {
+      "name": "Aticaprant",
+      "aliases": [
+        "JNJ-67953964",
+        "CERC-501",
+        "LY2456302"
+      ],
+      "kind": "收购得来",
+      "from": "礼来发现的 κ 阿片受体拮抗剂 LY2456302。2015 年 2 月 18 日 Cerecor 从礼来取得全球独家许可，先付 75 万美元，完成 9 个月非人灵长类毒理终报告后再付 25 万美元，开发注册里程碑合计不超过 1900 万美元，销售里程碑不超过 3000 万美元，净销售提成从中个位数到低两位数。2017 年 8 月 14 日 Janssen 买下 Cerecor 对 CERC-501 的全部权利，购买价 2500 万美元，其中 375 万美元放进 12 个月托管账户，另有一笔 2000 万美元的美国申报里程碑。",
+      "history": [
+        {
+          "date": "2015-02",
+          "text": "Cerecor 从礼来取得 LY2456302 的全球独家许可，后改称 CERC-501",
+          "url": "https://www.sec.gov/Archives/edgar/data/1534120/000155837016004299/cerc-20151231x10k.htm"
+        },
+        {
+          "date": "2017-08",
+          "text": "Janssen 以 2500 万美元买下 CERC-501 的全部权利，另有 2000 万美元申报里程碑",
+          "url": "https://ir.avalotx.com/news-events-presentations/press-releases/detail/42/cerecor-announces-divestiture-of-cerc-501-to-janssen-pharmaceuticals-inc"
+        },
+        {
+          "date": "2025-03",
+          "text": "公司停止重度抑郁辅助治疗的 3 期 VENTURA，称疗效不足，并称会探索其他用途",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-statement-on-ventura-program"
+        }
+      ],
+      "basis": "κ 阿片受体拮抗是礼来做 LY2456302 时已选的机制，Cerecor 当时把它用于重度抑郁的辅助治疗和物质使用障碍",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1534120/000155837016004299/cerc-20151231x10k.htm",
+        "https://ir.avalotx.com/news-events-presentations/press-releases/detail/42/cerecor-announces-divestiture-of-cerc-501-to-janssen-pharmaceuticals-inc",
+        "https://www.jnj.com/media-center/press-releases/johnson-johnson-statement-on-ventura-program"
+      ],
+      "brief": {
+        "intro": "口服 KOR 拮抗剂，曾试用于难治抑郁。",
+        "problem": "抑郁伴快感缺失",
+        "problemNote": "抗抑郁药常常不够",
+        "what": "它是口服的选择性 κ 阿片受体拮抗剂。κ 阿片受体被激活后与应激、快感缺失有关。拮抗它，是想在原有抗抑郁药之上减轻这类症状。",
+        "design": [],
+        "innovation": "它选择的是 κ 阿片受体，和常见的血清素、去甲肾上腺素再摄取抑制剂不是同一类靶点。",
+        "summary": "公司 2025 年 3 月 6 日称，辅助治疗重度抑郁的 3 期 VENTURA 因目标人群疗效不足而停止。公司称药的安全性和耐受可以，没有新的安全信号，并称会按这个机制看别的用途。这篇声明没有给出量表分差。",
+        "indication": "重度抑郁",
+        "indications": [
+          {
+            "en": "Major depressive disorder",
+            "zh": "重度抑郁"
+          }
+        ]
+      }
+    },
+    "jnj101556143": {
+      "name": "JNJ-101556143",
+      "aliases": [
+        "JNJ-6143",
+        "HLD-0915"
+      ],
+      "kind": "收购得来",
+      "from": "Halda Therapeutics 的主项目 HLD-0915，用的是该公司的 RIPTAC 平台。2025 年 11 月 17 日强生宣布收购 Halda，2025 年 12 月 26 日交割。年报写转给对方的对价约 30.5 亿美元，已扣除取得的现金，其中约 2 亿美元是股权奖励加速等收购相关费用。这笔钱买的是整家公司。年报写在研资产里有前列腺癌的 HLD-0915 和乳腺癌的 HLD-0117，没有把 HLD-0915 单独标价。",
+      "history": [
+        {
+          "date": "2025-11",
+          "text": "强生宣布以 30.5 亿美元现金收购 Halda，点名临床阶段的 HLD-0915",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-set-to-revolutionize-the-treatment-of-cancer-with-the-acquisition-of-halda-therapeutics"
+        },
+        {
+          "date": "2025-12",
+          "text": "收购完成。年报写交割日是 2025 年 12 月 26 日，对价约 30.5 亿美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/R28.htm"
+        },
+        {
+          "date": "2026-10",
+          "text": "公司公布 1 期结果：50 mg 组可测量病灶的 16 人里 12 人确认缓解",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-75-tumor-response-rate-in-advanced-prostate-cancer-with-jnj-6143-a-first-in-class-riptac-molecule"
+        }
+      ],
+      "basis": "公司称它用 RIPTAC 把前列腺癌细胞里高表达的雄激素受体和细胞存活必需的 BRD4 拉到一起",
+      "sources": [
+        "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-75-tumor-response-rate-in-advanced-prostate-cancer-with-jnj-6143-a-first-in-class-riptac-molecule",
+        "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/R28.htm"
+      ],
+      "brief": {
+        "intro": "口服 RIPTAC，锁住 AR 和 BRD4。",
+        "problem": "去势抵抗后仍进展",
+        "problemNote": "现有药用久会耐药",
+        "what": "它是每天口服一次的小分子。公司称它一边结合前列腺癌细胞里高表达的雄激素受体，一边结合细胞存活必需的 BRD4，把 BRD4 困住，使癌细胞功能紊乱并死亡。",
+        "design": [
+          "Halda 用 RIPTAC 做双功能小分子，把肿瘤选择性蛋白和存活必需蛋白拉到一起。",
+          "这一个分子选的两端是雄激素受体和 BRD4。"
+        ],
+        "innovation": "公司称它是第一个进入临床的 RIPTAC 分子，想在雄激素受体通路抑制剂失效之后仍然杀死癌细胞。",
+        "summary": "50 mg 每天一次的 38 人里，77% 确认 PSA 下降至少 50%，48% 下降至少 90%。可测量病灶的 16 人里，12 人确认完全或部分缓解，比例是 75%。中位随访 5.6 个月，71% 仍在用药。这是单臂 1 期，患者中位接受过 4 线既往治疗。下一步是 2 期 NCT07832292。",
+        "indication": "转移性前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic prostate cancer",
+            "zh": "转移性前列腺癌"
+          }
+        ]
+      }
+    },
+    "jnj78934804": {
+      "name": "JNJ-78934804",
+      "aliases": [
+        "JNJ-4804"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-05",
+          "text": "公司在消化疾病周公布克罗恩病和溃疡性结肠炎 2b 期 DUET 的 48 周数据",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-investigational-co-antibody-therapy-jnj-4804-shows-potential-to-raise-the-bar-for-clinical-efficacy-in-treating-refractory-inflammatory-bowel-disease"
+        }
+      ],
+      "basis": "古塞库单抗阻断 IL-23，戈利木单抗阻断 TNF-α。公司称两条通路互补，所以做成固定剂量复方",
+      "sources": [
+        "https://www.jnj.com/media-center/press-releases/johnson-johnson-investigational-co-antibody-therapy-jnj-4804-shows-potential-to-raise-the-bar-for-clinical-efficacy-in-treating-refractory-inflammatory-bowel-disease"
+      ],
+      "brief": {
+        "intro": "IL-23 和 TNF 复方抗体，治炎症性肠病。",
+        "problem": "单药控制不久",
+        "problemNote": "换机制后仍会失效",
+        "what": "它是古塞库单抗和戈利木单抗的固定剂量复方，皮下注射。古塞库单抗针对 IL-23，戈利木单抗针对 TNF-α。公司称同时压住这两条炎症通路。",
+        "design": [
+          "把本公司已有的抗 IL-23 抗体和抗 TNF 抗体做成一次皮下注射的固定复方。"
+        ],
+        "innovation": "公司称这是炎症性肠病里第一个共抗体疗法，想用一次注射同时给两种已有抗体。",
+        "summary": "克罗恩病 2b 期第 48 周，高剂量组临床缓解 50.8%，内镜应答 38.1%；戈利木单抗是 25.4% 和 19.8%，古塞库单抗是 42.5% 和 33.9%。溃疡性结肠炎第 48 周临床缓解，高剂量组 41.0%，戈利木单抗 11.5%，古塞库单抗 34.0%。新闻稿没有给出每组人数。这是剂量探索的 2b 期。3 期 DUET ENCORE 对照古塞库单抗，登记是 NCT07577843 和 NCT07577856。",
+        "indication": "克罗恩病和溃疡性结肠炎",
+        "indications": [
+          {
+            "en": "Crohn's disease",
+            "zh": "克罗恩病"
+          },
+          {
+            "en": "Ulcerative colitis",
+            "zh": "溃疡性结肠炎"
+          }
+        ]
+      }
+    },
+    "jnj81201887": {
+      "name": "JNJ-81201887",
+      "aliases": [
+        "AAVCAGsCD59",
+        "HMR59"
+      ],
+      "kind": "引进",
+      "from": "Hemera Biosciences 的 HMR59，载体是 AAVCAGsCD59。2020 年 12 月 2 日 Janssen 宣布取得这项基因治疗的权利，用于地图样萎缩。公司新闻稿写明交易金额不披露。当时地图样萎缩的 1 期已经做完。",
+      "history": [
+        {
+          "date": "2020-12",
+          "text": "Janssen 取得 Hemera 的 HMR59 权利，新闻稿不披露金额",
+          "url": "https://www.jnj.com/media-center/press-releases/janssen-acquires-rights-to-novel-gene-therapy-pioneering-treatment-solutions-for-late-stage-age-related-macular-degeneration"
+        }
+      ],
+      "basis": "公司称地图样萎缩里补体过度活化会破坏黄斑细胞，可溶 CD59 用来阻止膜攻击复合物形成",
+      "sources": [
+        "https://www.jnj.com/media-center/press-releases/janssen-acquires-rights-to-novel-gene-therapy-pioneering-treatment-solutions-for-late-stage-age-related-macular-degeneration",
+        "https://www.jnjmedicalconnect.com/products/jnj-81201887/medical-content/parasol-phase-2-clinical-trial"
+      ],
+      "brief": {
+        "intro": "一次眼内基因治疗，治地图样萎缩。",
+        "problem": "中心视力不断丧失",
+        "problemNote": "补体损伤缺少长效办法",
+        "what": "它是玻璃体内注射一次的 AAV2 基因治疗。视网膜细胞随后产生可溶 CD59。可溶 CD59 阻止补体膜攻击复合物形成，用来减少黄斑细胞损伤。",
+        "design": [
+          "Hemera 用 AAV2 把可溶 CD59 的表达盒送进视网膜。",
+          "设计成门诊一次注射，让细胞自己持续产生可溶 CD59。"
+        ],
+        "innovation": "公司称一次注射就让视网膜长期产生可溶 CD59，用来挡住补体的膜攻击复合物。",
+        "summary": "地图样萎缩的 1 期 NCT03144999 已经做完，入组 17 人，登记里没有疗效结果。公司介绍的 2b 期 PARASOL 仍在进行，主要看 18 个月时地图样萎缩面积的平方根变化，对照是假手术。",
+        "indication": "地图样萎缩",
+        "indications": [
+          {
+            "en": "Geographic atrophy",
+            "zh": "地图样萎缩"
+          }
+        ]
+      }
+    },
+    "milvexian": {
+      "name": "Milvexian",
+      "aliases": [
+        "JNJ-70033093",
+        "BMS-986177"
+      ],
+      "kind": "合作开发",
+      "from": "百时美施贵宝的因子 XIa 抑制剂 BMS-986177。2018 年 4 月 16 日双方宣布全球合作，共同开发和商业化。Janssen 支付一笔首付款，并可能支付开发和注册里程碑。新闻稿没有写出首付款和里程碑金额。双方分担开发费用，也分担商业化盈亏。",
+      "history": [
+        {
+          "date": "2021-09",
+          "text": "Journal of Medicinal Chemistry 发表发现过程，论文称因子 XIa 抑制常数是 0.11 nM",
+          "url": "https://doi.org/10.1021/acs.jmedchem.1c00613"
+        },
+        {
+          "date": "2025-11",
+          "text": "Librexia ACS 在 2025 年 11 月因预设中期分析判定无效而停止。房颤和卒中两项 3 期当时仍继续",
+          "url": "https://www.escardio.org/news/press/press-releases/milvexian-did-not-reduce-cardiovascular-events-in-the-librexia-acs-trial/"
+        },
+        {
+          "date": "2026-08",
+          "text": "欧洲心脏病学会公布 Librexia ACS：主要终点 5.4% 对安慰剂 5.1%",
+          "url": "https://www.escardio.org/news/press/press-releases/milvexian-did-not-reduce-cardiovascular-events-in-the-librexia-acs-trial/"
+        }
+      ],
+      "basis": "论文称因子 XIa 放大凝血酶生成，但在止血里的作用有限。动物模型和人类遗传提示抑制它可以抗血栓、少增加出血",
+      "sources": [
+        "https://doi.org/10.1021/acs.jmedchem.1c00613",
+        "https://www.escardio.org/news/press/press-releases/milvexian-did-not-reduce-cardiovascular-events-in-the-librexia-acs-trial/"
+      ],
+      "brief": {
+        "intro": "口服 FXIa 抑制剂，预防血栓。",
+        "problem": "抗凝容易出血",
+        "problemNote": "现有抗凝药出血风险高",
+        "what": "它口服，抑制凝血因子 XIa。论文称 XIa 放大凝血酶生成，但在正常止血里的作用有限。抑制它，是想减少有害血栓，同时少增加出血。",
+        "design": [
+          "论文称从一类含吡唑 P2′ 的大环因子 XIa 抑制剂出发。",
+          "按药代、游离分数和溶解度优化，选出 milvexian。",
+          "论文称它对因子 XIa 的抑制常数是 0.11 nM。"
+        ],
+        "innovation": "论文称它是高亲和、可口服的因子 XIa 抑制剂，想把抗血栓和止血分开。",
+        "summary": "Librexia ACS 入组 14194 人，近期急性冠脉综合征患者在标准抗血小板治疗上加每天 2 次 25 mg 或安慰剂。中位随访 10 个月，心血管死亡、心肌梗死或缺血性卒中是 5.4% 对 5.1%，风险比 1.05，95% 置信区间 0.91 到 1.21。颅内或致死性出血两边都是 0.3%。试验在 2025 年 11 月因无效停止。房颤和卒中预防的 3 期当时仍在做。",
+        "indication": "血栓性疾病",
+        "indications": [
+          {
+            "en": "Acute coronary syndrome",
+            "zh": "急性冠脉综合征"
+          },
+          {
+            "en": "Atrial fibrillation",
+            "zh": "心房颤动"
+          },
+          {
+            "en": "Ischemic stroke",
+            "zh": "缺血性卒中"
+          }
+        ]
+      }
+    },
+    "pasritamig": {
+      "name": "Pasritamig",
+      "aliases": [
+        "JNJ-78278343"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-06",
+          "text": "Journal of Clinical Oncology 发表 1 期。174 人接受治疗，推荐剂量下 33 人里 14 人 PSA 下降至少 50%",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40450573/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Mark N. Stein"
+        }
+      ],
+      "basis": "论文称 KLK2 由前列腺上皮产生，和 PSA 同源、一起表达，在前列腺以外的正常组织很少，去势抵抗转移灶里仍然高表达",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/40450573/"
+      ],
+      "brief": {
+        "intro": "KLK2、CD3 双抗，治去势抵抗前列腺癌。",
+        "problem": "多线治疗后仍进展",
+        "problemNote": "晚期前列腺癌缺少新靶点",
+        "what": "它是人 IgG1 双特异性抗体。一边结合前列腺癌细胞表面的 KLK2，一边结合 T 细胞上的 CD3，把 T 细胞拉到肿瘤细胞上并杀伤。",
+        "design": [
+          "做成同时结合 KLK2 和 CD3 的人 IgG1 双特异性抗体。"
+        ],
+        "innovation": "论文称它是第一个靶向 KLK2 的 T 细胞衔接双抗。推荐剂量下细胞因子释放综合征少，可以在门诊给药。",
+        "summary": "174 名去势抵抗转移性前列腺癌患者接受治疗，中位既往系统治疗 4 线。推荐剂量的疗效人群 33 人里，14 人 PSA 下降至少 50%，比例 42.4%，中位影像学无进展生存 7.85 个月。推荐剂量的安全人群 45 人里，细胞因子释放综合征 4 人，都是 1 级。这是 1 期，没有随机对照。3 期 NCT07225946 正在把它加多西他赛，对照单用多西他赛。",
+        "indication": "去势抵抗转移性前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic castration-resistant prostate cancer",
+            "zh": "去势抵抗转移性前列腺癌"
+          }
+        ]
+      }
+    },
+    "ramantamig": {
+      "name": "Ramantamig",
+      "aliases": [
+        "JNJ-79635322",
+        "JNJ-5322"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-09",
+          "text": "国际骨髓瘤学会更新：未用过这两种靶向治疗的 47 人客观缓解率 93.6%，中位随访 21.8 个月",
+          "url": "https://multiplemyelomahub.com/medical-information/ramantamig-in-triple-class-exposed-rrmm-updated-results-from-the-phase-i-trilogy-1-study"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Kodandaram Pillarisetti"
+        },
+        {
+          "name": "Ulrike Philippar"
+        }
+      ],
+      "basis": "BCMA 和 GPRC5D 都高表达在骨髓瘤浆细胞上。公司已有的 teclistamab 针对 BCMA，talquetamab 针对 GPRC5D。论文称新抗体的互补决定区与这两支不同",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41100731/",
+        "https://multiplemyelomahub.com/medical-information/ramantamig-in-triple-class-exposed-rrmm-updated-results-from-the-phase-i-trilogy-1-study"
+      ],
+      "brief": {
+        "intro": "BCMA、GPRC5D、CD3 三抗，治复发骨髓瘤。",
+        "problem": "复发后抗原会丢失",
+        "problemNote": "单靶点药挡不住逃逸",
+        "what": "它同时结合骨髓瘤细胞上的 BCMA 和 GPRC5D，以及 T 细胞上的 CD3。论文称双抗原结合可以提高亲和，并覆盖只表达其中一个靶点的克隆。Fc 做了降低与 Fc 受体结合的突变。",
+        "design": [
+          "论文称 BCMA 和 GPRC5D 用了新的结合域，互补决定区与 teclistamab、talquetamab 不同。",
+          "抗 BCMA 单链可变片段接在 Fc 的 N 端，抗 CD3 也接在 N 端，抗 GPRC5D 接在 C 端。",
+          "CD3 结合选择较低亲和，想增强对肿瘤的作用、减轻肿瘤外的作用。"
+        ],
+        "innovation": "论文称一个分子同时认两个骨髓瘤抗原，用来对付克隆异质性和抗原丢失。临床用皮下注射，一次 5 mg 爬坡后 100 mg 每 4 周一次。",
+        "summary": "2026 年 9 月的 1 期更新里，没接受过 BCMA 或 GPRC5D 靶向治疗的 47 人，中位随访 21.8 个月，客观缓解率 93.6%，完全缓解及以上 78.7%。可评估的 20 人里 19 人在 10 的负 5 次方达到微小残留阴性。扩大的推荐剂量队列 56 人中位随访 17.0 个月，细胞因子释放综合征 39.3%，3 级及以上 1.8%，没有免疫效应细胞相关神经毒性。这是单臂 1 期。",
+        "indication": "复发难治多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory multiple myeloma",
+            "zh": "复发难治多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "seltorexant": {
+      "name": "Seltorexant",
+      "aliases": [
+        "JNJ-42847922",
+        "MIN-202"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2014-02",
+          "text": "Minerva 与 Janssen 签订共同开发和许可。Minerva 为取得其区域内权利支付许可费 2200 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1598646/000156459020009243/nerv-10k_20191231.htm"
+        },
+        {
+          "date": "2020-07",
+          "text": "Minerva 退出后续开发，保留全球销售的中个位数提成，不再承担 3 期费用",
+          "url": "https://minervaneurosciences.com/press_releases/minerva-neurosciences-exercises-right-to-opt-out-of-agreement-with-janssen-for-seltorexant-min-202/"
+        },
+        {
+          "date": "2024-05",
+          "text": "公司称 3 期 MDD3001 达到全部主要和次要终点，剂量是每天 20 mg",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-pivotal-study-of-seltorexant-shows-statistically-significant-and-clinically-meaningful-improvement-in-depressive-symptoms-and-sleep-disturbance-outcomes"
+        }
+      ],
+      "basis": "食欲素 2 受体是维持觉醒的受体。已经上市的双重食欲素受体拮抗剂用于失眠，这一个只拮抗 2 型受体",
+      "sources": [
+        "https://www.jnj.com/media-center/press-releases/johnson-johnson-pivotal-study-of-seltorexant-shows-statistically-significant-and-clinically-meaningful-improvement-in-depressive-symptoms-and-sleep-disturbance-outcomes",
+        "https://minervaneurosciences.com/press_releases/minerva-neurosciences-exercises-right-to-opt-out-of-agreement-with-janssen-for-seltorexant-min-202/",
+        "https://www.sec.gov/Archives/edgar/data/1598646/000156459020009243/nerv-10k_20191231.htm"
+      ],
+      "brief": {
+        "intro": "口服 OX2R 拮抗剂，治伴失眠的抑郁。",
+        "problem": "抑郁伴失眠难缓解",
+        "problemNote": "抗抑郁药带不走失眠",
+        "what": "它是每天口服一次的选择性食欲素 2 受体拮抗剂。食欲素 2 受体促进觉醒。拮抗它，是想同时减轻抑郁和失眠，而不是只增加睡眠。",
+        "design": [],
+        "innovation": "公司称它是选择性拮抗人食欲素 2 受体的分子，用来给抗抑郁药效果不够、同时有失眠的患者做辅助治疗。",
+        "summary": "公司 2024 年 5 月 29 日称，3 期 MDD3001 达到全部主要和次要终点。患者正在使用 SSRI 或 SNRI 但抑郁仍为中到重度，并且有明显失眠。每天 20 mg 在第 43 天改善蒙哥马利抑郁评分，也改善睡眠。新闻稿没有写出评分差值和人数。公司称不良事件发生率与安慰剂组相近。维持治疗的 3 期还在做。",
+        "indication": "伴失眠的重度抑郁",
+        "indications": [
+          {
+            "en": "Major depressive disorder with insomnia symptoms",
+            "zh": "伴失眠的重度抑郁"
+          }
+        ]
+      }
+    },
+    "tar200": {
+      "name": "Inlexzo",
+      "aliases": [
+        "TAR-200",
+        "gemcitabine intravesical system"
+      ],
+      "approved": {
+        "date": "2025-09-09",
+        "where": "美国",
+        "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-gemcitabine-intravesical-system-non-muscle-invasive-bladder-cancer"
+      }
+    },
+    "cetrelimab": {
+      "name": "Cetrelimab",
+      "aliases": [
+        "JNJ-63723283"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-03",
+          "text": "Cancer Chemotherapy and Pharmacology 发表 1/2 期 LUC1001。2 期 146 人总客观缓解率 18.6%",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956549/"
+        }
+      ],
+      "basis": "PD-1 是已上市免疫检查点。论文把它和 pembrolizumab、nivolumab 的结合力、配体阻断和药代放在一起比较",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956549/"
+      ],
+      "brief": {
+        "intro": "全人源 IgG4 抗 PD-1 抗体。",
+        "problem": "晚期肿瘤抑制免疫",
+        "problemNote": "已有 PD-1 药仍会失效",
+        "what": "它是静脉用的全人源 IgG4 单抗，结合 PD-1。PD-1 与 PD-L1、PD-L2 结合后压制 T 细胞。抗体挡住这两步，用来恢复对肿瘤的免疫反应。论文称它对人 PD-1 胞外域的解离常数是 1.72 nM。",
+        "design": [
+          "做成全人源 IgG4 抗 PD-1 抗体，完全阻断 PD-1 与 PD-L1、PD-L2 结合。"
+        ],
+        "innovation": "论文称它的活性和已知 PD-1 抑制剂一致，开发目的是支持正在进行的联合治疗，而不是再做一支单药。",
+        "summary": "2 期 146 人接受 240 mg 每 2 周一次。各瘤种合计客观缓解率 18.6%，非小细胞肺癌 34.3%，PD-L1 高表达的非小细胞肺癌 52.6%，黑色素瘤 28.0%，中心确认的微卫星高度不稳定结直肠癌 23.8%。3 级及以上不良事件 53.9%。论文称样本小，也没有活性对照，不能和已上市 PD-1 药直接比。推荐 2 期剂量是 240 mg 每 2 周或 480 mg 每 4 周。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "pipe307": {
+      "name": "PIPE-307",
+      "aliases": [
+        "JNJ-89495120",
+        "JNJ-5120"
+      ],
+      "kind": "引进",
+      "from": "Pipeline Therapeutics（后称 Contineum Therapeutics）的 PIPE-307。2023 年 2 月 3 日签订许可，Janssen 获得所有适应症的全球独家开发、生产和商业化权。许可生效后支付不可退还的首付 5000 万美元。公司后来的季报写，还可获得约 10 亿美元里程碑，净销售提成从低两位数到十几；如果原公司选择分担 3 期费用，提成会提高。原公司保留自费做复发缓解型多发性硬化 2 期的权利。另外 Johnson & Johnson Innovation 可另行最多认购 2500 万美元股权，那不是这张许可的首付。",
+      "history": [
+        {
+          "date": "2023-02",
+          "text": "Janssen 取得 PIPE-307 全球独家许可，首付 5000 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1855175/000095012323011163/filename16.htm"
+        },
+        {
+          "date": "2023-04",
+          "text": "许可协议写明首付 5000 万美元，标的是以 PIPE-307 为唯一活性成分的产品",
+          "url": "https://www.sec.gov/Archives/edgar/data/1855175/000095012323011163/filename16.htm"
+        },
+        {
+          "date": "2025-11",
+          "text": "多发性硬化 2 期 VISTA 没有达到预设的主要和次要疗效终点",
+          "url": "https://ir.contineum-tx.com/news-releases/news-release-details/contineum-therapeutics-reports-topline-data-its-phase-2-pipe-307/"
+        },
+        {
+          "date": "2026-09",
+          "text": "抑郁症 2 期 MOONLIGHT-1 没有达到第 5 天 MADRS 主要终点。强生仍在看数据",
+          "url": "https://contineum.gcs-web.com/news-releases/news-release-details/contineum-therapeutics-reports-phase-2-results-jnj-5120pipe-307/"
+        }
+      ],
+      "basis": "公司把它做成高选择性 M1 受体拮抗剂，2 期用对髓鞘修复敏感的临床和影像终点来检验",
+      "sources": [
+        "https://ir.contineum-tx.com/news-releases/news-release-details/contineum-therapeutics-reports-topline-data-its-phase-2-pipe-307/",
+        "https://contineum.gcs-web.com/news-releases/news-release-details/contineum-therapeutics-reports-phase-2-results-jnj-5120pipe-307/",
+        "https://www.sec.gov/Archives/edgar/data/1855175/000162828026051054/R13.htm"
+      ],
+      "brief": {
+        "intro": "口服 M1 拮抗剂，探索髓鞘修复。",
+        "problem": "脱髓鞘损伤难恢复",
+        "problemNote": "现有药主要减少复发",
+        "what": "它是口服的高选择性 M1 毒蕈碱受体拮抗剂。公司用它探索复发缓解型多发性硬化里的髓鞘修复，也用它做重度抑郁的单药。",
+        "design": [
+          "Pipeline 做成高选择性的口服 M1 受体拮抗剂。"
+        ],
+        "innovation": "公司称它有可能是第一个用于复发缓解型多发性硬化的 M1 拮抗剂，终点选的是对髓鞘修复敏感的视力和影像指标。",
+        "summary": "多发性硬化 2 期 VISTA 安全性和耐受可以，但没有达到预设的主要和次要疗效终点。双眼 2.5% 低对比度字母视力没有显著变化。新闻稿没有给出各组的视力差值。抑郁症 2 期 MOONLIGHT-1 也没有达到第 5 天 MADRS 较基线改善这个主要终点，没有新的安全信号。强生仍在评估是否继续。",
+        "indication": "复发缓解型多发性硬化",
+        "indications": [
+          {
+            "en": "Relapsing-remitting multiple sclerosis",
+            "zh": "复发缓解型多发性硬化"
+          },
+          {
+            "en": "Major depressive disorder",
+            "zh": "重度抑郁"
+          }
+        ]
+      }
+    },
+    "jnj64042056": {
+      "name": "JNJ-64042056",
+      "aliases": [
+        "JNJ-2056",
+        "ACI-35.030",
+        "ACI-35"
+      ],
+      "kind": "引进",
+      "from": "AC Immune 用 SupraAntigen 平台做的磷酸化 tau 主动免疫 ACI-35。2014 年 12 月与 Janssen 签订全球独家许可和合作，潜在总价最高 5 亿瑞士法郎，包含首付以及阿尔茨海默病和可能的第二适应症的里程碑。年报确认 2014 年收到不可退还许可费 2590 万瑞士法郎，销售提成从高个位数到十几。双方共同做到 1b/2a 期，从 2b 期起 Janssen 负责临床、生产和商业化。2023 年 12 月 15 日 AC Immune 称，启动症状前阿尔茨海默病 2b 期可收到 1500 万瑞士法郎，达到未披露的入组目标后再收 2500 万瑞士法郎。",
+      "history": [
+        {
+          "date": "2015-01",
+          "text": "AC Immune 宣布与 Janssen 合作开发抗 tau 治疗性疫苗，潜在付款最高 5 亿瑞士法郎",
+          "url": "https://ir.acimmune.com/static-files/17e36f5d-259e-46e4-aefc-5fbd0f5edd50"
+        },
+        {
+          "date": "2023-12",
+          "text": "合作方安排症状前阿尔茨海默病 2b 期，ACI-35.030 的代号是 JNJ-64042056",
+          "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-targeted-anti-ptau-active-immunotherapy-alzheimers"
+        },
+        {
+          "date": "2024-07",
+          "text": "FDA 给予 JNJ-2056 阿尔茨海默病快速通道资格",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d2.htm"
+        },
+        {
+          "date": "2026-02",
+          "text": "ReTain 暂停招募新患者。公司称不是新的安全问题，预设免疫原性门槛已达到",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326002195/dp241689_6k.htm"
+        }
+      ],
+      "basis": "AC Immune 称病理性磷酸化 tau 与阿尔茨海默病进展相关，主动免疫是要让患者自己产生针对它的抗体，从而减少 tau 的播种和扩散",
+      "sources": [
+        "https://ir.acimmune.com/news-releases/news-release-details/ac-immunes-targeted-anti-ptau-active-immunotherapy-alzheimers",
+        "https://www.sec.gov/Archives/edgar/data/1651625/000155837023003963/R19.htm",
+        "https://www.sec.gov/Archives/edgar/data/1651625/000110465926090704/aciu-20260630xex99d2.htm"
+      ],
+      "brief": {
+        "intro": "抗 pTau 疫苗，用于症状前阿尔茨海默病。",
+        "problem": "tau 病理会扩散",
+        "problemNote": "症状出现前缺少手段",
+        "what": "它是肌肉注射的主动免疫。脂质体里装有构象受限的磷酸化 tau 肽、佐剂和非 tau 的辅助 T 细胞肽。接种后患者产生主要针对病理性磷酸化 tau 和配对螺旋丝的抗体，用来减少 tau 播种和扩散。",
+        "design": [
+          "AC Immune 用 SupraAntigen 平台把磷酸化 tau 肽做成膜结合、构象受限的抗原。",
+          "配成含佐剂和辅助 T 细胞肽的脂质体，成为这支抗磷酸化 tau 疫苗。"
+        ],
+        "innovation": "公司称抗体针对病理性磷酸化 tau，而不是非磷酸化 tau。1b/2a 期第一次注射后，老年阿尔茨海默病患者全部产生针对细胞外病理性磷酸化 tau 的抗体。",
+        "summary": "早期患者的 1b/2a 期产生了可加强、并能长期维持的抗病理性 tau 抗体，没有看到安全或耐受问题。症状前人群的 2b 期 ReTain 还没有疗效结果。2026 年 2 月起暂停招募新患者，公司称不是新的安全问题，预设的免疫原性门槛已经达到。半年报写试验仍在进行，大约 60 名已入组患者继续随访。主要终点原设计是 tau PET 上的 tau 负荷。",
+        "indication": "症状前阿尔茨海默病",
+        "indications": [
+          {
+            "en": "Preclinical Alzheimer's disease",
+            "zh": "症状前阿尔茨海默病"
+          }
+        ]
+      }
+    },
+    "jnj95597528": {
+      "name": "JNJ-95597528",
+      "aliases": [
+        "JNJ-7528"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司称特应性皮炎 2b 期 READY-AD 达到第 12 周 EASI-75 主要终点，详细数据留待学术会议",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis"
+        }
+      ],
+      "basis": "IL-13 和 TSLP 是 2 型炎症里两条已有通路。公司称同时阻断它们，并延长半衰期以便少打针",
+      "sources": [
+        "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis"
+      ],
+      "brief": {
+        "intro": "IL-13、TSLP 双抗，治特应性皮炎。",
+        "problem": "皮炎反复难清",
+        "problemNote": "单通路抑制常常不够",
+        "what": "它是皮下注射的双特异性抗体，同时结合 IL-13 和 TSLP。公司称这两条通路分别参与特应性皮炎的启动和持续。抗体还做了较长的半衰期，以便少打针。",
+        "design": [
+          "做成同时靶向 IL-13 和 TSLP 的双特异性抗体。",
+          "公司称延长半衰期，使给药间隔可以到 12 周。"
+        ],
+        "innovation": "公司称一个抗体同时挡住 IL-13 和 TSLP，并支持最长每 12 周一次给药。",
+        "summary": "公司 2026 年 11 月 30 日称，中重度特应性皮炎 2b 期 READY-AD 达到主要终点：第 12 周达到 EASI-75 的比例显著高于安慰剂，耐受良好。新闻稿没有给出各组的具体比例和人数。详细结果准备投给以后的学术会议。公司称将推进特应性皮炎的 3 期，并研究哮喘。哮喘试验登记是 NCT07746687。",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic dermatitis",
+            "zh": "特应性皮炎"
+          },
+          {
+            "en": "Asthma",
+            "zh": "哮喘"
+          }
+        ]
+      }
+    },
+    "jnj88545223": {
+      "name": "JNJ-88545223",
+      "aliases": [
+        "JNJ-5223"
+      ],
+      "kind": "自研",
+      "basis": "登记只写它是口服片，用于活动性银屑病关节炎，没有写靶点",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07321873"
+      ],
+      "brief": {
+        "intro": "口服片，治活动性银屑病关节炎。",
+        "problem": "关节和皮损一起发作",
+        "problemNote": "现有药不是人人有效",
+        "what": "登记写它是 Janssen 的口服试验药，用来减轻活动性银屑病关节炎的体征和症状，并改善关节和皮肤。登记没有写靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "银屑病关节炎",
+        "indications": [
+          {
+            "en": "Psoriatic arthritis",
+            "zh": "银屑病关节炎"
+          }
+        ]
+      }
+    },
+    "jnj90014496": {
+      "name": "JNJ-90014496",
+      "aliases": [
+        "JNJ-4496",
+        "C-CAR039",
+        "prizloncabtagene autoleucel"
+      ],
+      "kind": "引进",
+      "from": "Cellular Biomedicine Group 的双靶 CAR-T，代号 C-CAR039，后来也称 prizloncabtagene autoleucel。2023 年 5 月 2 日 Janssen 取得大中华区以外的全球开发和商业化许可，首付 2.45 亿美元，计入当季研发费用。新闻稿还写了开发和销售里程碑以及大中华区以外净销售的分级提成，没有写出里程碑金额。大中华区权利留在对方，双方再谈 Janssen 在中国商业化的选择权。同一协议里还有 CD20 单靶的 C-CAR066，2.45 亿美元不是 C-CAR039 单独的标价。",
+      "history": [
+        {
+          "date": "2023-05",
+          "text": "Janssen 与 Cellular Biomedicine Group 签约，取得 C-CAR039 和 C-CAR066 在大中华区以外的许可，首付 2.45 亿美元",
+          "url": "https://www.jnj.com/media-center/press-releases/janssen-enters-worldwide-collaboration-and-license-agreement-with-cellular-biomedicine-group-to-develop-next-generation-car-t-therapies"
+        },
+        {
+          "date": "2025-06",
+          "text": "公司公布全球 1b 期：推荐剂量下，只接受过一线治疗的 10 人客观缓解率 100%、完全缓解率 80%",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-dual-targeting-car-t-cell-therapy-shows-encouraging-first-results-in-large-b-cell-lymphoma"
+        },
+        {
+          "date": "2026-04",
+          "text": "公司称停止 CD20 单靶 CAR-T 和 CD19/CD20 双靶 CAR-T，原因是管线优先级和大 B 细胞淋巴瘤治疗格局，已入组患者按方案继续",
+          "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-statement-on-investigational-programs-in-large-b-cell-lymphoma"
+        }
+      ],
+      "basis": "已上市的 CD19 CAR-T 之后，部分复发与抗原丢失有关。公司称同时结合 CD19 和 CD20，是要应对这种耐药",
+      "sources": [
+        "https://www.jnj.com/media-center/press-releases/johnson-johnsons-dual-targeting-car-t-cell-therapy-shows-encouraging-first-results-in-large-b-cell-lymphoma",
+        "https://www.jnj.com/media-center/press-releases/janssen-enters-worldwide-collaboration-and-license-agreement-with-cellular-biomedicine-group-to-develop-next-generation-car-t-therapies"
+      ],
+      "brief": {
+        "intro": "CD19、CD20 双靶 CAR-T，治大 B 细胞淋巴瘤。",
+        "problem": "CAR-T 后仍会复发",
+        "problemNote": "抗原丢失是原因之一",
+        "what": "它是自体 CAR-T，同时结合恶性 B 细胞上的 CD19 和 CD20，带 4-1BB 共刺激域。公司称双靶是为了加强结合和持久性，并应对抗原丢失造成的耐药。",
+        "design": [
+          "Cellular Biomedicine Group 做成同时识别 CD19 和 CD20 的自体 CAR-T。",
+          "结构里包含 4-1BB 共刺激域。"
+        ],
+        "innovation": "公司称同时靶向 CD19 和 CD20，用来处理只靶向 CD19 时的抗原逃逸。",
+        "summary": "推荐 2 期剂量是 7500 万个 CAR 阳性 T 细胞。只接受过一线治疗的 10 人，客观缓解率 100%，完全缓解率 80%，95% 置信区间 69 到 100。接受过两线或以上的 12 人，客观缓解率 92%，完全缓解率 75%，95% 置信区间 62 到 100。中位随访 4 个月。推荐剂量的安全人群 25 人里没有 3 或 4 级细胞因子释放综合征，3 或 4 级中性粒细胞减少是 72%。这是单臂 1b 期。2026 年 4 月 30 日公司称停止这个双靶项目和另一个 CD20 单靶项目。",
+        "indication": "复发或难治大 B 细胞淋巴瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory large B-cell lymphoma",
+            "zh": "复发或难治大 B 细胞淋巴瘤"
+          }
+        ]
+      },
+      "skip": "2026 年 4 月公司停止这个项目"
+    },
+    "jnj89495120": {
+      "name": "JNJ-89495120",
+      "aliases": [
+        "PIPE-307",
+        "JNJ-5120"
+      ],
+      "skip": "与 pipe307 是同一个药。NCT06785012 是它用于重度抑郁的 2 期 MOONLIGHT-1，不是另一支化合物。"
+    },
+    "jnj73763989": {
+      "name": "JNJ-73763989",
+      "aliases": [
+        "JNJ-3989",
+        "ARO-HBV",
+        "daplusiran/tomligisiran"
+      ],
+      "kind": "引进",
+      "from": "Arrowhead 的 ARO-HBV。葛兰素史克的公告称，杨森 2018 年从 Arrowhead 获得这支乙肝 siRNA 的许可。2023 年 10 月葛兰素史克接手后续开发和销售，付给杨森和 Arrowhead 的首付加潜在里程碑合计约 10 亿美元。",
+      "history": [
+        {
+          "date": "2022-07",
+          "text": "Journal of Hepatology 发表 2a 期：每 4 周 100 到 400 mg 的 40 人里有 39 人，表面抗原至少下降 1 个 log10",
+          "url": "https://doi.org/10.1016/j.jhep.2022.07.010"
+        },
+        {
+          "date": "2023-10",
+          "text": "葛兰素史克从杨森和 Arrowhead 取得后续全球开发和销售权，首付加潜在里程碑合计约 10 亿美元。杨森继续出钱做当时还在进行的试验",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-obtain-exclusive-license-for-jnj-3989/"
+        },
+        {
+          "date": "2024-04",
+          "text": "REEF-2 发表：48 周后表面抗原平均下降 1.89 log10，对照 0.06，停药后没有人达到功能性治愈",
+          "url": "https://doi.org/10.1016/j.jhep.2024.03.046"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Christine I. Wooddell"
+        },
+        {
+          "name": "Man-Fung Yuen"
+        },
+        {
+          "name": "Thomas Schluep"
+        }
+      ],
+      "basis": "核苷类似物能压住乙肝病毒 DNA，但清不掉表面抗原。这款药是 GalNAc 偶联的 siRNA，前身是 Arrowhead 的 ARO-HBV",
+      "sources": [
+        "https://doi.org/10.1016/j.jhepr.2025.101618",
+        "https://doi.org/10.1177/13596535261500857",
+        "https://clinicaltrials.gov/study/NCT06537414"
+      ],
+      "brief": {
+        "intro": "肝脏靶向 siRNA，降低乙肝表面抗原。",
+        "problem": "停药以后病毒反弹",
+        "problemNote": "核苷药清不掉表面抗原",
+        "what": "它由两条 siRNA 组成，一条打表面抗原的阅读框，一条打 HBx 的阅读框。论文称这样是为了把所有乙肝病毒 RNA 都降解掉，表面抗原就会下降。两条都连着 GalNAc，皮下注射。",
+        "design": [
+          "论文称它由两条 siRNA 组成，分别打表面抗原和 HBx 的阅读框，目的是降解所有乙肝病毒 RNA。",
+          "两条都用 GalNAc 偶联。后来分别叫 daplusiran 和 tomligisiran，按 2:1 组合成 JNJ-73763989。"
+        ],
+        "innovation": "论文称，两条 siRNA 一起用，是为了把乙肝病毒的 RNA 都降解掉，从而压低表面抗原。核苷药做不到把表面抗原清掉。",
+        "summary": "REEF-2 纳入 130 名已经用核苷药压住病毒、e 抗原阴性的人。治疗 48 周时，用药组表面抗原平均下降 1.89 log10，对照下降 0.06。停药后第 24 周和第 48 周都没有人达到功能性治愈。停药后第 48 周，用药组 81.5% 的人表面抗原仍比基线低超过 1 个 log10，对照是 12.5%。治疗期间对照仍在用核苷药。下一步看葛兰素史克的序贯试验 NCT06537414。",
+        "indication": "慢性乙型肝炎",
+        "indications": [
+          {
+            "en": "Chronic hepatitis B",
+            "zh": "慢性乙型肝炎"
+          }
+        ]
+      }
+    }
+  }
+}

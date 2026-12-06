@@ -1,0 +1,124 @@
+{
+  "schrodinger": {
+    "sgr1505": {
+      "name": "SGR-1505",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-06",
+          "text": "FDA 批准 SGR-1505 的 IND。公司称用物理计算平台，不到两年从苗头做到开发候选药",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        },
+        {
+          "date": "2023-08",
+          "text": "FDA 授予套细胞淋巴瘤孤儿药资格",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        },
+        {
+          "date": "2025-06",
+          "text": "FDA 授予经至少两线治疗、包括 BTK 抑制剂失败的华氏巨球蛋白血症快速通道资格，并在 EHA 报告 1 期初步数据",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        },
+        {
+          "date": "2025-10",
+          "text": "FDA 再授予华氏巨球蛋白血症孤儿药资格",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        },
+        {
+          "date": "2025-12",
+          "text": "ASH 更新 1 期：截至 2025 年 10 月 1 日，61 人可评估安全，52 人里总缓解率 25%",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Zhe Nie"
+        },
+        {
+          "name": "Robert Abel"
+        },
+        {
+          "name": "Wu Yin"
+        }
+      ],
+      "basis": "MALT1 是 B 细胞受体通路上、BTK 下游 CBM 复合体的蛋白酶。论文用自由能计算、机器学习和化合物枚举来找别构抑制剂。已有的临床阶段 MALT1 抑制剂包括强生的 JNJ-67856633。",
+      "sources": [
+        "https://doi.org/10.1021/acs.jmedchem.5c01494",
+        "https://www.schrodinger.com/pipeline/malt1/",
+        "https://clinicaltrials.gov/study/NCT05544019"
+      ],
+      "brief": {
+        "intro": "口服 MALT1 抑制剂，治复发难治 B 细胞肿瘤。",
+        "problem": "B 细胞瘤会耐药",
+        "problemNote": "BTK 抑制剂后仍会进展",
+        "what": "它别构抑制 MALT1 蛋白酶。MALT1 和 CARD11、BCL10 组成复合体，把 B 细胞受体的信号传到 NF-κB。一部分淋巴瘤靠这条通路一直开着才能活。抑制 MALT1，是想在 BTK 的下游把 NF-κB 压住。",
+        "design": [
+          "公司用物理计算平台从找苗头做到先导优化，做出多套新的 MALT1 抑制剂。",
+          "论文称，做法是把自由能计算和机器学习合在一起，再用顾及化学结构的流程枚举化合物。",
+          "年报称，多参数优化、FEP+ 和机器学习用来挑结合紧、又像药的分子。不到两年选出 SGR-1505。"
+        ],
+        "innovation": "论文称，这是用物理建模加速找到的 MALT1 别构抑制剂。公司称，它来自和已有抑制剂不同的化学骨架。",
+        "summary": "截至 2025 年 10 月 1 日，61 人可评估安全，12 人（20%）出现治疗中的严重不良事件，其中 3 件与治疗相关。做过至少一次疗效评估或已经进展的 52 人里，总缓解率 25%（13 人）。最好的缓解是 1 名 ABC 型弥漫大 B 细胞淋巴瘤患者的确认完全缓解。7 名华氏巨球蛋白血症患者都有客观缓解。没有对照，各亚型人数少。公司称 1 期之后准备找合作方，不打算自己再开新的试验。",
+        "indication": "复发或难治的 B 细胞恶性肿瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory B-cell malignancies",
+            "zh": "复发或难治的 B 细胞恶性肿瘤"
+          },
+          {
+            "en": "Waldenström macroglobulinemia",
+            "zh": "华氏巨球蛋白血症"
+          }
+        ]
+      }
+    },
+    "sgr3515": {
+      "name": "SGR-3515",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-03",
+          "text": "向 FDA 提交 Wee1/Myt1 抑制剂 SGR-3515 的 IND",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        },
+        {
+          "date": "2024-04",
+          "text": "FDA 批准 IND",
+          "url": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000010/sdgr-20251231.htm"
+        },
+        {
+          "date": "2026-04",
+          "text": "AACR 壁报报告仍在进行的 1 期：截至 2026 年 1 月 30 日入组 40 人，225 mg 仍在爬坡",
+          "url": "https://www.schrodinger.com/wp-content/uploads/2026/04/SGR-3515-101-AACR-2026-Poster-Planning.jpg"
+        }
+      ],
+      "basis": "第三方 Wee1 抑制剂已在卵巢癌和子宫癌里见到肿瘤缩小，但可能误伤别的激酶，包括负责清除药物的肝酶。Myt1 高表达又和 Wee1 抑制剂耐药有关。",
+      "sources": [
+        "https://www.schrodinger.com/pipeline/wee1-myt1/",
+        "https://clinicaltrials.gov/study/NCT06463340"
+      ],
+      "brief": {
+        "intro": "口服 Wee1/Myt1 抑制剂，治晚期实体瘤。",
+        "problem": "损伤修完才能分裂",
+        "problemNote": "单打 Wee1 容易耐药",
+        "what": "它同时抑制 Wee1 和 Myt1。这两种激酶磷酸化 CDK1，把细胞挡在分裂之前，给 DNA 修复留时间。一起抑制后，癌细胞带着没修好的 DNA 进入分裂。公司称，Myt1 和 Wee1 有合成致死关系，一起打可以加强疗效，并减轻只打 Wee1 时 Myt1 代偿造成的耐药。",
+        "design": [
+          "公司用计算平台找出多套结合紧、选择性高、理化性质不同的 Wee1 抑制剂。",
+          "从中选出对 Wee1 和 Myt1 都有持续抑制的 SGR-3515。",
+          "公司称，这个性质允许把给药间隔拉开，想保住抗肿瘤活性，同时减轻血液学毒性。"
+        ],
+        "innovation": "公司称，它和只打 Wee1 的药不同，同时抑制 Myt1，想利用合成致死，并减少肿瘤耐药。给药做成间歇方案，是为了限制血液学毒性。",
+        "summary": "2026 年 4 月的 AACR 壁报报告了仍在进行的 1 期。间歇给药下见到疾病稳定，并有 1 名高级别浆液性卵巢癌患者确认部分缓解。没有对照，还在剂量爬坡。公司年报称，1 期之后准备找合作方推进。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    }
+  }
+}

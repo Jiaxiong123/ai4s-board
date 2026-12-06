@@ -1,0 +1,686 @@
+{
+  "sanofi": {
+    "riliprubart": {
+      "name": "Riliprubart",
+      "aliases": [
+        "SAR445088",
+        "BIVV020",
+        "TNT020"
+      ],
+      "kind": "收购得来",
+      "from": "True North Therapeutics 的后续抗体 TNT020。Bioverativ 在 2017 年 6 月 28 日完成收购 True North，首付 4 亿美元，里程碑最高 4.25 亿美元，公告点名这个发现阶段的抗体。赛诺菲 2018 年 1 月 22 日宣布以每股 105 美元收购 Bioverativ，股权价值约 116 亿美元，买的是整家公司，管线里包含 TNT020",
+      "history": [
+        {
+          "date": "2017-06",
+          "text": "Bioverativ 完成收购 True North。公告写明获得冷球蛋白血症候选药 TNT009，以及发现阶段、有机会皮下给药的后续抗体 TNT020",
+          "url": "https://www.sec.gov/Archives/edgar/data/1681689/000168168917000011/bivv-20170628ex991432aaa.htm"
+        },
+        {
+          "date": "2018-01",
+          "text": "赛诺菲宣布以每股 105 美元收购 Bioverativ，股权价值约 116 亿美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000119312518016178/d526736dex991.htm"
+        },
+        {
+          "date": "2026-06",
+          "text": "公司停止标准治疗无效的 CIDP 3 期 MOBILIZE。独立数据监查委员会认为不太可能证明足够疗效。静脉免疫球蛋白治疗中患者的 3 期 VITALIZE 继续",
+          "url": "https://www.sec.gov/Archives/edgar/data/1121404/000162828026050803/exhibit992-2026halfyearman.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Sandip Panicker"
+        },
+        {
+          "name": "Nancy E. Stagliano"
+        }
+      ],
+      "basis": "同一来源的鼠抗体 TNT003 被人源化成已上市的 sutimlimab，它结合活化和未活化的 C1s。TNT005 只结合活化的 C1s，riliprubart 是它的人源化抗体",
+      "sources": [
+        "https://www.nature.com/articles/s41598-024-64088-3"
+      ],
+      "brief": {
+        "intro": "抗活化 C1s 抗体，治炎性脱髓鞘神经病。",
+        "problem": "神经损伤会加重",
+        "problemNote": "免疫球蛋白不是人人有效",
+        "what": "它是 TNT005 的人源化抗体，只结合补体经典途径里已经活化的 C1s。C1s 活化后会切开后续补体。论文称亲本鼠抗体只认活化形式，不像 sutimlimab 的亲本那样活的和没活化的都结合。抗体挡住活化 C1s 后，这条补体通路被压住。",
+        "design": [
+          "论文称小鼠用活化的人 C1s 免疫，再用杂交瘤筛出鼠抗体 TNT005。",
+          "TNT005 只结合活化的 C1s。它的人源化抗体就是 riliprubart。",
+          "Bioverativ 收购时称后续抗体 TNT020 有机会减少给药次数，并可皮下注射。"
+        ],
+        "innovation": "和已上市的 sutimlimab 相比，它只结合活化的 C1s。公司后来把它做成可皮下自注的抗体，用于慢性炎性脱髓鞘性多发性神经根神经病。",
+        "summary": "2026 年 6 月，公司停止标准治疗无效者的 3 期 MOBILIZE。独立数据监查委员会认为不太可能证明足够疗效，也没有发现与这个药相关的安全性信号。正在用静脉免疫球蛋白的患者，3 期 VITALIZE 继续。",
+        "indication": "慢性炎性脱髓鞘性多发性神经根神经病",
+        "indications": [
+          {
+            "en": "Chronic inflammatory demyelinating polyneuropathy",
+            "zh": "慢性炎性脱髓鞘性多发性神经根神经病"
+          }
+        ]
+      }
+    },
+    "amlitelimab": {
+      "name": "Amlitelimab",
+      "aliases": [],
+      "skip": "2026 年 7 月 24 日公司宣布停止中重度特应性皮炎的临床开发，不提交全球上市申请，认为现有疗效和安全性证据还不能相对现有治疗带来有意义的改进。NCT06407934 就是要收尾的长期扩展研究。"
+    },
+    "frexalimab": {
+      "name": "Frexalimab",
+      "aliases": [
+        "SAR441344",
+        "INX-021"
+      ],
+      "kind": "引进",
+      "from": "ImmuNext 的临床前抗 CD40L 抗体 INX-021。2017 年 1 月 9 日赛诺菲获得全球独家许可，用于包括红斑狼疮和多发性硬化在内的自身免疫病。里程碑最高 5 亿美元，销售提成最高到两位数",
+      "history": [
+        {
+          "date": "2017-01",
+          "text": "赛诺菲从 ImmuNext 引进临床前抗 CD40L 抗体 INX-021，里程碑最高 5 亿美元",
+          "url": "https://www.news.sanofi.us/2017-01-09-Sanofi-and-ImmuNext-Enter-into-Agreement-to-Develop-Treatments-for-Autoimmune-Diseases"
+        },
+        {
+          "date": "2024-02",
+          "text": "New England Journal of Medicine 发表复发型多发性硬化 2 期：12 周时新发钆增强病灶少于安慰剂",
+          "url": "https://doi.org/10.1056/NEJMoa2309439"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Patrick Vermersch"
+        },
+        {
+          "name": "Gavin Giovannoni"
+        }
+      ],
+      "basis": "第一代抗 CD40L 抗体会经 FcγRIIa 激活血小板，带来血栓。论文把 frexalimab 称为第二代，Fc 经过改造",
+      "sources": [],
+      "brief": {
+        "intro": "抗 CD40L 抗体，治复发型多发性硬化。",
+        "problem": "复发会留下残疾",
+        "problemNote": "第一代抗体有血栓风险",
+        "what": "它是人源化 IgG1 抗体，结合 CD40L。CD40L 出现在活化的 T 细胞上，和抗原呈递细胞上的 CD40 配对后，会推动 T 细胞免疫。抗体挡住这对分子，这条共刺激就被切断。论文称 Fc 经过改造，不再经 FcγRIIa 激活血小板。",
+        "design": [
+          "ImmuNext 做出临床前抗 CD40L 抗体 INX-021，2017 年许可给赛诺菲。",
+          "论文称它被人源化成 IgG1，并改造 Fc，使免疫复合物不再刺激血小板上的 FcγRIIa。"
+        ],
+        "innovation": "论文称它是第二代抗 CD40L 抗体。第一代因为血栓风险停了，这款用改造过的 Fc 来避开血小板激活。",
+        "summary": "129 名复发型多发性硬化患者被分到组里，125 人完成 12 周双盲。静脉 1200 mg 每 4 周组，新发钆增强 T1 病灶的调整后均值是 0.2，皮下 300 mg 每 2 周组是 0.3，合并安慰剂组是 1.4。与安慰剂的比率分别是 0.11 和 0.21。主要看的是 12 周的磁共振，论文称还要更大、更长的试验。复发型和无复发继发进展型的 3 期仍在做。",
+        "indication": "复发型多发性硬化",
+        "indications": [
+          {
+            "en": "Relapsing multiple sclerosis",
+            "zh": "复发型多发性硬化"
+          },
+          {
+            "en": "Non-relapsing secondary progressive multiple sclerosis",
+            "zh": "无复发的继发进展型多发性硬化"
+          }
+        ]
+      }
+    },
+    "lunsekimig": {
+      "name": "Lunsekimig",
+      "aliases": [
+        "SAR443765"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-04",
+          "text": "European Respiratory Journal 发表哮喘 1b 期：单次 400 mg 后第 29 天，呼出气一氧化氮比安慰剂多降 40.9 ppb",
+          "url": "https://doi.org/10.1183/13993003.01461-2024"
+        },
+        {
+          "date": "2026-04",
+          "text": "公司称中重度哮喘 2b 期 AIRCULES 和鼻息肉 2a 期达到主要终点和关键次要终点",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-04-07-05-00-00-3268809"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Annemie Deiteren"
+        }
+      ],
+      "basis": "已上市的抗 TSLP 抗体 tezepelumab，以及只阻断 IL-13 的抗体。论文称单靶点生物药在哮喘里可能碰到疗效天花板",
+      "sources": [],
+      "brief": {
+        "intro": "抗 TSLP 和 IL-13 的纳米抗体，治哮喘。",
+        "problem": "哮喘仍会发作",
+        "problemNote": "单靶点药有效果上限",
+        "what": "它是五个纳米抗体结构域连在一起的分子，同时挡住 TSLP 和 IL-13，并结合白蛋白。TSLP 是上游的警报素，会启动 2 型炎症。IL-13 往下游推动嗜酸粒细胞、黏液和气道高反应。论文称两个一起挡住，比只挡其中一个更能压住 TARC 和 eotaxin-3。",
+        "design": [
+          "用纳米抗体结构域拼成五价分子，同时结合 TSLP、IL-13 和白蛋白。",
+          "白蛋白结合用来延长半衰期。论文称临床前联合阻断比单靶点更能抑制 TARC 和 eotaxin-3。"
+        ],
+        "innovation": "论文称已有药物只阻断 TSLP 或只阻断 IL-13。这款把两个靶点做进同一个皮下纳米抗体，想压过单靶点的疗效上限。",
+        "summary": "36 名轻中度哮喘患者按 2 比 1 接受单次皮下 400 mg 或安慰剂。第 29 天，呼出气一氧化氮比安慰剂多下降 40.9 ppb，90% 置信区间 26.39 到 55.43。只给了一次药，主要看的是生物标志物，不是发作。公司 2026 年 4 月称，中重度哮喘 2b 期 AIRCULES 达到主要终点，主要终点是 48 周的年化发作率。慢性阻塞性肺病的 3 期还在做。",
+        "indication": "哮喘",
+        "indications": [
+          {
+            "en": "Asthma",
+            "zh": "哮喘"
+          },
+          {
+            "en": "Chronic obstructive pulmonary disease",
+            "zh": "慢性阻塞性肺病"
+          }
+        ]
+      }
+    },
+    "elenestinib": {
+      "name": "Elenestinib",
+      "aliases": [
+        "BLU-263"
+      ],
+      "kind": "收购得来",
+      "from": "Blueprint Medicines 的惰性和冒烟型系统性肥大细胞增多症项目，试验是 HARBOR。赛诺菲 2025 年 7 月 18 日完成收购 Blueprint，每股 129 美元，股权价值约 91 亿美元。这个价钱买的是整家公司，包含已上市的 Ayvakit，以及 elenestinib 和 BLU-808。挂在 BLU-808 上的或有对价不算在这个药上",
+      "history": [
+        {
+          "date": "2025-06",
+          "text": "赛诺菲宣布收购 Blueprint，管线包含 elenestinib 和 BLU-808，每股 129 美元，股权价值约 91 亿美元",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-06-02-05-00-00-3091541"
+        },
+        {
+          "date": "2025-07",
+          "text": "收购完成。HARBOR 仍在评估 elenestinib 加对症治疗",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-07-18-05-00-00-3117709"
+        }
+      ],
+      "basis": "已上市的 avapritinib 也抑制 KIT D816V。综述把 elenestinib 写成下一代，进中枢神经系统更少",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10802166/"
+      ],
+      "brief": {
+        "intro": "口服 KIT D816V 抑制剂，治肥大细胞增多症。",
+        "problem": "肥大细胞释放介质",
+        "problemNote": "对症药盖不住症状",
+        "what": "它是口服小分子，选择性抑制 KIT D816V。这种突变推动异常肥大细胞堆积和活化，细胞放出的介质造成皮肤、胃肠道和全身症状。把突变 KIT 压住后，肥大细胞负担会下降。综述称它很少进入中枢神经系统。",
+        "design": [
+          "Blueprint 把它做成强效、选择 KIT D816V 的口服酪氨酸激酶抑制剂。",
+          "综述称游离脑组织与血浆的分配系数 Kp,uu 为 0.06，想减少认知不良反应和颅内出血。"
+        ],
+        "innovation": "公司称它是下一代 KIT D816V 抑制剂，中枢神经系统暴露有限。已上市的 avapritinib 打的是同一个突变。",
+        "summary": "公司称 HARBOR 是随机、双盲、安慰剂对照研究，在惰性和冒烟型系统性肥大细胞增多症里评估 elenestinib 加对症治疗。收购完成时这项研究仍在进行。",
+        "indication": "惰性系统性肥大细胞增多症",
+        "indications": [
+          {
+            "en": "Indolent systemic mastocytosis",
+            "zh": "惰性系统性肥大细胞增多症"
+          },
+          {
+            "en": "Smoldering systemic mastocytosis",
+            "zh": "冒烟型系统性肥大细胞增多症"
+          }
+        ]
+      }
+    },
+    "itepekimab": {
+      "name": "Itepekimab",
+      "aliases": [
+        "SAR440340"
+      ],
+      "skip": "2026 年 7 月 30 日赛诺菲和再生元停止开发。两项慢性阻塞性肺病 3 期 AERIFY 1、AERIFY 2 于 2025 年 5 月读出后，不再推进这个适应症，慢性鼻窦炎研究一并停止。"
+    },
+    "duvakitug": {
+      "name": "Duvakitug",
+      "aliases": [
+        "TEV-574",
+        "TEV-48574",
+        "SAR447189"
+      ],
+      "kind": "合作开发",
+      "from": "Teva 内部发现的抗 TL1A 抗体 TEV-574，当时在溃疡性结肠炎和克罗恩病的 2b 期。2023 年 10 月 4 日赛诺菲与 Teva 签约共同开发和商业化，Teva 收到首付 4.69 亿欧元（5 亿美元），开发和上市里程碑最高 9.4 亿欧元（10 亿美元）。全球研发费用和主要市场盈亏对半，赛诺菲负责 3 期",
+      "history": [
+        {
+          "date": "2023-10",
+          "text": "赛诺菲与 Teva 签约，共同开发 Teva 的抗 TL1A 抗体 TEV-574，首付 4.69 亿欧元",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2023/2023-10-04-05-00-00-2754288"
+        },
+        {
+          "date": "2024-12",
+          "text": "公司公布 RELIEVE UCCD 2b 期：溃疡性结肠炎高剂量临床缓解 47.8%，安慰剂 20.45%",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2024/2024-12-17-12-30-00-2998154"
+        }
+      ],
+      "basis": "TL1A 是炎症性肠病里新出现的靶点。公司称在这项研究之前，还没有抗 TL1A 抗体在克罗恩病里做过随机、安慰剂对照试验",
+      "sources": [],
+      "brief": {
+        "intro": "抗 TL1A 抗体，治溃疡性结肠炎和克罗恩病。",
+        "problem": "肠炎反复发作",
+        "problemNote": "中重度仍然难控",
+        "what": "它是人 IgG1 单抗，结合 TL1A。TL1A 属于肿瘤坏死因子超家族。公司称这条配体推动炎症性肠病里的炎症。抗体结合 TL1A 后，想把这条促炎信号压下去。",
+        "design": [
+          "Teva 内部做成抗 TL1A 的人源单抗，代号 TEV-574。"
+        ],
+        "innovation": "公司称高剂量在溃疡性结肠炎和克罗恩病的主要终点上，是当时抗 TL1A 抗体里最高的。公司还称，这是第一项在克罗恩病里做的抗 TL1A 随机安慰剂对照研究。",
+        "summary": "2b 期第 14 周，溃疡性结肠炎低剂量临床缓解 36.2%，高剂量 47.8%，安慰剂 20.45%，安慰剂校正后是 15.7 和 27.4 个百分点，p 值 0.050 和 0.003。克罗恩病内镜应答低剂量 26.1%，高剂量 47.8%，安慰剂 13.0%。只治疗 14 周，数字来自公司新闻稿。溃疡性结肠炎的 3 期维持治疗 NCT07185009 正在招募。",
+        "indication": "溃疡性结肠炎",
+        "indications": [
+          {
+            "en": "Ulcerative colitis",
+            "zh": "溃疡性结肠炎"
+          },
+          {
+            "en": "Crohn's disease",
+            "zh": "克罗恩病"
+          }
+        ]
+      }
+    },
+    "dtapipvhbprptcombinedvaccine": {
+      "name": "DTaP-IPV-HB-PRP~T combined vaccine",
+      "aliases": [
+        "Hexaxim",
+        "Hexacima",
+        "Hexyon"
+      ],
+      "approved": {
+        "date": "2013-04-17",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hexacima"
+      }
+    },
+    "yellowfevervaccine": {
+      "name": "vYF",
+      "aliases": [
+        "SP0218"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-04",
+          "text": "成人 2 期第 1 年分析公布在登记结果里：无黄热病史者第 29 天血清转化 99.7%，对照疫苗 YF-VAX 为 99.4%",
+          "url": "https://clinicaltrials.gov/study/NCT04942210"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Emmanuel Feroldi"
+        }
+      ],
+      "basis": "已上市的黄热疫苗 YF-VAX。论文称新疫苗改在 Vero 细胞里生产，以便在疫情时加快放量",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT04942210"
+      ],
+      "brief": {
+        "intro": "Vero 细胞黄热减毒活疫苗。",
+        "problem": "疫情时要能放量",
+        "problemNote": "供应要更稳",
+        "what": "它是减毒活疫苗，病毒来自已上市黄热疫苗 YF-VAX，改在 Vero 细胞里生产。接种后诱导中和抗体。论文称细胞生产的产量高，想在暴发时更快放大供应。",
+        "design": [
+          "以已上市黄热疫苗 YF-VAX 的病毒为起点，做成减毒活疫苗。",
+          "改在 Vero 细胞里按药品生产质量管理规范生产，以便提高产量。"
+        ],
+        "innovation": "论文称它是下一代疫苗，病毒来自已上市的黄热疫苗，生产系统换成 Vero 细胞，以便稳定供应并在暴发时放量。",
+        "summary": "无黄热感染或接种史的符合方案集里，vYF 组 329 人第 29 天血清转化 99.7%，YF-VAX 组 156 人是 99.4%，相差 0.3 个百分点，95% 置信区间 -1.2 到 3.2，论文称达到预先设定的非劣效。这是成人 2 期的第 1 年中期分析，对照是已上市疫苗，不是安慰剂。儿童 3 期 NCT07103148 还没有这项论文里的结果。",
+        "indication": "黄热病预防",
+        "indications": [
+          {
+            "en": "Yellow fever immunization",
+            "zh": "黄热病预防"
+          }
+        ]
+      }
+    },
+    "tolebrutinib": {
+      "name": "Tolebrutinib",
+      "aliases": [
+        "SAR442168",
+        "Cenrifki"
+      ],
+      "approved": {
+        "date": "2026-06-19",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cenrifki"
+      }
+    },
+    "nvxcov2705": {
+      "name": "NVX-CoV2705",
+      "aliases": [
+        "Nuvaxovid"
+      ],
+      "approved": {
+        "date": "2024-10-08",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/human-regulatory-overview/public-health-threats/coronavirus-disease-covid-19/covid-19-medicines"
+      }
+    },
+    "rsvtvaccine": {
+      "name": "RSVt Vaccine",
+      "aliases": [
+        "SP0125"
+      ],
+      "skip": "婴幼儿呼吸道合胞病毒减毒活疫苗 SP0125。2025 年第三季度公司称独立数据监查委员会判定 3 期不太可能证明足够疗效，项目停止。NCT06252285 已终止。"
+    },
+    "pcv21": {
+      "name": "PCV21",
+      "aliases": [
+        "SP0202",
+        "GBP410"
+      ],
+      "kind": "合作开发",
+      "from": "与 SK bioscience 合作的儿科 21 价肺炎球菌结合疫苗，SK 代号 GBP410，赛诺菲代号 SP0202。2024 年 12 月 23 日双方在原有合作上扩大下一代疫苗，赛诺菲支付首付 5000 万欧元，开发和商业化里程碑最高 3 亿欧元，研发费用对半。韩国以外由赛诺菲销售，SK 收取销售提成",
+      "history": [
+        {
+          "date": "2024-12",
+          "text": "双方扩大肺炎球菌疫苗合作，首付 5000 万欧元。公司称 21 价儿科疫苗已进入 3 期，计划纳入超过 7700 名婴幼儿和青少年",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2024/2024-12-23-06-00-00-3001006"
+        }
+      ],
+      "basis": "已上市的肺炎球菌结合疫苗盖不住全部致病血清型。公司称侵袭性肺炎球菌病的负担主要来自现有疫苗没有的血清型",
+      "sources": [
+        "https://www.skbioscience.com/en/news/news_01_01?id=288&mode=view"
+      ],
+      "brief": {
+        "intro": "21 价结合疫苗，预防儿童肺炎球菌病。",
+        "problem": "血清型覆盖不够",
+        "problemNote": "现有疫苗漏掉致病型",
+        "what": "它是 21 价肺炎球菌结合疫苗，SK bioscience 代号 GBP410。多糖抗原连上载体蛋白后，用来诱导对肺炎链球菌的免疫。公司称它覆盖的血清型比现在的结合疫苗多，想减少现有疫苗没盖住的侵袭性感染。",
+        "design": [
+          "SK bioscience 与赛诺菲合作，把儿科候选疫苗做成含 21 个血清型的结合疫苗。"
+        ],
+        "innovation": "公司称它是第一个进入婴幼儿和幼儿 3 期、血清型超过 20 种的肺炎球菌结合疫苗。",
+        "summary": "公司称 3 期根据此前阳性的 2 期来设计，计划在多个地区纳入超过 7700 名婴儿、幼儿、儿童和青少年。新闻稿没有写出 2 期的抗体滴度。补种接种的 3 期 NCT06838000 还没有公布效力结果。",
+        "indication": "肺炎球菌病",
+        "indications": [
+          {
+            "en": "Pneumococcal disease",
+            "zh": "肺炎球菌病"
+          }
+        ]
+      }
+    },
+    "acnemrnavaccine": {
+      "name": "Acne mRNA vaccine",
+      "aliases": [
+        "SP0268"
+      ],
+      "kind": "自研",
+      "basis": "公司管线把它列为痤疮 mRNA 疫苗 SP0268",
+      "sources": [
+        "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+      ],
+      "brief": {
+        "intro": "痤疮 mRNA 疫苗。",
+        "problem": "痤疮需要新办法",
+        "problemNote": "",
+        "what": "公司管线写它是 mRNA 疫苗，代号 SP0268，用于痤疮。轻症痤疮的 1/2 期 NCT07013747 评估最多 3 针肌内注射的安全性、疗效和免疫原性。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "痤疮",
+        "indications": [
+          {
+            "en": "Acne",
+            "zh": "痤疮"
+          }
+        ]
+      }
+    },
+    "sar446597": {
+      "name": "SAR446597",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-07",
+          "text": "FDA 授予地图状萎缩快速通道资格。公司称它是一次玻璃体注射的基因治疗，表达两段抑制补体的抗体片段",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-07-16-05-00-00-3116124"
+        }
+      ],
+      "basis": "公司称地图状萎缩现在要靠反复的玻璃体注射。这款基因治疗想一次给药后在视网膜里持续表达",
+      "sources": [],
+      "brief": {
+        "intro": "双抗片段基因治疗，治地图状萎缩。",
+        "problem": "萎缩灶会扩大",
+        "problemNote": "眼内注射要反复做",
+        "what": "它是一次玻璃体内注射的基因治疗。公司称病毒把遗传物质送进视网膜，表达两段治疗用抗体片段。一段抑制经典途径的 C1s，一段抑制旁路的 Bb 因子。两段一起挡住补体，想减慢地图状萎缩。",
+        "design": [
+          "做成一次给药的眼内基因治疗，携带两段抗体片段的基因。",
+          "一段针对补体 C1s，一段针对 Bb 因子，分别压经典途径和旁路。"
+        ],
+        "innovation": "公司称它同时抑制补体的两条通路，并想用一次注射代替反复的玻璃体注射。",
+        "summary": "",
+        "indication": "地图状萎缩",
+        "indications": [
+          {
+            "en": "Geographic atrophy",
+            "zh": "地图状萎缩"
+          }
+        ]
+      }
+    },
+    "sar445877": {
+      "name": "SAR445877",
+      "aliases": [
+        "KD050"
+      ],
+      "kind": "自研",
+      "basis": "公司 2026 年 9 月 30 日管线把它标为 PD-1 与 IL-15 的融合蛋白，脚注写也叫 KD050，用于实体瘤",
+      "sources": [
+        "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf",
+        "https://clinicaltrials.gov/study/NCT05584670"
+      ],
+      "brief": {
+        "intro": "PD-1/IL-15 融合蛋白，治晚期实体瘤。",
+        "problem": "晚期实体瘤难控",
+        "problemNote": "",
+        "what": "公司管线写它是 PD-1 和 IL-15 的融合蛋白，用于实体瘤，也叫 KD050。1/2 期 NCT05584670 是在成人晚期实体瘤里做的首次人体剂量爬坡和扩展。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "Solid tumors",
+            "zh": "实体瘤"
+          }
+        ]
+      }
+    },
+    "brivekimig": {
+      "name": "Brivekimig",
+      "aliases": [
+        "SAR442970"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-04",
+          "text": "Journal of Allergy and Clinical Immunology: Global 发表临床前论文：五价纳米抗体同时结合 TNF-α、OX40L 和白蛋白",
+          "url": "https://doi.org/10.1016/j.jacig.2025.100483"
+        },
+        {
+          "date": "2025-09",
+          "text": "公司称将在欧洲皮肤病学年会首次口头报告化脓性汗腺炎 2a 期 HS-OBTAIN 的 16 周结果",
+          "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2025/2025-09-03-05-00-00-3143274-en.pdf"
+        }
+      ],
+      "basis": "已有的抗 TNF 治疗。论文先比较同时阻断 TNF-α 和 OX40L 与只阻断其中一个",
+      "sources": [],
+      "brief": {
+        "intro": "抗 TNF-α 和 OX40L 的纳米抗体，治化脓性汗腺炎。",
+        "problem": "汗腺炎又痛又复发",
+        "problemNote": "只挡一个细胞因子不够",
+        "what": "它是五价纳米抗体。论文称两段结合 OX40L，两段结合 TNF-α，一段结合白蛋白以延长半衰期。TNF-α 推动炎症。OX40L 和 T 细胞上的 OX40 配对，参与 T 细胞活化。两个一起挡住，想把炎症压得比单靶点更低。",
+        "design": [
+          "先在食蟹猴里比较同时阻断 TNF-α 和 OX40L，与只阻断其中一个。",
+          "论文称联合阻断把 T 细胞依赖的抗体反应和迟发型超敏压得更低，于是做成 SAR442970。",
+          "分子含两段 OX40L、两段 TNF-α 和一段白蛋白结合域。"
+        ],
+        "innovation": "论文称在异种移植的移植物抗宿主病模型里，它比只针对 TNF-α 或只针对 OX40L 的纳米抗体控病更好。化脓性汗腺炎皮损里 OX40 阳性细胞增多。",
+        "summary": "",
+        "indication": "化脓性汗腺炎",
+        "indications": [
+          {
+            "en": "Hidradenitis suppurativa",
+            "zh": "化脓性汗腺炎"
+          },
+          {
+            "en": "Crohn's disease",
+            "zh": "克罗恩病"
+          }
+        ]
+      }
+    },
+    "sar444836": {
+      "name": "SAR444836",
+      "aliases": [],
+      "skip": "2024 年第二季度公司把它从 1 期管线拿下，标为不再优先推进。脚注写合作方是 MediciNova，形式是 AAV 基因治疗，适应症是苯丙酮尿症。2026 年 9 月 30 日的管线已没有这个项目。"
+    },
+    "sar445399": {
+      "name": "SAR445399",
+      "aliases": [
+        "MAB212"
+      ],
+      "kind": "引进",
+      "from": "MAB Discovery 的 IL-1R3 抗体 MAB212。赛诺菲 2026 年 9 月 30 日管线脚注写明这个 2 期项目是从 MAB Discovery 引进的",
+      "history": [
+        {
+          "date": "2025-09",
+          "text": "公司称在欧洲皮肤病学年会报告一项机制验证：SAR445399 经 IL-1 和 IL-36 通路减轻皮肤炎症",
+          "url": "https://www.sanofi.com/assets/dotcom/pressreleases/2025/2025-09-03-05-00-00-3143274-en.pdf"
+        }
+      ],
+      "basis": "IL-1 和 IL-36 都要靠受体亚基 IL-1R3。公司材料把它写成能同时影响这两条通路的抗体",
+      "sources": [
+        "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+      ],
+      "brief": {
+        "intro": "抗 IL-1R3 抗体，治化脓性汗腺炎。",
+        "problem": "皮肤炎症反复",
+        "problemNote": "一条细胞因子往往不够",
+        "what": "它是抗 IL-1R3 的单抗，也叫 MAB212。IL-1 和 IL-36 共用这个受体亚基。公司在皮肤病学年会的材料里称，挡住 IL-1R3 可以同时影响这两条通路，从而减轻皮肤炎症。管线把适应症写成化脓性汗腺炎。",
+        "design": [],
+        "innovation": "公司称一个抗体同时作用 IL-1 和 IL-36 两条皮肤炎症通路。",
+        "summary": "",
+        "indication": "化脓性汗腺炎",
+        "indications": [
+          {
+            "en": "Hidradenitis suppurativa",
+            "zh": "化脓性汗腺炎"
+          }
+        ]
+      }
+    },
+    "balinatunfib": {
+      "name": "balinatunfib",
+      "aliases": [
+        "SAR441566"
+      ],
+      "skip": "2026 年 7 月 30 日公司停止开发。克罗恩病 NCT06637631 和溃疡性结肠炎 NCT06867094 的中期分析没有达到内部设定的疗效预期，研究不再继续。"
+    },
+    "blu808": {
+      "name": "BLU-808",
+      "aliases": [
+        "SAR449028"
+      ],
+      "kind": "收购得来",
+      "from": "Blueprint Medicines 的口服野生型 KIT 抑制剂。赛诺菲 2025 年 7 月 18 日完成收购，每股 129 美元，股权价值约 91 亿美元，买的是整家公司。股东另有或有对价，只挂在 BLU-808 上：达到开发里程碑每股 2 美元，达到监管里程碑每股 4 美元",
+      "history": [
+        {
+          "date": "2025-06",
+          "text": "赛诺菲宣布收购 Blueprint。或有对价的两笔里程碑都只针对 BLU-808，每股合计最多 6 美元",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-06-02-05-00-00-3091541"
+        },
+        {
+          "date": "2025-07",
+          "text": "收购完成。公司称 BLU-808 是高选择性的口服野生型 KIT 抑制剂",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-07-18-05-00-00-3117709"
+        }
+      ],
+      "basis": "野生型 KIT 驱动肥大细胞活化。同一收购里的 elenestinib 打的是突变 KIT D816V，不是野生型",
+      "sources": [
+        "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+      ],
+      "brief": {
+        "intro": "口服野生型 KIT 抑制剂，治慢性荨麻疹。",
+        "problem": "肥大细胞过度活化",
+        "problemNote": "",
+        "what": "它是口服小分子，抑制野生型 KIT。公司称野生型 KIT 处在肥大细胞活化的中心，和多种炎症病有关。管线把它用于慢性荨麻疹，代号也写作 SAR449028。它打的不是系统性肥大细胞增多症里的 KIT D816V。",
+        "design": [
+          "Blueprint 按自己在肥大细胞生物学上的经验，做成高选择性的口服野生型 KIT 抑制剂。"
+        ],
+        "innovation": "公司称它对野生型 KIT 又强又选择性高。同一家公司的 elenestinib 选择的是突变型 KIT。",
+        "summary": "",
+        "indication": "慢性荨麻疹",
+        "indications": [
+          {
+            "en": "Chronic urticaria",
+            "zh": "慢性荨麻疹"
+          }
+        ]
+      }
+    },
+    "sar444336": {
+      "name": "SAR444336",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "公司管线把它标为 non-beta IL-2，平台名 Synthorin，用于显微镜下结肠炎",
+      "sources": [
+        "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+      ],
+      "brief": {
+        "intro": "non-beta IL-2，治显微镜下结肠炎。",
+        "problem": "缓解后仍会复发",
+        "problemNote": "",
+        "what": "公司管线写它是 non-beta IL-2，用 Synthorin 平台，用于显微镜下结肠炎。2 期 NCT07156175 在已经临床缓解的成人里看疗效和安全性。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "显微镜下结肠炎",
+        "indications": [
+          {
+            "en": "Microscopic colitis",
+            "zh": "显微镜下结肠炎"
+          }
+        ]
+      }
+    },
+    "sar448851": {
+      "name": "SAR448851",
+      "aliases": [
+        "VG-3927"
+      ],
+      "kind": "收购得来",
+      "from": "Vigil Neuroscience 的口服 TREM2 激动剂 VG-3927。2025 年 5 月 22 日赛诺菲宣布收购 Vigil 全部普通股，每股 8 美元，股权价值约 4.7 亿美元。VG-3927 首次商业销售时，或有对价再付每股 2 美元。2024 年 6 月赛诺菲曾投资 4000 万美元，并拿到这项独家优先谈判权。Vigil 的另一个分子 VGL101 不在这笔交易里",
+      "history": [
+        {
+          "date": "2024-06",
+          "text": "赛诺菲向 Vigil 投资 4000 万美元，获得 VG-3927 的独家优先谈判权",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-05-21-23-15-31-3086232"
+        },
+        {
+          "date": "2025-05",
+          "text": "赛诺菲宣布以每股 8 美元收购 Vigil，股权价值约 4.7 亿美元，管线只纳入 VG-3927",
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2025/2025-05-21-23-15-31-3086232"
+        }
+      ],
+      "basis": "TREM2 是小胶质细胞上的受体。公司称激活它可以增强小胶质细胞的神经保护功能",
+      "sources": [
+        "https://www.sanofi.com/assets/dotcom/content-app/events/quaterly-results/2026/2026-q3-2026-results/2026_10_30_Sanofi_Q3_2026_Results.pdf"
+      ],
+      "brief": {
+        "intro": "口服 TREM2 激动剂，治早期阿尔茨海默病。",
+        "problem": "小胶质细胞保护不足",
+        "problemNote": "",
+        "what": "它是口服小分子，激动 TREM2。TREM2 在小胶质细胞上。公司称激活它有望增强小胶质细胞的神经保护功能，用于阿尔茨海默病。收购前的代号是 VG-3927。",
+        "design": [],
+        "innovation": "公司称它是口服小分子 TREM2 激动剂，准备做阿尔茨海默病的 2 期。",
+        "summary": "",
+        "indication": "阿尔茨海默病",
+        "indications": [
+          {
+            "en": "Alzheimer's disease",
+            "zh": "阿尔茨海默病"
+          }
+        ]
+      }
+    },
+    "longtermfollowupinallpatientswhoreceivedsar422459inpreviousstudytdu13583": {
+      "name": "Long term follow up in all patients who received SAR422459 in previous study TDU13583",
+      "aliases": [],
+      "skip": "不是药。NCT01736592 是既往研究 TDU13583 里接受过 SAR422459 的患者长期随访，干预名就是这次随访。"
+    }
+  }
+}

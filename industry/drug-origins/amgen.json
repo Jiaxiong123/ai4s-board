@@ -1,0 +1,635 @@
+{
+  "amgen": {
+    "olpasiran": {
+      "name": "Olpasiran",
+      "aliases": [
+        "AMG 890",
+        "ARO-LPA",
+        "AD03851"
+      ],
+      "kind": "引进",
+      "from": "Arrowhead Pharmaceuticals 的 RNAi 项目 ARO-LPA，后来的 AMG 890。2016 年 9 月 28 日签约，全球独家许可，临床开发和销售由安进负责。Arrowhead 提交给美国证券交易委员会的文件写，这个项目的首付款是 3000 万美元，2016 年 11 月收到。公司新闻稿把两份心血管合作放在一起，首付合计 3500 万美元，另有 2150 万美元股权投资，没有把这一支的首付单独列出",
+      "history": [
+        {
+          "date": "2016-09",
+          "text": "安进与 Arrowhead 宣布两项心血管 RNAi 合作。其中一项是 ARO-LPA 的全球独家许可，用来降低脂蛋白(a)",
+          "url": "https://www.amgen.com/newsroom/press-releases/2016/09/amgen-and-arrowhead-pharmaceuticals-announce-two-cardiovascular-collaborations"
+        },
+        {
+          "date": "2022-01",
+          "text": "Nature Medicine 发表从发现到 1 期的研究。论文称单次 9 mg 及以上，脂蛋白(a) 下降 71% 到 97%",
+          "url": "https://doi.org/10.1038/s41591-021-01634-w"
+        },
+        {
+          "date": "2022-11",
+          "text": "New England Journal of Medicine 发表 2 期 OCEAN(a)-DOSE：281 人，第 36 周安慰剂校正后，75 mg 每 12 周降低 97.4%，225 mg 每 12 周降低 101.1%",
+          "url": "https://doi.org/10.1056/NEJMoa2211023"
+        }
+      ],
+      "patent": {
+        "id": "WO2017059223",
+        "url": "https://patents.google.com/patent/WO2017059223A2/en",
+        "applicant": "Arrowhead Pharmaceuticals Inc",
+        "date": "2015-10"
+      },
+      "inventors": [
+        "Stacey Melquist",
+        "Steven Kanner",
+        "David B. Rozema",
+        "David L. Lewis",
+        "Lauren J. Almeida",
+        "Darren H. Wakefield",
+        "Vladimir S. Trubetskoy",
+        "Tao Pei",
+        "Zhen Li",
+        "Aaron Almeida"
+      ],
+      "scientists": [
+        {
+          "name": "Stacey Melquist"
+        },
+        {
+          "name": "Tao Pei"
+        },
+        {
+          "name": "Michelle L. O'Donoghue"
+        }
+      ],
+      "basis": "LPA 变异与冠心病风险的遗传学研究。论文称，当时没有直接降低脂蛋白(a) 的已上市药。把 siRNA 连上 N-乙酰半乳糖胺、送进肝细胞，是已经用过的递送办法",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/879407/000156459018030805/R9.htm",
+        "https://patents.google.com/patent/WO2022098841A1/en"
+      ],
+      "brief": {
+        "intro": "皮下 siRNA，降低脂蛋白(a)。",
+        "problem": "脂蛋白(a)降不下来",
+        "problemNote": "他汀不针对这个靶点",
+        "what": "它是双链 siRNA，连着 N-乙酰半乳糖胺，进入肝细胞后切断 LPA 的信使 RNA。LPA 编码载脂蛋白(a)，用来组装脂蛋白(a)。信使 RNA 被切断以后，肝脏合成的脂蛋白(a) 就少了。",
+        "design": [
+          "Arrowhead 筛选抑制 LPA 的双链 RNA。安进后来的专利写，olpasiran 在 WO2017059223 里的编号是 AD03851。",
+          "专利写，正义链和反义链各 21 个核苷酸，完全互补。正义链 5' 端接三价 GalNAc，靠肝细胞上的去唾液酸糖蛋白受体摄取。",
+          "论文称，它在转基因小鼠和食蟹猴里按剂量降低脂蛋白(a)。"
+        ],
+        "innovation": "论文称，这是直接抑制肝细胞里 LPA 信使 RNA 的 siRNA。当时没有直接针对脂蛋白(a) 的已上市药。",
+        "summary": "2 期 NCT04270760 纳入 281 名已有动脉粥样硬化、脂蛋白(a) 高于 150 nmol/L 的患者。到第 36 周，安慰剂组平均升高 3.6%。安慰剂校正后，75 mg 每 12 周降低 97.4%，225 mg 每 12 周降低 101.1%。还没有心血管事件的结果。下一步看 3 期 OCEAN(a)-Outcomes。",
+        "indication": "动脉粥样硬化性心血管病",
+        "indications": [
+          {
+            "en": "Atherosclerotic cardiovascular disease",
+            "zh": "动脉粥样硬化性心血管病"
+          },
+          {
+            "en": "Elevated lipoprotein(a)",
+            "zh": "脂蛋白(a) 升高"
+          }
+        ]
+      }
+    },
+    "abp938": {
+      "name": "ABP 938",
+      "aliases": [
+        "aflibercept",
+        "EYLEA HD"
+      ],
+      "approved": {
+        "date": "2023-08-18",
+        "where": "美国",
+        "url": "https://www.drugs.com/history/eylea-hd.html"
+      }
+    },
+    "xaluritamig": {
+      "name": "Xaluritamig",
+      "aliases": [
+        "AMG 509"
+      ],
+      "kind": "合作开发",
+      "from": "Xencor 的 XmAb 双特异性 Fc 平台，安进提出的 STEAP1 项目，后来的 AMG 509。2015 年 9 月 15 日签研究与许可协议。首付 4500 万美元是六个项目一起付的，不是这一支单独的首付。六个项目的临床、注册和销售里程碑合计最高 17 亿美元。Xencor 对安进靶点的候选药收取中到高个位数的销售提成。安进负责全球临床开发和销售",
+      "history": [
+        {
+          "date": "2015-09",
+          "text": "安进与 Xencor 宣布合作，用 XmAb 双特异性技术做五个安进提出的项目，另加 Xencor 自己的 CD38 项目。首付 4500 万美元",
+          "url": "https://investors.xencor.com/news-releases/news-release-details/amgen-and-xencor-announce-strategic-collaboration-cancer"
+        },
+        {
+          "date": "2024-01",
+          "text": "Cancer Discovery 发表 1 期剂量探索。97 名患者里，确认的 PSA50 为 49%，确认的客观缓解为 24%",
+          "url": "https://doi.org/10.1158/2159-8290.CD-23-0964"
+        },
+        {
+          "date": "2024-12",
+          "text": "Xencor 写，安进于 2024 年 12 月启动 xaluritamig 的 3 期，Xencor 计入 3000 万美元里程碑",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326732/000132673225000029/R18.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Olivier Nolan-Stevaux"
+        },
+        {
+          "name": "John R. Desjarlais"
+        }
+      ],
+      "basis": "前列腺肿瘤上高表达的 STEAP1，以及 Xencor 的 XmAb 2+1 T 细胞衔接器格式。论文拿已进入临床的 PSMA 靶向 T 细胞衔接器作对照，称那些药疗效有限",
+      "sources": [
+        "https://doi.org/10.1158/2159-8290.CD-23-0964",
+        "https://doi.org/10.1158/2159-8290.CD-23-0984",
+        "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+      ],
+      "brief": {
+        "intro": "STEAP1 和 CD3 双抗，治前列腺癌。",
+        "problem": "晚期前列腺癌难治",
+        "problemNote": "PSMA 双抗疗效有限",
+        "what": "它一边用两个结合域抓住肿瘤细胞上的 STEAP1，一边用一个结合域抓住 T 细胞的 CD3。T 细胞被拉到肿瘤旁边，杀掉表达 STEAP1 的癌细胞。Fc 段没有效应功能，用来延长在血液里停留的时间。论文称，两个 STEAP1 结合域带来的亲和力，让它偏向高表达的肿瘤细胞。",
+        "design": [
+          "2015 年安进与 Xencor 合作，用 XmAb 双特异性 Fc 做安进提出的项目。",
+          "做成 XmAb 2+1：两个抗 STEAP1 的抗原结合片段，一个抗 CD3 的单链可变区，再加没有效应功能的 Fc。",
+          "论文称，这样对高表达 STEAP1 的前列腺癌细胞比对正常细胞更有选择性。"
+        ],
+        "innovation": "论文称，这是第一个进入临床的 STEAP1 T 细胞衔接器。格式是两个肿瘤结合域加一个 CD3 结合域，不是已经试过的 PSMA 双抗。",
+        "summary": "1 期剂量探索给了 97 名主要为紫杉烷治疗后的转移性去势抵抗前列腺癌患者，静脉剂量从 0.001 mg 到 2.0 mg。确认的 PSA50 是 49%，确认的客观缓解是 24%。目标剂量至少 0.75 mg 时，PSA50 是 59%，客观缓解是 41%。细胞因子释放综合征占 72%。最大耐受剂量是每周 1.5 mg。人数不多，随访还不长。下一步看 3 期 XALute。",
+        "indication": "转移性去势抵抗前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic castration-resistant prostate cancer",
+            "zh": "转移性去势抵抗前列腺癌"
+          },
+          {
+            "en": "Ewing sarcoma",
+            "zh": "尤文肉瘤"
+          }
+        ]
+      }
+    },
+    "dazodalibep": {
+      "name": "Dazodalibep",
+      "aliases": [
+        "VIB4920",
+        "MEDI4920"
+      ],
+      "kind": "收购得来",
+      "from": "MedImmune（阿斯利康生物药部门）的 CD40L 拮抗蛋白，代号 MEDI4920，后称 VIB4920。Viela Bio 招股书写，2018 年 2 月从 MedImmune 买进这个分子。2021 年 2 月 1 日 Horizon 宣布以每股 53 美元收购 Viela，完全稀释股权价值约 30.5 亿美元。2023 年 10 月 6 日安进完成收购 Horizon，每股 116.50 美元，股权价值约 27.8 亿美元。两笔都是买整家公司，不是这一支药单独的首付",
+      "history": [
+        {
+          "date": "2019-04",
+          "text": "Science Translational Medicine 发表 VIB4920 的设计和早期临床。论文称它没有 Fc，不引起血小板聚集",
+          "url": "https://doi.org/10.1126/scitranslmed.aar6584"
+        },
+        {
+          "date": "2021-02",
+          "text": "Horizon 宣布收购 Viela，每股现金 53 美元，完全稀释股权价值约 30.5 亿美元",
+          "url": "https://www.businesswire.com/news/home/20210201005296/en/Horizon-Therapeutics-plc-to-Acquire-Viela-Bio-Inc.-to-Significantly-Expand-Development-Pipeline-and-Grow-Rare-Disease-Medicine-Portfolio"
+        },
+        {
+          "date": "2023-10",
+          "text": "安进完成收购 Horizon，每股现金 116.50 美元，股权价值约 27.8 亿美元",
+          "url": "https://www.amgen.com/newsroom/press-releases/2023/10/amgen-completes-acquisition-of-horizon-therapeutics-plc"
+        },
+        {
+          "date": "2024-06",
+          "text": "Nature Medicine 发表干燥综合征 2 期：全身活动人群 74 人，症状负担人群 109 人，第 169 天两个主要终点都达到",
+          "url": "https://doi.org/10.1038/s41591-024-03009-3"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司公布 3 期 OASIZ-301：每 4 周给药，第 48 周 ESSDAI 下降 5.6 分，比安慰剂多 1.8 分",
+          "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jodi L. Karnell"
+        },
+        {
+          "name": "Roland Herbst"
+        },
+        {
+          "name": "Jorn Drappa"
+        }
+      ],
+      "basis": "第一代抗 CD40L 单抗。论文称，那些抗体带 Fc，会激活血小板，开发因此停掉",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1734517/000119312519261960/d750921d424b4.htm",
+        "https://rmdopen.bmj.com/content/9/3/e003317"
+      ],
+      "brief": {
+        "intro": "CD40L 拮抗蛋白，治干燥综合征。",
+        "problem": "干燥综合征无对因药",
+        "problemNote": "旧抗体有血栓风险",
+        "what": "它挡住 T 细胞上的 CD40L，使 CD40L 不能再去结合 B 细胞和其他抗原呈递细胞上的 CD40。这条共刺激信号一断，B 细胞活化和浆细胞分化就弱下来，自身抗体也会少。它不是抗体，没有 Fc。",
+        "design": [
+          "MedImmune 把结合 CD40L 的位点做进 Tn3 支架。Tn3 来自人腱生蛋白 C 的第三型纤连蛋白结构域。",
+          "两个 Tn3 连在一起，其中一个再连上人血清白蛋白，用来延长半衰期，同时避开 Fc。",
+          "论文称，它在体外不引起血小板聚集。"
+        ],
+        "innovation": "论文称，第一代抗 CD40L 抗体因为 Fc 引起血栓而停掉。这款药改成没有 Fc 的 Tn3 融合蛋白，想避开这个问题。",
+        "summary": "2 期 NCT04129164 里，全身活动较重的 74 人，第 169 天 ESSDAI 下降 6.3，安慰剂下降 4.1。症状负担重、全身活动轻的 109 人，ESSPRI 下降 1.8，安慰剂下降 0.5。3 期 OASIZ-301 里，公司称每 4 周给药组第 48 周 ESSDAI 下降 5.6 分，比安慰剂多 1.8 分；每 12 周组下降 5.2 分，比安慰剂多 1.4 分。口干评分 ESSPRI 下降 2.50 分，比安慰剂多 1.17 分。另一项看症状负担的 3 期 OASIZ-303 还没读出。",
+        "indication": "干燥综合征",
+        "indications": [
+          {
+            "en": "Sjögren's disease",
+            "zh": "干燥综合征"
+          }
+        ]
+      }
+    },
+    "bemarituzumab": {
+      "name": "Bemarituzumab",
+      "skip": "2026 年 2 月 3 日公司业绩称，根据 3 期 FORTITUDE-101 和 FORTITUDE-102 的数据，不打算为一线胃癌提交上市申请。FORTITUDE-103 已停止。2025 年报写的是同一决定。"
+    },
+    "abp692": {
+      "name": "ABP 692",
+      "aliases": [
+        "ocrelizumab",
+        "Ocrevus"
+      ],
+      "approved": {
+        "date": "2017-03-28",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2017/761053Orig1s000Approv.pdf"
+      }
+    },
+    "rocatinlimab": {
+      "name": "Rocatinlimab",
+      "skip": "2026 年 3 月 3 日协和麒麟宣布停止全部临床试验，包括中重度特应性皮炎、未控制的哮喘和结节性痒疹。公司和安进认为新的安全性更新里风险可能大于获益，其中有新确认和疑似的卡波西肉瘤，不能排除和 OX40 通路有关。2026 年 2 月安进已把这个项目交回协和麒麟。"
+    },
+    "abp234": {
+      "name": "ABP 234",
+      "aliases": [
+        "pembrolizumab",
+        "Keytruda"
+      ],
+      "approved": {
+        "date": "2014-09-04",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/125514Orig1s000Approv.pdf"
+      }
+    },
+    "abp206": {
+      "name": "ABP 206",
+      "aliases": [
+        "nivolumab",
+        "Opdivo"
+      ],
+      "approved": {
+        "date": "2014-12-22",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/125554Orig1s000Approv.pdf"
+      }
+    },
+    "anvumetostat": {
+      "name": "Anvumetostat",
+      "skip": "2026 年 4 月 30 日公司一季报写，审完肿瘤管线和 AMG 193 的临床数据后停止继续开发。非小细胞肺癌 2 期，以及 MTAP 缺失实体瘤、胸部肿瘤、胃肠、胆道和胰腺癌的研究一并停止。它是 MTA 协同的 PRMT5 抑制剂。"
+    },
+    "daxdilimab": {
+      "name": "Daxdilimab",
+      "aliases": [
+        "VIB7734",
+        "MEDI7734",
+        "HZN-7734"
+      ],
+      "kind": "收购得来",
+      "from": "MedImmune 的抗 ILT7 抗体 MEDI7734，Viela 代号 VIB7734，Horizon 代号 HZN-7734。Viela 招股书写，2018 年 2 月从 MedImmune 买进这个分子。SBI Biotech 2021 年 7 月 7 日称，它与 Horizon 子公司签有抗 ILT7 抗体的许可，并因 2 期入组拿到里程碑，金额没有写出。2021 年 2 月 1 日 Horizon 宣布以每股 53 美元收购 Viela，完全稀释股权价值约 30.5 亿美元。2023 年 10 月 6 日安进完成收购 Horizon，每股 116.50 美元，股权价值约 27.8 亿美元。后两笔买的是整家公司",
+      "history": [
+        {
+          "date": "2021-05",
+          "text": "Science Translational Medicine 发表 VIB7734。论文称第 85 天皮肤里的浆细胞样树突细胞中位数下降 97.6%",
+          "url": "https://doi.org/10.1126/scitranslmed.abf8442"
+        },
+        {
+          "date": "2021-07",
+          "text": "SBI Biotech 称，获许可的抗 ILT7 抗体 HZN-7734 进入系统性红斑狼疮 2 期并完成首例患者入组，因此收到里程碑",
+          "url": "https://www.sbibiotech.jp/english/information/pr_e20210707ilt7.pdf"
+        },
+        {
+          "date": "2023-10",
+          "text": "安进完成收购 Horizon，daxdilimab 随公司进入安进",
+          "url": "https://www.amgen.com/newsroom/press-releases/2023/10/amgen-completes-acquisition-of-horizon-therapeutics-plc"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司称盘状红斑狼疮 2 期达到 CLASI-A 改善，并准备推进 3 期。低剂量组下降 10.2 分，比安慰剂多 6.0 分",
+          "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+        }
+      ],
+      "basis": "浆细胞样树突细胞是 I 型干扰素的主要来源，ILT7 主要表达在这类细胞上。论文称，抗体经过改造，加强了效应功能",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1734517/000119312519261960/d750921d424b4.htm",
+        "https://clinicaltrials.gov/study/NCT05591222"
+      ],
+      "brief": {
+        "intro": "抗 ILT7 抗体，治盘状红斑狼疮。",
+        "problem": "盘状狼疮损毁皮肤",
+        "problemNote": "现有药常压不住皮疹",
+        "what": "它结合只表达在浆细胞样树突细胞上的 ILT7。招股书写，这是去岩藻糖的人 IgG1，用来加强抗体依赖的细胞毒性，把这类细胞清掉。浆细胞样树突细胞会放出大量 I 型干扰素。细胞少了，这种干扰素和其他炎症因子就下来。",
+        "design": [
+          "做成针对 ILT7 的人 IgG1 λ 抗体，并去掉岩藻糖，加强对浆细胞样树突细胞的杀伤。",
+          "论文称，它在食蟹猴里第一剂之后就能把血液中的这类细胞降到正常下限以下。"
+        ],
+        "innovation": "论文称，它靠清除浆细胞样树突细胞来压住局部的 I 型干扰素，而不是直接去挡某一种干扰素。",
+        "summary": "盘状红斑狼疮 2 期 NCT05591222 实际入组 72 人。公司称每 4 周给药，第 24 周低剂量组 CLASI-A 下降 10.2 分，比安慰剂多 6.0 分；高剂量组下降 9.9 分，比安慰剂多 5.7 分。CLASI-50 在低剂量组是 61.7%，比安慰剂高 38.0 个百分点；高剂量组是 62.1%，比安慰剂高 38.4 个百分点。公司称没有严重不良事件或死亡，并准备推进 3 期。登记写招募因申办方的商业决定提前停止，与安全性无关。",
+        "indication": "盘状红斑狼疮",
+        "indications": [
+          {
+            "en": "Discoid lupus erythematosus",
+            "zh": "盘状红斑狼疮"
+          },
+          {
+            "en": "Dermatomyositis",
+            "zh": "皮肌炎"
+          }
+        ]
+      }
+    },
+    "amg732": {
+      "name": "AMG 732",
+      "aliases": [
+        "HZN-280"
+      ],
+      "kind": "收购得来",
+      "from": "Horizon 的 IGF-1R 抗体项目，旧称 HZN-280。2023 年 10 月 6 日安进完成收购 Horizon，每股现金 116.50 美元，股权价值约 27.8 亿美元。这笔钱买的是整家公司，不是这一支药单独的首付",
+      "history": [
+        {
+          "date": "2023-10",
+          "text": "安进完成收购 Horizon。公司后来的管线把 AMG 732 标为旧称 HZN-280",
+          "url": "https://www.amgen.com/newsroom/press-releases/2023/10/amgen-completes-acquisition-of-horizon-therapeutics-plc"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司称 AMG 732 是 IGF-1R 单抗，中重度活动性甲状腺眼病的 2 期仍在进行",
+          "url": "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"
+        }
+      ],
+      "basis": "已上市的 teprotumumab（Tepezza）也是 IGF-1R 抗体，用于甲状腺眼病。公司管线把 AMG 732 和 Tepezza 的皮下给药研究分开列",
+      "sources": [
+        "https://www.amgenpipeline.com/-/media/themes/amgen/amgenpipeline-com/amgenpipeline-com/pdf/amgen-pipeline-chart.pdf"
+      ],
+      "brief": {
+        "intro": "IGF-1R 抗体，治甲状腺眼病。",
+        "problem": "眼球突出难消退",
+        "problemNote": "",
+        "what": "公司称它是针对胰岛素样生长因子 1 受体的单克隆抗体，用于甲状腺眼病。已上市的 teprotumumab 也作用在这个受体。公开材料没有写出两支抗体在分子上差在哪。",
+        "design": [],
+        "innovation": "公司把它和已经上市的 teprotumumab 分开列在管线上，旧称是 Horizon 的 HZN-280。",
+        "summary": "中重度活动性甲状腺眼病的 2 期 NCT06401044 仍在进行，登记没有疗效结果。",
+        "indication": "甲状腺眼病",
+        "indications": [
+          {
+            "en": "Thyroid eye disease",
+            "zh": "甲状腺眼病"
+          }
+        ]
+      }
+    },
+    "amg691": {
+      "name": "AMG 691",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司管线写，AMG 691 是单克隆抗体，用于哮喘",
+          "url": "https://www.amgenpipeline.com/-/media/themes/amgen/amgenpipeline-com/amgenpipeline-com/pdf/amgen-pipeline-chart.pdf"
+        }
+      ],
+      "brief": {
+        "intro": "单抗，研究哮喘。",
+        "problem": "哮喘容易反复",
+        "problemNote": "",
+        "what": "公司管线写它是单克隆抗体，用于哮喘。",
+        "design": [],
+        "innovation": "",
+        "summary": "1 期 NCT06637371 在健康人和轻到中度哮喘患者里进行，登记没有疗效结果。",
+        "indication": "哮喘",
+        "indications": [
+          {
+            "en": "Asthma",
+            "zh": "哮喘"
+          }
+        ]
+      }
+    },
+    "amg436": {
+      "name": "AMG 436",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司管线写，AMG 436 是小分子，用于晚期实体瘤",
+          "url": "https://www.amgenpipeline.com/-/media/themes/amgen/amgenpipeline-com/amgenpipeline-com/pdf/amgen-pipeline-chart.pdf"
+        }
+      ],
+      "brief": {
+        "intro": "小分子，治微卫星不稳定瘤。",
+        "problem": "错配修复缺陷难治",
+        "problemNote": "",
+        "what": "公司管线写它是小分子，用于晚期实体瘤。1 期登记收的是微卫星高度不稳定或错配修复缺陷的实体瘤。登记没有写出靶点。",
+        "design": [],
+        "innovation": "1 期专门收微卫星高度不稳定或错配修复缺陷的晚期实体瘤，可以单药，也可以和其他抗癌治疗合用。",
+        "summary": "1 期 NCT07403721 仍在招募微卫星高度不稳定或错配修复缺陷的晚期实体瘤，登记没有疗效结果。",
+        "indication": "微卫星高度不稳定实体瘤",
+        "indications": [
+          {
+            "en": "Microsatellite instability-high solid tumors",
+            "zh": "微卫星高度不稳定实体瘤"
+          },
+          {
+            "en": "Mismatch repair deficient solid tumors",
+            "zh": "错配修复缺陷实体瘤"
+          }
+        ]
+      }
+    },
+    "amg513": {
+      "name": "AMG 513",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-02",
+          "text": "公司 2025 年全年业绩写，AMG 513 的 1 期正在入组成年肥胖者",
+          "url": "https://www.amgen.com/newsroom/press-releases/2026/02/amgen-reports-fourth-quarter-and-full-year-2025-financial-results"
+        }
+      ],
+      "brief": {
+        "intro": "在研分子，用于肥胖。",
+        "problem": "肥胖难长期减重",
+        "problemNote": "",
+        "what": "公司 2025 年业绩写，它在成年肥胖者里做 1 期。",
+        "design": [],
+        "innovation": "",
+        "summary": "1 期 NCT06585462 已完成，是肥胖者的单次和多次递增剂量试验，登记没有疗效结果。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          }
+        ]
+      }
+    },
+    "amg355": {
+      "name": "AMG 355",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-04",
+          "text": "AACR 公布 1 期初步结果：单药 47 人、联合 pembrolizumab 30 人，各有 1 例部分缓解，客观缓解率 2.1% 和 3.3%",
+          "url": "https://www.sitcancer.org/blogs/thomas-martin/2026/04/23/2026-aacr-annual-meeting-scientific-highlights"
+        }
+      ],
+      "basis": "瘤内调节性 T 细胞上相对富集的趋化因子受体 CCR8。全身去掉调节性 T 细胞缺少肿瘤选择性",
+      "sources": [
+        "https://aacrjournals.org/cancerres/article/86/8_Supplement/CT003/782824/Abstract-CT003-Initial-results-of-a-phase-1-study"
+      ],
+      "brief": {
+        "intro": "抗 CCR8 抗体，清除瘤内调节性 T 细胞。",
+        "problem": "瘤内调节性细胞太多",
+        "problemNote": "全身清除这类细胞太毒",
+        "what": "它结合趋化因子受体 CCR8。会议摘要称，CCR8 相对富集在瘤内的调节性 T 细胞上。这是去岩藻糖的抗体，靠自然杀伤细胞的抗体依赖细胞毒性把这些细胞清掉，从而减轻肿瘤里的免疫抑制。",
+        "design": [
+          "做成去岩藻糖的 CCR8 单抗，加强抗体依赖的细胞毒性。"
+        ],
+        "innovation": "会议摘要称，以前直接动调节性 T 细胞的办法缺少肿瘤选择性。CCR8 主要富集在瘤内的这群细胞上。",
+        "summary": "1 期单药 47 人，联合 pembrolizumab 30 人。单药剂量从 0.28 mg 到 700 mg，联合组从 70 mg 到 700 mg。3 级及以上治疗相关不良事件，单药 4.3%，联合 16.7%。各有 1 例部分缓解，客观缓解率 2.1% 和 3.3%。会议摘要称临床活性有限。公司没有宣布停止这个项目。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "amg127": {
+      "name": "AMG 127",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司管线写，AMG 127 是单克隆抗体，用于心血管疾病",
+          "url": "https://www.amgenpipeline.com/-/media/themes/amgen/amgenpipeline-com/amgenpipeline-com/pdf/amgen-pipeline-chart.pdf"
+        }
+      ],
+      "brief": {
+        "intro": "单抗，研究心血管疾病。",
+        "problem": "心血管事件易再发",
+        "problemNote": "",
+        "what": "公司 2026 年 11 月的管线写，它是单克隆抗体，研究心血管疾病。1 期 NCT07590193 纳入健康人和 2 型糖尿病患者。",
+        "design": [],
+        "innovation": "",
+        "summary": "1 期仍在招募，登记没有疗效结果。",
+        "indication": "心血管疾病",
+        "indications": [
+          {
+            "en": "Cardiovascular disease",
+            "zh": "心血管疾病"
+          },
+          {
+            "en": "Type 2 diabetes mellitus",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "amg410": {
+      "name": "AMG 410",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "AACR 报告 AMG 410：非共价泛 KRAS 抑制剂，同时结合 GTP 结合态和 GDP 结合态，放过 HRAS 和 NRAS",
+          "url": "https://doi.org/10.1158/1538-7445.am2025-nd01"
+        }
+      ],
+      "basis": "已上市的共价 KRAS G12C 抑制剂 sotorasib 和 adagrasib。论文称它们只覆盖 G12C，结合的是同一个变构口袋",
+      "sources": [
+        "https://aacrjournals.org/cancerres/article-abstract/doi/10.1158/0008-5472.CAN-26-3067/790200/AMG-410-Is-a-Pan-KRAS-Selective-Inhibitor-That"
+      ],
+      "brief": {
+        "intro": "泛 KRAS 抑制剂，治 KRAS 突变瘤。",
+        "problem": "多数 KRAS 突变无药",
+        "problemNote": "已上市药只覆盖 G12C",
+        "what": "它可逆地抑制 KRAS，同时结合 GTP 结合的开启态和 GDP 结合的关闭态。KRAS 把生长信号传到 MAPK 通路。论文称它放过 HRAS 和 NRAS，所以主要压的是 KRAS 改变的肿瘤细胞，包括 G12C 以外的突变，以及 KRAS 野生型扩增。",
+        "design": [
+          "论文称，从已上市的 KRAS G12C 共价抑制剂出发，按结构和成药性设计非共价分子。",
+          "它结合这些抑制剂用的同一个变构口袋，但不再靠共价键，因此不限于 G12C。",
+          "论文称，它同时卡住开启态和关闭态，用来挡住不同突变里循环中的 KRAS。"
+        ],
+        "innovation": "论文称，sotorasib 和 adagrasib 只对 KRAS G12C 有效。这款药改成非共价，覆盖更多 KRAS 突变，并且不把 HRAS 和 NRAS 一起抑制。",
+        "summary": "1 期 NCT07094113 仍在招募 KRAS 改变的晚期或转移性实体瘤，登记没有疗效结果。",
+        "indication": "KRAS 突变实体瘤",
+        "indications": [
+          {
+            "en": "KRAS-altered solid tumors",
+            "zh": "KRAS 改变的实体瘤"
+          }
+        ]
+      }
+    },
+    "maridebartcafraglutide": {
+      "name": "Maridebart cafraglutide",
+      "aliases": [
+        "MariTide",
+        "AMG 133"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-02",
+          "text": "Nature Metabolism 发表 AMG 133 的设计和 1 期。论文称多次给药后，减重维持到末次给药后 150 天",
+          "url": "https://doi.org/10.1038/s42255-023-00966-w"
+        },
+        {
+          "date": "2024-11",
+          "text": "公司公布 2 期 52 周数据，并宣布启动 3 期项目 MARITIME。公司仍称它是在研药",
+          "url": "https://www.amgen.com/newsroom/press-releases/2024/11/amgen-announces-robust-weight-loss-with-maritide-in-people-living-with-obesity-or-overweight-at-52-weeks-in-a-phase-2-study"
+        },
+        {
+          "date": "2025-06",
+          "text": "NEJM 发表 2 期：不合并糖尿病的人体重平均下降 12.3% 到 16.2%，安慰剂下降 2.5%",
+          "url": "https://doi.org/10.1056/NEJMoa2504214"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Murielle M. Véniant"
+        },
+        {
+          "name": "Shu-Chen Lu"
+        }
+      ],
+      "basis": "已获批的 GLP-1 受体激动剂，以及用抗体拮抗 GIPR 就能让肥胖小鼠和食蟹猴少增重的工作。论文称两条通路合在一个分子里有协同",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT05669599"
+      ],
+      "brief": {
+        "intro": "抗体肽偶联物，拮抗 GIPR、激动 GLP-1 受体，治肥胖。",
+        "problem": "减重难以长期维持",
+        "problemNote": "现有药要每周注射",
+        "what": "它一边拮抗 GIPR，一边激动 GLP-1 受体。GLP-1 让人产生饱腹感。论文称 GIP 促进脂肪储存，拮抗 GIPR 能少增重。两条一起做，减重有协同。",
+        "design": [
+          "论文称，人的全基因组关联和敲除小鼠都把 GIPR 连到体重上。拮抗 GIPR 的抗体能挡住肥胖小鼠和食蟹猴增重。",
+          "他们做了一系列 GIPR 拮抗抗体，再各连上 GLP-1 类似肽。",
+          "留下的 AMG 133 是全人源抗体，在 E384C 位点连两条 GLP-1 类似肽。"
+        ],
+        "innovation": "论文称，拮抗 GIPR 再激动 GLP-1 受体，比只走一条通路更有协同。抗体把半衰期拉长，2 期是每 4 周打一针。",
+        "summary": "不合并糖尿病的 465 人，52 周体重平均下降 12.3% 到 16.2%，安慰剂下降 2.5%。合并糖尿病的 127 人下降 8.4% 到 12.3%，安慰剂下降 1.7%，糖化血红蛋白下降 1.2 到 1.6 个百分点，安慰剂上升 0.1 个百分点。全试验 592 人，剂量和间隔不一样，只看了 52 周。3 期 MARITIME 还没有结果。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Type 2 diabetes mellitus",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    }
+  }
+}

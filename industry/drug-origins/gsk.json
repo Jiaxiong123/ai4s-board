@@ -1,0 +1,584 @@
+{
+  "gsk": {
+    "risvutatugrezetecan": {
+      "name": "Risvutatug rezetecan",
+      "aliases": [
+        "Ris-Rez",
+        "HS-20093",
+        "GSK5764227"
+      ],
+      "kind": "引进",
+      "from": "翰森制药的 B7-H3 抗体偶联药 HS-20093。2023 年 12 月 20 日，葛兰素史克获得除中国大陆、香港、澳门和台湾以外的独家开发和商业化权利，首付 1.85 亿美元，成功里程碑最多 15.25 亿美元，上市后另有分级销售提成。",
+      "history": [
+        {
+          "date": "2023-12",
+          "text": "葛兰素史克从翰森引进 HS-20093，首付 1.85 亿美元",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-exclusive-license-agreement-with-hansoh-for-hs-20093"
+        },
+        {
+          "date": "2026-09",
+          "text": "翰森在世界肺癌大会公布中国 3 期 ARTEMIS-008：相对拓扑替康，死亡风险降低 54%",
+          "url": "https://www.adcreview.com/clinical-trials-update/risvutatug-rezetecan-demonstrates-overall-survival-benefit-over-topotecan-in-relapsed-small-cell-lung-cancer/"
+        }
+      ],
+      "basis": "B7-H3 在多种实体瘤高表达。同类在研药包括 ifinatamab deruxtecan，载荷同属拓扑异构酶 I 抑制剂，连接子和药物抗体比不同。",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13518547/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-exclusive-license-agreement-with-hansoh-for-hs-20093"
+      ],
+      "brief": {
+        "intro": "B7-H3 抗体偶联药，治复发小细胞肺癌。",
+        "problem": "复发后生存短",
+        "problemNote": "拓扑替康缓解率低",
+        "what": "它是靶向 B7-H3 的抗体偶联药。B7-H3 在多种实体瘤上高表达。全人源抗体经 Gly-Gly-Phe-Gly 连接子带上拓扑异构酶 I 抑制剂 SHR-9265，也叫 rezetecan。综述写平均药物抗体比是 4.0。",
+        "design": [
+          "翰森做成全人源抗 B7-H3 单抗，用可裂解四肽连接子接上拓扑异构酶 I 抑制剂。",
+          "载荷是 SHR-9265，平均药物抗体比是 4.0。"
+        ],
+        "innovation": "公司称，这是第一项在任何瘤种里显示总生存获益的 B7-H3 抗体偶联药 3 期。中国这项试验对照的是拓扑替康。",
+        "summary": "中国 ARTEMIS-008 把 461 名一线铂类治疗后进展的小细胞肺癌患者按 1:1 随机。Ris-Rez 8.0 mg/kg 每 3 周一次，中位总生存 18.5 个月，拓扑替康 10.3 个月，风险比 0.46，死亡风险降低 54%。独立评审的中位无进展生存是 7.2 对 3.0 个月，客观缓解率 58.3% 对 12.6%。中位随访 12.2 个月，这是开放标签试验。葛兰素史克的全球 3 期还在做。",
+        "indication": "复发小细胞肺癌"
+      }
+    },
+    "efimosferminalfa": {
+      "name": "Efimosfermin alfa",
+      "aliases": [
+        "BOS-580",
+        "GSK6519754"
+      ],
+      "kind": "收购得来",
+      "from": "诺华开发的 FGF21 类似物。2020 年波士顿制药获得全球权利，代号 BOS-580，报道称许可金额没有公布。2025 年 5 月 14 日葛兰素史克同意收购这项资产，首付 12 亿美元，成功里程碑最多 8 亿美元，并承担应付诺华的里程碑和分级提成。2025 年 7 月 7 日交割。",
+      "history": [
+        {
+          "date": "2020",
+          "text": "波士顿制药从诺华获得 BOS-580 的全球权利。报道称这笔许可没有公布金额",
+          "url": "https://medcitynews.com/2025/05/gsk-fatty-liver-disease-mash-boston-pharmaceuticals-efimosfermin-fgf21/"
+        },
+        {
+          "date": "2025-05",
+          "text": "葛兰素史克同意收购 efimosfermin alfa，首付 12 亿美元",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-to-acquire-efimosfermin-a-phase-iii-ready-potential-best-in-class-specialty-medicine-to-treat-and-prevent-progression-of-steatotic-liver-disease-sld/"
+        },
+        {
+          "date": "2025-07",
+          "text": "收购完成。公司称当时尚未在任何国家获批",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/"
+        },
+        {
+          "date": "2026-02",
+          "text": "The Lancet 发表 F2 或 F3 纤维化、每月一次、24 周的 2 期",
+          "url": "https://doi.org/10.1016/S0140-6736(25)02276-7"
+        }
+      ],
+      "basis": "天然 FGF21 半衰期短，约 30 分钟到 2 小时。已进入后期试验的 FGF21 类似物还有 efruxifermin 和 pegozafermin，给药多按周计算。",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13050165/",
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-efimosfermin/"
+      ],
+      "brief": {
+        "intro": "每月一次 FGF21 类似物，治脂肪性肝炎。",
+        "problem": "肝纤维化会进展",
+        "problemNote": "现有药选择很少",
+        "what": "它是长效的人 FGF21 变体。FGF21 参与脂肪代谢，也能减轻肝脏炎症和纤维化。综述称，氨基酸替换让它更稳定，并融合在人 IgG 的 Fc 上，半衰期约 21 天，因此每月皮下注射一次。",
+        "design": [
+          "诺华开发了这款 FGF21 变体。2020 年波士顿制药获得全球权利，代号 BOS-580。",
+          "综述称，它用人 FGF21 做氨基酸替换，再融合到人 IgG 的 Fc 上，用来延长在血里的时间。"
+        ],
+        "innovation": "公司称它每月给药一次。综述称半衰期约 21 天，长于天然 FGF21 的 30 分钟到 2 小时。",
+        "summary": "一篇综述转述这项 2 期：84 名活检确诊、F2 或 F3 纤维化的患者中，纤维化改善且 MASH 没有加重的是 45% 对安慰剂 21%，MASH 缓解且纤维化没有加重的是 68% 对 29%。84 人里 67 人完成了 24 周活检。主要终点是安全性，组织学不是主要终点。3 期仍在招募。",
+        "indication": "代谢相关脂肪性肝炎"
+      }
+    },
+    "gsk5784283": {
+      "name": "Felcorekibart",
+      "aliases": [
+        "GSK5784283",
+        "AIO-001",
+        "SHR-1905"
+      ],
+      "kind": "收购得来",
+      "from": "恒瑞的抗 TSLP 抗体 SHR-1905。2023 年恒瑞把大中华区以外的权利许可给 Aiolos，代号 AIO-001。2024 年 2 月 15 日葛兰素史克完成对 Aiolos 的收购，首付 10 亿美元，监管里程碑最多 4 亿美元，并承担应付恒瑞的里程碑和分级提成。收购公告没有单列恒瑞那笔许可的首付。",
+      "history": [
+        {
+          "date": "2024-02",
+          "text": "完成收购 Aiolos，获得准备进入 2 期的长效抗 TSLP 抗体 AIO-001",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-completes-acquisition-of-aiolos-bio/"
+        },
+        {
+          "date": "2026-10",
+          "text": "公司三季报称已启动 PERSIST，哮喘、慢性鼻窦炎伴鼻息肉和慢阻肺各两项，共 6 项 3 期",
+          "url": "https://www.gsk.com/media/nw0az1nj/q3-2026-results-announcement.pdf"
+        }
+      ],
+      "basis": "TSLP 是已经验证的哮喘靶点。公司称，约 40% 的重症哮喘属于低 T2 炎症，现有嗜酸粒细胞或高 T2 生物制剂覆盖不到这批人。",
+      "sources": [
+        "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
+      ],
+      "brief": {
+        "intro": "超长效抗 TSLP 抗体，治哮喘。",
+        "problem": "重症哮喘控制差",
+        "problemNote": "低 T2 患者选择少",
+        "what": "它结合 TSLP，从而阻断 TSLP 信号。公司称 TSLP 在哮喘炎症里处于上游。抗体的半衰期和活性支持更长的给药间隔，公司希望做到每 6 个月一次。",
+        "design": [
+          "恒瑞做成抗 TSLP 单抗 SHR-1905。",
+          "收购时公司称，凭借半衰期和活性，有可能每 6 个月给药一次。"
+        ],
+        "innovation": "公司称，约 40% 的重症哮喘是低 T2 炎症，这款药想覆盖这批人，并把给药间隔拉到大约每 6 个月一次。",
+        "summary": "公司 2026 年三季报称，已经启动全球 3 期项目 PERSIST，哮喘、慢性鼻窦炎伴鼻息肉和慢阻肺各有两项，一共 6 项。这些试验还在招募，季报里没有肺功能或急性加重的结果。",
+        "indication": "哮喘"
+      }
+    },
+    "hfa152a": {
+      "name": "HFA-152a",
+      "aliases": [],
+      "skip": "不是药。HFA-152a 是计量吸入剂的抛射剂。公司管线里的试验比较的是沙丁胺醇分别用 HFA-152a 和已有抛射剂 HFA-134a 给药的长期安全性。"
+    },
+    "rsvpref3oavaccine": {
+      "name": "RSVPreF3 OA vaccine",
+      "aliases": [
+        "Arexvy",
+        "GSK3844766A"
+      ],
+      "approved": {
+        "date": "2023-05-03",
+        "where": "美国",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-respiratory-syncytial-virus-rsv-vaccine"
+      }
+    },
+    "velzatinib": {
+      "name": "Velzatinib",
+      "aliases": [
+        "IDRX-42",
+        "GSK6042981",
+        "M4205"
+      ],
+      "kind": "收购得来",
+      "from": "默克公司的 KIT 抑制剂 M4205。IDRx 把它作为主打药推进，代号 IDRX-42。2025 年 1 月 13 日葛兰素史克同意收购 IDRx，首付 10 亿美元，监管批准里程碑 1.5 亿美元，并承担应付默克的里程碑和分级提成。默克与 IDRx 原先那笔交易的首付，这份收购公告没有单列。",
+      "history": [
+        {
+          "date": "2023-02",
+          "text": "Journal of Medicinal Chemistry 发表 M4205，也就是后来的 IDRX-42。咪唑并吡啶苗头化合物来自高通量筛选",
+          "url": "https://doi.org/10.1021/acs.jmedchem.2c00851"
+        },
+        {
+          "date": "2024-11",
+          "text": "StrateGIST 1 的 1 期数据在结缔组织肿瘤学会年会口头报告",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-idrx-inc/"
+        },
+        {
+          "date": "2025-01",
+          "text": "葛兰素史克同意收购 IDRx，首付 10 亿美元",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-idrx-inc/"
+        },
+        {
+          "date": "2025-02",
+          "text": "完成收购 IDRx",
+          "url": "https://www.sec.gov/Archives/edgar/data/1131399/000165495425001815/a1769y.htm"
+        },
+        {
+          "date": "2026-11",
+          "text": "日本授予胃肠道间质瘤孤儿药资格。一线和二线 3 期已经在做",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/velzatinib-granted-orphan-drug-designation-odd-in-japan-in-gist/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Andreas Blum"
+        },
+        {
+          "name": "Dieter Dorsch"
+        }
+      ],
+      "basis": "伊马替尼等已获批的 KIT 抑制剂。论文重点覆盖的继发耐药突变包括 V654A。",
+      "sources": [
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-idrx-inc/"
+      ],
+      "brief": {
+        "intro": "口服 KIT 抑制剂，治胃肠道间质瘤。",
+        "problem": "耐药突变会复发",
+        "problemNote": "现有药盖不住全部突变",
+        "what": "它抑制 KIT。公司称，大约 80% 的胃肠道间质瘤由 KIT 突变驱动，一线治疗后大约 90% 的人会出现新的 KIT 突变，从而复发。它被设计成能盖住主要的原发和继发突变，并且对 KIT 较选择性。",
+        "design": [
+          "默克公司用高通量筛选找到一个选择性好的咪唑并吡啶苗头化合物。",
+          "优化成临床候选药 M4205，后来叫 IDRX-42。",
+          "论文称，相对已获批的 KIT 抑制剂，它的突变覆盖和选择性更好。"
+        ],
+        "innovation": "论文称，还没有一种已获批的酪氨酸激酶抑制剂能盖住临床相关的全部原发和继发 KIT 突变。M4205 是冲着这个缺口做的。",
+        "summary": "收购公告转述 StrateGIST 1：二线及以后可评估的 87 人，客观缓解率 29%，其中包括 1 例完全缓解和 24 例部分缓解。只接受过一种既往治疗的 15 人，客观缓解率 53%。这是 1 期，没有对照。一线对照伊马替尼、二线对照舒尼替尼的 3 期正在招募。",
+        "indication": "胃肠道间质瘤"
+      }
+    },
+    "camlipixant": {
+      "name": "Camlipixant",
+      "aliases": [
+        "BLU-5937",
+        "GSK5464714"
+      ],
+      "kind": "收购得来",
+      "from": "Bellus Health 的 P2X3 拮抗剂 BLU-5937。2023 年 4 月 18 日葛兰素史克同意收购 Bellus，每股 14.75 美元，股权价值约 16 亿英镑，公告同时写明 US20 亿美元。",
+      "history": [
+        {
+          "date": "2019-03",
+          "text": "Bellus 发表 BLU-5937 的临床前论文：选择性阻断 P2X3，止咳同时不想影响味觉",
+          "url": "https://doi.org/10.1016/j.pupt.2019.03.007"
+        },
+        {
+          "date": "2023-04",
+          "text": "葛兰素史克同意收购 Bellus，以获得当时已在 3 期的 camlipixant",
+          "url": "https://us.gsk.com/en-us/media/press-releases/gsk-reaches-agreement-to-acquire-late-stage-biopharmaceutical-company-bellus-health/"
+        },
+        {
+          "date": "2025-03",
+          "text": "American Journal of Respiratory and Critical Care Medicine 发表 2b 期 SOOTHE",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180140/"
+        },
+        {
+          "date": "2026-07",
+          "text": "公司称 CALM-1 达到主要终点、CALM-2 没有，因此停止难治性慢性咳嗽的进一步开发。肠易激综合征的 2b 期 BALANCE 继续",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Denis Garceau"
+        },
+        {
+          "name": "Jaclyn A. Smith"
+        }
+      ],
+      "basis": "P2X3 是难治性咳嗽的已验证靶点。先行药 gefapixant 同时作用于 P2X2/3，味觉障碍更常见。",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12180140/"
+      ],
+      "brief": {
+        "intro": "口服选择性 P2X3 拮抗剂，治难治性咳嗽。",
+        "problem": "咳嗽停不下来",
+        "problemNote": "广谱拮抗剂影响味觉",
+        "what": "它阻断 P2X3。P2X3 同三聚体和咳嗽高敏感有关，P2X2/3 异三聚体和味觉有关。选择性阻断 P2X3，是想减少咳嗽，同时少干扰味觉。",
+        "design": [
+          "Bellus 设计口服的高选择性 P2X3 拮抗剂 BLU-5937。",
+          "临床前在只阻断 P2X3、不阻断 P2X2/3 的剂量下观察止咳，并看有没有味觉改变。"
+        ],
+        "innovation": "论文称它是高选择性 P2X3 拮抗剂。2b 期里味觉改变为 4.8% 到 6.5%，安慰剂组没有。公司收购时把这一点当作和广谱 P2X2/3 拮抗剂的差别。",
+        "summary": "2b 期 SOOTHE 随机了 310 人，治疗 4 周。50 mg 每日两次使 24 小时咳嗽频率比安慰剂低 34.4%，95% 置信区间 -50.5 到 -13.3。200 mg 低 34.2%，置信区间 -50.7 到 -12.2。2026 年 7 月公司称，3 期 CALM-1 达到同一主要终点，CALM-2 没有，次要终点也没达到预定门槛，因此停止难治性咳嗽的开发。肠易激综合征的 2b 期还在继续，尚无结果。",
+        "indication": "难治性慢性咳嗽"
+      }
+    },
+    "rsvpref3oainvestigationalvaccine": {
+      "name": "RSVPreF3 OA investigational vaccine",
+      "aliases": [
+        "GSK3844766A"
+      ],
+      "skip": "与 rsvpref3oavaccine 是同一疫苗。商品名 Arexvy，开发代号 GSK3844766A。FDA 已于 2023 年 5 月 3 日批准用于 60 岁及以上成人。NCT06551181 是这款已上市疫苗在中国老年人中的免疫桥接研究。"
+    },
+    "mocertatugrezetecan": {
+      "name": "Mocertatug rezetecan",
+      "aliases": [
+        "Mo-Rez",
+        "HS-20089",
+        "GSK5733584"
+      ],
+      "kind": "引进",
+      "from": "翰森制药的 B7-H4 抗体偶联药 HS-20089。2023 年 10 月 20 日，葛兰素史克获得除中国大陆、香港、澳门和台湾以外的独家权利，首付 8500 万美元，成功里程碑最多 14.85 亿美元，上市后另有分级销售提成。",
+      "history": [
+        {
+          "date": "2023-10",
+          "text": "葛兰素史克从翰森引进 HS-20089，当时在中国做 1 期，首付 8500 万美元",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-exclusive-license-agreement-with-hansoh-for-hs-20089"
+        },
+        {
+          "date": "2026-10",
+          "text": "公司在 ESMO 更新全球 1 期 BEHOLD-1：铂耐药卵巢癌 5.8 mg/kg 的确认客观缓解率 62%",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-data-for-mo-rez-in-platinum-resistant-ovarian-cancer/"
+        }
+      ],
+      "basis": "B7-H4 在卵巢癌和子宫内膜癌高表达，正常组织较低。拓扑异构酶 I 抑制剂是乳腺癌和卵巢癌里已经用过的一类载荷。",
+      "sources": [
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-data-for-mo-rez-in-platinum-resistant-ovarian-cancer/"
+      ],
+      "brief": {
+        "intro": "B7-H4 抗体偶联药，治妇科肿瘤。",
+        "problem": "铂耐药卵巢癌难治",
+        "problemNote": "化疗后仍容易进展",
+        "what": "它是靶向 B7-H4 的抗体偶联药。B7-H4 在妇科肿瘤上表达广，正常组织里较低，并且有免疫调节和促肿瘤作用。人源化抗体带拓扑异构酶 I 抑制剂，公司称药物抗体比是 6。",
+        "design": [
+          "翰森做成抗 B7-H4 抗体，接上拓扑异构酶 I 抑制剂。",
+          "公司称药物抗体比是 6，并按疗效和耐受来选后期剂量。"
+        ],
+        "innovation": "公司称，不同 B7-H4 表达水平都看到了缓解，因此认为不必只挑高表达的病人。3 期剂量选的是 5.8 mg/kg，每 3 周一次。",
+        "summary": "铂耐药卵巢癌、5.8 mg/kg 的 45 人，确认客观缓解率 62%（28/45），95% 置信区间 46.5 到 76.2。中位缓解持续 12.2 个月，中位无进展生存 11.1 个月。这个剂量下 3 级及以上治疗相关不良事件 32 人，占 71%，停药 1 人。这是 1 期剂量选择，没有标准治疗对照。卵巢癌和子宫内膜癌的 3 期已经启动。",
+        "indication": "铂耐药卵巢癌"
+      }
+    },
+    "idrx42": {
+      "name": "IDRX-42",
+      "aliases": [
+        "GSK6042981"
+      ],
+      "skip": "与 velzatinib 是同一个药。IDRX-42 是收购 IDRx 时的代号，通用名 velzatinib，葛兰素史克代号 GSK6042981。NCT07218926 是它用于伊马替尼之后的 3 期 StrateGIST 3，对照舒尼替尼。"
+    },
+    "belrestotug": {
+      "name": "Belrestotug",
+      "aliases": [],
+      "skip": "2025 年 5 月 13 日公司宣布结束 belrestotug 整个开发项目。2 期 GALAXIES Lung-201 和 GALAXIES H&N-202 的中期分析没有达到继续开发的疗效标准，与 iTeos 的合作以及所有含 belrestotug 的队列一并停止。"
+    },
+    "cobolimab": {
+      "name": "Cobolimab",
+      "aliases": [
+        "GSK4069889",
+        "TSR-022"
+      ],
+      "skip": "公司 2025 年三季度管线写明，抗 TIM-3 抗体 cobolimab 用于非小细胞肺癌的项目已从 3 期移除。2026 年三季度管线不再列入这个药。"
+    },
+    "investigationalvaricellavaccine": {
+      "name": "Investigational varicella vaccine",
+      "aliases": [
+        "GSK4178116"
+      ],
+      "kind": "自研",
+      "basis": "已上市的水痘减毒活疫苗。这项 3 期的对照是 Varivax。",
+      "sources": [
+        "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
+      ],
+      "brief": {
+        "intro": "水痘减毒活疫苗，预防水痘。",
+        "problem": "儿童仍会出水痘",
+        "problemNote": "要和已上市疫苗比较",
+        "what": "它是减毒活疫苗，管线代号 GSK4178116。公司把它写成水痘新毒种。3 期在已经打过第一针的健康儿童里，把它作为第二针，和已上市的 Varivax 比较免疫原性和安全性。",
+        "design": [
+          "用新的水痘病毒毒种做成减毒活疫苗。",
+          "接种对象是既往没有出过水痘、也没有打过水痘疫苗的儿童，第一针后 3 个月打第二针。"
+        ],
+        "innovation": "公司管线把它单独列为水痘新毒种，而不是直接沿用已上市疫苗的毒种。",
+        "summary": "3 期 NCT06806137 正在招募，登记里没有免疫原性或保护效力的结果。主要比较第二针之后的免疫应答和安全性，第一针的年龄是 12 到 15 个月。",
+        "indication": "水痘"
+      }
+    },
+    "rsvpref3vaccine": {
+      "name": "RSVPreF3 vaccine",
+      "aliases": [],
+      "skip": "2022 年 2 月 28 日公司宣布停止孕妇 RSV 候选疫苗各项试验的入组和接种。NCT05705440 是此前母体疫苗研究参与者后续妊娠的安全性随访，不是还在开发的疫苗。这一决定不影响老年人的 Arexvy。"
+    },
+    "covid19mrnavaccine": {
+      "name": "COVID-19 mRNA vaccine",
+      "aliases": [],
+      "skip": "不是葛兰素史克的在研药。NCT06374394 的方案把 COVID-19 mRNA 疫苗列为对照，用的是辉瑞和 BioNTech 已上市的 Comirnaty Omicron XBB.1.5（raxtozinameran）。试验药是 RSVPreF3 OA 疫苗。"
+    },
+    "altsonflex123": {
+      "name": "altSonflex1-2-3",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-06",
+          "text": "Journal of Infectious Diseases 发表欧洲成人 1/2 期第一阶段：102 人，两种间隔各打两针",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11481318/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Francesca Micoli"
+        }
+      ],
+      "basis": "单价宋内志贺菌 GMMA 疫苗 1790GAHB。论文称它在人体攻毒试验里没有达到疗效目标，因此提高了 O 抗原的量，并加上三种福氏血清型。",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11481318/"
+      ],
+      "brief": {
+        "intro": "四价志贺菌疫苗，预防细菌性痢疾。",
+        "problem": "儿童痢疾负担重",
+        "problemNote": "多数国家没有可用疫苗",
+        "what": "它用细菌外膜颗粒 GMMA 展示志贺菌的 O 抗原。O 抗原能诱导针对特定血清型的保护抗体。疫苗覆盖宋内志贺菌和福氏志贺菌 1b、2a、3a，每个血清型每针 15 微克 O 抗原，吸附在铝佐剂上。",
+        "design": [
+          "先做了单价宋内志贺菌 GMMA 疫苗 1790GAHB。论文称它没有达到人体攻毒试验的疗效目标。",
+          "新的宋内构建体把每个 GMMA 蛋白对应的 O 抗原提高大约 10 倍。",
+          "按流行情况和临床前交叉反应，加上福氏 1b、2a 和 3a，组成四价疫苗。"
+        ],
+        "innovation": "论文称，这是在单价疫苗疗效不足之后，用更高 O 抗原密度的宋内组分，再覆盖三种常见福氏血清型。",
+        "summary": "欧洲 18 到 50 岁的 102 人按 2:1 随机，打两针疫苗或安慰剂，间隔 3 或 6 个月。注射部位疼痛在疫苗组是 97.1%，安慰剂组 58.8%。福氏 2a 第一针后 ELISA 血清反应率 91.0%，宋内志贺菌 77.6%。论文称没有发现安全信号。第二针没有进一步抬高应答，而是把应答拉回第一针后的水平。保护效力还没有人体攻毒或现场试验的结果。",
+        "indication": "志贺菌病"
+      }
+    },
+    "adjuvantedrsvpref3vaccine": {
+      "name": "Adjuvanted RSVPreF3 vaccine",
+      "aliases": [],
+      "skip": "与 rsvpref3oavaccine 是同一款含佐剂的 RSVPreF3 疫苗，商品名 Arexvy。NCT07092865 是肺或肾移植受者的 2b 期延长研究，看免疫持久和再次接种，不是另一支疫苗。"
+    },
+    "efimosfermin": {
+      "name": "Efimosfermin",
+      "aliases": [],
+      "skip": "与 efimosferminalfa 是同一个药。通用名 efimosfermin alfa。NCT06920043 是代偿期肝硬化的 2 期，不是另一支化合物。"
+    },
+    "gsk3862995b": {
+      "name": "GSK3862995B",
+      "aliases": [
+        "GSK3862995"
+      ],
+      "kind": "自研",
+      "basis": "公司管线里的另一款药 felcorekibart 是抗 TSLP 抗体。这项 2 期把长效抗 IL-33 抗体和它合用。",
+      "sources": [
+        "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
+      ],
+      "brief": {
+        "intro": "长效抗 IL-33 抗体，治慢阻肺。",
+        "problem": "慢阻肺仍会加重",
+        "problemNote": "三联吸入后仍发作",
+        "what": "公司管线写它是长效抗 IL-33 抗体。2 期 ALARMONY 把它和抗 TSLP 抗体 GSK5784283 一起，加到标准治疗上，对照安慰剂。对象是用了三联治疗仍会急性加重的中重度慢阻肺。",
+        "design": [
+          "做成长效抗 IL-33 抗体。"
+        ],
+        "innovation": "公司把它和超长效抗 TSLP 抗体放在同一项 2 期里合用，而不是只做单药。",
+        "summary": "2 期 NCT07915791 正在招募，登记里没有疗效结果。公司 2026 年三季度管线仍把它列在 1 期，适应症是慢阻肺。",
+        "indication": "慢阻肺"
+      }
+    },
+    "gsk5864399": {
+      "name": "GSK5864399",
+      "aliases": [],
+      "brief": {
+        "intro": "在研抗肿瘤药，用于晚期实体瘤。",
+        "problem": "晚期实体瘤难治",
+        "problemNote": "需要新的全身治疗",
+        "what": "1/2 期把它用于选定的晚期实体瘤，可以单药，也可以与其他抗肿瘤药合用。试验看药物是否安全、人体如何处理它，以及肿瘤是否缩小。",
+        "design": [],
+        "innovation": "",
+        "summary": "1/2 期 NCT07947134 尚未开始招募，登记里没有疗效结果。",
+        "indication": "晚期实体瘤"
+      }
+    },
+    "gsk5460025": {
+      "name": "GSK5460025",
+      "aliases": [],
+      "kind": "引进",
+      "from": "公司 2026 年三季度管线把 GSK5460025 标为与第三方的许可或合作，机制写成核苷酸切除修复靶向药，用于实体瘤。这份管线没有写出对方和金额。",
+      "basis": "试验对象是错配修复缺陷或微卫星高度不稳定的实体瘤。",
+      "sources": [
+        "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
+      ],
+      "brief": {
+        "intro": "核苷酸切除修复药，治 MSI-H 肿瘤。",
+        "problem": "缺陷修复的肿瘤难治",
+        "problemNote": "后期仍需要新机制",
+        "what": "公司管线写它是核苷酸切除修复靶向药。1/2 期给错配修复缺陷或微卫星高度不稳定的实体瘤患者口服，可以单药，也可以与其他抗肿瘤药合用。试验看肿瘤是否缩小，以及安全和耐受。",
+        "design": [],
+        "innovation": "公司把它单列为作用于核苷酸切除修复的药，用在带有错配修复缺陷的实体瘤上。",
+        "summary": "1/2 期 NCT07213609 正在招募，登记里没有疗效结果。",
+        "indication": "错配修复缺陷实体瘤"
+      }
+    },
+    "gsk4532990": {
+      "name": "Gatuzosiran",
+      "aliases": [
+        "GSK4532990",
+        "ARO-HSD"
+      ],
+      "kind": "引进",
+      "from": "Arrowhead 的 HSD17B13 siRNA，代号 ARO-HSD。2021 年 11 月 22 日葛兰素史克获得除大中华区以外的独家许可，首付 1.2 亿美元。2 期启动另有 3000 万美元，2 期成功读出并且 3 期完成首例给药再有 1 亿美元。若获批，首次商业销售里程碑最多 1.9 亿美元，销售里程碑最多 5.9 亿美元，另有分级提成。",
+      "history": [
+        {
+          "date": "2021-11",
+          "text": "Arrowhead 把 ARO-HSD 在大中华区以外的权利许可给葛兰素史克，首付 1.2 亿美元",
+          "url": "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-enters-exclusive-license-agreement-gsk"
+        }
+      ],
+      "basis": "已发表的人类遗传数据。Arrowhead 称，HSD17B13 功能缺失突变对酒精性肝炎、肝硬化和脂肪性肝炎有保护作用。",
+      "sources": [
+        "https://arrowheadpharma.com/en-us/newsroom/arrowhead-pharmaceuticals-enters-exclusive-license-agreement-gsk"
+      ],
+      "brief": {
+        "intro": "HSD17B13 的 siRNA，治酒精性肝病。",
+        "problem": "酒精肝会纤维化",
+        "problemNote": "这个靶点还没有药",
+        "what": "它用 RNA 干扰降低肝细胞里的 HSD17B13。Arrowhead 称，这个酶参与激素、脂肪酸和胆汁酸的代谢。功能缺失突变与较低的肝脏炎症和肝硬化风险有关，因此降低它的表达，是想模仿这种保护。",
+        "design": [
+          "人群遗传研究把 HSD17B13 功能缺失和肝脏保护联系起来。",
+          "Arrowhead 做成只降低肝脏里 HSD17B13 mRNA 的 siRNA，代号 ARO-HSD。"
+        ],
+        "innovation": "Arrowhead 称，已发表数据显示功能缺失突变大约降低 30% 到 50% 的风险，ARO-HSD 想成为第一个把肝脏里这种 mRNA 和蛋白明显降下来的在研药。",
+        "summary": "许可时 1/2 期 AROHSD1001 还在做，计划最多纳入 74 名健康人或疑似脂肪性肝炎的患者。酒精性肝病的 2 期 NCT06613698 正在招募，登记里没有疗效结果。",
+        "indication": "酒精性肝病"
+      }
+    },
+    "gsk3772701": {
+      "name": "GSK3772701",
+      "aliases": [],
+      "kind": "合作开发",
+      "from": "公司 2026 年三季度管线把 GSK3772701 标为与第三方的许可或合作。管线写的机制是恶性疟原虫全细胞抑制。这份管线没有写出对方和金额。",
+      "basis": "无并发症恶性疟的口服治疗。试验把它称为新的吡咯烷酰胺类抗疟药。",
+      "sources": [
+        "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
+      ],
+      "brief": {
+        "intro": "口服吡咯烷酰胺，治恶性疟。",
+        "problem": "恶性疟需要新药",
+        "problemNote": "要换剂量和疗程来试",
+        "what": "公司管线写它抑制恶性疟原虫的全细胞。2a 期把它称为新的吡咯烷酰胺类抗疟药，给无并发症恶性疟的成人用不同剂量和不同疗程，看安全、耐受和药代。",
+        "design": [
+          "按吡咯烷酰胺类小分子推进，针对恶性疟原虫。"
+        ],
+        "innovation": "公司管线把它标成恶性疟原虫全细胞抑制剂。试验同时比较几种剂量和疗程，而不是只看一个固定方案。",
+        "summary": "2a 期 NCT07545681 正在招募，登记里没有清除寄生虫或治愈的结果。登记中的剂量包括 50、150、400、600 和 900 mg。",
+        "indication": "恶性疟"
+      }
+    },
+    "gsk5471713": {
+      "name": "GSK5471713",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "公司管线把它标为雄激素受体降解剂，用于前列腺癌。1/2 期登记的对象是转移性去势抵抗前列腺癌。",
+      "sources": [
+        "https://www.gsk.com/media/k3aasdat/q3-2026-pipeline-assets-and-clinical-trials-report-pdf.pdf"
+      ],
+      "brief": {
+        "intro": "口服 AR 降解剂，治去势抵抗前列腺癌。",
+        "problem": "去势后仍会进展",
+        "problemNote": "内分泌治疗之后仍要换药",
+        "what": "公司 2026 年三季度管线写它是雄激素受体降解剂，用于前列腺癌。1/2 期给转移性去势抵抗前列腺癌患者口服单药，看安全、耐受、药代和初步抗肿瘤活性。",
+        "design": [],
+        "innovation": "公司管线把它单独列为口服的雄激素受体降解剂，而不是又一种雄激素受体通路抑制剂。",
+        "summary": "1/2 期 NCT07332455 正在招募，登记里没有疗效结果。",
+        "indication": "转移性去势抵抗前列腺癌"
+      }
+    },
+    "aletekitug": {
+      "name": "Aletekitug",
+      "aliases": [
+        "GSK1070806"
+      ],
+      "skip": "特应性皮炎延长研究 NCT06447506 被申办方提前终止。登记写明，父研究 NCT05999799 达到预设的疗效无效标准，没有发现安全性问题。2026 年三季度管线不再列入 aletekitug。"
+    },
+    "gsk5926371": {
+      "name": "GSK5926371",
+      "aliases": [
+        "CMG1A46",
+        "BR-110"
+      ],
+      "kind": "收购得来",
+      "from": "成都 Chimagen 的三特异性 T 细胞衔接器 CMG1A46，也叫 BR-110。2024 年 10 月 29 日葛兰素史克同意收购全球权利，首付 3 亿美元，开发和商业里程碑合计 5.5 亿美元。",
+      "history": [
+        {
+          "date": "2024-10",
+          "text": "葛兰素史克同意收购 CMG1A46，首付 3 亿美元。当时已在美国和中国做白血病和淋巴瘤的 1 期",
+          "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-cmg1a46-from-chimagen-biosciences/"
+        }
+      ],
+      "basis": "CD20 是自身免疫病里用过的靶点。公司称 CD19 出现在更多 B 细胞类型上，所以同时打 CD19 和 CD20。",
+      "sources": [
+        "https://www.gsk.com/en-gb/media/press-releases/gsk-enters-agreement-to-acquire-cmg1a46-from-chimagen-biosciences/"
+      ],
+      "brief": {
+        "intro": "CD19 和 CD20 双靶点的 T 细胞衔接器。",
+        "problem": "B 细胞病反复发作",
+        "problemNote": "现有药耗竭不够深",
+        "what": "它同时结合 B 细胞上的 CD19、CD20 和 T 细胞上的 CD3。公司称，它对 CD19 和 CD20 亲和力高，对 CD3 亲和力低。T 细胞被拉到 B 细胞旁边后，血液和组织里的 B 细胞会被清除。CD3 低亲和是为了减轻这类药常见的毒性。",
+        "design": [
+          "Chimagen 做成 IgG 样分子，高亲和结合 CD19 和 CD20 阳性 B 细胞，低亲和结合 CD3。",
+          "临床前看血液和组织里的 B 细胞能不能被快速、深度清除。"
+        ],
+        "innovation": "公司称，同时靶向 CD19 和 CD20，是想比只打其中一个更彻底地清除 B 细胞。收购时的重点是狼疮，药本身当时已在白血病和淋巴瘤中做 1 期。",
+        "summary": "收购公告没有给出临床缓解率。复发或难治 B 细胞非霍奇金淋巴瘤的 1/2 期 NCT07607925 正在招募，登记里没有疗效数字。公司收购时写明，计划把适应症放在狼疮等由 B 细胞驱动的自身免疫病。",
+        "indication": "B 细胞非霍奇金淋巴瘤"
+      }
+    }
+  }
+}

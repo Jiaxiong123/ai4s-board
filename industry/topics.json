@@ -1,0 +1,700 @@
+{
+  "groups": [
+    {
+      "key": "company",
+      "name": "企业与机构",
+      "blurb": "先看中国企业或海外企业，再进入某一家公司；后面是科研实验室"
+    },
+    {
+      "key": "field",
+      "name": "方向",
+      "blurb": "制药、蛋白、基因组、临床、材料，以及自动化实验"
+    },
+    {
+      "key": "genre",
+      "name": "看什么",
+      "blurb": "新方法、有没有做实验、代码和数据是否公开"
+    }
+  ],
+  "topics": [
+    {
+      "slug": "china-companies",
+      "name": "中国企业",
+      "group": "company",
+      "tags": [
+        "entity:hengrui",
+        "entity:beigene",
+        "entity:innovent",
+        "entity:cspc",
+        "entity:sino-biopharm",
+        "entity:hansoh",
+        "entity:fosun-pharma",
+        "entity:junshi",
+        "entity:akeso",
+        "entity:wuxi-apptec",
+        "entity:insilico",
+        "entity:xtalpi",
+        "entity:metis",
+        "entity:dp-tech",
+        "entity:biomap",
+        "entity:helixon",
+        "entity:molecule-mind",
+        "entity:pharmolix",
+        "entity:stonewise",
+        "entity:mindrank"
+      ],
+      "definition": "名单里的中国药企和 AI 制药公司。中国还是海外写在配置里，不由模型判断。"
+    },
+    {
+      "slug": "overseas-companies",
+      "name": "海外企业",
+      "group": "company",
+      "tags": [
+        "entity:lilly",
+        "entity:novo-nordisk",
+        "entity:pfizer",
+        "entity:merck",
+        "entity:jnj",
+        "entity:roche",
+        "entity:novartis",
+        "entity:astrazeneca",
+        "entity:sanofi",
+        "entity:gsk",
+        "entity:bms",
+        "entity:abbvie",
+        "entity:amgen",
+        "entity:bayer",
+        "entity:takeda",
+        "entity:isomorphic",
+        "entity:recursion",
+        "entity:schrodinger",
+        "entity:xaira",
+        "entity:generate",
+        "entity:chai",
+        "entity:evolutionaryscale",
+        "entity:absci",
+        "entity:iambic",
+        "entity:insitro",
+        "entity:lila"
+      ],
+      "definition": "名单里的海外药企和 AI 制药公司。中国还是海外写在配置里，不由模型判断。"
+    },
+    {
+      "slug": "hengrui",
+      "name": "恒瑞医药",
+      "group": "company",
+      "entityId": "hengrui",
+      "aliases": [
+        "恒瑞",
+        "Hengrui",
+        "Jiangsu Hengrui"
+      ],
+      "definition": "恒瑞医药的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "beigene",
+      "name": "百济神州",
+      "group": "company",
+      "entityId": "beigene",
+      "aliases": [
+        "百济",
+        "BeiGene",
+        "BeOne Medicines",
+        "BeOne"
+      ],
+      "definition": "百济神州的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "innovent",
+      "name": "信达生物",
+      "group": "company",
+      "entityId": "innovent",
+      "aliases": [
+        "Innovent"
+      ],
+      "definition": "信达生物的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "cspc",
+      "name": "石药集团",
+      "group": "company",
+      "entityId": "cspc",
+      "aliases": [
+        "石药",
+        "CSPC"
+      ],
+      "definition": "石药集团的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "sino-biopharm",
+      "name": "中国生物制药",
+      "group": "company",
+      "entityId": "sino-biopharm",
+      "aliases": [
+        "Sino Biopharm",
+        "Sino Biopharmaceutical"
+      ],
+      "definition": "中国生物制药的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "hansoh",
+      "name": "翰森制药",
+      "group": "company",
+      "entityId": "hansoh",
+      "aliases": [
+        "翰森",
+        "Hansoh"
+      ],
+      "definition": "翰森制药的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "fosun-pharma",
+      "name": "复星医药",
+      "group": "company",
+      "entityId": "fosun-pharma",
+      "aliases": [
+        "Fosun Pharma",
+        "Shanghai Fosun"
+      ],
+      "definition": "复星医药的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "junshi",
+      "name": "君实生物",
+      "group": "company",
+      "entityId": "junshi",
+      "aliases": [
+        "君实",
+        "Junshi"
+      ],
+      "definition": "君实生物的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "akeso",
+      "name": "康方生物",
+      "group": "company",
+      "entityId": "akeso",
+      "aliases": [
+        "康方",
+        "Akeso"
+      ],
+      "definition": "康方生物的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "wuxi-apptec",
+      "name": "药明康德",
+      "group": "company",
+      "entityId": "wuxi-apptec",
+      "aliases": [
+        "WuXi AppTec"
+      ],
+      "definition": "药明康德的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "insilico",
+      "name": "英矽智能",
+      "group": "company",
+      "entityId": "insilico",
+      "aliases": [
+        "英硅智能",
+        "Insilico Medicine",
+        "Insilico"
+      ],
+      "definition": "英矽智能的 AI 药物设计和重大经营事件。"
+    },
+    {
+      "slug": "xtalpi",
+      "name": "晶泰科技",
+      "group": "company",
+      "entityId": "xtalpi",
+      "aliases": [
+        "晶泰",
+        "XtalPi"
+      ],
+      "definition": "晶泰科技的 AI 药物设计和重大经营事件。"
+    },
+    {
+      "slug": "metis",
+      "name": "剂泰科技",
+      "group": "company",
+      "entityId": "metis",
+      "aliases": [
+        "剂泰",
+        "METiS"
+      ],
+      "definition": "剂泰科技的 AI 药物设计和重大经营事件。"
+    },
+    {
+      "slug": "dp-tech",
+      "name": "深势科技",
+      "group": "company",
+      "entityId": "dp-tech",
+      "aliases": [
+        "深势",
+        "DP Technology"
+      ],
+      "definition": "深势科技的科学计算、分子模拟和重大经营事件。"
+    },
+    {
+      "slug": "biomap",
+      "name": "百图生科",
+      "group": "company",
+      "entityId": "biomap",
+      "aliases": [
+        "BioMap"
+      ],
+      "definition": "百图生科的生物基础模型和重大经营事件。"
+    },
+    {
+      "slug": "helixon",
+      "name": "华深智药",
+      "group": "company",
+      "entityId": "helixon",
+      "aliases": [
+        "Helixon"
+      ],
+      "definition": "华深智药的抗体设计和重大经营事件。"
+    },
+    {
+      "slug": "molecule-mind",
+      "name": "分子之心",
+      "group": "company",
+      "entityId": "molecule-mind",
+      "aliases": [
+        "MoleculeMind"
+      ],
+      "definition": "分子之心的分子设计和重大经营事件。"
+    },
+    {
+      "slug": "pharmolix",
+      "name": "水木分子",
+      "group": "company",
+      "entityId": "pharmolix",
+      "aliases": [
+        "PharMolix"
+      ],
+      "definition": "水木分子的生物医药模型和重大经营事件。"
+    },
+    {
+      "slug": "stonewise",
+      "name": "望石智慧",
+      "group": "company",
+      "entityId": "stonewise",
+      "aliases": [
+        "StoneWise"
+      ],
+      "definition": "望石智慧的 AI 药物设计和重大经营事件。"
+    },
+    {
+      "slug": "mindrank",
+      "name": "德睿智药",
+      "group": "company",
+      "entityId": "mindrank",
+      "aliases": [
+        "MindRank"
+      ],
+      "definition": "德睿智药的 AI 药物设计和重大经营事件。"
+    },
+    {
+      "slug": "lilly",
+      "name": "礼来",
+      "group": "company",
+      "entityId": "lilly",
+      "aliases": [
+        "Eli Lilly",
+        "Lilly"
+      ],
+      "definition": "礼来的药物进展、AI 合作和重大经营事件。"
+    },
+    {
+      "slug": "novo-nordisk",
+      "name": "诺和诺德",
+      "group": "company",
+      "entityId": "novo-nordisk",
+      "aliases": [
+        "Novo Nordisk"
+      ],
+      "definition": "诺和诺德的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "pfizer",
+      "name": "辉瑞",
+      "group": "company",
+      "entityId": "pfizer",
+      "aliases": [
+        "Pfizer"
+      ],
+      "definition": "辉瑞的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "merck",
+      "name": "默沙东",
+      "group": "company",
+      "entityId": "merck",
+      "aliases": [
+        "Merck",
+        "MSD"
+      ],
+      "definition": "默沙东的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "jnj",
+      "name": "强生",
+      "group": "company",
+      "entityId": "jnj",
+      "aliases": [
+        "Johnson & Johnson",
+        "J&J"
+      ],
+      "definition": "强生的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "roche",
+      "name": "罗氏",
+      "group": "company",
+      "entityId": "roche",
+      "aliases": [
+        "Roche",
+        "Genentech"
+      ],
+      "definition": "罗氏的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "novartis",
+      "name": "诺华",
+      "group": "company",
+      "entityId": "novartis",
+      "aliases": [
+        "Novartis"
+      ],
+      "definition": "诺华的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "astrazeneca",
+      "name": "阿斯利康",
+      "group": "company",
+      "entityId": "astrazeneca",
+      "aliases": [
+        "AstraZeneca"
+      ],
+      "definition": "阿斯利康的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "sanofi",
+      "name": "赛诺菲",
+      "group": "company",
+      "entityId": "sanofi",
+      "aliases": [
+        "Sanofi"
+      ],
+      "definition": "赛诺菲的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "gsk",
+      "name": "GSK",
+      "group": "company",
+      "entityId": "gsk",
+      "aliases": [
+        "GlaxoSmithKline",
+        "葛兰素史克"
+      ],
+      "definition": "GSK 的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "bms",
+      "name": "百时美施贵宝",
+      "group": "company",
+      "entityId": "bms",
+      "aliases": [
+        "Bristol Myers Squibb",
+        "Bristol-Myers Squibb"
+      ],
+      "definition": "百时美施贵宝的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "abbvie",
+      "name": "艾伯维",
+      "group": "company",
+      "entityId": "abbvie",
+      "aliases": [
+        "AbbVie"
+      ],
+      "definition": "艾伯维的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "amgen",
+      "name": "安进",
+      "group": "company",
+      "entityId": "amgen",
+      "aliases": [
+        "Amgen"
+      ],
+      "definition": "安进的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "bayer",
+      "name": "拜耳",
+      "group": "company",
+      "entityId": "bayer",
+      "aliases": [
+        "Bayer"
+      ],
+      "definition": "拜耳的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "takeda",
+      "name": "武田",
+      "group": "company",
+      "entityId": "takeda",
+      "aliases": [
+        "Takeda"
+      ],
+      "definition": "武田的药物进展和重大经营事件。"
+    },
+    {
+      "slug": "isomorphic",
+      "name": "Isomorphic Labs",
+      "group": "company",
+      "entityId": "isomorphic",
+      "aliases": [
+        "Isomorphic"
+      ],
+      "definition": "Isomorphic Labs 的 AI 药物设计。"
+    },
+    {
+      "slug": "recursion",
+      "name": "Recursion",
+      "group": "company",
+      "entityId": "recursion",
+      "aliases": [
+        "Recursion Pharmaceuticals"
+      ],
+      "definition": "Recursion 的 AI 药物发现和重大经营事件。"
+    },
+    {
+      "slug": "schrodinger",
+      "name": "Schrödinger",
+      "group": "company",
+      "entityId": "schrodinger",
+      "aliases": [
+        "Schrodinger"
+      ],
+      "definition": "Schrödinger 的计算药物设计和重大经营事件。"
+    },
+    {
+      "slug": "xaira",
+      "name": "Xaira",
+      "group": "company",
+      "entityId": "xaira",
+      "aliases": [
+        "Xaira Therapeutics"
+      ],
+      "definition": "Xaira 的 AI 药物发现和重大经营事件。"
+    },
+    {
+      "slug": "generate",
+      "name": "Generate:Biomedicines",
+      "group": "company",
+      "entityId": "generate",
+      "aliases": [
+        "Generate Biomedicines"
+      ],
+      "definition": "Generate:Biomedicines 的蛋白生成和重大经营事件。"
+    },
+    {
+      "slug": "chai",
+      "name": "Chai Discovery",
+      "group": "company",
+      "entityId": "chai",
+      "aliases": [],
+      "definition": "Chai Discovery 的分子模型和重大经营事件。"
+    },
+    {
+      "slug": "evolutionaryscale",
+      "name": "EvolutionaryScale",
+      "group": "company",
+      "entityId": "evolutionaryscale",
+      "aliases": [
+        "Evolutionary Scale"
+      ],
+      "definition": "EvolutionaryScale 的生物模型和重大经营事件。"
+    },
+    {
+      "slug": "absci",
+      "name": "Absci",
+      "group": "company",
+      "entityId": "absci",
+      "aliases": [],
+      "definition": "Absci 的 AI 抗体设计和重大经营事件。"
+    },
+    {
+      "slug": "iambic",
+      "name": "Iambic",
+      "group": "company",
+      "entityId": "iambic",
+      "aliases": [
+        "Iambic Therapeutics"
+      ],
+      "definition": "Iambic 的 AI 药物发现和重大经营事件。"
+    },
+    {
+      "slug": "insitro",
+      "name": "insitro",
+      "group": "company",
+      "entityId": "insitro",
+      "aliases": [],
+      "definition": "insitro 的机器学习药物发现和重大经营事件。"
+    },
+    {
+      "slug": "lila",
+      "name": "Lila Sciences",
+      "group": "company",
+      "entityId": "lila",
+      "aliases": [],
+      "definition": "Lila Sciences 的自动化科学实验和重大经营事件。"
+    },
+    {
+      "slug": "google",
+      "name": "Google DeepMind",
+      "group": "company",
+      "entityId": "google",
+      "aliases": [
+        "DeepMind"
+      ],
+      "definition": "DeepMind 与 Google Research 把 AI 用于生物、化学和医学的工作。"
+    },
+    {
+      "slug": "nvidia",
+      "name": "NVIDIA",
+      "group": "company",
+      "entityId": "nvidia",
+      "definition": "NVIDIA 面向生物、化学和实验计算的模型与工具。"
+    },
+    {
+      "slug": "openai",
+      "name": "OpenAI",
+      "group": "company",
+      "entityId": "openai",
+      "definition": "OpenAI 里能被科研使用的模型、方法和公开结果。"
+    },
+    {
+      "slug": "anthropic",
+      "name": "Anthropic",
+      "group": "company",
+      "entityId": "anthropic",
+      "aliases": [
+        "Claude"
+      ],
+      "definition": "Anthropic 的 Claude 模型，以及它在科学研究上的应用。"
+    },
+    {
+      "slug": "hugging-face",
+      "name": "Hugging Face",
+      "group": "company",
+      "entityId": "hugging-face",
+      "definition": "Hugging Face 上与科学研究有关的开放模型、数据和工具。"
+    },
+    {
+      "slug": "arc",
+      "name": "Arc Institute",
+      "group": "company",
+      "entityId": "arc",
+      "definition": "Arc Institute 的生物基础模型和实验结果。"
+    },
+    {
+      "slug": "drug-discovery",
+      "name": "AI 制药",
+      "group": "field",
+      "tags": [
+        "药物"
+      ],
+      "definition": "用 AI 发现、设计或验证候选药物。"
+    },
+    {
+      "slug": "protein-design",
+      "name": "蛋白与分子设计",
+      "group": "field",
+      "tags": [
+        "蛋白"
+      ],
+      "definition": "蛋白结构、蛋白语言模型和分子设计。"
+    },
+    {
+      "slug": "genome",
+      "name": "基因组与细胞",
+      "group": "field",
+      "tags": [
+        "基因组",
+        "单细胞",
+        "细胞"
+      ],
+      "definition": "基因组、单细胞和细胞状态上的 AI。"
+    },
+    {
+      "slug": "clinical",
+      "name": "医学与临床 AI",
+      "group": "field",
+      "tags": [
+        "临床",
+        "影像"
+      ],
+      "definition": "影像、病历、诊断、预后和临床试验里的 AI。"
+    },
+    {
+      "slug": "materials",
+      "name": "材料与化学",
+      "group": "field",
+      "tags": [
+        "材料",
+        "化学"
+      ],
+      "definition": "材料、催化和化学反应上的 AI。"
+    },
+    {
+      "slug": "lab-agents",
+      "name": "科研智能体与自动化实验室",
+      "group": "field",
+      "tags": [
+        "科研智能体",
+        "自动化实验"
+      ],
+      "definition": "面向实验的科研智能体和自我驱动实验室。"
+    },
+    {
+      "slug": "cardiovascular",
+      "name": "心血管",
+      "group": "field",
+      "tags": [
+        "心血管"
+      ],
+      "definition": "AI 用于心血管、冠脉和心脏。这是标签筛选，不是单独的分类。"
+    },
+    {
+      "slug": "new-methods",
+      "name": "新方法",
+      "group": "genre",
+      "tags": [
+        "新方法"
+      ],
+      "definition": "新的科研方法，包括新模型和新算法。"
+    },
+    {
+      "slug": "validation",
+      "name": "实验验证",
+      "group": "genre",
+      "tags": [
+        "实验验证"
+      ],
+      "definition": "有湿实验、临床或前瞻验证的工作。"
+    },
+    {
+      "slug": "open-resources",
+      "name": "开放代码与数据",
+      "group": "genre",
+      "tags": [
+        "开源/仓库"
+      ],
+      "definition": "公开了代码、权重、数据或协议，科研人员能用上的工作。"
+    }
+  ]
+}

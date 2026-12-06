@@ -1,0 +1,136 @@
+{
+  "generate": {
+    "gb0895": {
+      "name": "GB-0895",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "两项目标是重度哮喘的 3 期 SOLAIRIA-1 和 SOLAIRIA-2 开始入组",
+          "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526062362/ck0002100782-20260223.htm"
+        },
+        {
+          "date": "2026-01",
+          "text": "SOLAIRIA-1 于 1 月 26 日给了首例患者。招股书同时披露轻中度哮喘 1 期的半衰期和生物标志物",
+          "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526062362/ck0002100782-20260223.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Gevorg Grigoryan"
+        }
+      ],
+      "basis": "已获批的抗 TSLP 抗体 tezepelumab。半衰期延长用的是已经上过临床的 YTE 改造，也就是 Fc 上 M252Y、S254T、T256E。",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07359846",
+        "https://doi.org/10.1016/j.jaci.2026.08.022"
+      ],
+      "brief": {
+        "intro": "长效抗 TSLP 抗体，治重度哮喘。",
+        "problem": "重度哮喘反复发作",
+        "problemNote": "现有生物药打得勤",
+        "what": "它是抗胸腺基质淋巴生成素的单克隆抗体。TSLP 由上皮放出，既推动 2 型炎症，也参与非 2 型炎症，让树突状细胞等放出 IL-4、IL-5 和 IL-13。挡住 TSLP，是想从上游压住这条炎症。公司把它做成大约每 26 周皮下打一次。",
+        "design": [
+          "生成模型按需要的亲和力直接提出新的蛋白序列，而不是只靠多轮文库筛选。",
+          "公司称，做出的抗体结合 TSLP 的亲和力是 106 fM，大约是 tezepelumab 的 20 倍。",
+          "Fc 上做了 YTE 改造，用来延长半衰期。"
+        ],
+        "innovation": "靶点 TSLP 已有 tezepelumab。公司称，新在亲和力更高，再加上 YTE，想把给药拉长到大约每 26 周一次。已获批的哮喘生物药大多是每 2 到 8 周打一次。",
+        "summary": "轻中度哮喘的 1 期里，单次皮下 300 mg 后，平均终末半衰期大约 98 天，公司称嗜酸性粒细胞、FeNO、IL-13 和 IL-5 在 6 个月内持续下降，总 TSLP 显示靶点被占满。这是生物标志物，不是发作率。中重度慢阻肺的 1b 期初步数据里，第 3 个月嗜酸性粒细胞大约降 50%，但 FeNO 大约降 20% 的同时安慰剂也降了。发作率要看正在入组的 3 期 SOLAIRIA-1 和 SOLAIRIA-2，计划治疗 52 周。",
+        "indication": "重度哮喘",
+        "indications": [
+          {
+            "en": "Severe asthma",
+            "zh": "重度哮喘"
+          },
+          {
+            "en": "Moderate-to-severe COPD",
+            "zh": "中重度慢阻肺"
+          }
+        ]
+      }
+    },
+    "gb4362": {
+      "name": "GB-4362",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "FDA 于 12 月 31 日通知 IND 可以开展",
+          "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526062362/ck0002100782-20260223.htm"
+        },
+        {
+          "date": "2026-01",
+          "text": "1 月 23 日获得快速通道资格",
+          "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526062362/ck0002100782-20260223.htm"
+        }
+      ],
+      "basis": "恩福妥单抗（enfortumab vedotin）是打 Nectin-4 的抗体偶联药，载荷是 MMAE。游离的 MMAE 和周围神经病变等剂量限制毒性有关。",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07484022"
+      ],
+      "brief": {
+        "intro": "抗游离 MMAE 抗体，配合尿路上皮癌的标准治疗。",
+        "problem": "偶联药伤周围神经",
+        "problemNote": "游离载荷进血液",
+        "what": "它是单克隆抗体，选择性结合并清除恩福妥单抗释放到血液里的游离 MMAE。恩福妥单抗把细胞毒载荷 MMAE 送进表达 Nectin-4 的肿瘤。血液里没被肿瘤用掉的 MMAE 和周围神经病变等毒性有关。清掉循环里的游离 MMAE，是想减轻毒性，同时把肿瘤里的载荷留住。",
+        "design": [
+          "公司用 Generate Platform 设计抗体，让它结合循环中的游离 MMAE。",
+          "招股书称，在小鼠和非人灵长类里，它按剂量降低全身游离 MMAE。",
+          "公司称，临床前提示游离 MMAE 降低 50% 或更多，有可能改善耐受、减少减量和停药。"
+        ],
+        "innovation": "它不直接打肿瘤。公司称，这是用抗体去中和抗体偶联药漏到血液里的载荷，想让恩福妥单抗更能按计划给足剂量。",
+        "summary": "",
+        "indication": "晚期或转移性尿路上皮癌",
+        "indications": [
+          {
+            "en": "Locally advanced or metastatic urothelial cancer",
+            "zh": "局部晚期或转移性尿路上皮癌"
+          }
+        ]
+      }
+    },
+    "gb7624": {
+      "name": "GB-7624",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-01",
+          "text": "招股书披露健康人 1 期截至 1 月 23 日的数据：结合 IL-13 的亲和力 233 fM，初步半衰期大约 89 天",
+          "url": "https://www.sec.gov/Archives/edgar/data/2100782/000119312526062362/ck0002100782-20260223.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Gevorg Grigoryan"
+        }
+      ],
+      "basis": "已获批的抗 IL-13 抗体 lebrikizumab。公司用公开数据比较结合力。试验登记的适应症是特应性皮炎。",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT06920693"
+      ],
+      "brief": {
+        "intro": "长效抗 IL-13 抗体，用于特应性皮炎。",
+        "problem": "皮炎反复发作",
+        "problemNote": "现有抗体打得更勤",
+        "what": "它是抗 IL-13 的单克隆抗体。IL-13 是 2 型炎症里的细胞因子，推动特应性皮炎的炎症和皮肤屏障破坏。挡住它，是想压住这条通路。公司把它做成皮下注射、半衰期很长的抗体。",
+        "design": [
+          "公司用生成模型把结合力往更紧的方向调，而不是只靠多轮文库筛选。",
+          "招股书称，得到的抗体结合 IL-13 的亲和力是 233 fM，大约比已获批的 lebrikizumab 紧 40 倍，比较依据是公开数据。"
+        ],
+        "innovation": "靶点 IL-13 已有获批抗体 lebrikizumab。公司称，新在结合更紧，1 期里半衰期更长，暴露大约是其他临床阶段长效抗 IL-13 抗体公开数据的两倍。",
+        "summary": "健康人的 1 期还在进行。招股书称，截至 2026 年 1 月 23 日，单次给药队列里药代呈剂量正比，初步半衰期大约 89 天，关键生物标志物近乎完全被压住，安全性符合 IL-13 机制。这是健康人数据，没有患者疗效，也没有写出生物标志物的具体降幅。",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic dermatitis",
+            "zh": "特应性皮炎"
+          }
+        ]
+      }
+    }
+  }
+}

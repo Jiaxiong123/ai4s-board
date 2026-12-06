@@ -1,0 +1,794 @@
+{
+  "merck": {
+    "bomedemstat": {
+      "name": "Bomedemstat",
+      "aliases": [
+        "IMG-7289",
+        "MK-3543"
+      ],
+      "kind": "收购得来",
+      "from": "Imago BioSciences 的主项目 bomedemstat，原代号 IMG-7289。2022 年 11 月 21 日默沙东宣布收购 Imago，每股 36 美元现金，股权价值约 13.5 亿美元。公司当时称这笔交易预计在 2023 年一季度完成。签约时它已在原发性血小板增多症、骨髓纤维化和真性红细胞增多症的 2 期。",
+      "history": [
+        {
+          "date": "2022-11",
+          "text": "默沙东宣布以每股 36 美元、股权价值约 13.5 亿美元收购 Imago，主项目是口服 LSD1 抑制剂 bomedemstat",
+          "url": "https://www.merck.com/news/merck-to-acquire-imago-biosciences-inc/"
+        }
+      ],
+      "basis": "LSD1 管造血细胞怎样成熟。骨髓增殖性肿瘤里，巨核细胞这一支和血小板升高有关",
+      "sources": [
+        "https://doi.org/10.1182/blood-2023-179329"
+      ],
+      "brief": {
+        "intro": "口服 LSD1 抑制剂，治骨髓增殖性肿瘤。",
+        "problem": "血小板长期偏高",
+        "problemNote": "羟基脲有人不耐受",
+        "what": "它抑制 LSD1，也叫 KDM1A。这种酶参与造血细胞的成熟，也管巨核细胞怎样生成血小板。抑制以后，外周血细胞计数会降下来。",
+        "design": [
+          "Imago 做成每天口服一次的 LSD1 抑制剂，代号 IMG-7289。"
+        ],
+        "innovation": "公司称它是口服的 LSD1 抑制剂，用来治疗对标准治疗耐药或不耐受的骨髓增殖性肿瘤。",
+        "summary": "2023 年的单臂 2b 期里，治疗至少 24 周的患者中，95%（61/64）血小板降到每升 400×10^9 以下，且没有新的血栓事件，中位时间 10 周。没有对照。对照羟基脲或现有治疗的 3 期还在做。",
+        "indication": "骨髓增殖性肿瘤",
+        "indications": [
+          {
+            "en": "Myeloproliferative disorders",
+            "zh": "骨髓增殖性肿瘤"
+          },
+          {
+            "en": "Essential thrombocythemia",
+            "zh": "原发性血小板增多症"
+          }
+        ]
+      }
+    },
+    "mk8748": {
+      "name": "MK-8748",
+      "aliases": [
+        "EYE201",
+        "Tiespectus"
+      ],
+      "kind": "收购得来",
+      "from": "Eyebiotech Limited（EyeBio）的 EYE201，后来也称 Tiespectus。2024 年 5 月 29 日默沙东宣布收购 EyeBio 全部股份，首付 13 亿美元现金，开发和商业化里程碑最高再付 17 亿美元，潜在总对价 30 亿美元。当时新闻稿点名的临床资产是 Restoret（EYE103），并说还有视网膜疾病的临床前管线。公司后来的管线写明，MK-8748 是这次收购的一部分，没有单独标出 EYE201 的价格。Ingenia Therapeutics 的负责人 2026 年 5 月对韩国媒体称，2022 年把本公司的 IGT-427 授权给 EyeBio，EyeBio 的代号是 EYE201。那篇访谈没有写出授权金额。",
+      "history": [
+        {
+          "date": "2024-05",
+          "text": "默沙东宣布收购 EyeBio，首付 13 亿美元，里程碑最高 17 亿美元。新闻稿点名的是 Restoret",
+          "url": "https://www.merck.com/news/merck-to-acquire-eyebio/"
+        },
+        {
+          "date": "2026-04",
+          "text": "启动湿性年龄相关性黄斑变性的关键 2b/3 期 MALBEC，试验药也称 Tiespectus、EYE201",
+          "url": "https://www.merck.com/news/merck-announces-initiation-of-pivotal-phase-2b-3-trial-evaluating-mk-8748-tiespectus-an-investigational-bispecific-tie2-agonist-vegf-inhibitor-for-the-treatment-of-neovascular-age-related-macular/"
+        }
+      ],
+      "basis": "已用于湿性黄斑变性的 VEGF 抑制剂 aflibercept。MALBEC 用 2 mg aflibercept 做对照",
+      "sources": [
+        "https://www.merck.com/research/product-pipeline/",
+        "https://www.thebionews.net/news/articleView.html?idxno=24835"
+      ],
+      "brief": {
+        "intro": "眼内注射的 Tie2/VEGF 双抗，治湿性黄斑变性。",
+        "problem": "黄斑反复渗出",
+        "problemNote": "现有药主要只挡 VEGF",
+        "what": "它是玻璃体内注射的双特异性抗体。一边直接激活 Tie2，一边抑制 VEGF。公司称，Tie2 关系到视网膜和脉络膜的血管稳不稳定，VEGF 推动病理性渗出。两边一起做，是为了稳住血管、减少黄斑积液。",
+        "design": [
+          "EyeBio 把它做成直接激活 Tie2、同时抑制 VEGF 的双特异性抗体。"
+        ],
+        "innovation": "公司称，它在抑制 VEGF 之外直接激活 Tie2，和主要只抑制 VEGF 的现有药不同。",
+        "summary": "",
+        "indication": "新生血管性年龄相关性黄斑变性",
+        "indications": [
+          {
+            "en": "Neovascular age-related macular degeneration",
+            "zh": "新生血管性年龄相关性黄斑变性"
+          }
+        ]
+      }
+    },
+    "nemtabrutinib": {
+      "name": "Nemtabrutinib",
+      "aliases": [
+        "ARQ 531",
+        "MK-1026"
+      ],
+      "kind": "收购得来",
+      "from": "ArQule 的主项目 ARQ 531。2019 年 12 月 9 日默沙东宣布收购 ArQule，每股 20 美元现金，股权价值约 27 亿美元。公司当时称交易预计在 2020 年一季度初完成。签约时 ARQ 531 正在 B 细胞恶性肿瘤的 2 期剂量扩展。",
+      "history": [
+        {
+          "date": "2018-10",
+          "text": "Cancer Discovery 发表 ARQ 531 的临床前研究，称它是可逆 BTK 抑制剂，能抑制 C481S 突变",
+          "url": "https://doi.org/10.1158/2159-8290.CD-17-1409"
+        },
+        {
+          "date": "2019-12",
+          "text": "默沙东宣布以每股 20 美元、股权价值约 27 亿美元收购 ArQule，主项目是 ARQ 531",
+          "url": "https://www.merck.com/news/merck-to-acquire-arqule-advancing-leadership-in-oncology/"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司停止整个 BELLWAVE 项目。外部数据监查委员会认为 BELLWAVE-011 的获益可能抵不过风险",
+          "url": "https://www.merck.com/news/merck-announces-update-on-bellwave-clinical-development-program-evaluating-nemtabrutinib/"
+        }
+      ],
+      "basis": "已上市的共价 BTK 抑制剂伊布替尼。论文称 C481S 突变和 PLCγ2 突变会让它失效",
+      "brief": {
+        "intro": "口服可逆 BTK 抑制剂，治 B 细胞肿瘤。",
+        "problem": "共价 BTK 药会耐药",
+        "problemNote": "C481S 会让伊布替尼失效",
+        "what": "它可逆地抑制 BTK，从而压住肿瘤性 B 细胞受体信号。论文称它还抑制 Src 家族激酶和与 ERK 有关的激酶。BTK 的 C481S 突变会让共价抑制剂抓不住，这款药仍能抑制这种突变体。",
+        "design": [
+          "ArQule 做成口服、可逆的 BTK 抑制剂，不依赖共价结合 C481。",
+          "论文称，同时抑制 BTK 以外的激酶，是为了把下游信号压得更全。"
+        ],
+        "innovation": "论文称，它针对的是伊布替尼最常见的获得性耐药，包括 C481S BTK 和 PLCγ2 突变。",
+        "summary": "2026 年 11 月 17 日公司停止全部 BELLWAVE 试验，包括 3 期 BELLWAVE-011、BELLWAVE-008 和 BELLWAVE-010。外部数据监查委员会认为，未治慢性淋巴细胞白血病这项 3 期里获益可能抵不过风险。公司称还在分析数据，没有在这则新闻里给出有效率。",
+        "indication": "慢性淋巴细胞白血病",
+        "indications": [
+          {
+            "en": "Chronic lymphocytic leukemia",
+            "zh": "慢性淋巴细胞白血病"
+          },
+          {
+            "en": "Small lymphocytic lymphoma",
+            "zh": "小淋巴细胞淋巴瘤"
+          }
+        ]
+      },
+      "skip": "2026 年 11 月整个项目停止"
+    },
+    "raludotatugderuxtecan": {
+      "name": "Raludotatug deruxtecan",
+      "aliases": [
+        "R-DXd",
+        "DS-6000"
+      ],
+      "kind": "合作开发",
+      "from": "第一三共的 CDH6 抗体偶联药，代号 DS-6000。2023 年 10 月 19 日，第一三共与默沙东签订全球开发和商业化协议，日本以外共同开发和商业化，日本权利留在第一三共，默沙东按日本销售额拿提成。这款药的预付款是签约时 7.5 亿美元，24 个月后再付 7.5 亿美元。默沙东可以不付后面这笔，已经付的留下，权利交还第一三共。另有销售里程碑，每款药最高 55 亿美元。研发费用上，这款药的前 20 亿美元由默沙东承担 75%。三款药合计的潜在对价最高 220 亿美元。",
+      "history": [
+        {
+          "date": "2023-10",
+          "text": "与第一三共签约，共同开发 raludotatug deruxtecan。这款药签约时付 7.5 亿美元，24 个月后再付 7.5 亿美元",
+          "url": "https://www.merck.com/news/daiichi-sankyo-and-merck-announce-global-development-and-commercialization-collaboration-for-three-daiichi-sankyo-dxd-adcs/"
+        }
+      ],
+      "basis": "第一三共的 DXd 平台：拓扑异构酶 I 抑制剂载荷和可裂解四肽连接子。靶点换成 CDH6",
+      "sources": [
+        "https://www.merck.com/research/product-pipeline/"
+      ],
+      "brief": {
+        "intro": "CDH6 抗体偶联药，治铂耐药卵巢癌。",
+        "problem": "铂耐药后选择少",
+        "problemNote": "化疗缓解往往不持久",
+        "what": "它是人源化抗 CDH6 的 IgG1 抗体，经连接子带上拓扑异构酶 I 抑制剂。CDH6 是钙黏蛋白，在一部分卵巢癌等肿瘤上高表达。抗体结合后进入细胞，释放载荷，造成 DNA 断裂。",
+        "design": [
+          "第一三共用 DXd 平台，把抗 CDH6 抗体连上拓扑异构酶 I 抑制剂载荷。"
+        ],
+        "innovation": "公司称它是靶向 CDH6 的抗体偶联药。日本以外与默沙东共同开发，日本仍由第一三共独家持有。",
+        "summary": "",
+        "indication": "卵巢癌",
+        "indications": [
+          {
+            "en": "Ovarian cancer",
+            "zh": "卵巢癌"
+          }
+        ]
+      }
+    },
+    "sacituzumabtirumotecan": {
+      "name": "Sacituzumab tirumotecan",
+      "aliases": [
+        "Sac-TMT",
+        "SKB264",
+        "MK-2870",
+        "芦康沙妥珠单抗",
+        "佳泰莱"
+      ],
+      "approved": {
+        "date": "2024-11-22",
+        "where": "中国",
+        "url": "https://www.kelun-biotech.com/upload/2024-11-27/2716289659.pdf"
+      }
+    },
+    "ifinatamabderuxtecan": {
+      "name": "Ifinatamab deruxtecan",
+      "aliases": [
+        "I-DXd",
+        "DS-7300"
+      ],
+      "kind": "合作开发",
+      "from": "第一三共的 B7-H3 抗体偶联药，代号 DS-7300。2023 年 10 月 19 日与默沙东签约，日本以外共同开发、共同商业化，日本由第一三共独家持有。这款药的 15 亿美元预付款在签约时一次付清。另外还有一笔可退还的预付款，ifinatamab deruxtecan 和 patritumab deruxtecan 各 5 亿美元。销售里程碑每款最高 55 亿美元。三款药合计潜在对价最高 220 亿美元。",
+      "history": [
+        {
+          "date": "2023-10",
+          "text": "与第一三共签约共同开发 ifinatamab deruxtecan。这款药签约时付清 15 亿美元",
+          "url": "https://www.merck.com/news/daiichi-sankyo-and-merck-announce-global-development-and-commercialization-collaboration-for-three-daiichi-sankyo-dxd-adcs/"
+        },
+        {
+          "date": "2026-09",
+          "text": "广泛期小细胞肺癌的美国加速批准申请主动撤回。公司称 IDeate-Lung01 等数据达不到加速批准要求，3 期 IDeate-Lung02 继续入组",
+          "url": "https://daiichisankyo.us/press-releases/-/article/ifinatamab-deruxtecan-biologics-license-application-for-certain-patients-with-previously-treated-extensive-stage-small-cell-lung-cancer-voluntarily-withdrawn"
+        }
+      ],
+      "basis": "第一三共的 DXd 平台。靶点换成 B7-H3",
+      "sources": [
+        "https://doi.org/10.1200/JCO-25-02142"
+      ],
+      "brief": {
+        "intro": "B7-H3 抗体偶联药，治广泛期小细胞肺癌。",
+        "problem": "复发后选择很少",
+        "problemNote": "化疗后容易再次进展",
+        "what": "它是人源化抗 B7-H3 的 IgG1 抗体，经可裂解四肽连接子连上若干个拓扑异构酶 I 抑制剂 DXd。DXd 是 exatecan 的衍生物。载荷释放后卡住拓扑异构酶 I，造成 DNA 断裂。",
+        "design": [
+          "第一三共用自己的 DXd 技术，把抗 B7-H3 抗体连上 exatecan 衍生物载荷。"
+        ],
+        "innovation": "公司称它有潜力成为靶向 B7-H3 的同类第一款抗体偶联药。",
+        "summary": "2 期 IDeate-Lung01 里，12 mg/kg 组 137 人的确认客观缓解率是 48.2%，95% 置信区间 39.6 到 56.9。中位缓解时间 5.3 个月，中位无进展生存 4.9 个月。这是单臂。2026 年 9 月，公司因这批数据达不到加速批准要求，撤回了美国申请。下一步看对照化疗的 3 期 IDeate-Lung02。",
+        "indication": "广泛期小细胞肺癌",
+        "indications": [
+          {
+            "en": "Extensive-stage small cell lung cancer",
+            "zh": "广泛期小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "mk1045": {
+      "name": "MK-1045",
+      "aliases": [
+        "CN201"
+      ],
+      "kind": "引进",
+      "from": "Curon Biopharmaceutical 的临床阶段双抗 CN201。2024 年 8 月 9 日默沙东宣布买下全球权利，首付 7 亿美元现金，开发和注册里程碑最高 6 亿美元。公司年报写 2024 年 9 月完成收购，开发里程碑和注册里程碑各最高 3 亿美元。年报还写，要向一名未点名的第三方支付开发、注册和销售里程碑，合计最高 1.28 亿美元，并按净销售额付从中个位数到低两位数的分级提成。",
+      "history": [
+        {
+          "date": "2024-08",
+          "text": "宣布从 Curon 引进 CN201 的全球权利，首付 7 亿美元，里程碑最高 6 亿美元",
+          "url": "https://www.merck.com/news/merck-to-acquire-investigational-b-cell-depletion-therapy-cn201-from-curon-biopharmaceutical/"
+        },
+        {
+          "date": "2024-09",
+          "text": "年报确认 9 月完成收购。向第三方另有里程碑最高 1.28 亿美元和销售提成",
+          "url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/R13.htm"
+        }
+      ],
+      "basis": "CD19 是 B 细胞肿瘤和 B 细胞清除疗法已经在用的靶点",
+      "brief": {
+        "intro": "CD3 和 CD19 双抗，治 B 细胞肿瘤。",
+        "problem": "B 细胞肿瘤会复发",
+        "problemNote": "需要能清掉 B 细胞",
+        "what": "它是同时结合 CD3 和 CD19 的双特异性抗体。CD3 在 T 细胞上，CD19 在 B 细胞上。把两类细胞拉到一起后，T 细胞去杀表达 CD19 的细胞。公司管线称它是 T 细胞衔接器。",
+        "design": [
+          "Curon 做成靶向 CD3 和 CD19 的双特异性抗体，用来清除 B 细胞。"
+        ],
+        "innovation": "公司称，早期临床提示它能显著、持续地降低 B 细胞，恶性病和自身免疫病都准备评估。",
+        "summary": "引进时公司称，复发或难治非霍奇金淋巴瘤和 B 细胞急性淋巴细胞白血病的早期试验里看到活性，耐受性可以接受。",
+        "indication": "B 细胞恶性肿瘤",
+        "indications": [
+          {
+            "en": "B-cell malignancies",
+            "zh": "B 细胞恶性肿瘤"
+          }
+        ]
+      }
+    },
+    "patritumabderuxtecan": {
+      "name": "Patritumab deruxtecan",
+      "aliases": [
+        "HER3-DXd",
+        "U3-1402",
+        "MK-1022"
+      ],
+      "kind": "合作开发",
+      "from": "第一三共的 HER3 抗体偶联药，研发代号 U3-1402。2023 年 10 月 19 日与默沙东签约，日本以外共同开发。这款药签约时付 7.5 亿美元，12 个月后再付 7.5 亿美元。默沙东可以不付后面这笔并把权利交还。另外有一笔可退还预付款，这款药占 5 亿美元。销售里程碑最高 55 亿美元。日本由第一三共独家商业化。",
+      "history": [
+        {
+          "date": "2023-09",
+          "text": "HERTHENA-Lung01 结果公布：5.6 mg/kg 的 225 人确认客观缓解率 29.8%",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37689979/"
+        },
+        {
+          "date": "2023-10",
+          "text": "与第一三共签约。patritumab deruxtecan 签约时付 7.5 亿美元，12 个月后再付 7.5 亿美元",
+          "url": "https://www.merck.com/news/daiichi-sankyo-and-merck-announce-global-development-and-commercialization-collaboration-for-three-daiichi-sankyo-dxd-adcs/"
+        },
+        {
+          "date": "2025-05",
+          "text": "美国加速批准申请主动撤回。公司称确证性 3 期 HERTHENA-Lung02 的总生存没有达到统计学显著",
+          "url": "https://www.merck.com/news/patritumab-deruxtecan-biologics-license-application-for-patients-with-previously-treated-locally-advanced-or-metastatic-egfr-mutated-non-small-cell-lung-cancer-voluntarily-withdrawn/"
+        }
+      ],
+      "basis": "EGFR 突变肺癌在酪氨酸激酶抑制剂和含铂化疗之后仍会进展。HER3 在这类肿瘤上有表达",
+      "brief": {
+        "intro": "HER3 抗体偶联药，治 EGFR 突变肺癌。",
+        "problem": "靶向药失败后难治",
+        "problemNote": "化疗之后仍会进展",
+        "what": "它是全人源抗 HER3 的 IgG1 抗体，经稳定的四肽可裂解连接子连上拓扑异构酶 I 抑制剂。HER3 是表皮生长因子受体家族的成员。抗体把载荷送进肿瘤细胞，打断 DNA 复制。",
+        "design": [
+          "第一三共把抗 HER3 抗体用四肽连接子连上拓扑异构酶 I 抑制剂，做成抗体偶联药。"
+        ],
+        "innovation": "论文称载荷是拓扑异构酶 I 抑制剂，连接子是可裂解四肽。公司称它有潜力成为靶向 HER3 的同类第一款。",
+        "summary": "HERTHENA-Lung01 里，5.6 mg/kg、每 3 周一次的 225 人，确认客观缓解率 29.8%，95% 置信区间 23.9 到 36.2。中位缓解时间 6.4 个月，中位无进展生存 5.5 个月，中位总生存 11.9 个月。这是单臂 2 期。2025 年 5 月，公司称对照化疗的 3 期总生存没有达到统计学显著，撤回了美国加速批准申请。",
+        "indication": "EGFR 突变非小细胞肺癌",
+        "indications": [
+          {
+            "en": "EGFR-mutated non-small cell lung cancer",
+            "zh": "EGFR 突变非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "zilovertamabvedotin": {
+      "name": "Zilovertamab vedotin",
+      "aliases": [
+        "VLS-101",
+        "MK-2140"
+      ],
+      "kind": "收购得来",
+      "from": "VelosBio 的主项目 VLS-101，靶向 ROR1 的抗体偶联药。2020 年 11 月 5 日默沙东宣布收购 VelosBio 全部股份，现金 27.5 亿美元，另有惯常调整。公司当时称交易预计在 2020 年底前完成。签约时 VLS-101 已在血液肿瘤的 1 期和实体瘤的 2 期。",
+      "history": [
+        {
+          "date": "2020-11",
+          "text": "宣布以 27.5 亿美元现金收购 VelosBio。同期披露的 1 期里，套细胞淋巴瘤客观缓解 47%（7/15），弥漫大 B 细胞淋巴瘤 80%（4/5）",
+          "url": "https://www.merck.com/news/merck-to-acquire-velosbio/"
+        }
+      ],
+      "basis": "ROR1 在多种血液肿瘤上表达。载荷用的是已有的微管抑制剂 MMAE",
+      "brief": {
+        "intro": "ROR1 抗体偶联药，治血液肿瘤。",
+        "problem": "多线治疗后仍进展",
+        "problemNote": "现有方案失败后缺少选择",
+        "what": "它是靶向 ROR1 的抗体，连上化疗药单甲基奥瑞他汀 E。ROR1 是受体酪氨酸激酶样孤儿受体，在多种血液肿瘤和一部分实体瘤上表达。抗体把载荷送进这些细胞。",
+        "design": [
+          "VelosBio 把抗 ROR1 抗体连上 MMAE，做成静脉用的抗体偶联药。"
+        ],
+        "innovation": "收购新闻称它是靶向 ROR1 的同类首创抗体偶联药。",
+        "summary": "收购新闻引用的 1 期里，多线治疗后的套细胞淋巴瘤客观缓解 47%（7/15），弥漫大 B 细胞淋巴瘤 80%（4/5），里面包含完全缓解。两组分别只有 15 人和 5 人，没有对照。公司管线里血液肿瘤的后期试验还在做。",
+        "indication": "血液肿瘤",
+        "indications": [
+          {
+            "en": "Hematologic malignancies",
+            "zh": "血液肿瘤"
+          }
+        ]
+      }
+    },
+    "intismeran": {
+      "name": "Intismeran",
+      "skip": "与后面的 intismeran autogene 是同一个产品 V940，也叫 mRNA-4157。NCT07513376 的正式题目写的是 Intismeran Autogene，正文简称 intismeran。"
+    },
+    "opevesostat": {
+      "name": "Opevesostat",
+      "aliases": [
+        "MK-5684",
+        "ODM-208"
+      ],
+      "kind": "引进",
+      "from": "Orion 发现并开发的口服 CYP11A1 抑制剂 ODM-208。2022 年 7 月 13 日双方签共同开发和共同商业化协议，默沙东付首付 2.9 亿美元。Orion 称其中约 2.2 亿欧元在签约时确认为收入，约 6000 万欧元预留下来承担 Orion 应分摊的开发费。2024 年 7 月 1 日双方行使选择权，改成默沙东的全球独家许可，行使选择权本身不再付款。此后开发里程碑最高 3000 万美元，注册里程碑最高 6.25 亿美元，销售里程碑最高 9.75 亿美元，净销售额提成从低两位数到二十出头。Orion 继续负责临床和商业生产。",
+      "history": [
+        {
+          "date": "2022-07",
+          "text": "与 Orion 签约共同开发 ODM-208，首付 2.9 亿美元。当时正在转移性去势抵抗前列腺癌的 2 期",
+          "url": "https://www.merck.com/news/merck-and-orion-announce-global-collaboration-for-the-development-and-commercialization-of-odm-208-an-investigational-steroid-synthesis-inhibitor-for-the-treatment-of-metastatic-castration-resistant/"
+        },
+        {
+          "date": "2024-07",
+          "text": "选择权改成默沙东全球独家许可。开发、注册、销售里程碑最高分别是 3000 万、6.25 亿和 9.75 亿美元，行使选择权不再付款",
+          "url": "https://www.orionpharma.com/newsroom/all-news/releases/stock-releases/2024/inside-information-orion-and-msd-announce-mutual-exercise-of-option-providing-msd-global-exclusive-rights-to-opevesostat-an-investigational-cyp11a1-inhibitor-for-the-treatment-of-metastatic-castration-resistant-prostate-cancer/"
+        }
+      ],
+      "basis": "去势抵抗前列腺癌仍靠雄激素受体信号。Orion 称现有治疗压不住全部甾体激素和前体",
+      "brief": {
+        "intro": "口服 CYP11A1 抑制剂，治去势抵抗前列腺癌。",
+        "problem": "去势后仍会进展",
+        "problemNote": "残存激素仍能驱动肿瘤",
+        "what": "它是口服、非甾体的 CYP11A1 抑制剂。CYP11A1 是甾体激素合成上游的酶。Orion 称，抑制它会压低所有甾体激素和它们的前体，从而减弱雄激素受体信号。",
+        "design": [
+          "Orion 发现并做成口服、非甾体、选择性的 CYP11A1 抑制剂。"
+        ],
+        "innovation": "Orion 称，它抑制的是甾体合成最上游的酶，想一次压住能激活雄激素受体的激素和前体。",
+        "summary": "",
+        "indication": "转移性去势抵抗前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic castration-resistant prostate cancer",
+            "zh": "转移性去势抵抗前列腺癌"
+          }
+        ]
+      }
+    },
+    "alimatravir": {
+      "name": "Alimatravir",
+      "aliases": [
+        "MK-8527"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-08",
+          "text": "PLOS Biology 发表发现过程。论文称外周血单个核细胞里的半数抑制浓度是 0.21 nM，猴子细胞内三磷酸半衰期约 48 小时",
+          "url": "https://doi.org/10.1371/journal.pbio.3003308"
+        },
+        {
+          "date": "2026-03",
+          "text": "两项未治 HIV 成人的单次给药 1 期发表。0.5 到 10 mg 在第 7 天把病毒载量平均降下至少 1.0 log10",
+          "url": "https://doi.org/10.1093/cid/ciag135"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Izzat T. Raheem"
+        },
+        {
+          "name": "Tracy L. Diamond"
+        }
+      ],
+      "basis": "同一类的核苷逆转录酶移位抑制剂 islatravir。论文用它的三磷酸做对照，说明 MK-8527 的三磷酸同样卡住移位",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12380353/"
+      ],
+      "brief": {
+        "intro": "口服长效核苷类药，用于预防 HIV。",
+        "problem": "暴露前预防难坚持",
+        "problemNote": "现有口服方案要每天吃",
+        "what": "它是脱氧腺苷类似物。进入细胞后磷酸化成三磷酸。论文称，这种三磷酸卡住 HIV 逆转录酶在引物和模板上的移位，既能立刻终止、也能延迟终止链的延伸。外周血单个核细胞里的半数抑制浓度是 0.21 nM。",
+        "design": [
+          "默沙东围绕核糖、周围取代和碱基做构效关系，寻找能长间隔给药的核苷逆转录酶移位抑制剂。",
+          "7-位去氮腺嘌呤可以保留活性。再改成碳环并做成前药，改善活性和药代。",
+          "论文称比较两条先导后，选定化合物 12，也就是 MK-8527。"
+        ],
+        "innovation": "论文称，猴子口服后细胞内三磷酸的半衰期约 48 小时，长于母药在血浆里约 7 小时的半衰期，因此考虑每月口服一次做暴露前预防。",
+        "summary": "两项开放的单次给药 1 期一共 37 名未用过抗逆转录病毒药的成人。0.5 到 10 mg 在给药后 7 天把血浆 HIV RNA 平均降下至少 1.0 log10 拷贝/mL。每组人很少，只给了一次，还不是预防试验。每月一次的 3 期暴露前预防还在做。",
+        "indication": "HIV-1 暴露前预防",
+        "indications": [
+          {
+            "en": "HIV-1 pre-exposure prophylaxis",
+            "zh": "HIV-1 暴露前预防"
+          }
+        ]
+      }
+    },
+    "tulisokibart": {
+      "name": "Tulisokibart",
+      "aliases": [
+        "PRA023",
+        "MK-7240"
+      ],
+      "kind": "收购得来",
+      "from": "Prometheus Biosciences 的主项目 PRA023，抗 TL1A 抗体。2023 年 4 月 16 日默沙东宣布收购 Prometheus，每股 200 美元现金，股权价值约 108 亿美元。公司当时称交易预计在 2023 年三季度完成。签约时 PRA023 是溃疡性结肠炎和克罗恩病的后期候选药。",
+      "history": [
+        {
+          "date": "2023-04",
+          "text": "宣布以每股 200 美元、股权价值约 108 亿美元收购 Prometheus，主项目是抗 TL1A 抗体 PRA023",
+          "url": "https://www.merck.com/news/merck-strengthens-immunology-pipeline-with-acquisition-of-prometheus-biosciences-inc/"
+        },
+        {
+          "date": "2024-09",
+          "text": "New England Journal of Medicine 发表溃疡性结肠炎 2 期 ARTEMIS-UC。队列 1 临床缓解 26% 对安慰剂 1%",
+          "url": "https://doi.org/10.1056/NEJMoa2314076"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Bruce E. Sands"
+        },
+        {
+          "name": "Stephan Targan"
+        }
+      ],
+      "basis": "TL1A 及其受体 DR3 是炎症性肠病的易感基因产物。论文称小鼠里的 TL1A 抗体能治疗活动性结肠炎",
+      "brief": {
+        "intro": "抗 TL1A 抗体，治溃疡性结肠炎。",
+        "problem": "肠炎反复难缓解",
+        "problemNote": "现有药临床缓解不高",
+        "what": "它是人源化 IgG1 抗体，结合膜上和游离的 TL1A。TL1A 结合受体 DR3 后，推动辅助性 T 细胞的炎症，也和肠道纤维化有关。抗体挡住这步结合。",
+        "design": [
+          "Prometheus 做成同时结合膜结合型和游离型 TL1A 的人源化抗体。",
+          "另外做了一个基因检测，用来找出更可能有效的人。"
+        ],
+        "innovation": "论文称，它同时盖住膜上和游离的 TL1A。试验还配了预测缓解可能性的基因检测。",
+        "summary": "ARTEMIS-UC 队列 1 随机了 135 人。第 12 周临床缓解，tulisokibart 组 26%，安慰剂组 1%，差 25 个百分点，95% 置信区间 14 到 37。剂量是第 1 天静脉 1000 mg，第 2、6、10 周各 500 mg。只看了 12 周。克罗恩病的后期试验还在做。",
+        "indication": "溃疡性结肠炎",
+        "indications": [
+          {
+            "en": "Ulcerative colitis",
+            "zh": "溃疡性结肠炎"
+          },
+          {
+            "en": "Crohn's disease",
+            "zh": "克罗恩病"
+          }
+        ]
+      }
+    },
+    "gocatamig": {
+      "name": "Gocatamig",
+      "aliases": [
+        "HPN328",
+        "MK-6070"
+      ],
+      "kind": "收购得来",
+      "from": "Harpoon Therapeutics 的主项目 HPN328，靶向 DLL3 的 T 细胞衔接器。2024 年 1 月 8 日默沙东宣布收购 Harpoon，每股 23 美元现金，股权价值约 6.8 亿美元。截至 2025 年 6 月 30 日的季报写明，2024 年 3 月完成收购，对价 7.65 亿美元，另有交易费用 5600 万美元，没有后续或有对价。2024 年 8 月 6 日，第一三共加入这款药的全球共同开发：第一三共付给默沙东首付 1.7 亿美元，双方分担费用、分享利润，日本权利留在默沙东。同一份季报写日本销售提成是 5%。默沙东负责生产。",
+      "history": [
+        {
+          "date": "2024-01",
+          "text": "宣布以每股 23 美元、股权价值约 6.8 亿美元收购 Harpoon，主项目是 DLL3 T 细胞衔接器 HPN328",
+          "url": "https://www.merck.com/news/merck-to-acquire-harpoon-therapeutics-further-diversifying-oncology-pipeline/"
+        },
+        {
+          "date": "2024-03",
+          "text": "截至 2025 年 6 月 30 日的季报写明，2024 年 3 月完成收购，对价 7.65 亿美元，交易费用另计 5600 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015825000014/mrk-20250630.htm"
+        },
+        {
+          "date": "2024-08",
+          "text": "第一三共加入共同开发，付给默沙东首付 1.7 亿美元。日本权利留在默沙东",
+          "url": "https://www.merck.com/news/daiichi-sankyo-and-merck-enter-into-global-development-and-commercialization-agreement-for-mk-6070/"
+        }
+      ],
+      "basis": "DLL3 在小细胞肺癌和神经内分泌肿瘤上高表达，正常组织很少。公司称这是 Notch 的抑制性配体",
+      "brief": {
+        "intro": "DLL3 的 T 细胞衔接器，治小细胞肺癌。",
+        "problem": "复发小细胞肺癌难治",
+        "problemNote": "铂类治疗后仍会进展",
+        "what": "它是靶向 DLL3 的三特异性 T 细胞激活构建体，Harpoon 称为 TriTAC。DLL3 在小细胞肺癌和神经内分泌肿瘤上高表达。衔接器把 T 细胞导向这些肿瘤细胞。",
+        "design": [
+          "Harpoon 用 TriTAC 做成靶向 DLL3 的三特异性 T 细胞衔接器。"
+        ],
+        "innovation": "公司管线称它是 TriTAC。2024 年又和第一三共约定，准备与 ifinatamab deruxtecan 联用。",
+        "summary": "",
+        "indication": "小细胞肺癌",
+        "indications": [
+          {
+            "en": "Small cell lung cancer",
+            "zh": "小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "intismeranautogene": {
+      "name": "Intismeran autogene",
+      "aliases": [
+        "V940",
+        "mRNA-4157"
+      ],
+      "kind": "合作开发",
+      "from": "Moderna 的个体化新抗原疗法 mRNA-4157，默沙东代号 V940。双方 2016 年建立合作，2018 年修订。2022 年 10 月 12 日默沙东行使选择权，向 Moderna 支付 2.5 亿美元，共同开发和商业化，费用和利润对半。这笔钱覆盖包括 mRNA-4157 在内的个体化癌症疫苗，不是只买一项试验。",
+      "history": [
+        {
+          "date": "2022-10",
+          "text": "默沙东行使 2016 年合作里的选择权，向 Moderna 支付 2.5 亿美元，共同开发 mRNA-4157/V940，费用和利润对半",
+          "url": "https://www.merck.com/news/merck-and-moderna-announce-exercise-of-option-by-merck-for-joint-development-and-commercialization-of-investigational-personalized-cancer-vaccine/"
+        },
+        {
+          "date": "2024-01",
+          "text": "The Lancet 发表黑色素瘤 2b 期 KEYNOTE-942。联合组 107 人，单药组 50 人，复发或死亡的风险比 0.561",
+          "url": "https://doi.org/10.1016/S0140-6736(23)02268-7"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jeffrey S. Weber"
+        }
+      ],
+      "basis": "术后高危黑色素瘤已经用 PD-1 抗体 pembrolizumab 做辅助治疗。这款药在此之上按每位患者肿瘤的突变做 mRNA",
+      "brief": {
+        "intro": "个体化 mRNA 新抗原疗法，用于切除后的黑色素瘤。",
+        "problem": "切除后仍会复发",
+        "problemNote": "单用 PD-1 抗体仍会复发",
+        "what": "它是按每位患者肿瘤突变签名设计的 mRNA。注射后想唤起针对这些新抗原的 T 细胞。试验里它和 PD-1 抗体 pembrolizumab 一起用。PD-1 抗体松开 T 细胞上的刹车，mRNA 则提供这份肿瘤特有的抗原。",
+        "design": [
+          "Moderna 按患者肿瘤的突变签名设计 mRNA，肌肉注射，用来诱导 T 细胞反应。"
+        ],
+        "innovation": "论文称，这是把个体化新抗原 mRNA 加到已经作为辅助治疗的 PD-1 抗体上。",
+        "summary": "KEYNOTE-942 把完全切除的高危黑色素瘤按 2:1 分到联合组和 pembrolizumab 单药组，107 人对 50 人。复发或死亡的风险比是 0.561，95% 置信区间 0.309 到 1.017，双侧 p=0.053。18 个月无复发生存 79% 对 62%。中位随访联合组 23 个月、单药组 24 个月。这是开放标签的 2b 期，置信区间跨过 1。3 期还在做。",
+        "indication": "高危黑色素瘤",
+        "indications": [
+          {
+            "en": "High-risk melanoma",
+            "zh": "高危黑色素瘤"
+          },
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "molnupiravir": {
+      "name": "Molnupiravir",
+      "aliases": [
+        "MK-4482",
+        "Lagevrio"
+      ],
+      "approved": {
+        "date": "2021-11-04",
+        "where": "英国",
+        "url": "https://www.gov.uk/government/news/first-oral-antiviral-for-covid-19-lagevrio-molnupiravir-approved-by-mhra"
+      }
+    },
+    "frespaciguat": {
+      "name": "Frespaciguat",
+      "aliases": [
+        "MK-5475"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "Journal of Medicinal Chemistry 发表发现过程。论文称目标是吸入后多留在肺里、少进全身循环",
+          "url": "https://doi.org/10.1021/acs.jmedchem.6c01683"
+        }
+      ],
+      "basis": "已经验证的可溶性鸟苷酸环化酶刺激剂。论文称口服药会造成全身低血压，在慢阻肺相关肺高压里还可能加重通气血流不匹配",
+      "brief": {
+        "intro": "吸入 sGC 刺激剂，治慢阻肺相关肺高压。",
+        "problem": "活动后仍然气短",
+        "problemNote": "口服药会拉低全身血压",
+        "what": "它刺激可溶性鸟苷酸环化酶，让肺血管舒张。论文称，做成吸入剂，是为了药物多留在肺里，少进入血液，从而少引起全身低血压。",
+        "design": [
+          "默沙东按成药性质筛选，把高系统清除和低渗透当作肺选择性的关键。",
+          "论文称由此得到吸入的 sGC 刺激剂 frespaciguat。"
+        ],
+        "innovation": "论文称，口服 sGC 刺激剂会全身降压。这款药改成吸入，想把作用留在肺循环。",
+        "summary": "",
+        "indication": "慢阻肺相关肺高压",
+        "indications": [
+          {
+            "en": "Pulmonary hypertension associated with COPD",
+            "zh": "慢性阻塞性肺疾病相关肺高压"
+          }
+        ]
+      }
+    },
+    "calderasib": {
+      "name": "Calderasib",
+      "aliases": [
+        "MK-1084"
+      ],
+      "kind": "合作开发",
+      "from": "默沙东、Taiho Pharmaceutical 和 Astex Pharmaceuticals 的 KRAS 合作，不是单独买一个已有代号的项目。2020 年 1 月 6 日签约。Taiho 和 Astex 把候选小分子的全球独家许可给默沙东，合计首付 5000 万美元。多个产品的临床前、临床、注册和销售里程碑合计约 25 亿美元，另有分级销售提成。默沙东出资做研发并负责全球商业化。Taiho 保留日本的共同商业化权，并有权选择在部分东南亚推广。Astex 后来写明，这项合作推进到 3 期的分子是 MK-1084。5000 万美元和 25 亿美元都是整项合作的数字，不是 MK-1084 单独的标价。",
+      "history": [
+        {
+          "date": "2020-01",
+          "text": "与 Taiho、Astex 签订 KRAS 等靶点的独家合作。合计首付 5000 万美元，多个产品的里程碑约 25 亿美元",
+          "url": "https://www.merck.com/news/merck-establishes-strategic-oncology-collaboration-with-taiho-and-astex/"
+        },
+        {
+          "date": "2024-06",
+          "text": "Journal of Medicinal Chemistry 发表 MK-1084 的发现过程，称用结构设计得到大环共价抑制剂",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38924388/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Matthew L. Maddess"
+        }
+      ],
+      "basis": "论文称，共价抑制让 KRAS 第 12 位密码子上的 G12C 突变可以被选择性地打中。MK-1084 是在这个策略上做成的大环分子",
+      "sources": [
+        "https://astx.com/research-development/clinical-pipeline/kras-oncogene-oncology/"
+      ],
+      "brief": {
+        "intro": "口服 KRAS G12C 抑制剂，治非小细胞肺癌。",
+        "problem": "G12C 突变驱动肿瘤",
+        "problemNote": "已有的药剂量负担重",
+        "what": "它是口服的 KRAS G12C 共价抑制剂。论文称，共价抑制让这个过去难成药的靶点可以被选择性地打中。G12C 是 KRAS 第 12 位密码子的突变，会推动肿瘤生长。",
+        "design": [
+          "论文称，用基于结构的设计找到大环骨架。",
+          "再优化代谢稳定性和耐受性，得到 MK-1084。",
+          "Astex 的项目页写明，这个分子是与默沙东、Taiho 的合作里推进的。"
+        ],
+        "innovation": "论文称它是口服、生物利用度好、剂量低的 KRAS G12C 共价抑制剂。",
+        "summary": "",
+        "indication": "KRAS G12C 突变非小细胞肺癌",
+        "indications": [
+          {
+            "en": "KRAS G12C-mutant non-small cell lung cancer",
+            "zh": "KRAS G12C 突变非小细胞肺癌"
+          },
+          {
+            "en": "Colorectal cancer",
+            "zh": "结直肠癌"
+          }
+        ]
+      }
+    },
+    "v503": {
+      "name": "V503",
+      "aliases": [
+        "9vHPV vaccine",
+        "Gardasil 9"
+      ],
+      "approved": {
+        "date": "2014-12-10",
+        "where": "美国",
+        "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=125508&event=productdetails"
+      }
+    },
+    "v116": {
+      "name": "V116",
+      "aliases": [
+        "Capvaxive",
+        "CAPVAXIVE"
+      ],
+      "approved": {
+        "date": "2024-06-17",
+        "where": "美国",
+        "url": "https://www.merck.com/news/u-s-fda-approves-capvaxive-pneumococcal-21-valent-conjugate-vaccine-for-prevention-of-invasive-pneumococcal-disease-and-pneumococcal-pneumonia-in-adults/"
+      }
+    },
+    "art": {
+      "name": "ART",
+      "skip": "不是默沙东的药。NCT04223778 是 islatravir 与 doravirine 复方的转换试验，ART 是对照用的抗逆转录病毒治疗方案。"
+    },
+    "v114": {
+      "name": "V114",
+      "aliases": [
+        "Vaxneuvance",
+        "VAXNEUVANCE"
+      ],
+      "approved": {
+        "date": "2021-07-16",
+        "where": "美国",
+        "url": "https://www.merck.com/news/merck-announces-u-s-fda-approval-of-vaxneuvance-pneumococcal-15-valent-conjugate-vaccine-for-the-prevention-of-invasive-pneumococcal-disease-in-adults-18-years-and-older-caused-by-15-serot/"
+      }
+    },
+    "v181": {
+      "name": "V181",
+      "aliases": [
+        "rDENVΔ30"
+      ],
+      "kind": "引进",
+      "from": "美国国家过敏和传染病研究所传染病实验室的减毒四价登革活疫苗 TV003/TV005。默沙东许可这套毒株后做成 V181。2018 年 12 月，默沙东另与巴西布坦坦研究所共享临床数据，首付 2600 万美元，与默沙东这支疫苗相关的里程碑最高 7500 万美元。",
+      "history": [
+        {
+          "date": "2015-12",
+          "text": "Whitehead 综述称，NIAID 已把疫苗许可给默沙东做全球开发，实验室并与默沙东合作开发 TV005",
+          "url": "https://doi.org/10.1586/14760584.2016.1115727"
+        },
+        {
+          "date": "2018-12",
+          "text": "默沙东与布坦坦研究所约定共享数据。布坦坦获得 2600 万美元首付，里程碑最高 7500 万美元。双方的疫苗都来自 NIAID 许可的毒株",
+          "url": "https://www.merck.com/news/merck-and-instituto-butantan-announce-collaboration-agreement-to-develop-vaccines-to-protect-against-dengue-infections/"
+        },
+        {
+          "date": "2025-06",
+          "text": "启动 3 期 MOBILIZE-1，计划约 12000 名 2 到 17 岁儿童各打一针，对照安慰剂",
+          "url": "https://www.merck.com/news/merck-initiates-phase-3-study-evaluating-dengue-vaccine-candidate/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Stephen S. Whitehead"
+        },
+        {
+          "name": "Anna P. Durbin"
+        }
+      ],
+      "basis": "NIAID 的 TV003/TV005。论文用赛诺菲的四价嵌合疫苗 CYD 作对照：CYD 要打多针，保护力还受血清型和既往感染影响",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT05507450"
+      ],
+      "brief": {
+        "intro": "单剂四价减毒活疫苗，预防登革热。",
+        "problem": "二次感染更容易重症",
+        "problemNote": "保护力受既往感染影响",
+        "what": "它含四种减毒登革病毒，皮下打一针，想同时对付四个血清型。病毒能引起免疫，但被改得不容易致病。公司称，无论以前有没有感染过登革，都在研究它能不能预防疾病。",
+        "design": [
+          "NIAID 比较多种单价和四价候选，留下安全、能感染、免疫原性好的组合，称为 TV003 和 TV005。",
+          "默沙东许可这些毒株，做成单剂疫苗 V181。"
+        ],
+        "innovation": "论文称，黄病毒血清阴性的成人打一针 TV003，74% 到 92% 的人对四个血清型都血清转换，TV005 是 90%。这是亲本疫苗的数据。当时更靠前的 CYD 要打多针，保护力还看血清型和既往感染。",
+        "summary": "V181 的 3 期 MOBILIZE-1（NCT07013487）还没有保护力结果。计划约 12000 名 2 到 17 岁儿童各打一针，对照安慰剂，看任何血清型引起的、有症状且经病毒学确认的登革热。74% 到 92% 是 NIAID 的 TV003/TV005，不是 V181 自己的疗效。",
+        "indication": "登革热",
+        "indications": [
+          {
+            "en": "Dengue",
+            "zh": "登革热"
+          }
+        ]
+      }
+    }
+  }
+}

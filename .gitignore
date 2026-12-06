@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.cache/
+.DS_Store
+.data/
+logs/
+
+# Web production build
+apps/web/build/
+apps/web/.react-router/
+
+# Font package unpacked to regenerate the report nameplates (docs/customize.md)
+package/
+fontsource-noto-sans-sc-*.tgz
+
+# 热点榜「和我有关」的关注词，只在本机
+interests.txt
+
+# 循环的说明书和笔记（/loop-me），只在本机
+workflows/
+NOTES.md
+
+# 给免费模型的写作提示是手写的，不是构建产物
+!.grok/skills/ai4s-dossier/dist/

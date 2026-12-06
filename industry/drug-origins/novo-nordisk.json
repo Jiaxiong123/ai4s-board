@@ -1,0 +1,719 @@
+{
+  "novo-nordisk": {
+    "nnc60190001": {
+      "name": "Coramitug",
+      "aliases": [
+        "NNC6019-0001",
+        "PRX004"
+      ],
+      "kind": "收购得来",
+      "from": "Prothena 的 ATTR 淀粉样变项目，包括抗体 PRX004。2021 年 7 月 12 日诺和诺德买下该项目的全球权利。Prothena 可获得开发和销售里程碑合计最高 12 亿美元，其中首付款和近期临床里程碑合计 1 亿美元",
+      "history": [
+        {
+          "date": "2021-07",
+          "text": "诺和诺德收购 Prothena 的临床阶段抗体 PRX004 及更广的 ATTR 淀粉样变项目。当时称为 2 期准备完成",
+          "url": "https://www.sec.gov/Archives/edgar/data/1559053/000155905321000027/exhibit991projectpegasusan.htm"
+        },
+        {
+          "date": "2024-10",
+          "text": "Amyloid 发表 PRX004 的 1 期：21 名遗传性 ATTR 患者完成剂量爬坡，7 人在 9 个月内整体纵向应变和神经病变损伤评分维持或改善",
+          "url": "https://doi.org/10.1080/13506129.2024.2420809"
+        },
+        {
+          "date": "2025-11",
+          "text": "Circulation 发表 coramitug 治疗 ATTR 心肌病的 2 期。60 mg/kg 在 52 周把 NT-proBNP 相对安慰剂降低 48%",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.125.077304"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "M. Fontana"
+        },
+        {
+          "name": "G. G. Kinney"
+        }
+      ],
+      "basis": "Prothena 的抗体 PRX004。公司称它清除已经形成的转甲状腺素蛋白淀粉样沉积",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "抗错误折叠转甲状腺素蛋白的抗体，治 ATTR 心肌病。",
+        "problem": "心肌淀粉样蛋白沉积",
+        "problemNote": "要清除已经形成的沉积",
+        "what": "它是人源化单克隆抗体，针对错误折叠的转甲状腺素蛋白。Prothena 称 PRX004 用来清除与 ATTR 病理相关的淀粉样沉积。诺和诺德把它用于转甲状腺素蛋白淀粉样心肌病，静脉输注。",
+        "design": [],
+        "innovation": "公司称，它的做法是清除已经沉积的淀粉样蛋白。",
+        "summary": "Circulation 的 2 期给 104 人用了药，60 mg/kg 从基线到 52 周把 NT-proBNP 相对安慰剂降低 48%，95% 置信区间 -65% 到 -22%。6 分钟步行距离和安慰剂没有统计学差异。3 期 CLEOPATTRA 正在招募，登记号 NCT07207811。",
+        "indication": "转甲状腺素蛋白淀粉样心肌病",
+        "indications": [
+          {
+            "en": "Transthyretin amyloid cardiomyopathy",
+            "zh": "转甲状腺素蛋白淀粉样心肌病"
+          }
+        ]
+      }
+    },
+    "zaltenibart": {
+      "name": "Zaltenibart",
+      "aliases": [
+        "OMS906"
+      ],
+      "kind": "收购得来",
+      "from": "Omeros 的临床阶段 MASP-3 抑制剂 zaltenibart，原代号 OMS906。2025 年 10 月 15 日签约，2025 年 12 月 1 日交割。交割时现金支付首付 2.4 亿美元。首付和近期里程碑合计最高 3.4 亿美元，加上开发和商业化里程碑，合计最高 21 亿美元，另有分级销售提成。诺和诺德获得全部适应症的全球独家权利",
+      "history": [
+        {
+          "date": "2025-10",
+          "text": "诺和诺德与 Omeros 签订资产购买和许可协议，获得 zaltenibart 的全球权利",
+          "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774925030968/ex_870020.htm"
+        },
+        {
+          "date": "2025-12",
+          "text": "交易交割。首付 2.4 亿美元已支付。Omeros 保留与 zaltenibart 无关的 MASP-3 小分子项目",
+          "url": "https://www.sec.gov/Archives/edgar/data/1285819/000143774925036507/ex_893916.htm"
+        }
+      ],
+      "basis": "补体旁路途径的上游激活物 MASP-3。试验对照药包括 C5 抑制剂 ravulizumab",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html",
+        "https://clinicaltrials.gov/study/NCT05972967"
+      ],
+      "brief": {
+        "intro": "抗 MASP-3 抗体，治阵发性睡眠性血红蛋白尿。",
+        "problem": "补体旁路过度激活",
+        "problemNote": "C5 抑制剂仍有反应不足",
+        "what": "它是抑制 MASP-3 的人源化单克隆抗体，原代号 OMS906。公司称 MASP-3 是补体旁路途径最上游的关键激活物。管线把它用于阵发性睡眠性血红蛋白尿。",
+        "design": [],
+        "innovation": "公司称，抑制旁路途径最上游的 MASP-3，和作用于 C5 的药不同。Omeros 称它有可能优于已上市或其他在研的旁路抑制剂。",
+        "summary": "Omeros 的 2 期 NCT05972967 纳入对 ravulizumab 反应不够的阵发性睡眠性血红蛋白尿患者，已经完成，登记没有疗效数字。诺和诺德申办的 3 期 NCT07973537 计划对照 ravulizumab，尚未开始招募。",
+        "indication": "阵发性睡眠性血红蛋白尿",
+        "indications": [
+          {
+            "en": "Paroxysmal nocturnal haemoglobinuria",
+            "zh": "阵发性睡眠性血红蛋白尿"
+          }
+        ]
+      }
+    },
+    "zenagamtide": {
+      "name": "Zenagamtide",
+      "aliases": [
+        "amycretin"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-06",
+          "text": "Lancet 同期发表口服首次人体 1 期和皮下 1b/2a 期。皮下最高加到每周 60 mg",
+          "url": "https://doi.org/10.1016/S0140-6736(25)01185-7"
+        },
+        {
+          "date": "2025-07",
+          "text": "eBioMedicine 发表小鼠和大鼠研究：饮食诱导肥胖大鼠给药 21 天，能量摄入降低 47%，体重下降 18%",
+          "url": "https://doi.org/10.1016/j.ebiom.2025.105862"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司三季报称已启动 zenagamtide 的 3 期项目 AMAZE，其中包括口服 AMAZE 9，以及皮下 AMAZE 7 和 AMAZE 10",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Kirsten Dahl"
+        },
+        {
+          "name": "Thomas Kruse"
+        },
+        {
+          "name": "Agnes Gasiorek"
+        }
+      ],
+      "basis": "GLP-1 受体激动剂和胰淀素受体激动剂。论文把它做成同一个分子",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html",
+        "https://doi.org/10.1016/S0140-6736(25)01176-6"
+      ],
+      "brief": {
+        "intro": "GLP-1 和胰淀素双激动剂，治肥胖和糖尿病。",
+        "problem": "减重和降糖要同时做",
+        "problemNote": "两类激动剂原先分开用",
+        "what": "它是同一个分子上的 GLP-1 受体和胰淀素受体激动剂，研发名 amycretin。论文称它也激活降钙素受体。有每周一次皮下注射和每天一次口服两种。公司管线用于肥胖和 2 型糖尿病。",
+        "design": [
+          "论文称，把它做成同一个分子上的 GLP-1 和胰淀素受体激动剂。",
+          "细胞实验里，它激活人、小鼠和大鼠的 GLP-1、胰淀素和降钙素受体。",
+          "饮食诱导肥胖大鼠给药 21 天，能量摄入比溶剂对照降低 47%，体重下降 18%。"
+        ],
+        "innovation": "口服那篇论文的标题称它是同类第一个 GLP-1 和胰淀素受体激动剂。同一个分子可以皮下注射，也可以口服。",
+        "summary": "皮下 1b/2a 期把 125 人分到 amycretin 或安慰剂，最高加到每周 60 mg，最长 36 周。论文称各剂量组体重下降都大于安慰剂。口服 1 期纳入 144 人，不良事件都是轻或中度，摘要没有给减重百分比。口服 3 期 AMAZE 9 计划约 950 人，公司预计 2028 年下半年读出。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Type 2 diabetes",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "nnc04870111": {
+      "name": "NNC0487-0111",
+      "aliases": [],
+      "kind": "自研",
+      "history": [],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm"
+      ],
+      "brief": {
+        "intro": "每周一次皮下注射的在研药，治肥胖。",
+        "problem": "肥胖需要药物减重",
+        "problemNote": "登记没有写靶点",
+        "what": "登记写 NNC0487-0111 每周一次皮下注射，用来治疗体重过高。公司公开材料没有写出它的靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "AMAZE 1 是对照安慰剂的 3 期，主要终点是体重的相对变化，状态是不再招募。公司三季报把 zenagamtide 的 3 期项目称作 AMAZE，其中 AMAZE 7 和 AMAZE 10 是每周一次皮下 zenagamtide。季报没有把代号 NNC0487-0111 写成 zenagamtide。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          }
+        ]
+      }
+    },
+    "ziltivekimab": {
+      "name": "Ziltivekimab",
+      "aliases": [],
+      "kind": "收购得来",
+      "from": "Corvidia Therapeutics 的主项目 ziltivekimab。2020 年 6 月签约收购全部股权，2020 年 7 月完成。首付 7.25 亿美元现金。监管和销售里程碑达成后，付给股东的总额最高 21 亿美元",
+      "history": [
+        {
+          "date": "2020-06",
+          "text": "诺和诺德签约收购 Corvidia Therapeutics，包括完全人源抗 IL-6 抗体 ziltivekimab",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828020011922/caq22020.htm"
+        },
+        {
+          "date": "2021-05",
+          "text": "Lancet 发表 RESCUE：慢性肾病且高敏 C 反应蛋白升高的人，12 周时高敏 C 反应蛋白中位数下降最高 92%",
+          "url": "https://doi.org/10.1016/S0140-6736(21)00520-1"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Paul M Ridker"
+        }
+      ],
+      "basis": "白细胞介素 6 参与动脉粥样硬化血栓形成。论文在没有全身炎症病的高风险人里检验直接抑制 IL-6",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "每月一次的抗 IL-6 抗体，针对心血管炎症。",
+        "problem": "炎症推动动脉粥样硬化",
+        "problemNote": "降脂药不抑制 IL-6",
+        "what": "它是完全人源单克隆抗体，结合 IL-6 配体。论文称抑制 IL-6 可以降低炎症和血栓相关标志物。公司管线写它用于急性心肌梗死，每月一次。",
+        "design": [],
+        "innovation": "论文称，在没有全身炎症病、但动脉粥样硬化风险高的人里直接抑制 IL-6，此前没有这样做过。",
+        "summary": "RESCUE 纳入 264 人，中重度慢性肾病，高敏 C 反应蛋白至少 2 mg/L，每组 66 人。12 周时 7.5 mg、15 mg、30 mg 组高敏 C 反应蛋白中位数分别下降 77%、88% 和 92%，安慰剂组下降 4%。与安慰剂的差值是 -66.2%、-77.7% 和 -87.8%。看的是标志物，不是心血管事件。公司管线仍把它放在 3 期。",
+        "indication": "心血管炎症",
+        "indications": [
+          {
+            "en": "Atherosclerotic cardiovascular disease",
+            "zh": "动脉粥样硬化性心血管病"
+          },
+          {
+            "en": "Chronic kidney disease",
+            "zh": "慢性肾病"
+          },
+          {
+            "en": "Acute myocardial infarction",
+            "zh": "急性心肌梗死"
+          }
+        ]
+      }
+    },
+    "cagrilintide": {
+      "name": "Cagrilintide",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司管线仍把 cagrilintide 列为肥胖 3 期，写的是每周一次皮下注射的长效胰淀素类似物",
+          "url": "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+        }
+      ],
+      "basis": "胰淀素。它也是 CagriSema 里的胰淀素组分",
+      "sources": [],
+      "brief": {
+        "intro": "每周一次的长效胰淀素类似物，治肥胖。",
+        "problem": "肥胖需要长期减重",
+        "problemNote": "单用 GLP-1 以外的激素",
+        "what": "公司管线称它是长效胰淀素类似物，每周一次皮下注射，用于肥胖。它和 GLP-1 类似物 semaglutide 组成 CagriSema。",
+        "design": [],
+        "innovation": "公司把它作为可以单用的长效胰淀素类似物，同时也放进联合方案。",
+        "summary": "",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          }
+        ]
+      }
+    },
+    "cagrisema": {
+      "name": "CagriSema",
+      "aliases": [
+        "cagrilintide/semaglutide"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "公司一季报称 REDEFINE 2 完成，CagriSema 在肥胖或超重并有 2 型糖尿病的人体重下降 15.7%，并预计 2026 年一季度首次申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828025022877/caq12025.htm"
+        },
+        {
+          "date": "2026-11",
+          "text": "三季报称 REDEFINE 9 中 1.0/1.0 mg 在 68 周体重下降 21%。REIMAGINE 5 中 60 周体重下降 12.4%，替尔泊肽 5 mg 为 9.1%。管线仍把肥胖适应症标为已申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm"
+        }
+      ],
+      "basis": "长效胰淀素类似物 cagrilintide 和 GLP-1 类似物 semaglutide",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "胰淀素类似物加 semaglutide，治肥胖和糖尿病。",
+        "problem": "单药减重仍想再提高",
+        "problemNote": "要和替尔泊肽比较",
+        "what": "它把长效胰淀素类似物 cagrilintide 和 GLP-1 类似物 semaglutide 放在一起，每周一次皮下注射。公司管线用于 2 型糖尿病和肥胖。另有高剂量方案 CagriSema HD。",
+        "design": [],
+        "innovation": "公司把它作为两种激素类似物的联合，而不是再做一个新的单分子。",
+        "summary": "公司称，REDEFINE 2 里肥胖或超重并有 2 型糖尿病的人体重下降 15.7%，季报没有写对照组。REDEFINE 9 里 1.0/1.0 mg 在 68 周体重下降 21%，同样没有写对照组。REIMAGINE 5 里，2 型糖尿病合并肥胖的人在 60 周时，1.0/1.0 mg 体重下降 12.4%，替尔泊肽 5 mg 下降 9.1%，糖化血红蛋白降幅不劣于替尔泊肽。肥胖适应症在公司管线上仍是已申报。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Type 2 diabetes",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "denecimig": {
+      "name": "Denecimig",
+      "aliases": [
+        "Mim8",
+        "NNC0365-3769",
+        "Frehemgo"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-09",
+          "text": "EMA 的 CHMP 于 9 月 17 日给出肯定意见，建议批准 Frehemgo，用于血友病 A 的常规出血预防。页面写许可仍待欧委会授予",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司三季报称，欧盟批准仍待欧委会决定，美国审评仍在进行。管线页仍把 Denecimig 标为已申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm"
+        }
+      ],
+      "scientists": [],
+      "basis": "活化凝血因子 VIII。公司称这是下一代模拟抗体",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "皮下注射的凝血因子 VIII 模拟抗体，用于血友病 A。",
+        "problem": "需要长期预防出血",
+        "problemNote": "抑制物会让因子 VIII 失效",
+        "what": "公司管线称它是下一代凝血因子 VIII 模拟双特异性抗体，皮下给药，用于血友病 A 预防，不管有没有凝血因子 VIII 抑制物。CHMP 意见建议用于先天性凝血因子 VIII 缺乏的常规出血预防，包括有抑制物的人，以及没有抑制物、需要预防的重型和中型患者，各年龄都可以用。",
+        "design": [],
+        "innovation": "公司称它是下一代模拟抗体，皮下预防，不看抑制物状态。",
+        "summary": "2026 年 9 月 17 日 CHMP 建议欧盟批准，商品名 Frehemgo。公司 2026 年三季报称欧盟上市许可仍待欧委会决定，美国审评仍在进行。这两份材料都没有写疗效数字。",
+        "indication": "血友病 A",
+        "indications": [
+          {
+            "en": "Haemophilia A",
+            "zh": "血友病 A"
+          }
+        ]
+      }
+    },
+    "nnc03653769": {
+      "name": "Denecimig",
+      "aliases": [
+        "Mim8",
+        "NNC0365-3769",
+        "Frehemgo"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-09",
+          "text": "EMA 的 CHMP 于 9 月 17 日给出肯定意见，建议批准 Frehemgo，用于血友病 A 的常规出血预防。页面写许可仍待欧委会授予",
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/frehemgo"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司三季报称，欧盟批准仍待欧委会决定，美国审评仍在进行。管线页仍把 Denecimig 标为已申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828026069805/caq32026.htm"
+        }
+      ],
+      "scientists": [],
+      "basis": "活化凝血因子 VIII。公司称这是下一代模拟抗体",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "皮下注射的凝血因子 VIII 模拟抗体，用于血友病 A。",
+        "problem": "需要长期预防出血",
+        "problemNote": "抑制物会让因子 VIII 失效",
+        "what": "公司管线称它是下一代凝血因子 VIII 模拟双特异性抗体，皮下给药，用于血友病 A 预防，不管有没有凝血因子 VIII 抑制物。CHMP 意见建议用于先天性凝血因子 VIII 缺乏的常规出血预防，包括有抑制物的人，以及没有抑制物、需要预防的重型和中型患者，各年龄都可以用。",
+        "design": [],
+        "innovation": "公司称它是下一代模拟抗体，皮下预防，不看抑制物状态。",
+        "summary": "2026 年 9 月 17 日 CHMP 建议欧盟批准，商品名 Frehemgo。公司 2026 年三季报称欧盟上市许可仍待欧委会决定，美国审评仍在进行。这两份材料都没有写疗效数字。",
+        "indication": "血友病 A",
+        "indications": [
+          {
+            "en": "Haemophilia A",
+            "zh": "血友病 A"
+          }
+        ]
+      }
+    },
+    "etavopivat": {
+      "name": "Etavopivat",
+      "aliases": [
+        "FT-4202"
+      ],
+      "kind": "收购得来",
+      "from": "Forma Therapeutics 的 etavopivat。2022 年 9 月 1 日诺和诺德同意以每股 20 美元现金收购 Forma，股权价值 11 亿美元",
+      "history": [
+        {
+          "date": "2022-01",
+          "text": "Journal of Pharmacology and Experimental Therapeutics 发表 etavopivat 激活红细胞 PKR、用于镰状细胞病的临床前研究",
+          "url": "https://doi.org/10.1124/jpet.121.000743"
+        },
+        {
+          "date": "2022-09",
+          "text": "诺和诺德宣布收购 Forma Therapeutics，新闻稿点名推进 etavopivat",
+          "url": "https://www.sec.gov/Archives/edgar/data/1538927/000119312522235789/d304797dex992.htm"
+        },
+        {
+          "date": "2024-04",
+          "text": "Blood Advances 发表镰状细胞病最多 12 周的 1 期：400 mg 每天一次，血红蛋白平均最大升高 1.6 g/dL",
+          "url": "https://doi.org/10.1182/bloodadvances.2023012467"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Theodosia A. Kalfa"
+        },
+        {
+          "name": "P. Schroeder"
+        }
+      ],
+      "basis": "红细胞丙酮酸激酶 PKR。论文称激活它可以降低 2,3-二磷酸甘油酸，提高血红蛋白氧亲和力",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "口服 PKR 激活剂，治镰状细胞病和地中海贫血。",
+        "problem": "红细胞容易镰变溶血",
+        "problemNote": "需要同时改善氧亲和力",
+        "what": "它是口服小分子，别构激活红细胞丙酮酸激酶 PKR，代号 FT-4202。论文称激活后 2,3-二磷酸甘油酸下降，血红蛋白对氧的亲和力上升，镰变减轻，溶血标志也下降。",
+        "design": [
+          "Forma 把它做成口服的红细胞 PKR 别构激活剂。"
+        ],
+        "innovation": "论文称，激活红细胞 PKR 可以同时提高氧亲和力并减轻溶血，用于镰状细胞病。",
+        "summary": "镰状细胞病开放标签队列里，400 mg 每天一次、12 周，14 人完成治疗。血红蛋白平均最大升高 1.6 g/dL，范围 0.8 到 2.8，11 人升高超过 1 g/dL。这是单臂，没有安慰剂。公司管线把镰状细胞病放在 3 期，地中海贫血放在 2 期。",
+        "indication": "镰状细胞病",
+        "indications": [
+          {
+            "en": "Sickle cell disease",
+            "zh": "镰状细胞病"
+          },
+          {
+            "en": "Thalassemia",
+            "zh": "地中海贫血"
+          }
+        ]
+      }
+    },
+    "semagludtide": {
+      "name": "Semaglutide",
+      "aliases": [
+        "semagludtide",
+        "Ozempic",
+        "Rybelsus",
+        "Wegovy"
+      ],
+      "approved": {
+        "date": "2017-12-05",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2017/209637Orig1s000ltr.pdf"
+      }
+    },
+    "icosema": {
+      "name": "IcoSema",
+      "aliases": [
+        "Kyinsu",
+        "insulin icodec/semaglutide"
+      ],
+      "approved": {
+        "date": "2025-11-24",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyinsu"
+      }
+    },
+    "cdr132l": {
+      "name": "CDR132L",
+      "aliases": [],
+      "kind": "收购得来",
+      "from": "Cardior Pharmaceuticals 的主项目 CDR132L。2024 年 3 月诺和诺德同意收购 Cardior，对价最高 10.25 亿欧元，包含首付款，以及开发和商业化里程碑达成后的追加付款。季报没有把首付款单独写出",
+      "history": [
+        {
+          "date": "2021-01",
+          "text": "European Heart Journal 发表猪的慢性心梗后心衰研究。Cardior 称 CDR132L 是优化过的 miR-132 反义抑制剂",
+          "url": "https://doi.org/10.1093/eurheartj/ehaa791"
+        },
+        {
+          "date": "2024-03",
+          "text": "诺和诺德同意收购 Cardior，纳入当时处于 2 期的 CDR132L",
+          "url": "https://www.sec.gov/Archives/edgar/data/353278/000162828024019781/caq12024.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Thomas Thum"
+        }
+      ],
+      "basis": "心衰时 microRNA miR-132 升高，推动不良重构。论文在这个基础上做反义抑制剂",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html"
+      ],
+      "brief": {
+        "intro": "抗 miR-132 的反义寡核苷酸，治心衰。",
+        "problem": "心衰后心脏继续重构",
+        "problemNote": "现有药不针对 miR-132",
+        "what": "它是反义寡核苷酸，抑制 microRNA miR-132。论文称心衰时 miR-132 升高，会推动不良重构和病理性肥厚。抑制它用来改善收缩和舒张功能。公司管线写用于慢性心衰。",
+        "design": [
+          "论文称，CDR132L 是在先导化合物上优化过的合成反义寡核苷酸，选择性阻断异常升高的 miR-132。"
+        ],
+        "innovation": "论文称，它想部分逆转心肌细胞病理，而不是只减轻心衰症状。",
+        "summary": "猪的慢性心梗后心衰模型里，心梗 1 个月后开始每月静脉给药，论文称收缩和舒张功能改善，重构减轻。人体 2 期 NCT06979375 和 NCT06979362 仍在招募。",
+        "indication": "心力衰竭",
+        "indications": [
+          {
+            "en": "Heart failure",
+            "zh": "心力衰竭"
+          }
+        ]
+      }
+    },
+    "ubt251": {
+      "name": "UBT251",
+      "aliases": [],
+      "kind": "引进",
+      "from": "联邦制药 The United Laboratories 的全资子公司 The United Bio-Technology (Hengqin) Co., Ltd. 的 UBT251。2025 年 3 月 24 日签约。诺和诺德获得除中国大陆、香港、澳门和台湾以外的独家开发、生产和商业化权。首付 2 亿美元，里程碑最高 18 亿美元，另有分级提成。United Biotechnology 保留上述地区的权利",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "诺和诺德与联邦生物签订 UBT251 的独家许可。项目当时处于早期临床，用于肥胖、2 型糖尿病和其他疾病",
+          "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=915958"
+        },
+        {
+          "date": "2026-09",
+          "text": "Cell Metabolism 发表中国超重或肥胖成人 2 期：24 周体重下降 13.6% 到 19.7%，安慰剂下降 2.0%",
+          "url": "https://doi.org/10.1016/j.cmet.2026.09.021"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Huiru Yan"
+        }
+      ],
+      "basis": "GLP-1、GIP 和胰高血糖素三个受体。糖尿病 2 期用 semaglutide 做对照",
+      "sources": [
+        "https://www.novonordisk.com/science-and-technology/r-d-pipeline.html",
+        "https://doi.org/10.1016/j.cmet.2026.10.010"
+      ],
+      "brief": {
+        "intro": "GLP-1、GIP 和胰高血糖素三激动剂，治肥胖和糖尿病。",
+        "problem": "降糖和减重要一起做",
+        "problemNote": "单靶点或双靶点仍在比",
+        "what": "它同时激动 GLP-1、GIP 和胰高血糖素受体，每周一次皮下注射。联邦生物保留中国大陆、香港、澳门和台湾的权利。诺和诺德做这些地区以外的开发。",
+        "design": [],
+        "innovation": "论文称它是新的三受体激动剂。糖尿病 2 期直接对照了 semaglutide。",
+        "summary": "没有糖尿病的超重或肥胖成人 205 人，每周一次、24 周。论文称体重变化的最小二乘均值是 -19.7% 到 -13.6%，安慰剂是 -2.0%。2 型糖尿病 2 期 211 人、24 周，糖化血红蛋白下降 -2.16% 到 -1.98%，semaglutide 1 mg 是 -1.77%，安慰剂是 -0.66%。两项都是中国多中心试验。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Type 2 diabetes",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "nnc01940499": {
+      "name": "Zalfermin",
+      "aliases": [
+        "NNC0194-0499"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-07",
+          "text": "Journal of Medicinal Chemistry 发表 zalfermin 的分子设计。食蟹猴半衰期 53 小时，论文称用于代谢功能障碍相关脂肪性肝炎",
+          "url": "https://doi.org/10.1021/acs.jmedchem.4c00391"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "K. Sass-Ørum"
+        }
+      ],
+      "basis": "天然激素 FGF21。论文针对它易降解、半衰期短来改序列",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07087795"
+      ],
+      "brief": {
+        "intro": "每周一次的长效 FGF21 类似物，治脂肪性肝炎。",
+        "problem": "肝脏脂肪和炎症",
+        "problemNote": "天然 FGF21 半衰期短",
+        "what": "通用名 zalfermin，代号 NNC0194-0499。它是长效 FGF21 类似物。论文称，没有结合白蛋白的游离部分仍能激活 FGF 受体复合物，受体选择性接近天然 FGF21。",
+        "design": [
+          "把 Asp121 改成谷氨酰胺，避免脱酰胺。",
+          "把 Met168 改成亮氨酸，避免氧化。",
+          "N 端加一个丙氨酸，避开二肽基肽酶 IV 切割。",
+          "在第 180 位接上 C18 脂肪二酸，可逆结合白蛋白。食蟹猴半衰期 53 小时，并减少 C 端被成纤维细胞激活蛋白和羧肽酶样活性灭活。"
+        ],
+        "innovation": "论文称，这些改动解决天然 FGF21 不稳定和半衰期短的问题，同时保留受体选择性。",
+        "summary": "设计论文写它正在临床评价，用于代谢功能障碍相关脂肪性肝炎。登记里还有 1 型糖尿病试验 NCT07087795，和 semaglutide 联用看血糖在目标范围的时间，没有公布疗效数字。",
+        "indication": "代谢功能障碍相关脂肪性肝炎",
+        "indications": [
+          {
+            "en": "Metabolic dysfunction-associated steatohepatitis",
+            "zh": "代谢功能障碍相关脂肪性肝炎"
+          },
+          {
+            "en": "Type 1 diabetes",
+            "zh": "1 型糖尿病"
+          }
+        ]
+      }
+    },
+    "nnc06623168": {
+      "name": "NNC0662-3168",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "1/2 期 NCT07940803 登记为尚未招募，皮下给药，看超重、肥胖和 2 型糖尿病",
+          "url": "https://clinicaltrials.gov/study/NCT07940803"
+        }
+      ],
+      "sources": [],
+      "brief": {
+        "intro": "皮下注射的在研药，用于减重和糖尿病。",
+        "problem": "肥胖和糖尿病一起出现",
+        "problemNote": "登记没有写靶点",
+        "what": "登记写 NNC0662-3168 皮下给药，研究超重、肥胖和 2 型糖尿病里的安全性、耐受和体内过程。没有写出靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "1/2 期 NCT07940803 还没开始招募。计划做单次加量、多次加量、减重找剂量和 2 型糖尿病概念验证。主要终点是治疗期间不良事件。没有疗效结果。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Overweight",
+            "zh": "超重"
+          },
+          {
+            "en": "Type 2 diabetes mellitus",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    },
+    "nnc06620419": {
+      "name": "NNC0662-0419",
+      "aliases": [],
+      "kind": "自研",
+      "history": [],
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07184632"
+      ],
+      "brief": {
+        "intro": "每周一次皮下注射的在研药，治肥胖。",
+        "problem": "肥胖需要新的注射药",
+        "problemNote": "登记没有写靶点",
+        "what": "登记写 NNC0662-0419 每周一次皮下注射。首次人体试验在超重或肥胖的人里看安全性、人体对药物做了什么、药物在体内如何变化。没有写出靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "首次人体 1 期 NCT06737536 已经完成，登记没有疗效数字。两项 2 期在看不同剂量和不同加量方式，状态是不再招募。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Overweight",
+            "zh": "超重"
+          }
+        ]
+      }
+    },
+    "nnc05190130": {
+      "name": "NNC0519-0130",
+      "aliases": [
+        "NN0519-0130"
+      ],
+      "kind": "自研",
+      "history": [],
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT06326047"
+      ],
+      "brief": {
+        "intro": "每周一次皮下注射的在研药，治肥胖和糖尿病。",
+        "problem": "减重要和已上市药比",
+        "problemNote": "登记用替尔泊肽做对照",
+        "what": "登记写 NNC0519-0130 每周一次皮下注射。肥胖试验对照安慰剂和替尔泊肽，看体重。糖尿病试验看降糖。没有写出靶点。",
+        "design": [],
+        "innovation": "肥胖 2 期把替尔泊肽放进了对照。",
+        "summary": "肥胖 2 期 NCT06326060 和糖尿病 2 期 NCT06326047 都已完成。登记摘要没有公布减重或降糖数字。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Type 2 diabetes",
+            "zh": "2 型糖尿病"
+          }
+        ]
+      }
+    }
+  }
+}

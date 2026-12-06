@@ -1,0 +1,709 @@
+{
+  "astrazeneca": {
+    "rilvegostomig": {
+      "name": "Rilvegostomig",
+      "aliases": [
+        "AZD2936"
+      ],
+      "kind": "引进",
+      "from": "2018 年 4 月，MedImmune 从 Compugen 获得独家许可，用 Compugen 的 TIGIT 抗体做双特异性和多特异性抗体。首付 1000 万美元，第一款产品的里程碑最多 2 亿美元。ESMO 2023 海报写，rilvegostomig 来自 Compugen 的 COM902。",
+      "history": [
+        {
+          "date": "2018-04",
+          "text": "MedImmune 与 Compugen 签订许可，用其管线抗体做双特异性和多特异性抗体，首付 1000 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1119774/000117891318001533/exhibit_10-1.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Yariv Mazor"
+        }
+      ],
+      "basis": "Compugen 的抗 TIGIT 抗体 COM902，以及 MedImmune 的 DuetMab 单价双特异性 IgG 骨架",
+      "sources": [
+        "https://doi.org/10.1080/19420862.2015.1007816"
+      ],
+      "brief": {
+        "intro": "PD-1/TIGIT 双抗，治实体瘤。",
+        "problem": "免疫治疗会耐药",
+        "problemNote": "两个单抗要分开输",
+        "what": "它是单价的人源化 IgG1，同时结合 PD-1 和 TIGIT。PD-1 和 TIGIT 都是活化 T 细胞、自然杀伤细胞上的抑制受体。抗体挡住这两个受体，并改了 Fc，降低效应功能。",
+        "design": [
+          "2018 年 MedImmune 从 Compugen 许可 TIGIT 抗体，用来做双特异性抗体。",
+          "海报写，分子搭在 DuetMab 骨架上，TIGIT 臂来自 COM902。",
+          "DuetMab 用 knob-into-hole 让两条重链配对，并把其中一条 CH1-CL 的二硫键换成设计过的二硫键，好让轻链配上对应的重链。"
+        ],
+        "innovation": "公司用一支双抗同时挡住 PD-1 和 TIGIT，并降低 Fc 效应功能。TIGIT 结合臂来自 Compugen 的 COM902。",
+        "summary": "",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "solid tumours",
+            "zh": "实体瘤"
+          },
+          {
+            "en": "non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "saruparib": {
+      "name": "Saruparib",
+      "aliases": [
+        "AZD5305"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-09",
+          "text": "Journal of Medicinal Chemistry 发表 AZD5305 的发现，化合物编号 25",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34570508/"
+        },
+        {
+          "date": "2024-05",
+          "text": "PETRA 剂量优化数据在 AACR 报告：每天 60 mg 的 31 人客观缓解率 48.4%，中位无进展生存 9.1 个月",
+          "url": "https://www.onclive.com/view/first-in-class-parp1-selective-inhibitor-saruparib-shines-in-phase-1-trial-of-advanced-solid-tumors"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jeffrey W. Johannes"
+        }
+      ],
+      "basis": "已上市的 PARP 抑制剂同时作用 PARP1 和 PARP2。论文认为血液毒性可能和这种选择性不够有关",
+      "sources": [
+        "https://doi.org/10.1021/acs.jmedchem.1c01012"
+      ],
+      "brief": {
+        "intro": "口服 PARP1 抑制剂，治同源重组缺陷瘤。",
+        "problem": "缺陷瘤仍会耐药",
+        "problemNote": "老药血液毒性限制联用",
+        "what": "它抑制 PARP1，并把 PARP1 困在 DNA 上。同源重组修不好的癌细胞更依赖这一步。论文称，合成致死主要靠 PARP1，抑制 PARP2 可能带来血液毒性。",
+        "design": [
+          "论文用结构和性质做设计，得到化合物 25，也就是 AZD5305。",
+          "它选择性地抑制 PARP1，并把 PARP1 困在 DNA 上。",
+          "论文称，它在 BRCA 突变的人源移植瘤里有效，对人体骨髓祖细胞的影响更小。"
+        ],
+        "innovation": "论文称，已获批的 PARP 抑制剂对 PARP1 和 PARP2 没有选择性。这款药要做成只针对 PARP1 的 DNA 捕获剂，好减轻对骨髓祖细胞的影响。",
+        "summary": "PETRA 里每天 60 mg 的 31 人，客观缓解率 48.4%，80% 置信区间 35.7% 到 61.3%，中位缓解持续 7.3 个月，中位无进展生存 9.1 个月。患者带 BRCA1/2、PALB2 或 RAD51C/D 突变，而且既往治疗没有设上限。这是 1/2a 期剂量优化，置信区间用的是 80%。3 期 EvoPAR 还在做。",
+        "indication": "同源重组缺陷实体瘤",
+        "indications": [
+          {
+            "en": "solid tumours",
+            "zh": "实体瘤"
+          },
+          {
+            "en": "HRR-deficient cancer",
+            "zh": "同源重组缺陷肿瘤"
+          }
+        ]
+      }
+    },
+    "surovatamig": {
+      "name": "Surovatamig",
+      "aliases": [
+        "AZD0486",
+        "TNB-486"
+      ],
+      "kind": "收购得来",
+      "from": "2022 年收购 TeneoTwo 及其 1 期 CD19/CD3 T 细胞衔接抗体 TNB-486。首付 1 亿美元，研发里程碑最多 8.05 亿美元，商业里程碑最多 3.6 亿美元。TeneoTwo 是 Teneobio 拆出的公司，分子原在 Teneobio。",
+      "history": [
+        {
+          "date": "2022-07",
+          "text": "宣布收购 TeneoTwo 和 TNB-486，首付 1 亿美元",
+          "url": "https://www.biopharmadive.com/news/astrazeneca-acquires-teneotwo-bispecific-antibodies-ancora/626528/"
+        },
+        {
+          "date": "2025-05",
+          "text": "ASH 摘要报告复发难治弥漫大 B 细胞淋巴瘤：25 mg 的客观缓解率 77%、完全缓解率 54%",
+          "url": "https://doi.org/10.1182/blood-2025-5514"
+        }
+      ],
+      "basis": "CD19 和 CD3 双特异性 T 细胞衔接抗体。公司称，这支分子是为了把 T 细胞激活的治疗窗做宽",
+      "brief": {
+        "intro": "CD19/CD3 双抗，治 B 细胞淋巴瘤。",
+        "problem": "多线治疗后仍复发",
+        "problemNote": "CAR-T 失败后选择少",
+        "what": "它是全人源 IgG4，一边结合 B 细胞上的 CD19，一边结合 T 细胞上的 CD3。T 细胞被拉到肿瘤细胞旁边后把细胞杀掉。公司称，分子是按更宽的 T 细胞激活治疗窗来设计的。",
+        "design": [
+          "Teneobio 做成 CD19/CD3 T 细胞衔接抗体，代号 TNB-486。",
+          "2022 年这个项目随 TeneoTwo 卖给阿斯利康，后来代号改为 AZD0486。"
+        ],
+        "innovation": "公司称，它单独用或与 CD20 治疗合用，有可能加深血液肿瘤的缓解。1 期允许入组用过 CD19 CAR-T 或 CD20 T 细胞衔接抗体的人。",
+        "summary": "截至 2025 年 5 月 19 日，106 名复发难治弥漫大 B 细胞淋巴瘤患者里，25 mg 的 19 人客观缓解率 77%、完全缓解率 54%。7.2 mg 及以上、达到完全缓解且做了微小残留病检测的 29 人中，26 人转阴。中位既往治疗 3 线，42% 用过 CD19 CAR-T。这是单臂 1 期，25 mg 只有 19 人，中位随访 7 个月。3 期 SOUNDTRACK 还在做。",
+        "indication": "B 细胞非霍奇金淋巴瘤",
+        "indications": [
+          {
+            "en": "B-cell non-Hodgkin lymphoma",
+            "zh": "B 细胞非霍奇金淋巴瘤"
+          },
+          {
+            "en": "diffuse large B-cell lymphoma",
+            "zh": "弥漫大 B 细胞淋巴瘤"
+          },
+          {
+            "en": "follicular lymphoma",
+            "zh": "滤泡性淋巴瘤"
+          }
+        ]
+      }
+    },
+    "torvutatugsamrotecan": {
+      "name": "Torvutatug samrotecan",
+      "aliases": [
+        "AZD5335"
+      ],
+      "kind": "自研",
+      "scientists": [
+        {
+          "name": "Jason J. Zoeller"
+        },
+        {
+          "name": "Puja Sapra"
+        }
+      ],
+      "basis": "叶酸受体 α 抗体偶联药 mirvetuximab soravtansine 只用于高表达患者，载荷是微管抑制剂。这篇论文改用拓扑异构酶 I 抑制剂，并比较了低表达模型",
+      "brief": {
+        "intro": "FRα 抗体偶联药，治卵巢癌。",
+        "problem": "低表达用不上现有药",
+        "problemNote": "现有药只覆盖高表达",
+        "what": "它是靶向叶酸受体 α 的抗体偶联药。抗体结合肿瘤细胞后进入溶酶体，连接子被切开，释放拓扑异构酶 I 抑制剂。抑制剂把酶困在 DNA 上，造成双链断裂。",
+        "design": [
+          "用人源抗 FRα 的 IgG1κ 抗体 INT-019。",
+          "经可被蛋白酶切开的马来酰亚胺-PEG8-缬氨酸-丙氨酸连接子，接上拓扑异构酶 I 抑制剂 AZ14170132。",
+          "药物抗体比大约是 8。论文在低表达模型和获得性耐药模型里跟微管抑制剂类偶联药做了比较。"
+        ],
+        "innovation": "论文称，已上市的 FRα 抗体偶联药只收高表达患者，载荷是微管抑制剂。这款药换了拓扑异构酶 I 抑制剂，并在高表达和低表达模型里都看到活性。",
+        "summary": "",
+        "indication": "卵巢癌",
+        "indications": [
+          {
+            "en": "ovarian cancer",
+            "zh": "卵巢癌"
+          }
+        ]
+      }
+    },
+    "tozorakimab": {
+      "name": "Tozorakimab",
+      "aliases": [
+        "MEDI3506"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-06",
+          "text": "Scientific Reports 发表抗体的发现：同时抑制还原型和氧化型 IL-33",
+          "url": "https://doi.org/10.1038/s41598-023-36642-y"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "E. Suzanne Cohen"
+        },
+        {
+          "name": "Elizabeth England"
+        }
+      ],
+      "basis": "IL-33 的还原型走 ST2，氧化型走 RAGE/EGFR。Cohen 等 2015 年提出氧化会改变 IL-33 的信号",
+      "brief": {
+        "intro": "抗 IL-33 抗体，治慢阻肺。",
+        "problem": "气道炎症反复损伤",
+        "problemNote": "现有药压不住急性加重",
+        "what": "它是人源抗 IL-33 抗体。还原型 IL-33 通过 ST2 推动炎症。氧化型不再走 ST2，而通过 RAGE 和 EGFR 影响上皮。论文称，这支抗体两路都挡住。",
+        "design": [
+          "先测可溶 ST2 与还原型 IL-33 的结合，用来设定抗体需要的亲和力和结合速度。",
+          "把半胱氨酸换成丝氨酸，做成不容易氧化的 IL-33，再拿它和还原型 IL-33 筛噬菌体单链抗体库。",
+          "8500 多个单链抗体里选出先导 33v20064，对还原型 IL-33 的亲和力是 29 nM，随后把亲和力和结合速度做上去，得到 tozorakimab。"
+        ],
+        "innovation": "论文称，这是第一支被报道能同时抑制还原型 IL-33 的 ST2 信号和氧化型 IL-33 的 RAGE/EGFR 信号的抗体。对还原型的亲和力到了飞摩尔，结合速率是 8.5×10^7 每摩尔每秒。",
+        "summary": "",
+        "indication": "慢性阻塞性肺疾病",
+        "indications": [
+          {
+            "en": "chronic obstructive pulmonary disease",
+            "zh": "慢性阻塞性肺疾病"
+          },
+          {
+            "en": "asthma",
+            "zh": "哮喘"
+          },
+          {
+            "en": "severe viral lower respiratory tract disease",
+            "zh": "重症病毒性下呼吸道疾病"
+          }
+        ]
+      }
+    },
+    "savolitinib": {
+      "name": "Savolitinib",
+      "aliases": [
+        "AZD6094",
+        "赛沃替尼",
+        "Orpathys",
+        "沃瑞沙"
+      ],
+      "approved": {
+        "date": "2021-06-22",
+        "where": "中国",
+        "url": "https://www.hutch-med.com/sc/savolitinib-approved-in-china-for-patients-with-lung-cancer-with-met-exon-14-skipping-alterations/"
+      }
+    },
+    "sonesitatugvedotin": {
+      "name": "Sonesitatug vedotin",
+      "aliases": [
+        "AZD0901",
+        "CMG901"
+      ],
+      "kind": "引进",
+      "from": "2023 年 2 月从 KYM Biosciences 引进 CMG901，全球独家许可。首付 6300 万美元，开发和销售里程碑最多 11 亿美元，销售提成最高到低两位数。KYM 由康诺亚的关联公司持股 70%、乐普生物的关联公司持股 30%。2023 年 3 月交割。",
+      "history": [
+        {
+          "date": "2023-02",
+          "text": "与 KYM Biosciences 签订 CMG901 全球独家许可，首付 6300 万美元",
+          "url": "https://en.keymedbio.com/upload/59d0ef5d59ffee7f/9bcec977cdabc3b8.pdf"
+        },
+        {
+          "date": "2023-07",
+          "text": "康诺亚材料汇总 1 期：89 名可评估患者确认客观缓解率 33%",
+          "url": "https://en.keymedbio.com/upload/59d0ef5d59ffee7f/9bcec977cdabc3b8.pdf"
+        }
+      ],
+      "basis": "Claudin 18.2 在胃癌等肿瘤细胞表面表达。载荷 MMAE 是已经用在抗体偶联药上的微管抑制剂",
+      "brief": {
+        "intro": "CLDN18.2 抗体偶联药，治胃癌。",
+        "problem": "晚期胃癌仍会进展",
+        "problemNote": "化疗之后选择不多",
+        "what": "它是靶向 CLDN18.2 的抗体偶联药。抗体把 MMAE 带到表达这个蛋白的肿瘤细胞。连接子可被蛋白酶切开，MMAE 抑制微管，细胞停止分裂。",
+        "design": [
+          "康诺亚和乐普生物的合资公司 KYM 做成抗 CLDN18.2 抗体、蛋白酶可切连接子和 MMAE 的偶联药，代号 CMG901。",
+          "2023 年阿斯利康买下全球权利，后来通用名是 sonesitatug vedotin。"
+        ],
+        "innovation": "公司签约时称它有望成为同类第一的 CLDN18.2 抗体偶联药。康诺亚材料写，FDA 给了复发难治胃癌和胃食管结合部腺癌孤儿药和快速通道资格。",
+        "summary": "康诺亚材料写，89 名可评估的 CLDN18.2 阳性胃或胃食管结合部癌患者，确认客观缓解率 33%，确认疾病控制率 70%，其中一组缓解率 42%。93 名阳性患者的中位总生存还没达到。这是单臂 1 期，中位既往治疗两线。3 期 CLARITY-Gastric01 还在做。",
+        "indication": "胃癌",
+        "indications": [
+          {
+            "en": "gastric cancer",
+            "zh": "胃癌"
+          },
+          {
+            "en": "gastroesophageal junction cancer",
+            "zh": "胃食管结合部癌"
+          }
+        ]
+      }
+    },
+    "laroprovstat": {
+      "name": "Laroprovstat",
+      "aliases": [
+        "AZD0780"
+      ],
+      "kind": "收购得来",
+      "from": "2020 年 9 月从 Dogma Therapeutics 收购临床前口服 PCSK9 抑制剂项目，用于血脂异常和家族性高胆固醇血症。Dogma 新闻稿写有首付和后续监管、商业里程碑。临床候选药后来编号 AZD0780，通用名 laroprovstat。",
+      "history": [
+        {
+          "date": "2020-09",
+          "text": "收购 Dogma Therapeutics 的临床前口服 PCSK9 抑制剂项目",
+          "url": "https://www.prnewswire.com/news-releases/dogma-therapeutics-announces-global-acquisition-of-oral-pcsk9-inhibitor-program-by-astrazeneca-301132698.html"
+        },
+        {
+          "date": "2026-05",
+          "text": "Circulation 发表发现过程和 1 期：瑞舒伐他汀基础上每天 30 mg，低密度脂蛋白胆固醇再降 51%",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.125.075973"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Brian Hubbard"
+        },
+        {
+          "name": "Gavin O'Mahony"
+        },
+        {
+          "name": "Rick B. Vega"
+        }
+      ],
+      "basis": "已上市的 PCSK9 抗体结合催化结构域，挡住它和低密度脂蛋白受体结合。这款小分子改结合 C 端结构域",
+      "brief": {
+        "intro": "口服 PCSK9 抑制剂，治高胆固醇。",
+        "problem": "他汀往往降不到目标",
+        "problemNote": "现有 PCSK9 药要注射",
+        "what": "它结合 PCSK9 的 C 端。论文称，它并不挡住 PCSK9 和低密度脂蛋白受体结合，而是稳住 C 端，使复合物少被送去溶酶体降解。受体回到肝细胞表面后，血液里的低密度脂蛋白胆固醇下降。",
+        "design": [
+          "Dogma 找到直接结合 PCSK9 上一个新口袋的小分子，并用多套晶体结构做优化。",
+          "论文称，对重组人 PCSK9 的 C 端做片段筛选，苗头化合物与 Ser636 和 Val589 形成氢键。",
+          "再按结构设计成 laroprovstat。表面等离子共振测得与全长人 PCSK9 的解离常数是 2.30 nmol/L。它不结合小鼠 PCSK9。"
+        ],
+        "innovation": "论文称，这是第一支口服小分子 PCSK9 抑制剂，机制是稳住 C 端、减少受体被溶酶体降解，而不是挡住受体结合，也不是把循环里的 PCSK9 降下去。可以和饭一起吃。",
+        "summary": "1 期在瑞舒伐他汀 20 mg 导入之后，每天 1 mg 和 30 mg 再把低密度脂蛋白胆固醇降低 29% 和 51%。论文称，和未治疗基线比，合计大约降低 70% 和 80%。半衰期大约 40 小时，吃饭对暴露没有临床意义上的改变。这是健康人和高胆固醇志愿者，不是心血管结局试验。论文还提到 2b 期 PURSUIT 里每天 30 mg 的安慰剂校正降幅是 50.7%。3 期 AZURE 还在做。",
+        "indication": "血脂异常",
+        "indications": [
+          {
+            "en": "dyslipidaemia",
+            "zh": "血脂异常"
+          },
+          {
+            "en": "hypercholesterolemia",
+            "zh": "高胆固醇血症"
+          }
+        ]
+      }
+    },
+    "ceralasertib": {
+      "name": "Ceralasertib",
+      "aliases": [
+        "AZD6738"
+      ],
+      "skip": "2025 年 12 月 22 日，公司在试验登记里写，ceralasertib 的临床开发项目已经停止。同一天公布的 LATIFY 3 期没有达到总生存主要终点。"
+    },
+    "azd0120": {
+      "name": "AZD0120",
+      "aliases": [
+        "GC012F"
+      ],
+      "kind": "收购得来",
+      "from": "2023 年 12 月阿斯利康协议收购亘喜生物，核心资产是 FasTCAR 平台上的 BCMA/CD19 双靶自体 CAR-T GC012F。每股普通股现金 2.00 美元，另加达成监管里程碑后每股 0.30 美元的或有对价。新闻稿写，前期现金对价的交易价值约 10 亿美元；若或有对价也付，约 12 亿美元。",
+      "history": [
+        {
+          "date": "2025-06",
+          "text": "亘喜更新一线高危新诊断多发性骨髓瘤 1 期：22 人全部缓解，严格完全缓解 95%",
+          "url": "https://www.gracellbio.com/uploads/2025/06/175038703172104.pdf"
+        }
+      ],
+      "basis": "BCMA 是多发性骨髓瘤 CAR-T 的已有靶点。这支同时带上 CD19，并用 FasTCAR 缩短制备时间",
+      "brief": {
+        "intro": "BCMA/CD19 双靶 CAR-T，治骨髓瘤。",
+        "problem": "骨髓瘤容易复发",
+        "problemNote": "自体 CAR-T 制备太慢",
+        "what": "它用病人自己的 T 细胞，装上同时识别 BCMA 和 CD19 的嵌合抗原受体。公司称，FasTCAR 能缩短制备时间，并让 T 细胞状态更好。输回后这些 T 细胞去杀表达靶点的细胞。",
+        "design": [
+          "亘喜用 FasTCAR 做成 BCMA/CD19 双靶自体 CAR-T，代号 GC012F。",
+          "2023 年这个项目随公司收购进入阿斯利康，代号改为 AZD0120。"
+        ],
+        "innovation": "公司称，双靶点加上更短的制备，是为了把缓解做得更深，并改进自体 CAR-T 的生产。",
+        "summary": "一线、可移植的高危新诊断多发性骨髓瘤 1 期纳入 22 人，客观缓解率 22/22，严格完全缓解 95%。这是单臂、开放的 1 期，只有 22 人。复发难治和新诊断的 3 期 DURGA 还在做。",
+        "indication": "多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "multiple myeloma",
+            "zh": "多发性骨髓瘤"
+          }
+        ]
+      }
+    },
+    "azd0780": {
+      "name": "AZD0780",
+      "aliases": [],
+      "skip": "与 laroprovstat 是同一个药。2026 年 1 月公司投资者材料写，laroprovstat 的旧名是 AZD0780。"
+    },
+    "elecoglipron": {
+      "name": "Elecoglipron",
+      "aliases": [
+        "AZD5004",
+        "ECC5004"
+      ],
+      "kind": "引进",
+      "from": "2023 年 11 月从诚益生物引进口服小分子 GLP-1 受体激动剂 ECC5004。首付 1.85 亿美元，临床、注册和商业里程碑最多 18.25 亿美元，另有分层销售提成。除中国外阿斯利康拥有全球独家权利；中国由诚益生物与阿斯利康共同开发和商业化。后来编号 AZD5004，通用名 elecoglipron。",
+      "basis": "已有的 GLP-1 受体激动剂肽类药需要注射。这支做成每天一次的口服小分子",
+      "brief": {
+        "intro": "口服 GLP-1 激动剂，治糖尿病和肥胖。",
+        "problem": "注射肽类负担重",
+        "problemNote": "口服肽类往往要空腹",
+        "what": "它是每天一次的口服小分子，激动 GLP-1 受体。GLP-1 促进葡萄糖依赖的胰岛素分泌，并降低食欲。公司称，1 期里血糖和体重都下降。",
+        "design": [
+          "诚益生物做成低剂量、每天一次的口服小分子 GLP-1 受体激动剂，代号 ECC5004。",
+          "2023 年阿斯利康获得除中国共开发以外的全球权利。"
+        ],
+        "innovation": "公司称，1 期耐受性可以，各剂量的血糖和体重下降都优于安慰剂。",
+        "summary": "公司称，1 期各剂量的血糖和体重下降都好于安慰剂，耐受性可以。3 期已经在 2 型糖尿病、减重、慢性肾病和射血分数保留的心力衰竭里展开。",
+        "indication": "2 型糖尿病",
+        "indications": [
+          {
+            "en": "type 2 diabetes",
+            "zh": "2 型糖尿病"
+          },
+          {
+            "en": "weight management",
+            "zh": "体重管理"
+          },
+          {
+            "en": "chronic kidney disease",
+            "zh": "慢性肾病"
+          },
+          {
+            "en": "heart failure with preserved ejection fraction",
+            "zh": "射血分数保留的心力衰竭"
+          }
+        ]
+      }
+    },
+    "volrustomig": {
+      "name": "Volrustomig",
+      "aliases": [
+        "MEDI5752"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-08",
+          "text": "停止 eVOLVE-Lung02。独立数据监查委员会认为，在 PD-L1 小于 1% 的转移性非小细胞肺癌里不太可能达到无进展生存或总生存。宫颈癌、头颈鳞癌和间皮瘤的 3 期继续",
+          "url": "https://news.cision.com/astrazeneca/r/update-on-evolve-lung02-phase-iii-trial,c4384007"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Ben Tran"
+        }
+      ],
+      "basis": "PD-1 抗体和 CTLA-4 抗体已经上市，联合用药的治疗窗窄。这支把两个结合臂做进同一个单价 IgG1",
+      "brief": {
+        "intro": "PD-1/CTLA-4 双抗，治实体瘤。",
+        "problem": "低表达肿瘤缓解不持久",
+        "problemNote": "CTLA-4 联用毒性大",
+        "what": "它是单价人源化 IgG1，同时结合 PD-1 和 CTLA-4。两个都是 T 细胞上的抑制受体。论文称，它优先阻断已经表达 PD-1 的活化 T 细胞上的 CTLA-4，同时把 PD-1 挡住。",
+        "design": [
+          "MedImmune 做成抗 PD-1、抗 CTLA-4 的单价双特异性 IgG1，代号 MEDI5752。",
+          "论文称，它优先在已经表达 PD-1 的活化 T 细胞上阻断 CTLA-4。"
+        ],
+        "innovation": "论文称，同样剂量下，静息的初始 T 细胞受到的 CTLA-4 阻断更少，希望借此把 CTLA-4 的治疗窗做宽。",
+        "summary": "2026 年 8 月，公司停止一线转移性非小细胞肺癌的 eVOLVE-Lung02。这项试验比较 volrustomig 加化疗和帕博利珠单抗加化疗，对象是 PD-L1 低于 50% 的患者。独立数据监查委员会认为，在 PD-L1 小于 1% 的主要分析人群里，不太可能达到无进展生存或总生存。宫颈癌、头颈鳞癌和间皮瘤的 3 期还在做。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "solid tumours",
+            "zh": "实体瘤"
+          },
+          {
+            "en": "non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "cervical cancer",
+            "zh": "宫颈癌"
+          }
+        ]
+      }
+    },
+    "lenbelintide": {
+      "name": "Lenbelintide",
+      "aliases": [
+        "AZD6234"
+      ],
+      "kind": "自研",
+      "basis": "胰淀素受体激动能减少摄食。公司用它作为不耐受肠促胰素药物时的替代，并与 GLP-1/胰高血糖素双激动剂 AZD9550 合用",
+      "brief": {
+        "intro": "长效 amylin 激动剂，治肥胖。",
+        "problem": "减重时瘦体重也掉",
+        "problemNote": "有人耐受不了肠促胰素",
+        "what": "它是皮下注射、每周一次的肽，选择性激动 amylin 受体。公司称，amylin 激动主要通过减少脂肪使体重下降。肥胖大鼠里，脂肪下降，瘦体重保留。",
+        "design": [
+          "公司把它做成选择性、长效的 amylin 受体激动肽，代号 AZD6234。"
+        ],
+        "innovation": "公司称，它有机会在肠促胰素不耐受的人身上替代使用，并保留瘦体重。通用名后来定为 lenbelintide。",
+        "summary": "公司在减重会上称，单次给药后体重下降，恶心和呕吐随暴露增加，并据此启动每周一次的 2b 期。公司后来称，3 期已经给了首批患者用药。",
+        "indication": "肥胖",
+        "indications": [
+          {
+            "en": "chronic weight management in overweight or obesity",
+            "zh": "超重或肥胖的体重管理"
+          }
+        ]
+      }
+    },
+    "monalizumab": {
+      "name": "Monalizumab",
+      "aliases": [
+        "IPH2201"
+      ],
+      "kind": "合作开发",
+      "from": "2015 年 4 月，Innate Pharma 与阿斯利康、MedImmune 签订抗 NKG2A 抗体 IPH2201 的共同开发和商业化协议。首付 2.5 亿美元，潜在付款最高 12.75 亿美元。2018 年 10 月阿斯利康行使选择权，取得肿瘤学的全部权利，并为此支付 1 亿美元。",
+      "history": [
+        {
+          "date": "2015-04",
+          "text": "与 Innate Pharma 签订 IPH2201 共同开发协议，首付 2.5 亿美元",
+          "url": "https://www.innate-pharma.com/media/all-press-releases/innate-pharma-and-astrazeneca-announce-global-co-development-and-commercialisation-agreement-iph2201-immuno-oncology"
+        }
+      ],
+      "basis": "NKG2A 是肿瘤浸润的 CD8 T 细胞和自然杀伤细胞上的抑制受体，配体是 HLA-E。癌细胞表达 HLA-E 就可以躲开这些免疫细胞",
+      "sources": [
+        "https://www.innate-pharma.com/products/monalizumab"
+      ],
+      "brief": {
+        "intro": "抗 NKG2A 抗体，治肿瘤。",
+        "problem": "肿瘤会躲开免疫细胞",
+        "problemNote": "PD-1 药仍有人没反应",
+        "what": "它是人源化抗 NKG2A 抗体。NKG2A 表达在杀伤性 T 细胞和自然杀伤细胞上，配体是 HLA-E。挡住 NKG2A 后，这两类细胞不再被 HLA-E 抑制。",
+        "design": [
+          "Innate Pharma 做成潜在同类第一的人源化 IgG4 抗 NKG2A 抗体，代号 IPH2201。",
+          "2015 年起与阿斯利康共同开发，包括与抗 PD-L1 抗体 durvalumab 联用。"
+        ],
+        "innovation": "Innate 称它有望成为同类第一的 NKG2A 抗体。现在的 3 期是和 durvalumab 联用，不是单药。",
+        "summary": "Innate 的产品页写，PACIFIC-9 仍在进行，比较 durvalumab 联合 monalizumab 或 oleclumab，用于含铂同步放化疗后没有进展的不可切除 3 期非小细胞肺癌。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "unresectable stage III non-small cell lung cancer",
+            "zh": "不可切除的 3 期非小细胞肺癌"
+          },
+          {
+            "en": "head and neck cancer",
+            "zh": "头颈癌"
+          }
+        ]
+      }
+    },
+    "cediranib": {
+      "name": "Cediranib",
+      "aliases": [
+        "Recentin",
+        "AZD2171",
+        "Zemfirza"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2005-05",
+          "text": "Cancer Research 发表 AZD2171：口服、ATP 竞争性的 VEGFR-2 抑制剂",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15899831/"
+        },
+        {
+          "date": "2016-09",
+          "text": "撤回向欧洲药品管理局提交的卵巢癌上市申请。公司称联合用药开发继续，当时没有在其他市场递交同一适应症",
+          "url": "https://www.ema.europa.eu/en/documents/withdrawal-letter/withdrawal-letter-zemfirza_en.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Stephen R. Wedge"
+        },
+        {
+          "name": "Laurent François Hennequin"
+        }
+      ],
+      "basis": "VEGF 通过 VEGFR-2 促进肿瘤血管生成。同组更早的口服 VEGFR 抑制剂有 ZD4190 和 ZD6474",
+      "brief": {
+        "intro": "口服 VEGFR 抑制剂，用于肿瘤。",
+        "problem": "肿瘤要靠新生血管",
+        "problemNote": "贝伐珠单抗是抗体",
+        "what": "它是口服小分子，竞争 ATP，抑制 VEGFR-2 激酶。VEGF 通过这个受体促进内皮增殖和血管生成。论文称，抑制之后肿瘤血管密度下降，移植瘤生长减慢。",
+        "design": [
+          "做成吲哚醚喹唑啉 AZD2171。",
+          "对重组 VEGFR-2 激酶的 IC50 低于 1 nmol/L。",
+          "在脐静脉内皮细胞里，抑制 VEGF 刺激的增殖和受体磷酸化，IC50 分别是 0.4 nmol/L 和 0.5 nmol/L。"
+        ],
+        "innovation": "论文称，它口服、每天一次，1.5 mg/kg 就能在多种人肿瘤移植瘤里抑制生长。",
+        "summary": "2016 年 9 月，公司撤回欧洲对铂敏感复发卵巢癌的上市申请。撤回信写，申请依据的是学术主导的 ICON6，审评后期仍有问题。公司同时写，卵巢癌组合开发还在继续。",
+        "indication": "卵巢癌",
+        "indications": [
+          {
+            "en": "ovarian cancer",
+            "zh": "卵巢癌"
+          }
+        ]
+      }
+    },
+    "puxitatugsamrotecan": {
+      "name": "Puxitatug samrotecan",
+      "aliases": [
+        "AZD8205"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "Nature Communications 发表 BLUESTAR 剂量递增：1.6 mg/kg 及以上的客观缓解率 20.5%（9/44）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816959/"
+        }
+      ],
+      "basis": "B7-H4 在子宫内膜癌、卵巢癌、乳腺癌等肿瘤高表达，正常组织表达有限，并能抑制 T 细胞",
+      "brief": {
+        "intro": "B7-H4 抗体偶联药，治实体瘤。",
+        "problem": "多线治疗后仍进展",
+        "problemNote": "缺少针对 B7-H4 的药",
+        "what": "它是靶向 B7-H4 的抗体偶联药。抗体结合肿瘤细胞后进入溶酶体，可裂解连接子释放拓扑异构酶 I 抑制剂。抑制剂能穿过膜，把酶困在 DNA 上，造成双链断裂。旁观效应可以波及邻近细胞。",
+        "design": [
+          "做人抗 B7-H4 抗体，药物抗体比为 8。",
+          "用稳定的可裂解连接子接上能穿透细胞膜的拓扑异构酶 I 抑制剂。"
+        ],
+        "innovation": "论文称，载荷有旁观效应，连接子稳定且可裂解。1 期在子宫内膜癌、卵巢癌、乳腺癌和胆管癌里看到部分缓解。",
+        "summary": "BLUESTAR 剂量递增给了 47 名 B7-H4 阳性的晚期患者，每 3 周 0.8 到 3.2 mg/kg。1.6 mg/kg 及以上 44 人的客观缓解率是 20.5%（9/44），缓解见于卵巢癌、子宫内膜癌和乳腺癌。最常见的治疗相关不良事件是恶心 51.1%、中性粒细胞减少 48.9%、贫血 38.3%。3.2 mg/kg 出现剂量限制性的中性粒细胞减少和血小板减少。这是单臂 1/2a 期，没有对照。子宫内膜癌 3 期 Bluestar-Endometrial01 还在做。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "endometrial cancer",
+            "zh": "子宫内膜癌"
+          },
+          {
+            "en": "ovarian cancer",
+            "zh": "卵巢癌"
+          },
+          {
+            "en": "breast cancer",
+            "zh": "乳腺癌"
+          }
+        ]
+      }
+    },
+    "azd5156": {
+      "name": "AZD5156",
+      "aliases": [],
+      "skip": "公司在 SUPERNOVA 的临床研究报告里写，已决定单独开发 sipavibart，不再把 AZD5156 这组 cilgavimab 加 sipavibart 的组合作为开发产品。"
+    },
+    "treatmentbbudesonideandformoterol": {
+      "name": "Treatment B: Budesonide and Formoterol",
+      "aliases": [],
+      "skip": "不是在研新药。NCT06067828 里 Treatment B 是布地奈德加福莫特罗这一组。"
+    },
+    "bdmdi320g": {
+      "name": "BD MDI 320 μg",
+      "aliases": [],
+      "skip": "不是在研新药。NCT05202262 里 BD MDI 320 μg 是布地奈德定量吸入剂的一个剂量。"
+    },
+    "zibotentan": {
+      "name": "Zibotentan",
+      "aliases": [
+        "ZD4054"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-11",
+          "text": "Lancet 发表 ZENITH-CKD：1.5 mg 联用达格列净，12 周尿白蛋白肌酐比比对单用达格列净再低 33.7%",
+          "url": "https://doi.org/10.1016/S0140-6736(23)02230-4"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Hiddo J. L. Heerspink"
+        }
+      ],
+      "basis": "内皮素 A 受体拮抗剂和 SGLT2 抑制剂都能降低白蛋白尿。达格列净是已上市的 SGLT2 抑制剂",
+      "brief": {
+        "intro": "内皮素 A 拮抗剂，治慢性肾病。",
+        "problem": "白蛋白尿预示肾衰",
+        "problemNote": "现有药仍会进展",
+        "what": "它是选择性内皮素受体拮抗剂，和达格列净一起用。达格列净抑制 SGLT2，减少肾脏对葡萄糖的重吸收，也能降低白蛋白尿。论文把两者合在一起，加在已经用肾素血管紧张素抑制剂的病人身上。",
+        "design": [
+          "公司原有内皮素拮抗剂 zibotentan，代号 ZD4054。",
+          "ZENITH-CKD 把它做成和达格列净的固定剂量组合来试。"
+        ],
+        "innovation": "论文称，这是第一项前瞻性试验，把内皮素受体拮抗剂和 SGLT2 抑制剂的固定剂量组合用在慢性肾病上。",
+        "summary": "447 人随机后治疗 12 周。和单用达格列净比，1.5 mg 联用组的尿白蛋白肌酐比再低 33.7%，179 人，90% 置信区间 -42.5% 到 -23.5%。这是 12 周的白蛋白尿，不是肾衰竭终点。高蛋白尿慢性肾病的 3 期还在做。",
+        "indication": "慢性肾病",
+        "indications": [
+          {
+            "en": "chronic kidney disease with high proteinuria",
+            "zh": "高蛋白尿的慢性肾病"
+          }
+        ]
+      }
+    },
+    "azd8205": {
+      "name": "AZD8205",
+      "aliases": [],
+      "skip": "与 puxitatug samrotecan 是同一个药。Nature Communications 写 AZD8205 就是 puxitatug samrotecan。"
+    }
+  }
+}

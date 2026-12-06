@@ -1,0 +1,732 @@
+{
+  "pfizer": {
+    "prifetrastat": {
+      "name": "Prifetrastat",
+      "aliases": [
+        "PF-07248144"
+      ],
+      "kind": "引进",
+      "from": "Cancer Therapeutics CRC 的 KAT6 抑制剂项目，商业化由 Oncology One（当时叫 CTxONE）操作。2018 年 10 月 25 日辉瑞宣布拿下两个临床前肿瘤项目，首付 14.2 百万美元，开发和销售里程碑最高 460 百万美元，另有销售提成。新闻稿没有把 KAT6 这一支的首付单独拆出。辉瑞后来推进的临床候选药是 PF-07248144",
+      "history": [
+        {
+          "date": "2018-10",
+          "text": "辉瑞与 Cancer Therapeutics CRC 签订合作和许可，获得两个临床前肿瘤项目，首付 14.2 百万美元",
+          "url": "https://biotechdispatch.com.au/news/melbourne-based-ctx-signs-new-collaboration-with-pfizer"
+        },
+        {
+          "date": "2020-12",
+          "text": "Oncology One 称 PF-07248144 进入 1 期，用于晚期或转移性乳腺癌、前列腺癌或肺癌",
+          "url": "https://oncologyone.com.au/media-release-milestone-for-australian-scientists-working-collaboratively-to-fight-cancer/"
+        },
+        {
+          "date": "2023-08",
+          "text": "Cell Chemical Biology 发表苯并异噁唑系列 KAT6 抑制剂 CTx-648，也叫 PF-9363。临床候选药 PF-07248144 是同一项目后来的分子",
+          "url": "https://doi.org/10.1016/j.chembiol.2023.07.005"
+        },
+        {
+          "date": "2024-06",
+          "text": "Nature Medicine 发表 1 期：PF-07248144 加 fulvestrant 的 43 人，客观缓解率 30.2%，中位无进展生存 10.7 个月",
+          "url": "https://doi.org/10.1038/s41591-024-03060-0"
+        },
+        {
+          "date": "2025-09",
+          "text": "Oncology One 称 PF-07248144 已启动激素受体阳性、HER2 阴性乳腺癌的 3 期",
+          "url": "https://oncologyone.com.au/wp-content/uploads/2025/09/250915_Oncology-One_Pfizer-Backs-Breast-Cancer-Therapy-to-Phase-3-Clinical-Trial-_FINAL.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Anne Voss"
+        },
+        {
+          "name": "Tim Thomas"
+        }
+      ],
+      "basis": "WEHI 的 Anne Voss 和 Tim Thomas 提出 KAT6A 可作药靶。先行工具药是酰基磺酰肼类 WM-1119 等，药代性质差。CTx 另做了苯并异噁唑系列，临床候选药是这一系列里的 PF-07248144",
+      "sources": [
+        "https://www.nature.com/articles/s41591-024-03060-0"
+      ],
+      "brief": {
+        "intro": "口服 KAT6 抑制剂，治激素受体阳性乳腺癌。",
+        "problem": "内分泌治疗会耐药",
+        "problemNote": "CDK4/6 之后选择少",
+        "what": "它抑制组蛋白乙酰转移酶 KAT6A 和 KAT6B 的催化活性。论文称，这两种酶给组蛋白 H3 第 23 位赖氨酸加上乙酰基，乳腺癌里 KAT6A 常扩增。抑制以后，雌激素信号、细胞周期和 Myc 相关转录下降，癌细胞生长变慢。",
+        "design": [
+          "Oncology One 称，KAT6A 作为药靶来自 WEHI 的 Anne Voss 和 Tim Thomas。",
+          "论文称，高通量筛选留下能结合 KAT6A 的苯并异噁唑苗头 CTx-533，它和乙酰辅酶 A 竞争。",
+          "改苯磺酰胺和苯并异噁唑 6 位，得到 CTx-648，也叫 PF-9363。晶体结构显示它占着乙酰辅酶 A 口袋，并和 Ile649 形成氢键。",
+          "2018 年这个项目随另一个临床前项目一起授权给辉瑞。辉瑞推进的临床候选药是 PF-07248144。"
+        ],
+        "innovation": "论文称，以前的磺酰肼类 KAT6 抑制剂溶解和代谢差，苯并异噁唑系列是另一类化学结构。Nature Medicine 称 PF-07248144 是进入临床的 KAT6A/KAT6B 催化抑制剂。",
+        "summary": "1 期 NCT04606446 里，PF-07248144 加 fulvestrant 的 43 人客观缓解率 30.2%，95% 置信区间 17.2 到 46.1，中位无进展生存 10.7 个月，95% 置信区间 5.3 到无法估计。整项研究 107 人。这不是和 fulvestrant 单药随机对照。常见治疗相关不良事件包括味觉障碍 83.2%、中性粒细胞减少 59.8%，其中 3 到 4 级 35.5%。下一步看 3 期 KATSIS-1，NCT07062965。",
+        "indication": "激素受体阳性、HER2 阴性转移性乳腺癌",
+        "indications": [
+          {
+            "en": "HR-positive HER2-negative metastatic breast cancer",
+            "zh": "激素受体阳性、HER2 阴性转移性乳腺癌"
+          }
+        ]
+      }
+    },
+    "tilrekimig": {
+      "name": "Tilrekimig",
+      "aliases": [
+        "PF-07275315"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司在 EADV 公布特应性皮炎 2 期：200 mg 每 4 周组 16 周 EASI-75 为 61.0%，安慰剂 9.1%",
+          "url": "https://natlawreview.com/press-releases/pfizers-tilrekimig-shows-significant-skin-clearance-phase-2-atopic"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司在投资者介绍里称，tilrekimig 由辉瑞内部发现，半衰期大约 37 天",
+          "url": "https://stockanalysis.com/stocks/pfe/transcripts/806501-investor-update/"
+        }
+      ],
+      "basis": "已上市的 dupilumab 阻断 IL-4 受体 α，tralokinumab 和 lebrikizumab 阻断 IL-13，tezepelumab 阻断 TSLP。这款药把这三条配体收进一个分子",
+      "brief": {
+        "intro": "抗IL-4/IL-13/TSLP，治特应性皮炎。",
+        "problem": "痒和皮疹反复",
+        "problemNote": "现有生物药覆盖不全",
+        "what": "它同时结合 IL-4、IL-13 和 TSLP。公司称，IL-4 和 IL-13 是 2 型炎症的下游效应分子，TSLP 是上游警报素。直接挡住这三种配体，是想压住特应性皮炎、哮喘里重叠又不完全相同的炎症。",
+        "design": [
+          "公司称它由辉瑞内部发现，能同时结合三种配体，结合其中一个不影响另外两个的亲和力。",
+          "Fc 做了延长半衰期的改造。公司称半衰期大约 37 天，准备每月皮下一次。",
+          "公司在投资者介绍里称，白细胞实验中它对 IL-4 信号的功能效力大约是 dupilumab 的 13 倍，对 IL-13 大约高 7 倍，对 TSLP 与 tezepelumab 相当。"
+        ],
+        "innovation": "公司称，它是第一个同时挡住 IL-4、IL-13 和 TSLP 的三特异性抗体，并且直接结合细胞因子，而不是结合 IL-4 受体。",
+        "summary": "公司公布特应性皮炎 2 期。第 2 阶段里，200 mg 每 4 周组 16 周 EASI-75 为 61.0%，400 mg 组 58.5%，50 mg 组 47.8%，安慰剂 9.1%，绝对差值分别是 51.9、49.4 和 38.7 个百分点。第 1 阶段 450 mg 每 2 周组是 62.5%，安慰剂 19.9%。新闻稿没有写每组人数。下一步看已经给药的 3 期，其中一项用 dupilumab 作对照。",
+        "indication": "中重度特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic dermatitis",
+            "zh": "特应性皮炎"
+          },
+          {
+            "en": "Asthma",
+            "zh": "哮喘"
+          },
+          {
+            "en": "Chronic obstructive pulmonary disease",
+            "zh": "慢性阻塞性肺疾病"
+          }
+        ]
+      }
+    },
+    "ponsegromab": {
+      "name": "Ponsegromab",
+      "aliases": [
+        "PF-06946860"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-09",
+          "text": "New England Journal of Medicine 发表 2 期：187 名癌症恶病质患者，12 周，400 mg 组比安慰剂多重 2.81 kg",
+          "url": "https://doi.org/10.1056/NEJMoa2409515"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "John D. Groarke"
+        }
+      ],
+      "basis": "GDF-15 结合后脑受体 GFRAL，动物实验里升高 GDF-15 会造成恶病质。日本获批的 anamorelin 走的是胃促生长素受体，论文称它没有得到美国批准",
+      "sources": [
+        "https://scholars.duke.edu/individual/pub1646475"
+      ],
+      "brief": {
+        "intro": "GDF-15 抗体，治癌症恶病质。",
+        "problem": "癌症患者持续消瘦",
+        "problemNote": "美国欧洲没有获批药",
+        "what": "它是人源化单抗，结合循环中的 GDF-15，挡住它和后脑受体 GFRAL 的结合。论文称，这条通路管厌食和体重。挡住以后，食欲和体重有机会回来。",
+        "design": [
+          "论文把 GDF-15 与 GFRAL 的结合当作癌症恶病质的驱动。",
+          "做成选择性结合循环 GDF-15 的人源化单抗，代号 PF-06946860。"
+        ],
+        "innovation": "论文称，这是直接抑制 GDF-15 的人源化抗体。已有的胃促生长素受体激动剂 anamorelin 只在日本获批，美国没有批。",
+        "summary": "2 期 NCT05546476 纳入 187 名非小细胞肺癌、胰腺癌或结直肠癌恶病质患者，血清 GDF-15 至少 1500 pg/mL。皮下每 4 周一次，看 12 周。相对安慰剂，模型化中位体重增加 1.22 kg（100 mg，46 人）、1.92 kg（200 mg，46 人）和 2.81 kg（400 mg，50 人），安慰剂 45 人。400 mg 组的 95% 可信区间是 1.55 到 4.08。还不是 3 期。下一步看胰腺癌恶病质的 RIVER-mPDAC，NCT06989437。",
+        "indication": "癌症恶病质",
+        "indications": [
+          {
+            "en": "Cancer cachexia",
+            "zh": "癌症恶病质"
+          }
+        ]
+      }
+    },
+    "rsvpref": {
+      "name": "RSVpreF",
+      "aliases": [
+        "RESPIRATORY SYNCYTIAL VIRUS PREFUSION F SUBUNIT VACCINE",
+        "Abrysvo"
+      ],
+      "approved": {
+        "date": "2023-05-31",
+        "where": "美国",
+        "url": "https://www.fda.gov/media/168890/download"
+      }
+    },
+    "berobenatide": {
+      "name": "Berobenatide",
+      "aliases": [
+        "MET097",
+        "MET-097i",
+        "PF-08653944"
+      ],
+      "kind": "收购得来",
+      "from": "Metsera 的可每周或每月注射的 GLP-1 受体激动剂项目 MET-097i。2025 年 11 月 13 日辉瑞完成收购，每股现金 65.60 美元，企业价值大约 70 亿美元，另有或有价值权，每股最高再付 20.65 美元。这笔钱买的是 Metsera 整家公司，不是这一支药单独的首付。公司称同一管线还有每月一次的胰淀素类似物 MET-233i",
+      "history": [
+        {
+          "date": "2025-09",
+          "text": "Metsera 公布 2b 期 VESPER-1：不滴定、每周给药 28 周，1.2 mg 组安慰剂校正体重下降 14.1%",
+          "url": "https://www.globenewswire.com/news-release/2025/9/29/3158095/0/en/metsera-reports-positive-phase-2b-results-for-first-and-best-in-class-ultra-long-acting-glp-1-ra-candidate-met-097i-enabling-rapid-transition-into-phase-3.html"
+        },
+        {
+          "date": "2025-11",
+          "text": "辉瑞完成收购 Metsera，MET-097i 进入辉瑞管线，后来通用名是 berobenatide，代号 PF-08653944",
+          "url": "https://www.biospace.com/press-releases/pfizer-completes-acquisition-of-metsera"
+        }
+      ],
+      "basis": "已上市的 GLP-1 受体激动剂。Metsera 称用 HALO 脂化平台把肽做成全偏向、超长效分子，想支持每月注射",
+      "sources": [],
+      "brief": {
+        "intro": "长效 GLP-1 受体激动剂，治肥胖。",
+        "problem": "肥胖难长期减重",
+        "problemNote": "现有药多要每周打",
+        "what": "它激动 GLP-1 受体。公司称它是全偏向、超长效的肽类似物。激动这个受体以后食欲下降，体重减轻。长半衰期是为了把给药从每周拉到每月。",
+        "design": [
+          "Metsera 用 HALO 脂化平台设计 MET-097i，做成全偏向、超长效的 GLP-1 受体激动剂。"
+        ],
+        "innovation": "公司称它可以用不滴定的每周剂量，并有机会改成每月一次。这和多数需要滴定、每周注射的 GLP-1 药不同。",
+        "summary": "VESPER-1 纳入 239 名没有 2 型糖尿病的超重或肥胖成人，不滴定，每周皮下注射 28 周。1.2 mg 组 54 人，安慰剂校正的最小二乘均数体重下降 14.1%，95% 置信区间 11.6 到 16.7。0.4、0.6、0.9 mg 组分别是 8.1%、10.0% 和 13.0%。只看了 28 周。下一步看辉瑞管线里的 3 期。",
+        "indication": "超重或肥胖",
+        "indications": [
+          {
+            "en": "Obesity",
+            "zh": "肥胖"
+          },
+          {
+            "en": "Overweight",
+            "zh": "超重"
+          }
+        ]
+      }
+    },
+    "pf06823859": {
+      "name": "Dazukibart",
+      "aliases": [
+        "PF-06823859"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-01",
+          "text": "The Lancet 发表皮肌炎 2 期：75 人，600 mg 组 12 周 CDASI-A 平均下降 18.8，安慰剂校正差值 14.8",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39798982/"
+        }
+      ],
+      "basis": "皮肌炎有 I 型干扰素失调。这款药只中和干扰素 β，而不是泛泛压制整个 I 型干扰素",
+      "sources": [],
+      "brief": {
+        "intro": "干扰素 β 抗体，治皮肌炎。",
+        "problem": "皮疹和肌无力并存",
+        "problemNote": "现有药多是免疫抑制剂",
+        "what": "它是人源化 IgG1 单抗，中和干扰素 β。论文称皮肌炎有 I 型干扰素失调。挡住干扰素 β 以后，皮肤和肌肉的炎症活动有机会下降。",
+        "design": [],
+        "innovation": "论文称它是选择性中和干扰素 β 的抗体，用来检验这一条细胞因子是不是皮肌炎的治疗靶点。",
+        "summary": "2 期 NCT03181893 治疗 75 名成人，150 mg 组 15 人，600 mg 组 37 人，安慰剂 23 人，静脉给药，每 4 周一次。第 1 阶段 600 mg 组 12 周 CDASI-A 平均变化是下降 18.8，安慰剂校正差值下降 14.8。第 3 阶段有 1 人在随访中死于噬血细胞性淋巴组织细胞增生症和巨噬细胞活化综合征。各组只有十几到三十几人，只看了 12 周。下一步看 3 期 NCT05895786。",
+        "indication": "皮肌炎",
+        "indications": [
+          {
+            "en": "Dermatomyositis",
+            "zh": "皮肌炎"
+          },
+          {
+            "en": "Polymyositis",
+            "zh": "多发性肌炎"
+          }
+        ]
+      }
+    },
+    "cdifficilevaccine": {
+      "name": "C. difficile vaccine",
+      "aliases": [
+        "PF-07831694"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-03",
+          "text": "公司称第一代三剂艰难梭菌类毒素疫苗的 3 期 CLOVER 没有达到主要终点，预设的效力置信区间下限要高于 20%",
+          "url": "https://stockanalysis.com/stocks/pfe/transcripts/298605-status-update/"
+        },
+        {
+          "date": "2026-11",
+          "text": "辉瑞管线把更新配方 PF-07831694 列为艰难梭菌蛋白亚单位疫苗，3 期",
+          "url": "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf"
+        }
+      ],
+      "basis": "第一代疫苗是基因改造后再化学脱毒的艰难梭菌毒素 A 和毒素 B。CLOVER 没达到主要终点后，公司改做两剂的更新配方",
+      "sources": [
+        "https://www.clinicaltrials.gov/study/NCT07282665"
+      ],
+      "brief": {
+        "intro": "艰难梭菌类毒素疫苗，预防感染。",
+        "problem": "高龄者腹泻易复发",
+        "problemNote": "第一代疫苗没达标",
+        "what": "它针对艰难梭菌毒素 A 和毒素 B。公司称抗原经过基因改造并化学脱毒，打进去以后让人产生能中和这两种毒素的抗体，从而减轻毒素引起的腹泻和结肠炎。",
+        "design": [
+          "公司称第一代候选疫苗含改造过的毒素 A 和毒素 B，做成三剂。",
+          "CLOVER 没有达到主要终点后，公司改配方，目标是两剂就能产生持久的中和抗体。",
+          "管线里的更新配方代号是 PF-07831694。"
+        ],
+        "innovation": "公司称，更新配方是为了把三剂改成两剂，让更多人打完疗程。主要终点也打算改成更能反映就医负担的感染，而不是 CLOVER 里轻重不分的病例定义。",
+        "summary": "公司称，第一代疫苗的 3 期 CLOVER 给了三剂，主要终点没有达到，因为效力置信区间的下限低于预设的 20%。公司在事后分析里称，接种组需要就医的感染少于安慰剂组，但这不是预设的主要终点。更新配方的 3 期 BEETHOVEN，NCT07282665，还没有疗效结果。",
+        "indication": "艰难梭菌感染",
+        "indications": [
+          {
+            "en": "Clostridioides difficile infection",
+            "zh": "艰难梭菌感染"
+          }
+        ]
+      }
+    },
+    "pf08634404": {
+      "name": "Tivunatamig",
+      "aliases": [
+        "PF-08634404",
+        "SSGJ-707"
+      ],
+      "kind": "引进",
+      "from": "三生制药及其子公司沈阳三生、三生国健的 PD-1/VEGF 双特异性抗体 SSGJ-707，用三生的 CLF2 平台做出。2025 年 5 月 19 日辉瑞宣布获得除中国大陆以外的全球独家许可，首付 12.5 亿美元，里程碑最高 48 亿美元，另有分级两位数销售提成。2025 年 7 月 24 日交易完成。中国大陆权利仍在三生，辉瑞另付 100 百万美元取得中国权益的选择权，并做了 100 百万美元股权投资",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "辉瑞与三生制药签订 SSGJ-707 除中国大陆外的全球独家许可，首付 12.5 亿美元",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0520/2025052000021.pdf"
+        },
+        {
+          "date": "2026-10",
+          "text": "三生制药称，联合化疗的 2 期里，非鳞癌 10 mg/kg 组确认客观缓解率 77.5%，中位无进展生存 13.8 个月",
+          "url": "https://www.3sbio.com/news/details.aspx?id=349"
+        }
+      ],
+      "basis": "已上市的 PD-1 抗体和 VEGF 抗体。ivonescimab 是同一类 PD-1/VEGF 双抗。三生用自己的 CLF2 平台做了四价分子 SSGJ-707",
+      "sources": [
+        "https://jitc.bmj.com/content/14/Suppl_2/A755",
+        "https://www.sec.gov/Archives/edgar/data/78003/000007800325000150/R10.htm"
+      ],
+      "brief": {
+        "intro": "PD-1/VEGF 双抗，治非小细胞肺癌。",
+        "problem": "肺癌一线仍难控",
+        "problemNote": "两种药要分开用",
+        "what": "它同时结合 PD-1 和 VEGF。PD-1 会压制 T 细胞，VEGF 促进血管新生并抑制免疫。抗体挡住这两处以后，T 细胞功能恢复，肿瘤血管也更正常。论文称，VEGF 存在时抗体会多聚，从而把细胞表面的 PD-1 拖进溶酶体降解。",
+        "design": [
+          "三生用 CLF2 平台做出 SSGJ-707。",
+          "论文称它是 IgG4 骨架上的四价双抗，PD-1 和 VEGF 的结合域都和同类分子不同。",
+          "辉瑞 2025 年引进除中国大陆以外的权利，代号定为 PF-08634404，通用名 tivunatamig。"
+        ],
+        "innovation": "论文称，它不是简单把 PD-1 抗体和 VEGF 抗体绑在一起。VEGF 驱动的多聚会加强 PD-1 结合、内化和降解。会议摘要称它对可溶 VEGF-A 的亲和力高于 ivonescimab 和 bevacizumab。",
+        "summary": "三生制药称，联合化疗的 2 期纳入 261 人，其中非鳞癌 122 人、鳞癌 139 人。非鳞癌 10 mg/kg 每 3 周组确认客观缓解率 77.5%，替雷利珠单抗组 44.7%，中位无进展生存 13.8 个月对 9.7 个月。鳞癌联合卡铂和紫杉醇组确认客观缓解率 80.7%，对照 67.7%，中位无进展生存 13.6 个月对 8.3 个月。这篇新闻没有给出每组可评估人数和风险比。下一步看辉瑞的全球 3 期 Symbiotic 系列。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Metastatic colorectal cancer",
+            "zh": "转移性结直肠癌"
+          }
+        ]
+      }
+    },
+    "rsvprefvaccine": {
+      "name": "RSVpreF Vaccine",
+      "skip": "与 rsvpref 是同一疫苗 RSVpreF，商品名 Abrysvo。FDA 已于 2023 年 5 月 31 日批准"
+    },
+    "atirmociclib": {
+      "name": "Atirmociclib",
+      "aliases": [
+        "PF-07220060"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "Journal of Medicinal Chemistry 发表从氨基嘧啶系列到 PF-07220060 的药物化学",
+          "url": "https://doi.org/10.1021/acs.jmedchem.5c02137"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Lars Anders"
+        }
+      ],
+      "basis": "已上市的 palbociclib、ribociclib、abemaciclib 同时抑制 CDK4 和 CDK6。论文称中性粒细胞下降主要来自 CDK6",
+      "sources": [],
+      "brief": {
+        "intro": "选择性 CDK4 抑制剂，治乳腺癌。",
+        "problem": "中性粒细胞下降",
+        "problemNote": "双靶点药剂量上不去",
+        "what": "它抑制 CDK4，对 CDK6 弱得多。论文称，激素受体阳性乳腺癌细胞依赖 CDK4，而骨髓造血主要靠 CDK6。少碰 CDK6，是为了在压住肿瘤细胞分裂时少降低中性粒细胞。",
+        "design": [
+          "论文称，内部结构筛选得到氨基嘧啶骨架的 CDK4 抑制剂。",
+          "药物化学用亲脂性效率和分子动力学模拟继续优化，得到 PF-07220060。",
+          "晶体结构显示，异丙醇基团更适合 CDK4 较灵活的甘氨酸环，CDK6 的甘氨酸环更僵，从而拉开选择性。"
+        ],
+        "innovation": "论文称，已上市的 CDK4/6 双抑制剂共同的剂量限制毒性是中性粒细胞减少。这款药把选择性拨向 CDK4，想把剂量加上去。",
+        "summary": "",
+        "indication": "激素受体阳性、HER2 阴性乳腺癌",
+        "indications": [
+          {
+            "en": "HR-positive HER2-negative breast cancer",
+            "zh": "激素受体阳性、HER2 阴性乳腺癌"
+          }
+        ]
+      }
+    },
+    "mevrometostat": {
+      "name": "Mevrometostat",
+      "aliases": [
+        "PF-06821497"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-02",
+          "text": "公司在 ASCO 泌尿生殖肿瘤研讨会报告随机剂量扩展：81 名阿比特龙后的转移性去势抵抗前列腺癌患者，联合组中位影像学无进展生存 14.3 个月，恩扎卢胺单药 6.2 个月",
+          "url": "https://www.onclive.com/view/mevrometostat-plus-enzalutamide-improves-rpfs-vs-enzalutamide-in-metastatic-crpc"
+        }
+      ],
+      "basis": "已上市的雄激素受体抑制剂 enzalutamide。EZH2 在去势抵抗前列腺癌里被拿来和它联用",
+      "sources": [],
+      "brief": {
+        "intro": "EZH2 抑制剂，治前列腺癌。",
+        "problem": "去势后仍会进展",
+        "problemNote": "单用内分泌药不够",
+        "what": "它抑制 EZH2。EZH2 给组蛋白加甲基，压住一批基因。在已经用过阿比特龙的转移性去势抵抗前列腺癌里，公司把它和雄激素受体抑制剂 enzalutamide 一起用，想压住残存的雄激素信号。",
+        "design": [],
+        "innovation": "会议摘要称它是强效、选择性的 EZH2 抑制剂。新在和 enzalutamide 联用，对象是阿比特龙之后的转移性去势抵抗前列腺癌。",
+        "summary": "NCT03460977 的随机剂量扩展纳入用过阿比特龙的患者。联合组 41 人，mevrometostat 1250 mg 每天 2 次空腹加 enzalutamide；对照 40 人只给 enzalutamide。中位随访 9.6 个月。中位影像学无进展生存 14.3 个月对 6.2 个月，风险比 0.51，90% 置信区间 0.28 到 0.95。可测量病灶的客观缓解率 26.7%（15 人）对 14.3%（14 人）。随访还短。报道称 875 mg 随餐的暴露和 1250 mg 空腹相近，3 期准备用随餐剂量。下一步看 MEVPRO-2，NCT06629779。",
+        "indication": "转移性去势抵抗前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic castration-resistant prostate cancer",
+            "zh": "转移性去势抵抗前列腺癌"
+          }
+        ]
+      }
+    },
+    "sasanlimab": {
+      "name": "Sasanlimab",
+      "aliases": [
+        "PF-06801591"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "Nature Medicine 发表 3 期 CREST：皮下 sasanlimab 加卡介苗诱导和维持，相对单用卡介苗的无事件生存风险比 0.68",
+          "url": "https://www.nature.com/articles/s41591-025-03738-z"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Neal D. Shore"
+        }
+      ],
+      "basis": "卡介苗灌注是高危非肌层浸润性膀胱癌的标准治疗。sasanlimab 是皮下注射的 PD-1 抗体，加在卡介苗上面",
+      "sources": [],
+      "brief": {
+        "intro": "皮下 PD-1 抗体，配合卡介苗治膀胱癌。",
+        "problem": "膀胱癌容易复发",
+        "problemNote": "卡介苗方案多年未变",
+        "what": "它是人源化 IgG4 抗体，结合 PD-1，挡住 PD-1 和 PD-L1、PD-L2 的结合。PD-1 会抑制 T 细胞。挡住以后，卡介苗引起的局部免疫更不容易被肿瘤关掉。它做成皮下注射。",
+        "design": [],
+        "innovation": "论文称，这是第一个在卡介苗初治的高危非肌层浸润性膀胱癌里，显示出能延长无事件生存的 PD-1 抗体。给药途径是皮下，不是静脉。",
+        "summary": "3 期 CREST，NCT04165317，卡介苗初治的高危非肌层浸润性膀胱癌。A 组 352 人接受 sasanlimab 加卡介苗诱导和维持，C 组 351 人只做卡介苗诱导和维持。研究者评估的无事件生存风险比 0.68，95% 置信区间 0.49 到 0.94，单侧 P 值 0.0095。36 个月时无事件生存 82.1% 对 74.8%。中位随访 36.3 个月，中位无事件生存都还没到。只加诱导、不做维持的 B 组没有优于对照。总生存还不是这条主要结论。药还没有获批。",
+        "indication": "高危非肌层浸润性膀胱癌",
+        "indications": [
+          {
+            "en": "High-risk non-muscle-invasive bladder cancer",
+            "zh": "高危非肌层浸润性膀胱癌"
+          }
+        ]
+      }
+    },
+    "osivelotor": {
+      "name": "Osivelotor",
+      "aliases": [
+        "PF-07940367",
+        "GBT021601",
+        "GBT601"
+      ],
+      "kind": "收购得来",
+      "from": "Global Blood Therapeutics 的下一代镰状血红蛋白聚合抑制剂 GBT021601。2022 年 10 月 5 日辉瑞完成收购，每股现金 68.50 美元，企业价值大约 54 亿美元，含债务并扣除获得的现金。同一笔交易还包括当时已上市的 voxelotor 和另一支在研药 inclacumab，不是这一支药单独的首付",
+      "history": [
+        {
+          "date": "2022-10",
+          "text": "辉瑞宣布以大约 54 亿美元收购 Global Blood Therapeutics。报道称管线包括下一代聚合抑制剂 GBT021601，以及 inclacumab",
+          "url": "https://www.pharmaceutical-technology.com/news/pfizer-global-blood-therapeutics/"
+        },
+        {
+          "date": "2025-07",
+          "text": "ACS Medicinal Chemistry Letters 发表 GBT021601 的发现。论文称大鼠暴露大约是 voxelotor 的 4.8 倍，半衰期大约 3.5 倍",
+          "url": "https://doi.org/10.1021/acsmedchemlett.5c00076"
+        },
+        {
+          "date": "2026-08",
+          "text": "辉瑞致镰状细胞病社群的信称，voxelotor 已于 2024 年 9 月全球撤市，osivelotor 仍在 2/3 期，任何市场都未获批",
+          "url": "https://static.webfiles.pfizer.com/pfizer.com_voxelotor_aug2026"
+        }
+      ],
+      "basis": "第一代镰状血红蛋白聚合抑制剂 voxelotor。它也结合血红蛋白 α 链 N 端缬氨酸，但药代被重新做过。voxelotor 已撤市",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12746509/"
+      ],
+      "brief": {
+        "intro": "口服 HbS 聚合抑制剂，治镰状细胞病。",
+        "problem": "红细胞容易镰变",
+        "problemNote": "上一代同类药已撤市",
+        "what": "它可逆地共价结合血红蛋白 α 链 N 端缬氨酸，提高血红蛋白对氧的亲和力。氧合的镰状血红蛋白不容易聚成纤维，红细胞就不容易镰变、破裂。",
+        "design": [
+          "Global Blood Therapeutics 以 voxelotor 为起点，用大鼠药代的盒式给药筛选下一代分子。",
+          "得到 GBT021601。论文称，大鼠暴露大约是 voxelotor 的 4.8 倍，半衰期大约 3.5 倍。",
+          "辉瑞收购后代号定为 PF-07940367，通用名 osivelotor。"
+        ],
+        "innovation": "论文称，更长的半衰期和更高的暴露让它在更低剂量下达到和 voxelotor 相近的血红蛋白占有率，从而减轻服药负担。",
+        "summary": "1 期里健康人 129 名，末端半衰期 19.9 到 30.7 天；镰状细胞病患者 6 名，半衰期大约 10 天，论文称耐受性可以，并看到血红蛋白和溶血指标的变化。这 6 个人不能说明能减少痛性发作。上一代药 voxelotor 已于 2024 年 9 月全球撤市。辉瑞 2026 年 8 月的信称，osivelotor 仍在 2/3 期 NCT05431088，任何市场都未获批。",
+        "indication": "镰状细胞病",
+        "indications": [
+          {
+            "en": "Sickle cell disease",
+            "zh": "镰状细胞病"
+          }
+        ]
+      }
+    },
+    "sigvotatugvedotin": {
+      "name": "Sigvotatug vedotin",
+      "aliases": [
+        "PF-08046047",
+        "SGN-B6A"
+      ],
+      "kind": "收购得来",
+      "from": "Seagen 的整合素 β6 抗体偶联药物项目 SGN-B6A。2023 年 12 月 14 日辉瑞完成收购 Seagen，每股现金 229 美元，企业价值大约 430 亿美元。这笔钱买的是整家公司及其已上市药和 ADC 平台，不是这一支药单独的首付",
+      "history": [
+        {
+          "date": "2023-12",
+          "text": "辉瑞完成收购 Seagen，企业价值大约 430 亿美元，SGN-B6A 随后改称 sigvotatug vedotin",
+          "url": "https://www.biopharmadive.com/news/pfizer-seagen-acquisition-close/702384/"
+        },
+        {
+          "date": "2026-04",
+          "text": "Journal of Clinical Oncology 发表 1 期剂量扩展：晚期非小细胞肺癌 117 人，确认客观缓解率 19%",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13258107/"
+        }
+      ],
+      "basis": "Seagen 的 vedotin 平台：蛋白酶可切的连接子加上 MMAE。靶点换成在非小细胞肺癌里高表达的整合素 β6",
+      "sources": [],
+      "brief": {
+        "intro": "整合素 β6 的 ADC，治非小细胞肺癌。",
+        "problem": "肺癌后线选择少",
+        "problemNote": "化疗对后线帮助有限",
+        "what": "它是导向整合素 β6 的抗体偶联药物。抗体把细胞毒 MMAE 送进高表达整合素 β6 的肿瘤细胞。连接子被切开后，MMAE 破坏微管，细胞停在有丝分裂并死亡，附近细胞也会被波及。",
+        "design": [
+          "Seagen 用 vedotin 平台，把抗整合素 β6 抗体通过可被蛋白酶切开的连接子连上 MMAE，代号 SGN-B6A。",
+          "辉瑞收购 Seagen 后继续开发，通用名 sigvotatug vedotin。"
+        ],
+        "innovation": "论文称整合素 β6 在非小细胞肺癌等实体瘤高表达。用它把 MMAE 送进肿瘤，和直接打 PD-1 或化疗不是同一条路。",
+        "summary": "1 期 SGNB6A-001 的剂量扩展治疗了 117 名既往接受过化疗和免疫治疗的晚期非小细胞肺癌患者。确认客观缓解率 19%，95% 置信区间 12 到 27，中位缓解持续时间 11.3 个月，中位无进展生存 3.6 个月，中位总生存 10.8 个月。非鳞、没用过紫杉类的 42 人客观缓解率 29%，中位无进展生存 6.4 个月。没有随机对照，病人预处理很重。下一步看 3 期 NCT06758401。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "disitamabvedotin": {
+      "name": "Disitamab vedotin",
+      "aliases": [
+        "RC48",
+        "维迪西妥单抗",
+        "爱地希"
+      ],
+      "approved": {
+        "date": "2021-06-09",
+        "where": "中国",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0609/2021060900958.pdf"
+      }
+    },
+    "pf08046054": {
+      "name": "Fetrastobart vedotin",
+      "aliases": [
+        "PF-08046054",
+        "SGN-PDL1V",
+        "Fetra-V"
+      ],
+      "kind": "收购得来",
+      "from": "Seagen 的 PD-L1 抗体偶联药物项目 SGN-PDL1V。2023 年 12 月 14 日辉瑞完成收购 Seagen，每股现金 229 美元，企业价值大约 430 亿美元。这笔钱买的是整家公司，不是这一支药单独的首付",
+      "history": [
+        {
+          "date": "2023-12",
+          "text": "辉瑞完成收购 Seagen，SGN-PDL1V 进入辉瑞管线，后来通用名 fetrastobart vedotin",
+          "url": "https://www.biopharmadive.com/news/pfizer-seagen-acquisition-close/702384/"
+        },
+        {
+          "date": "2025-10",
+          "text": "3 期 PADL1NK-005 开始入组，比较 PF-08046054 和多西他赛，计划大约 680 人",
+          "url": "https://clinicaltrials.gov/study/NCT07144280"
+        }
+      ],
+      "basis": "Seagen 的 vedotin 平台和 MMAE。抗体改成效应功能关闭、便于内化的抗 PD-L1 抗体，用来送药，而不是做检查点阻断",
+      "sources": [],
+      "brief": {
+        "intro": "PD-L1 的 ADC，治非小细胞肺癌。",
+        "problem": "后线肺癌缺少药",
+        "problemNote": "多西他赛效果有限",
+        "what": "它把 MMAE 连到抗 PD-L1 抗体上。抗体结合肿瘤细胞表面的 PD-L1 后进入细胞，蛋白酶切开连接子，放出的 MMAE 破坏微管，细胞死亡。辉瑞称，药代数据显示它不太像传统的检查点抑制剂。",
+        "design": [
+          "Seagen 做了一支效应功能关闭的抗 PD-L1 抗体，用 mc-vc 连接子接上 MMAE，代号 SGN-PDL1V。",
+          "抗体按更容易内化、把载荷送进细胞来改造。",
+          "辉瑞收购后通用名定为 fetrastobart vedotin，代号 PF-08046054。"
+        ],
+        "innovation": "辉瑞称，虽然它结合 PD-L1，主要作用是把 MMAE 送进 PD-L1 阳性的肿瘤细胞，并带来旁观者杀伤，而不是靠挡住 PD-1 和 PD-L1。",
+        "summary": "3 期 PADL1NK-005，NCT07144280，计划大约 680 人，比较单药和多西他赛，还没有疗效结果。1 期摘要称，PD-L1 阳性的非小细胞肺癌看到缓解，PD-L1 阴性的患者没有客观缓解。那是单臂，没有对照。",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "bat": {
+      "name": "BAT",
+      "skip": "不是药。NCT03580044 里 BAT 是最佳现有治疗对照，试验药是 aztreonam-avibactam"
+    },
+    "multivalentgroupbstreptococcusvaccine": {
+      "name": "GBS6",
+      "aliases": [
+        "PF-06760805",
+        "Multivalent Group B streptococcus vaccine"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-07",
+          "text": "New England Journal of Medicine 发表孕妇 2 期：六价荚膜多糖结合疫苗 GBS6 能诱导抗体并传给婴儿",
+          "url": "https://doi.org/10.1056/NEJMoa2116045"
+        },
+        {
+          "date": "2026-07",
+          "text": "Nature Medicine 发表同一项目后期阶段：216 名孕妇接种 GBS6 或安慰剂，安全性相近，婴儿出现针对疫苗血清型的抗体",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13472963/"
+        }
+      ],
+      "basis": "自然感染研究把新生儿抗荚膜多糖 IgG 和较低的 B 族链球菌侵袭病风险连在一起。疫苗把六种血清型多糖分别连到 CRM197 上",
+      "sources": [
+        "https://cdn.pfizer.com/pfizercom/product-pipeline/Q3%202026%20Pipeline%20Update_vfinal.pdf"
+      ],
+      "brief": {
+        "intro": "六价多糖结合疫苗，给孕妇以保护婴儿。",
+        "problem": "新生儿感染凶险",
+        "problemNote": "还没有获批的疫苗",
+        "what": "它含 B 族链球菌血清型 Ia、Ib、II、III、IV 和 V 的荚膜多糖，各自连到载体蛋白 CRM197 上。孕妇接种后产生抗多糖 IgG，抗体经过胎盘到婴儿，用来挡住出生后头几个月的侵袭性感染。",
+        "design": [
+          "把六种血清型的荚膜多糖分别偶联到 CRM197。",
+          "论文称，加磷酸铝没有提高免疫原性，后来选用每种血清型 20 μg、不加佐剂的配方。"
+        ],
+        "innovation": "论文称，荚膜多糖结合疫苗评估了几十年，还没有一支获批。这支把最常见的六种血清型收进一针，打在孕晚期。",
+        "summary": "Nature Medicine 报告的第 3 阶段有 216 名孕妇，GBS6 和安慰剂各 108 人，在孕 24 到 36 周打一针。孕妇不良事件 69% 对 65%，严重不良事件 19% 对 21%。出生婴儿 209 名，严重不良事件 43% 对 44%。各有 1 例新生儿败血症相关死亡，论文称与疫苗无关。母亲抗体在接种后上升并维持到分娩，婴儿也能测到针对疫苗血清型的抗体。这是安全性和免疫原性，还没有证明能减少婴儿发病。下一步看 3 期 BEATRIX，NCT07160244。",
+        "indication": "婴儿 B 族链球菌感染",
+        "indications": [
+          {
+            "en": "Invasive group B streptococcal disease in infants",
+            "zh": "婴儿侵袭性 B 族链球菌病"
+          }
+        ]
+      }
+    },
+    "20vpnc": {
+      "name": "20vPnC",
+      "aliases": [
+        "Prevnar 20",
+        "Pneumococcal 20-valent Conjugate Vaccine"
+      ],
+      "approved": {
+        "date": "2021-06-08",
+        "where": "美国",
+        "url": "https://www.fda.gov/media/150021/download"
+      }
+    },
+    "ibuzatrelvir": {
+      "name": "Ibuzatrelvir",
+      "aliases": [
+        "PF-07817883"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-04",
+          "text": "Journal of Medicinal Chemistry 发表第二代口服主蛋白酶抑制剂 PF-07817883，目标是单药使用、不必再加利托那韦",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345836/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Charlotte M. N. Allerton"
+        },
+        {
+          "name": "Dafydd R. Owen"
+        }
+      ],
+      "basis": "辉瑞已上市的 nirmatrelvir。它必须和利托那韦一起用，因为自身代谢快，而且利托那韦会带来药物相互作用",
+      "sources": [],
+      "brief": {
+        "intro": "口服 3CL 蛋白酶抑制剂，治新冠。",
+        "problem": "新冠仍要口服药",
+        "problemNote": "现有药要加利托那韦",
+        "what": "它抑制新冠病毒主蛋白酶，也叫 3CL 蛋白酶。这个酶切开病毒的多蛋白，病毒才能复制。抑制剂带一个腈基，和催化半胱氨酸 Cys145 形成可逆共价键，复制因此停下来。",
+        "design": [
+          "论文称，以 nirmatrelvir 的肽类骨架为起点，优先改 P2 位的脯氨酸，想降低脂溶性、避开 CYP3A4 氧化。",
+          "P2 换成三氟甲基脯氨酸，得到化合物 9，也就是 PF-07817883。",
+          "论文称，它在适应小鼠的新冠模型里，达到和 nirmatrelvir 相当的血浆浓度时有口服疗效，对主要药物代谢酶的抑制和诱导弱。"
+        ],
+        "innovation": "论文称，它想做到单药就有足够暴露，自己也不容易引起药物相互作用，从而去掉 Paxlovid 里的利托那韦。",
+        "summary": "",
+        "indication": "新冠病毒感染",
+        "indications": [
+          {
+            "en": "COVID-19",
+            "zh": "新冠病毒感染"
+          }
+        ]
+      }
+    },
+    "dazukibart": {
+      "name": "Dazukibart",
+      "skip": "与 pf06823859 是同一抗体。通用名 dazukibart，代号 PF-06823859"
+    },
+    "20valentpneumococcalconjugatevaccine": {
+      "name": "20-valent pneumococcal conjugate vaccine",
+      "skip": "与 20vpnc 是同一疫苗。美国商品名 Prevnar 20，FDA 已于 2021 年 6 月 8 日批准"
+    },
+    "ovarian": {
+      "name": "ovarian",
+      "aliases": [
+        "PF-07104091",
+        "SCLC"
+      ],
+      "skip": "不是药。NCT04553133 的扩展组名 ovarian 被拆成了条目，实际干预药是 PF-07104091"
+    }
+  }
+}

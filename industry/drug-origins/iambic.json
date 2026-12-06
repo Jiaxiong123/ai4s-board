@@ -1,0 +1,111 @@
+{
+  "iambic": {
+    "iam1363": {
+      "name": "IAM1363",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "ESMO 更新 1/1b 期：截至 2026 年 8 月 31 日，122 人用药，推荐剂量 960 mg 每天 1 次",
+          "url": "https://www.iambic.ai/post/iambic-presents-updated-iam1363-clinical-data-at-esmo-2026"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Tom Miller"
+        },
+        {
+          "name": "Fred Manby"
+        }
+      ],
+      "basis": "已获批的 HER2 酪氨酸激酶抑制剂 tucatinib、zongertinib 和 sevabertinib。公司用 PDB 7PCD 的佐格替尼临床前类似物共晶做对照，并借用伊马替尼、索拉非尼这类 II 型激酶抑制剂的结合方式。",
+      "sources": [
+        "https://www.iambic.ai/pipeline",
+        "https://www.sec.gov/Archives/edgar/data/1997038/000119312526396704/iam-20260921.htm",
+        "https://clinicaltrials.gov/study/NCT06253871"
+      ],
+      "brief": {
+        "intro": "口服 HER2 抑制剂，治 HER2 改变的肿瘤。",
+        "problem": "脑转移缺少口服选择",
+        "problemNote": "现有药分不开 EGFR",
+        "what": "它是共价的 HER2 酪氨酸激酶抑制剂，覆盖野生型和多种突变，并且能进脑。它结合 HER2 的非活性构象。公司称，这样可以拉开对 HER2 和野生型 EGFR 的选择性，减少 EGFR 带来的毒性，同时打到外显子 20 插入等突变。",
+        "design": [
+          "公司用机器学习配合微量高通量实验找共价、覆盖多种突变的抑制剂。大多数突变没有实验结构。",
+          "优化出新骨架 IAM1363。晶体结构显示它把 HER2 稳定在 DFG-out 构象，分辨率 3.4 Å。",
+          "招股书称，从建立平台到第一个候选药进入临床大约两年。公司新闻称 IAM1363 也是大约两年。"
+        ],
+        "innovation": "公司称，这是已知唯一结合 HER2 非活性构象的酪氨酸激酶抑制剂。管线页称，体内对野生型 EGFR 的选择性大于 1000 倍，并且能进中枢。",
+        "summary": "截至 2026 年 8 月 31 日，122 人用过 IAM1363，其中 103 人单药剂量不低于 960 mg，68 人用推荐剂量 960 mg 每天 1 次。既往治疗中位数是转移阶段 3 个方案，61% 用过德曲妥珠单抗，36% 用过 tucatinib，44% 有中枢转移。有可靶向 HER2 改变、剂量不低于 960 mg 的人里，部分缓解 36%（19/53），稳定 38%（20/53）。颅内按改良 RANO-BM，部分缓解 41%（9/22）。没有对照，是单臂 1/1b 期。试验 NCT06253871 仍在招募。",
+        "indication": "HER2 改变的实体瘤",
+        "indications": [
+          {
+            "en": "HER2-altered solid tumors",
+            "zh": "HER2 改变的实体瘤"
+          },
+          {
+            "en": "HER2-positive breast cancer",
+            "zh": "HER2 阳性乳腺癌"
+          },
+          {
+            "en": "HER2-mutant non-small cell lung cancer",
+            "zh": "HER2 突变非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "iam217": {
+      "name": "IAM217",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "向 FDA 提交 IND。公司称临床前脑转移模型里，已形成的颅内肿瘤大约缩小 90%",
+          "url": "https://www.iambic.ai/post/iambic-submits-ind-for-a-potentially-brain-penetrant-kif18a-inhibitor-iam217-its-second-wholly-owned-ai-discovered-candidate"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Tom Miller"
+        },
+        {
+          "name": "Fred Manby"
+        }
+      ],
+      "basis": "KIF18A 是染色体不稳定的肿瘤细胞完成分裂所依赖的驱动蛋白。正常细胞分裂不太靠它。公司称，当时没有抑制剂结合的高分辨率实验结构。",
+      "sources": [
+        "https://www.iambic.ai/pipeline",
+        "https://clinicaltrials.gov/study/NCT07972458"
+      ],
+      "brief": {
+        "intro": "口服 KIF18A 抑制剂，治染色体不稳定的实体瘤。",
+        "problem": "不稳定肿瘤缺少选择",
+        "problemNote": "抗有丝分裂药伤正常细胞",
+        "what": "它别构抑制 KIF18A。KIF18A 是驱动蛋白，在有丝分裂中期帮助染色体排齐。染色体不稳定的癌细胞完成分裂离不开它，正常细胞抑制它仍能忍受。抑制它，是想只压住这类肿瘤细胞。",
+        "design": [
+          "公司没有抑制剂结合的高分辨率晶体结构，用 NeuralPLexer 提供结构。",
+          "别构结合用来避开其他驱动蛋白，也避开打微管的抗有丝分裂药那种细胞毒性。",
+          "24 块高通量板里先找到大约 100 nM 的苗头，再用 Enchant 做多参数优化，提到大约 10 nM，并做出口服、减少 CYP 相互作用和进脑。公司称，先导阶段大约 6 个月做出脑内暴露。"
+        ],
+        "innovation": "公司称，分子在没有实验共晶的情况下设计出来，并且做成能进脑的别构抑制剂，想治疗有脑转移、染色体不稳定的肿瘤。",
+        "summary": "",
+        "indication": "染色体不稳定的晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors with chromosomal instability",
+            "zh": "染色体不稳定的晚期实体瘤"
+          },
+          {
+            "en": "Triple-negative breast cancer",
+            "zh": "三阴性乳腺癌"
+          },
+          {
+            "en": "High-grade serous ovarian cancer",
+            "zh": "高级别浆液性卵巢癌"
+          }
+        ]
+      }
+    }
+  }
+}

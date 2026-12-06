@@ -1,0 +1,640 @@
+{
+  "innovent": {
+    "ibi362": {
+      "name": "Mazdutide",
+      "aliases": [
+        "IBI362",
+        "LY3305677",
+        "玛仕度肽",
+        "信尔美"
+      ],
+      "approved": {
+        "date": "2025-06-28",
+        "where": "中国",
+        "url": "https://www.innoventbio.com/api/milestones?limit=1000"
+      }
+    },
+    "ibi311": {
+      "name": "替妥尤单抗N01",
+      "aliases": [
+        "IBI311",
+        "信必敏"
+      ],
+      "approved": {
+        "date": "2025-03-01",
+        "where": "中国",
+        "url": "https://www.innoventbio.com/api/milestones?limit=1000"
+      }
+    },
+    "ibi306": {
+      "name": "Tafolecimab",
+      "aliases": [
+        "IBI306",
+        "托莱西单抗",
+        "信必乐"
+      ],
+      "approved": {
+        "date": "2023-08-16",
+        "where": "中国",
+        "url": "https://www.innoventbio.com/api/news/265"
+      }
+    },
+    "ibi3027": {
+      "name": "IBI3027",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "已上市的抗 IL-4Rα 抗体达必妥。登记用它做生物等效和临床等效对照",
+      "brief": {
+        "intro": "抗 IL-4Rα 抗体，对照达必妥治特应性皮炎。",
+        "problem": "中重度皮炎难控",
+        "problemNote": "",
+        "what": "登记把它写成和达必妥对照的抗体。达必妥结合 IL-4Rα，挡住 IL-4 和 IL-13。这项研究看 IBI3027 是否和达必妥等效。",
+        "design": [],
+        "innovation": "公司用它和已上市的达必妥做药代和临床等效。",
+        "summary": "",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic Dermatitis",
+            "zh": "特应性皮炎"
+          }
+        ],
+        "sources": [
+          "NCT07754786",
+          "NCT07502534"
+        ]
+      }
+    },
+    "ibi343": {
+      "name": "IBI343",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024",
+          "text": "AACR 摘要 LB057 报告 IBI343 的临床前表征。论文称它是定点偶联的抗 CLDN18.2 ADC",
+          "url": "https://doi.org/10.1038/s41591-025-03783-8"
+        },
+        {
+          "date": "2025-07-16",
+          "text": "Nature Medicine 发表 1 期：6 mg/kg 组 CLDN18.2 高表达可评估患者 31 人，确认客观缓解率后来更新为 32.3%",
+          "url": "https://doi.org/10.1038/s41591-025-03783-8"
+        },
+        {
+          "date": "2025-10-22",
+          "text": "公司宣布与武田合作。2025 年 12 月 4 日交割。武田付首付 12 亿美元，其中 1 亿美元按每股 112.56 港元认购新股。这笔钱覆盖 IBI363、IBI343，以及对 IBI3001 的选择权。开发销售里程碑合计最高约 102 亿美元",
+          "url": "https://www.prnewswire.com/news-releases/innovent-biologics-announces-closing-of-global-strategic-partnership-with-takeda-for-next-generation-io-and-adc-therapies-302633652.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Lin Shen"
+        },
+        {
+          "name": "Hui Zhou"
+        }
+      ],
+      "basis": "已获批的抗 CLDN18.2 抗体 zolbetuximab。论文还对照另一款 ADC CMG901：CMG901 不沉默 Fc，载荷是微管抑制剂；IBI343 沉默 Fc，载荷是拓扑异构酶抑制剂",
+      "brief": {
+        "intro": "抗 CLDN18.2 的 ADC，治胃和胃食管交界腺癌。",
+        "problem": "后线生存短",
+        "problemNote": "二线缓解率约两到三成",
+        "what": "它是全人源化抗 CLDN18.2 抗体，经可裂解连接子定点糖偶联拓扑异构酶抑制剂 exatecan，药物抗体比是 4。论文称抗体做了 IgG1 Fc 沉默，压低抗体依赖细胞毒和补体依赖细胞毒。CLDN18.2 在正常组织里主要锁在胃黏膜紧密连接，肿瘤里会暴露出来。",
+        "design": [
+          "论文称抗体是全人源化抗 CLDN18.2 单抗。",
+          "用可裂解连接子把 exatecan 定点偶联到糖链上，药物抗体比是 4。",
+          "Fc 做成沉默，减弱 ADCC 和 CDC。"
+        ],
+        "innovation": "论文称它是下一代 ADC，Fc 沉默，载荷是拓扑异构酶抑制剂。对照药 CMG901 不沉默 Fc，载荷是微管抑制剂。",
+        "summary": "1 期 NCT05458219 共给药 127 人，爬坡 19 人，扩展 108 人。10 mg/kg 的 6 人里有 2 人出现剂量限制性毒性。推荐 2 期剂量是每 3 周 6 mg/kg。这一剂量下 CLDN18.2 高表达（2+ 或 3+ 且不少于 75%）的 31 名可评估患者，确认客观缓解率在数据截止后更新为 32.3%，95% 置信区间 16.7 到 51.4。中位无进展生存 5.5 个月，95% 置信区间 4.1 到 7.0。中位随访 10.6 个月，总生存还不成熟，当时中位 10.8 个月。没有随机对照。论文称 3 期将对照研究者选择的化疗。",
+        "indication": "胃或胃食管交界处腺癌",
+        "indications": [
+          {
+            "en": "Gastric or gastroesophageal junction adenocarcinoma",
+            "zh": "胃或胃食管交界处腺癌"
+          }
+        ],
+        "sources": [
+          "NCT05458219",
+          "PMID40670773"
+        ]
+      }
+    },
+    "ibi3003": {
+      "name": "IBI3003",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025",
+          "text": "ASH 摘要报告 IBI3003 的首次人体 1 期初步结果。题目写它是靶向 GPRC5D、BCMA 和 CD3 的三特异抗体",
+          "url": "https://doi.org/10.1182/blood-2025-702"
+        }
+      ],
+      "basis": "已获批的 BCMA 或 GPRC5D T 细胞衔接器。公司管线把 IBI3003 标成同时打这三个靶",
+      "brief": {
+        "intro": "GPRC5D、BCMA、CD3 三特异抗体，治骨髓瘤。",
+        "problem": "骨髓瘤容易复发",
+        "problemNote": "",
+        "what": "公司管线和 ASH 摘要都把它写成同时结合 GPRC5D、BCMA 和 CD3 的三特异抗体。GPRC5D 和 BCMA 在骨髓瘤细胞上，CD3 在 T 细胞上。",
+        "design": [],
+        "innovation": "ASH 摘要题目称它同时打 GPRC5D、BCMA 和 CD3。",
+        "summary": "",
+        "indication": "复发或难治多发性骨髓瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory multiple myeloma",
+            "zh": "复发或难治多发性骨髓瘤"
+          }
+        ],
+        "sources": [
+          "NCT06083207"
+        ]
+      }
+    },
+    "ibi354": {
+      "name": "IBI354",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025",
+          "text": "ASCO 更新 1 期。截止 2024 年 11 月 12 日入组 368 人。HER2 阳性乳腺癌 88 名可评估患者确认客观缓解率 58.0%",
+          "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.1029"
+        }
+      ],
+      "basis": "曲妥珠单抗，以及已经做成药的 HER2 ADC",
+      "brief": {
+        "intro": "HER2 ADC，抗体是曲妥珠单抗，治乳腺癌。",
+        "problem": "标准治疗失败后",
+        "problemNote": "",
+        "what": "摘要称它由曲妥珠单抗连接喜树碱衍生物。曲妥珠单抗结合 HER2，把载荷送进肿瘤细胞。阳性定义为免疫组化 2+ 且原位杂交阳性，或免疫组化 3+。",
+        "design": [
+          "用曲妥珠单抗作为抗体。",
+          "接上喜树碱衍生物，做成 ADC。"
+        ],
+        "innovation": "摘要称抗体是曲妥珠单抗，载荷是喜树碱衍生物。1 期 HER2 阳性乳腺癌确认客观缓解率 58.0%。",
+        "summary": "截止 2024 年 11 月 12 日，1 期 NCT05636215 在中国和澳大利亚入组 368 名实体瘤患者，中位随访 11.3 个月。治疗相关不良事件 331 人（89.9%），3 级及以上 93 人（25.3%）。间质性肺病 8 人（2.2%），都是 1 到 2 级，其中 5 人与治疗相关。没有治疗相关死亡。HER2 阳性乳腺癌可评估 88 人，IV 期占 97.7%，既往全身治疗不少于 5 线的占 65.9%。确认客观缓解率 58.0%，95% 置信区间 47.0 到 68.4。疾病控制率 90.9%，95% 置信区间 82.9 到 96.0。51 名确认缓解者的中位缓解持续时间未达到，事件率 19.6%。这是单臂 1 期，不是随机对照。",
+        "indication": "HER2 阳性乳腺癌",
+        "indications": [
+          {
+            "en": "HER2-positive breast cancer",
+            "zh": "HER2 阳性乳腺癌"
+          },
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT05636215"
+        ]
+      }
+    },
+    "tigulixostat": {
+      "name": "Tigulixostat",
+      "aliases": [
+        "IBI128"
+      ],
+      "kind": "引进",
+      "from": "LG化学的黄嘌呤氧化酶抑制剂。2022 年 12 月，信达取得中国独家开发和商业化权",
+      "history": [
+        {
+          "date": "2022-12-15",
+          "text": "公司里程碑写与 LG 化学达成战略合作，引进痛风黄嘌呤氧化酶抑制剂 Tigulixostat。新闻稿称取得中国独家开发和商业化权",
+          "url": "https://www.prnewswire.com/news-releases/innovent-announces-first-participant-dosed-of-ibi128-tigulixostat-xoi-in-phase-3-clinical-study-302721353.html"
+        },
+        {
+          "date": "2026-03-22",
+          "text": "中国 3 期对照非布司他完成首例给药。公司称 2 期 100 mg 组 16 周血尿酸低于 360 μmol/L 的比例是 81%",
+          "url": "https://www.prnewswire.com/news-releases/innovent-announces-first-participant-dosed-of-ibi128-tigulixostat-xoi-in-phase-3-clinical-study-302721353.html"
+        }
+      ],
+      "basis": "非布司他等黄嘌呤氧化酶抑制剂。公司用非布司他做 2 期和 3 期对照",
+      "brief": {
+        "intro": "口服黄嘌呤氧化酶抑制剂，治痛风。",
+        "problem": "尿酸长期偏高",
+        "problemNote": "现有药有心血管风险",
+        "what": "它抑制黄嘌呤氧化酶。这个酶负责生成尿酸。抑制以后血尿酸下降，用来治痛风和高尿酸血症。公司代号是 IBI128。",
+        "design": [],
+        "innovation": "公司称它是新一代高选择性黄嘌呤氧化酶抑制剂，从 LG 化学引进中国权益。",
+        "summary": "公司称中国 2 期 CIBI128A201 里，100 mg 组 16 周时血尿酸低于 360 μmol/L 的比例是 81%，高于非布司他 40 mg 组。新闻稿没有给出非布司他组的比例。3 期计划入组 600 名中国痛风患者，1:1 接受 tigulixostat 100 mg 或非布司他 40 mg，主要看 24 周血尿酸低于 360 μmol/L 的比例。疗效数字来自公司对 2 期的转述。",
+        "indication": "痛风",
+        "indications": [
+          {
+            "en": "Gout",
+            "zh": "痛风"
+          },
+          {
+            "en": "Hyperuricemia",
+            "zh": "高尿酸血症"
+          }
+        ],
+        "sources": [
+          "NCT07414394",
+          "NCT06501534"
+        ]
+      }
+    },
+    "ibi302": {
+      "name": "Efdamrofusp alfa",
+      "aliases": [
+        "IBI302"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-06",
+          "text": "Science Translational Medicine 发表临床前和 1 期。论文称 efdamrofusp alfa 的代号是 IBI302，能同时中和 VEGF 和 C3b/C4b",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35648811/"
+        },
+        {
+          "date": "2024-08",
+          "text": "2 期对照阿柏西普。每组 77 人，36 周视力字母数：2 mg 增加 10.6，4 mg 增加 11.4，阿柏西普增加 12.0",
+          "url": "https://doi.org/10.1016/j.oret.2024.08.014"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Dechao Yu"
+        },
+        {
+          "name": "Xiaodong Sun"
+        }
+      ],
+      "basis": "抗 VEGF 药阿柏西普，以及黄斑变性里补体失调的研究。论文把两者做进一个融合蛋白",
+      "brief": {
+        "intro": "抗 VEGF 和 C3b/C4b 的融合蛋白，治湿性黄斑变性。",
+        "problem": "新生血管损害视力",
+        "problemNote": "单抗 VEGF 顾不到补体",
+        "what": "它同时中和各型 VEGF 和补体片段 C3b/C4b。VEGF 驱动脉络膜新生血管。论文称补体失调也参与黄斑变性，双阻断还能减少巨噬细胞浸润和 M2 极化。玻璃体腔注射。",
+        "design": [
+          "做成能同时中和 VEGF 和 C3b/C4b 的双特异融合蛋白。"
+        ],
+        "innovation": "论文称它在小鼠模型里优于抗 VEGF 单药。2 期用阿柏西普做非劣效对照。",
+        "summary": "2 期把 231 名新生血管性黄斑变性患者按 1:1:1 分到 efdamrofusp alfa 2 mg、4 mg 或阿柏西普 2 mg，每组 77 人。先每月 3 针，之后每 8 周 1 针，观察到 52 周。36 周最佳矫正视力平均增加 10.6、11.4 和 12.0 个字母。2 mg 相对阿柏西普的最小二乘均数差是 -1.4，80% 置信区间 -3.5 到 0.7。4 mg 的差是 -0.6，80% 置信区间 -2.7 到 1.6。预先设定的非劣效界值是 -5 个字母。论文称不良事件发生率相近。",
+        "indication": "新生血管性年龄相关性黄斑变性",
+        "indications": [
+          {
+            "en": "Neovascular age-related macular degeneration",
+            "zh": "新生血管性年龄相关性黄斑变性"
+          }
+        ],
+        "sources": [
+          "NCT04820452",
+          "PMID35648811",
+          "PMID39214250"
+        ]
+      }
+    },
+    "ibi310": {
+      "name": "伊匹木单抗N01",
+      "aliases": [
+        "IBI310",
+        "达伯欣"
+      ],
+      "approved": {
+        "date": "2025-12-29",
+        "where": "中国",
+        "url": "https://www.innoventbio.com/api/milestones?limit=1000"
+      }
+    },
+    "ibi112": {
+      "name": "Picankibart",
+      "aliases": [
+        "IBI112",
+        "匹康奇拜单抗",
+        "信美悦"
+      ],
+      "approved": {
+        "date": "2025-11-28",
+        "where": "中国",
+        "url": "https://www.innoventbio.com/api/milestones?limit=1000"
+      }
+    },
+    "ibi363": {
+      "name": "IBI363",
+      "aliases": [
+        "TAK-928"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-08",
+          "text": "Nature Cancer 发表信达国清院的 IL-2Rα 偏向激动剂研究。论文没有写出 IBI363 这个代号",
+          "url": "https://doi.org/10.1038/s43018-023-00612-0"
+        },
+        {
+          "date": "2025-10-22",
+          "text": "与武田达成许可和合作，全球共同开发 IBI363，武田代号 TAK-928。2025 年 12 月 4 日交割。首付 12 亿美元覆盖 IBI363、IBI343 和对 IBI3001 的选择权，其中 1 亿美元按每股 112.56 港元认购新股",
+          "url": "https://www.prnewswire.com/news-releases/innovent-biologics-announces-closing-of-global-strategic-partnership-with-takeda-for-next-generation-io-and-adc-therapies-302633652.html"
+        },
+        {
+          "date": "2025",
+          "text": "ASCO 摘要报告经治结直肠癌。单药可评估 63 人客观缓解率 12.7%，联合贝伐珠单抗可评估 68 人 23.5%。数据截止 2024 年 12 月 6 日",
+          "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.104"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Kaijie He"
+        }
+      ],
+      "basis": "抗 PD-1，以及偏向 IL-2Rβγ、弱化 CD25 的 IL-2 类似物。信达 2023 年论文称后一条路临床令人失望，保留 CD25 的激动剂更能扩大肿瘤特异 CD8 T 细胞",
+      "brief": {
+        "intro": "PD-1/IL-2 α 偏向融合蛋白，治结直肠癌等实体瘤。",
+        "problem": "冷肿瘤对免疫药不应",
+        "problemNote": "微卫星稳定结直肠癌缺免疫药",
+        "what": "公司称它阻断 PD-1，同时给出偏向 IL-2 受体 α 链的 IL-2 信号，刺激肿瘤里的 T 细胞。2023 年论文称，肿瘤特异 CD8 T 细胞同时高表达 CD25 和 PD-1，保留 CD25 活性的 IL-2 比去掉 α 的类似物更能扩大这群细胞，并和抗 PD-1 协同。",
+        "design": [
+          "2023 年论文比较保留 CD25 的 IL-2 和去掉 α 的 IL-2。",
+          "论文称保留 CD25 的分子更能扩大肿瘤特异 CD8 T 细胞，并和抗 PD-1 一起清掉已长成的小鼠肿瘤。",
+          "公司后来把它做成 PD-1/IL-2 α 偏向双特异融合蛋白。这篇论文没有写出 IBI363 的代号。"
+        ],
+        "innovation": "公司称它把 PD-1 阻断和 IL-2Rα 偏向的 IL-2 做在一个分子上，想把冷肿瘤变成热肿瘤。",
+        "summary": "ASCO 摘要纳入标准治疗失败的晚期结直肠癌。单药 68 人，联合贝伐珠单抗 73 人。没有人被确认为微卫星不稳定，微卫星稳定分别占 86.8% 和 90.4%，其余状态未知。可评估者单药 63 人客观缓解率 12.7%，95% 置信区间 5.6 到 23.5。联合组 68 人 23.5%，95% 置信区间 14.1 到 35.4。单药中位总生存 16.1 个月，95% 置信区间 10.1 到未达到，中位随访 11.8 个月。联合组中位随访只有 5.1 个月，总生存未成熟。无肝转移的联合治疗 31 人客观缓解率 38.7%，疾病控制率 83.9%，中位无进展生存 9.6 个月。3 级及以上治疗相关不良事件，单药 16/68（23.5%），联合 22/73（30.1%）。这不是随机对照，摘要用历史数据作对照。",
+        "indication": "晚期结直肠癌",
+        "indications": [
+          {
+            "en": "Advanced colorectal cancer",
+            "zh": "晚期结直肠癌"
+          },
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT05460767",
+          "PMID37550516"
+        ]
+      }
+    },
+    "ibi356": {
+      "name": "IBI356",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "达必妥。1 期多次给药和 2 期都把它列为活性对照",
+      "brief": {
+        "intro": "皮下注射药物，治特应性皮炎。",
+        "problem": "中重度皮炎难控",
+        "problemNote": "",
+        "what": "1 期在健康人和特应性皮炎患者中看单次、多次给药的安全性和药代，多次给药组用达必妥作活性对照。2 期计划约 403 名中重度成人患者，对照安慰剂和达必妥。登记没有写靶点。",
+        "design": [],
+        "innovation": "登记用达必妥做活性对照。",
+        "summary": "2 期 NCT07330934 的登记状态是终止。公开登记里没有疗效数字。",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic Dermatitis",
+            "zh": "特应性皮炎"
+          }
+        ],
+        "sources": [
+          "NCT06193434",
+          "NCT07330934"
+        ]
+      }
+    },
+    "ibi3016": {
+      "name": "IBI3016",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "血管紧张素原 AGT。公司管线把靶点写成 AGT，用于高血压",
+      "brief": {
+        "intro": "皮下注射，靶点 AGT，治高血压。",
+        "problem": "吃药后血压仍高",
+        "problemNote": "",
+        "what": "公司管线把靶点写成 AGT。1 期在已经服用降压药、诊室收缩压仍不低于 140 mmHg 的轻中度高血压患者里做单次皮下注射，双盲对照生理盐水，计划大约 30 人。登记没有写它是抗体还是核酸药。",
+        "design": [],
+        "innovation": "公司把它列为靶向 AGT 的皮下注射药。",
+        "summary": "",
+        "indication": "高血压",
+        "indications": [
+          {
+            "en": "Hypertension",
+            "zh": "高血压"
+          }
+        ],
+        "sources": [
+          "NCT07556796"
+        ]
+      }
+    },
+    "ibi351": {
+      "name": "Fulzerasib",
+      "aliases": [
+        "IBI351",
+        "氟泽雷塞",
+        "达伯特"
+      ],
+      "approved": {
+        "date": "2024-08-24",
+        "where": "中国",
+        "url": "https://www.innoventbio.com/api/milestones?limit=1000"
+      }
+    },
+    "ibi129": {
+      "name": "IBI129",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "注射给药，治不能切除的晚期实体瘤。",
+        "problem": "已经不能切除",
+        "problemNote": "",
+        "what": "这是首次人体 1/2 期。1 期爬剂量，找最大耐受剂量和推荐扩展剂量，计划大约 22 到 180 人。2 期在指定实体瘤里看疗效，大约 182 名可评估者。每 21 天给药一次。登记没有写靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT05991349"
+        ]
+      }
+    },
+    "ibi3002": {
+      "name": "IBI3002",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025",
+          "text": "ATS 摘要报告临床前。结合人 IL-4Rα 和 TSLP 到皮摩尔级，抑制 IL-4、IL-13、TSLP 诱导 CCL17 的 IC50 分别是 0.09、0.02、0.52 nM",
+          "url": "https://doi.org/10.1164/ajrccm.2025.211.abstracts.a7432"
+        },
+        {
+          "date": "2026-05",
+          "text": "在美国胸科学会年会公布哮喘单次给药 1 期结果",
+          "url": "https://www.biospace.com/press-releases/innovent-showcased-clinical-and-preclinical-results-of-next-generation-autoimmune-and-ophthalmology-pipeline-at-the-2026-ats-and-arvo-conferences"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Lei Qian"
+        }
+      ],
+      "basis": "达必妥阻断 IL-4Rα，tezepelumab 阻断 TSLP。摘要用 lunsekimig 做双抗对照",
+      "brief": {
+        "intro": "抗 IL-4Rα 和 TSLP 的双抗，治哮喘。",
+        "problem": "气道炎症反复",
+        "problemNote": "单靶点盖不住两头",
+        "what": "它是人源化双特异抗体，同时阻断 IL-4Rα 和 TSLP。IL-4Rα 传导 IL-4 和 IL-13。TSLP 由上皮释放，往下带动炎症。摘要称这样可以同时压 2 型炎症和上游警报素。",
+        "design": [
+          "做成二价双抗，同时阻断 IL-4Rα 的 I 型和 II 型受体，以及 TSLP。",
+          "在人外周血单个核细胞和树突状细胞与 T 细胞共培养里测阻断。",
+          "在 IL-13 和卵清蛋白哮喘小鼠里对照 lunsekimig、达必妥和 tezepelumab。"
+        ],
+        "innovation": "摘要称它在更低暴露下，体内活性和达必妥、tezepelumab 相当，那两药的暴露分别高出 4 到 9 倍。在 IL-13 诱导模型里，摘要称它比 lunsekimig 更有效。",
+        "summary": "轻中度哮喘患者单次给药后，第 36 天第一秒用力呼气容积平均增加 0.18 L，安慰剂组减少 0.15 L。这是单次给药的小规模 1 期，还看不出能不能减少发作。多次给药的试验还在做。",
+        "indication": "哮喘",
+        "indications": [
+          {
+            "en": "Asthma",
+            "zh": "哮喘"
+          },
+          {
+            "en": "Atopic Dermatitis",
+            "zh": "特应性皮炎"
+          }
+        ],
+        "sources": [
+          "NCT06213844",
+          "NCT06947408"
+        ]
+      }
+    },
+    "ibi3005": {
+      "name": "IBI3005",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "EGFR 和 HER3。公司管线写成 EGFR/HER3 ADC。登记写载荷是喜树碱衍生物",
+      "brief": {
+        "intro": "EGFR/HER3 双抗 ADC，载荷是喜树碱类。",
+        "problem": "已经不能切除",
+        "problemNote": "",
+        "what": "登记写它是双特异单抗偶联喜树碱衍生物。公司管线靶点写成 EGFR/HER3。1 期在不可切除的局部晚期或转移性实体瘤里单药爬剂量。",
+        "design": [
+          "做成双特异单抗。",
+          "偶联喜树碱衍生物。"
+        ],
+        "innovation": "公司把它列为 EGFR/HER3 双特异 ADC，载荷是喜树碱衍生物。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT06418061"
+        ]
+      }
+    },
+    "ibi3014": {
+      "name": "IBI3014",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "PD-L1 和 TROP2。公司管线写成 PD-L1/TROP2 ADC",
+      "brief": {
+        "intro": "PD-L1/TROP2 ADC，治晚期实体瘤。",
+        "problem": "已经不能切除",
+        "problemNote": "",
+        "what": "公司管线把靶点写成 PD-L1/TROP2 ADC。1/2 期是首次人体试验，静脉给药，方案里写了每 3 周 1、6 和 12 mg/kg。",
+        "design": [],
+        "innovation": "公司把它列为同时针对 PD-L1 和 TROP2 的 ADC。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT06974812"
+        ]
+      }
+    },
+    "ibi334": {
+      "name": "IBI334",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024",
+          "text": "AACR 摘要 LB056 报告临床前。题目称它是增强 ADCC 的 B7-H3/EGFR 双特异抗体",
+          "url": "https://doi.org/10.1158/1538-7445.am2024-lb056"
+        },
+        {
+          "date": "2026-02-24",
+          "text": "Nature Communications 发表设计过程。猴毒理最高每周 120 mg/kg、共 4 周，没有看到 EGFR 相关不良反应",
+          "url": "https://doi.org/10.1038/s41467-026-69703-7"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Kaijie He"
+        },
+        {
+          "name": "Shuaixiang Zhou"
+        }
+      ],
+      "basis": "西妥昔单抗等抗 EGFR 抗体。论文称它们有效，但正常组织也有 EGFR，剂量受毒性限制",
+      "brief": {
+        "intro": "EGFR/B7-H3 双特异抗体，治实体瘤。",
+        "problem": "抗 EGFR 伤正常组织",
+        "problemNote": "有效剂量受毒性限制",
+        "what": "它同时结合 EGFR 和 B7-H3。EGFR 驱动多种肿瘤生长，正常上皮也有。论文称 B7-H3 在 EGFR 阳性肿瘤上高、正常组织上低。双抗靠 B7-H3 把 EGFR 抑制限制在肿瘤里，并通过顺式抑制加快受体内化和下游信号关闭。",
+        "design": [
+          "用生物信息和病理看 EGFR 与肿瘤相关抗原的共表达，选出 B7-H3。",
+          "把不同的 B7-H3 结合臂和 EGFR 结合臂配成双抗，做功能筛选。",
+          "得到 IBI334。论文用冷冻电镜看了 B7-H3 胞外区和抗 B7-H3 Fab 的复合物。"
+        ],
+        "innovation": "论文称它靠 B7-H3 介导的顺式抑制，比普通 EGFR 抗体更选择性，占用受体和阻断配体都更强。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT05774873",
+          "PMID41735305"
+        ]
+      }
+    },
+    "ibi133": {
+      "name": "IBI133",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "注射给药，治不能切除的晚期实体瘤。",
+        "problem": "已经不能切除",
+        "problemNote": "",
+        "what": "这是首次人体 1/2 期，单药，每 3 周一次。1 期爬剂量并扩展，找最大耐受剂量和推荐扩展剂量。2 期在指定肿瘤里看单药疗效。登记没有写靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT06170190"
+        ]
+      }
+    }
+  }
+}

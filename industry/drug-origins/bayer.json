@@ -1,0 +1,541 @@
+{
+  "bayer": {
+    "bay3723113": {
+      "name": "Aficamten",
+      "aliases": [
+        "BAY 3723113",
+        "CK-3773274",
+        "MYQORZO"
+      ],
+      "approved": {
+        "date": "2025-12-19",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219083Orig1s000Approv.pdf"
+      }
+    },
+    "bay3713372": {
+      "name": "BAY 3713372",
+      "aliases": [],
+      "kind": "引进",
+      "from": "苏州浦合生物医药的口服 MTA 协同 PRMT5 抑制剂。2025 年 3 月 26 日拜耳获得全球独家许可，负责开发、生产和销售。公司新闻稿没有写出首付款",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "拜耳与浦合宣布全球许可，并称已用开发名 BAY 3713372 给首例 MTAP 缺失实体瘤患者用药",
+          "url": "https://www.bayer.com/media/en-us/bayer-and-puhe-biopharma-enter-into-global-license-agreement-for-clinical-phase-i-prmt5-inhibitor/"
+        }
+      ],
+      "basis": "MTAP 缺失的肿瘤细胞里 MTA 堆积，PRMT5 变得依赖 MTA。公司称这款药结合 PRMT5 和 MTA 形成的复合物，从而偏向这类肿瘤",
+      "brief": {
+        "intro": "口服 PRMT5 抑制剂，治 MTAP 缺失瘤。",
+        "problem": "MTAP 缺失肿瘤少药",
+        "problemNote": "旧药分不清正常细胞",
+        "what": "它抑制 PRMT5，而且要在 MTA 也结合的时候才使劲。MTAP 缺失的癌细胞清不掉 MTA，MTA 会堆起来。公司称，药抓住 PRMT5 和 MTA 的复合物，正常细胞里 MTA 少，所以少被伤到。PRMT5 给蛋白加上甲基，管着 RNA 剪接和细胞存活。",
+        "design": [],
+        "innovation": "公司称，它是 MTA 协同的 PRMT5 抑制剂，并且能进脑，想覆盖脑转移和原发脑瘤。",
+        "summary": "1 期 NCT06914128 仍在剂量爬坡，登记没有疗效结果。",
+        "indication": "MTAP 缺失实体瘤",
+        "indications": [
+          {
+            "en": "MTAP-deleted solid tumors",
+            "zh": "MTAP 缺失实体瘤"
+          }
+        ]
+      }
+    },
+    "bay3401016": {
+      "name": "BAY 3401016",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司 2026 年 10 月管线把 BAY 3401016 列为 SEMA3A 抑制剂，Alport 综合征 2 期 ASSESS 仍在进行",
+          "url": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-ph-pipeline-2026-10-26-final-9d7c7619c9664e35b58ff0dcc2535d7e?v=cc82dafa"
+        }
+      ],
+      "brief": {
+        "intro": "抗 SEMA3A 抗体，治 Alport 综合征。",
+        "problem": "肾脏进行性衰竭",
+        "problemNote": "现有药挡不住蛋白尿",
+        "what": "它是单克隆抗体，挡住信号蛋白 SEMA3A。登记写，Alport 综合征因为胶原基因 COL4A3、COL4A4 或 COL4A5 出问题，肾脏会慢慢坏掉。公司认为 SEMA3A 参与这种肾损伤。挡住它，是想减少蛋白尿，放慢肾功能丢失。",
+        "design": [],
+        "innovation": "登记写，它针对的是 Alport 综合征里被认为促成肾损伤的 SEMA3A，而不是只降血压或降蛋白尿的老办法。",
+        "summary": "2a 期 ASSESS，NCT07211685，计划约 60 名 18 到 45 岁患者，每周给药 24 周，对照安慰剂。主要看第 16、20、24 周尿白蛋白肌酐比相对基线的变化。还没有结果。",
+        "indication": "Alport 综合征",
+        "indications": [
+          {
+            "en": "Alport syndrome",
+            "zh": "Alport 综合征"
+          }
+        ]
+      }
+    },
+    "bay3670549": {
+      "name": "BAY 3670549",
+      "aliases": [],
+      "kind": "合作开发",
+      "from": "与 Broad Institute of MIT and Harvard 的研究合作里做出的 GIRK4 抑制剂。拜耳 2026 年 4 月 1 日的制药媒体日这样写。这篇稿没有单列这笔合作的首付款",
+      "history": [
+        {
+          "date": "2026-04",
+          "text": "制药媒体日写，BAY 3670549 是高选择性 GIRK4 抑制剂，来自与 Broad Institute 的研究合作，当时 1 期已经启动",
+          "url": "https://www.bayer.com/media/en-us/bayers-strongest-ever-pharma-portfolio-and-promising-pipeline-drive-future-growth/"
+        }
+      ],
+      "basis": "房颤现在靠电复律把心律转回窦性。公司想用药物复律来替代或减少电复律",
+      "brief": {
+        "intro": "GIRK4 抑制剂，治心房颤动。",
+        "problem": "房颤心律难转复",
+        "problemNote": "电复律不能当日常药",
+        "what": "它抑制心肌细胞上的 GIRK4，一种 G 蛋白偶联的内向整流钾通道。公司称，抑制它能管住心肌细胞的电活动，让房颤更快回到正常窦性心律。",
+        "design": [],
+        "innovation": "公司称，这是高选择性的 GIRK4 抑制剂，想用一次静脉给药做药物复律，作为电复律之外的办法。",
+        "summary": "公司 2026 年 4 月写，1 期已经启动。2 期 CARDIOVERT，NCT07625215，2026 年 9 月开始招募。给需要电复律的房颤患者单次静脉给药，对照安慰剂，看有多少人不用电复律就回到正常心律。还没有结果。",
+        "indication": "心房颤动",
+        "indications": [
+          {
+            "en": "Atrial fibrillation",
+            "zh": "心房颤动"
+          }
+        ]
+      }
+    },
+    "bay2599023": {
+      "name": "BAY 2599023",
+      "skip": "2022 年 10 月拜耳终止与 Ultragenyx 的合作和许可，DTX201 的权利退回 Ultragenyx。Ultragenyx 2022 年 11 月 2 日业绩会称，拜耳决定停止这个血友病 A 基因治疗项目。2023 年报也写明协议已终止。"
+    },
+    "ab1005": {
+      "name": "Ametefgene parvec",
+      "aliases": [
+        "AB-1005"
+      ],
+      "kind": "收购得来",
+      "from": "AskBio 的 AAV 基因治疗项目，把人 GDNF 基因送到脑内。2020 年 10 月 26 日拜耳宣布收购 AskBio，首付 20 亿美元，另有最高 20 亿美元的成功里程碑。这笔钱买的是整家公司，不是这一支药单独的首付。AskBio 仍独立运营",
+      "history": [
+        {
+          "date": "2020-10",
+          "text": "拜耳宣布收购 AskBio，首付 20 亿美元，里程碑最高再 20 亿美元。管线里包括帕金森病基因治疗",
+          "url": "https://www.bayer.com/media/en-us/bayer-acquires-asklepios-biopharmaceutical-to-broaden-innovation-base-in-cell-and-gene-therapy/"
+        },
+        {
+          "date": "2026-04",
+          "text": "AskBio 称已用商业化工艺供应 AB-1005，美国 2 期 REGENERATE-PD 可以继续入组",
+          "url": "https://www.bayer.com/media/en-us/askbios-viralgen-to-supply-commercial-scale-drug-product-for-regenerate-pd-investigational-gene-therapy-phase-ii-trial-for-parkinsons-disease/"
+        }
+      ],
+      "basis": "胶质细胞源性神经营养因子 GDNF。公司称，它在非临床研究里能促进中脑多巴胺神经元存活，过去直接输注没有稳定送到黑质纹状体",
+      "brief": {
+        "intro": "AAV 基因治疗，给脑补 GDNF，治帕金森病。",
+        "problem": "多巴胺神经元不断丢失",
+        "problemNote": "现有药不改病程",
+        "what": "它是腺相关病毒载体，带着人 GDNF 的基因。手术中用对流增强给药打进壳核，让局部长期产生 GDNF。公司称，GDNF 促进多巴胺神经元存活和形态分化，想保住帕金森病里逐渐死去的那条神经环路。",
+        "design": [
+          "用 AAV 载体装人 GDNF 基因，做成一次给药。",
+          "选择壳核局部注射，再加上对流增强给药，让蛋白在目标脑区持续表达。"
+        ],
+        "innovation": "公司称，过去评估 GDNF 时很难稳定送到正在退化的黑质纹状体神经元。这款药把基因治疗和神经外科给药合在一起。",
+        "summary": "2 期 REGENERATE-PD 是随机、双盲、以手术为对照的试验，对象是中度帕金森病成人。公司称任何监管机构都还没有批准它。疗效要等这项试验。",
+        "indication": "帕金森病",
+        "indications": [
+          {
+            "en": "Parkinson's disease",
+            "zh": "帕金森病"
+          },
+          {
+            "en": "Multiple system atrophy, parkinsonian type",
+            "zh": "多系统萎缩帕金森型"
+          }
+        ]
+      }
+    },
+    "bay3018250": {
+      "name": "Inclocibart",
+      "aliases": [
+        "BAY 3018250"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司投资者材料写，inclocibart 是抗 α2-抗纤溶酶抗体。深静脉血栓的 2a 期 SIRIUS 已完成，下一步看急性缺血性卒中",
+          "url": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-pharma-growth-driver-nov-2026-cd66c285095f44c0b580c11175407270?v=f08e60c2"
+        }
+      ],
+      "basis": "α2-抗纤溶酶会抑制纤溶酶，从而限制血栓溶解。现有静脉溶栓受出血和时间窗限制",
+      "brief": {
+        "intro": "抗 α2-抗纤溶酶抗体，帮助溶栓。",
+        "problem": "血栓溶不开",
+        "problemNote": "溶栓药出血和时间窗紧",
+        "what": "它挡住 α2-抗纤溶酶。这种蛋白平时抑制纤溶酶，纤溶酶负责拆血栓。公司称，挡住它是在支持身体自己的溶栓，临床前模型里没有增加出血。",
+        "design": [],
+        "innovation": "公司称，这是直接挡住 α2-抗纤溶酶的人源抗体，想在不增加出血的情况下帮助溶栓。",
+        "summary": "公司称三项 1 期确定了药代和药效，耐受性可以接受。深静脉血栓的 2a 期 SIRIUS，NCT06149520，已经完成，材料里还没有写出疗效数字。下一步是急性缺血性卒中的概念验证。",
+        "indication": "急性缺血性卒中",
+        "indications": [
+          {
+            "en": "Acute ischemic stroke",
+            "zh": "急性缺血性卒中"
+          },
+          {
+            "en": "Pulmonary embolism",
+            "zh": "肺栓塞"
+          },
+          {
+            "en": "Deep vein thrombosis",
+            "zh": "深静脉血栓"
+          }
+        ]
+      }
+    },
+    "darolutamidetwicedaily": {
+      "name": "Darolutamide",
+      "aliases": [
+        "Nubeqa",
+        "ODM-201",
+        "BAY 1841788"
+      ],
+      "approved": {
+        "date": "2019-07-30",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/212099Orig1s000Approv.pdf"
+      }
+    },
+    "bay3283142": {
+      "name": "Nurandociguat",
+      "aliases": [
+        "BAY 3283142"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-06",
+          "text": "公司半年报写，慢性肾病 2 期 ALPINE 1 在 ERA 会议上公布，达到主要和次要终点，降低尿白蛋白肌酐比",
+          "url": "https://reports.bayer.com/half-year-financial-report-q2-2026/en/interim-group-management-report/research-development-innovation/pharmaceuticals.html"
+        }
+      ],
+      "basis": "登记写，它激活一种帮助血管放松的蛋白，公司认为这对慢性肾病有益。患者已经在用标准降蛋白尿治疗",
+      "brief": {
+        "intro": "口服 sGC 激活剂，治慢性肾病。",
+        "problem": "蛋白尿继续损伤肾脏",
+        "problemNote": "现有药仍挡不住进展",
+        "what": "公司管线写它是可溶性鸟苷酸环化酶 sGC 的激活剂。登记写，它激活一种帮助血管放松的蛋白。公司认为这对慢性肾病有益，想在现有治疗之上再降低尿里的白蛋白。",
+        "design": [],
+        "innovation": "公司把它列为口服的 sGC 激活剂，用在已经接受标准治疗的慢性肾病患者身上，看能不能再降低尿白蛋白。",
+        "summary": "2 期 ALPINE 1，NCT06522997，实际入组 1222 人，在标准治疗之上口服 16 周，对照安慰剂，主要看尿白蛋白肌酐比。公司称达到主要和次要终点。半年报写，几乎所有人用着肾素血管紧张素抑制剂，其中 70% 还用着 SGLT2 抑制剂。具体下降幅度要等全文。",
+        "indication": "慢性肾病",
+        "indications": [
+          {
+            "en": "Chronic kidney disease",
+            "zh": "慢性肾病"
+          }
+        ]
+      }
+    },
+    "oxymetazolinehcl005nasal": {
+      "name": "Oxymetazoline HCl 0.05% nasal",
+      "skip": "不是新分子。公司试验页写，0.05% 盐酸羟甲唑啉鼻用凝胶是已上市减充血剂 Afrin 的凝胶剂型，Afrin 的成分就是盐酸羟甲唑啉。NCT07582328 只看健康人单次给药后 2 小时的鼻塞。"
+    },
+    "bay3771249": {
+      "name": "BAY 3771249",
+      "aliases": [
+        "KQB548"
+      ],
+      "kind": "引进",
+      "from": "Kumquat Biosciences 的 KRAS G12D 抑制剂，Kumquat 代号 KQB548。2025 年 8 月 12 日拜耳获得全球独家许可和合作。Kumquat 负责做完 1a 期，拜耳负责后续开发和销售。公司称 Kumquat 合计最多可获得 13 亿美元，包含首付款、临床和销售里程碑，另有分级销售提成。新闻稿没有把首付款单独写出",
+      "history": [
+        {
+          "date": "2025-07",
+          "text": "Kumquat 的 KRAS G12D 抑制剂获得 FDA 的临床试验许可",
+          "url": "https://www.bayer.com/media/en-us/bayer-and-kumquat-biosciences-enter-global-exclusive-license-and-collaboration-in-precision-oncology/"
+        },
+        {
+          "date": "2025-08",
+          "text": "拜耳与 Kumquat 宣布独家许可。合计付款最高 13 亿美元，含首付款和里程碑",
+          "url": "https://www.bayer.com/media/en-us/bayer-and-kumquat-biosciences-enter-global-exclusive-license-and-collaboration-in-precision-oncology/"
+        },
+        {
+          "date": "2025-10",
+          "text": "公司称 KQB548（BAY 3771249）的 1 期已经给首例患者用药",
+          "url": "https://www.bayer.com/en-us/united-states/news-and-stories/2025/kumquat-biosciences"
+        }
+      ],
+      "basis": "已有的 KRAS 抑制剂主要覆盖 G12C。公司称 G12D 仍没有能带来持久疗效的药",
+      "brief": {
+        "intro": "KRAS G12D 抑制剂，治突变实体瘤。",
+        "problem": "G12D 突变缺有效药",
+        "problemNote": "已有 KRAS 药不覆盖它",
+        "what": "它抑制带 G12D 突变的 KRAS。KRAS 把生长信号传进细胞，G12D 让它容易一直开着。公司称，胰腺癌里这种突变大约占 37%，结直肠癌大约 13%，非小细胞肺癌大约 4%。抑制它，是想压住这些肿瘤的生长信号。",
+        "design": [],
+        "innovation": "公司称，KRAS 突变约占人类癌症的 25%，最常见、致癌性很强的 G12D 仍然缺少有效治疗。这是冲着 G12D 做的抑制剂。",
+        "summary": "Kumquat 的 1a 期 NCT07207707 在招募，单药用于 KRAS G12D 突变的晚期实体瘤。拜耳自己的方案 NCT07535112 也在招募，可以单药，也可以和其他抗癌药合用。两边都还没有疗效结果。",
+        "indication": "KRAS G12D 突变实体瘤",
+        "indications": [
+          {
+            "en": "KRAS G12D-mutated solid tumors",
+            "zh": "KRAS G12D 突变实体瘤"
+          }
+        ]
+      }
+    },
+    "bay3546828": {
+      "name": "BAY 3546828",
+      "aliases": [
+        "225Ac-macropa-pelgifatamab",
+        "225Ac-pelgifatamab"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-09",
+          "text": "1 期登记写，225Ac-macropa-pelgifatamab 结合前列腺癌细胞上的 PSMA，用短射程放射性杀伤邻近细胞",
+          "url": "https://clinicaltrials.gov/study/NCT06052306"
+        }
+      ],
+      "basis": "已用于前列腺癌的 PSMA 靶向放射性核素。这款药把 α 核素锕-225 连到抗 PSMA 抗体 pelgifatamab 上",
+      "brief": {
+        "intro": "锕-225 标记的 PSMA 抗体，治前列腺癌。",
+        "problem": "去势抵抗前列腺癌难治",
+        "problemNote": "现有核素射程和载体不同",
+        "what": "它是连着锕-225 的抗 PSMA 抗体 pelgifatamab。PSMA 在前列腺癌细胞表面很多。登记写，它结合 PSMA 之后放出射程很短的放射性，杀掉旁边表达 PSMA 的细胞。",
+        "design": [],
+        "innovation": "登记写，载体是抗体 pelgifatamab，核素是锕-225，射程短，想把杀伤限制在肿瘤附近。",
+        "summary": "1 期 NCT06052306 在晚期转移性去势抵抗前列腺癌里进行，登记没有疗效结果。",
+        "indication": "转移性去势抵抗前列腺癌",
+        "indications": [
+          {
+            "en": "Metastatic castration-resistant prostate cancer",
+            "zh": "转移性去势抵抗前列腺癌"
+          }
+        ]
+      }
+    },
+    "bay3389934": {
+      "name": "BAY 3389934",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司管线把 BAY 3389934 列为双重 FIIa/Xa 抑制剂，用于脓毒症引起的凝血病，研究仍在进行",
+          "url": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-ph-pipeline-2026-10-26-final-9d7c7619c9664e35b58ff0dcc2535d7e?v=cc82dafa"
+        }
+      ],
+      "basis": "已有的抗凝药多半只针对凝血因子 Xa 或凝血酶中的一个。这款药被公司写成两个一起抑制",
+      "brief": {
+        "intro": "双重 FIIa/Xa 抑制剂，治脓毒症凝血病。",
+        "problem": "脓毒症打乱凝血",
+        "problemNote": "单靶点抗凝盖不全",
+        "what": "公司管线写，它同时抑制凝血因子 IIa 和 Xa。IIa 就是凝血酶，Xa 位于凝血瀑布的上游。两个一起被抑制，凝血就不容易继续放大。研究的病是脓毒症引起的凝血病。",
+        "design": [],
+        "innovation": "公司管线把它写成同时抑制凝血因子 IIa 和 Xa，用在脓毒症引起的凝血病。",
+        "summary": "首次患者剂量爬坡是 NCT06854640，对象是脓毒症引起的凝血病，仍在招募。登记里的 NCT07652723 是同一支药和阿司匹林的相互作用研究。两边都还没有疗效结果。",
+        "indication": "脓毒症引起的凝血病",
+        "indications": [
+          {
+            "en": "Sepsis-induced coagulopathy",
+            "zh": "脓毒症引起的凝血病"
+          }
+        ]
+      }
+    },
+    "bay3498264": {
+      "name": "BAY 3498264",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-10",
+          "text": "1 期登记写，BAY 3498264 抑制 SOS1，和已获批的 sotorasib 合用，对象是 KRAS G12C 突变的晚期实体瘤",
+          "url": "https://clinicaltrials.gov/study/NCT06659341"
+        }
+      ],
+      "basis": "sotorasib 已经获批，但登记写它起效一段时间后肿瘤常会再长。SOS1 和 KRAS 一起工作",
+      "brief": {
+        "intro": "SOS1 抑制剂，配合 sotorasib。",
+        "problem": "G12C 抑制撑不久",
+        "problemNote": "sotorasib 之后肿瘤再长",
+        "what": "它抑制 SOS1。登记写，SOS1 和 KRAS 一起工作。挡住 SOS1，是想让已经获批的 sotorasib 效果更久或更深。试验对象是 KRAS G12C 突变的晚期实体瘤。",
+        "design": [],
+        "innovation": "登记写，它先单独给 7 天，再和标准剂量的 sotorasib 合用，每 21 天一个周期。目的是补上 sotorasib 单独用一段时间后肿瘤重新生长的缺口。",
+        "summary": "1 期 NCT06659341 仍在招募，主要看和 sotorasib 合用时的安全，以及能给到的最大剂量。还没有疗效结果。",
+        "indication": "KRAS G12C 突变晚期实体瘤",
+        "indications": [
+          {
+            "en": "KRAS G12C-mutated advanced solid tumors",
+            "zh": "KRAS G12C 突变晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "bay3547926": {
+      "name": "BAY 3547926",
+      "aliases": [
+        "225Ac-GPC3"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司管线把 BAY 3547926 列为 225Ac-GPC3，晚期肝癌 1 期仍在进行",
+          "url": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-ph-pipeline-2026-10-26-final-9d7c7619c9664e35b58ff0dcc2535d7e?v=cc82dafa"
+        }
+      ],
+      "basis": "磷脂酰肌醇蛋白聚糖 3 在肝细胞癌上相对丰富。锕-225 是 α 核素，射程短",
+      "brief": {
+        "intro": "锕-225 标记的 GPC3 靶向药，治肝癌。",
+        "problem": "晚期肝癌选择少",
+        "problemNote": "现有药很难打进肿瘤内部",
+        "what": "公司管线写它是靶向 GPC3 的锕-225 药物，用于晚期肝癌。GPC3 在肝细胞癌表面相对多见。锕-225 放出射程很短的 α 粒子，结合上去以后主要伤到附近的肿瘤细胞。",
+        "design": [],
+        "innovation": "登记写，它是锕-225 标记的抗体偶联物，把放射性送到 GPC3 阳性的肝癌细胞，射线射程短。",
+        "summary": "1 期 NCT06764316 仍在招募，登记没有疗效结果。",
+        "indication": "晚期肝癌",
+        "indications": [
+          {
+            "en": "Advanced liver cancer",
+            "zh": "晚期肝癌"
+          }
+        ]
+      }
+    },
+    "bay2862789": {
+      "name": "BAY 2862789",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-08",
+          "text": "首次人体试验登记写，BAY 2862789 是二酰甘油激酶 α 抑制剂。挡住 T 细胞里的这个酶，从而激活 T 细胞。试验后来完成",
+          "url": "https://clinicaltrials.gov/study/NCT05858164"
+        }
+      ],
+      "basis": "二酰甘油激酶会把 T 细胞里的二酰甘油收掉，从而限制 T 细胞活化",
+      "brief": {
+        "intro": "DGKα 抑制剂，激活 T 细胞抗肿瘤。",
+        "problem": "肿瘤把 T 细胞压住",
+        "problemNote": "检查点抗体不是人人有效",
+        "what": "它抑制 T 细胞里的二酰甘油激酶 α。登记写，挡住这个酶以后 T 细胞会被激活。激活的 T 细胞再去杀肿瘤细胞。",
+        "design": [],
+        "innovation": "公司把它放在肿瘤免疫管线里，作用点在 T 细胞内部的 DGKα，不是细胞表面的检查点。",
+        "summary": "1 期 NCT05858164 已经完成入组，是晚期实体瘤包括非小细胞肺癌的首次人体剂量爬坡，登记没有疗效结果。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          },
+          {
+            "en": "Non-small cell lung cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "225acpsmatrillium": {
+      "name": "225Ac-PSMA-Trillium",
+      "aliases": [
+        "BAY 3563254",
+        "felivotide mopaxetan"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-10",
+          "text": "公司管线把锕-225 标记的 felivotide mopaxetan（BAY 3563254）列为晚期前列腺癌 1 期，研究仍在进行",
+          "url": "https://bag-p-001.sitecorecontenthub.cloud/api/public/content/bayer-ph-pipeline-2026-10-26-final-9d7c7619c9664e35b58ff0dcc2535d7e?v=cc82dafa"
+        }
+      ],
+      "basis": "PSMA 靶向的放射性配体。同一公司另有抗体型的 225Ac-pelgifatamab，这支的通用名是 felivotide mopaxetan",
+      "brief": {
+        "intro": "锕-225 标记的 PSMA 配体，治前列腺癌。",
+        "problem": "去势抵抗前列腺癌难治",
+        "problemNote": "β 核素杀伤范围更大",
+        "what": "公司管线写，它是锕-225 标记的 felivotide mopaxetan，用于晚期前列腺癌。配体找到癌细胞上的 PSMA，锕-225 在近处放出 α 粒子。它和抗体型的 225Ac-pelgifatamab 不是同一个分子。",
+        "design": [],
+        "innovation": "公司把它和抗体偶联的 225Ac-pelgifatamab 分开列。这支是小分子配体 felivotide mopaxetan。",
+        "summary": "1 期 NCT06217822 仍在招募，登记没有疗效结果。",
+        "indication": "晚期前列腺癌",
+        "indications": [
+          {
+            "en": "Advanced prostate cancer",
+            "zh": "晚期前列腺癌"
+          }
+        ]
+      }
+    },
+    "bay2965501": {
+      "name": "BAY 2965501",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-04",
+          "text": "公司在 AACR 公布 DGKζ 抑制剂 BAY 2965501 的临床前数据，并称 1 期已经启动",
+          "url": "https://www.bayer.com/media/en-us/bayer-to-present-latest-research-across-its-advancing-oncology-portfolio-at-aacr-2023-annual-meeting/"
+        }
+      ],
+      "basis": "DGKζ 把 T 细胞里的二酰甘油变成磷脂酸，从而限制 T 细胞活化。公司称它像一个不依赖配体的细胞内检查点",
+      "brief": {
+        "intro": "DGKζ 抑制剂，激活抗肿瘤 T 细胞。",
+        "problem": "肿瘤抗原常常太弱",
+        "problemNote": "检查点抗体盖不住全部抑制",
+        "what": "它抑制 T 细胞里的二酰甘油激酶 ζ。公司称，这个酶把二酰甘油变成磷脂酸，从而压低 T 细胞活化，像一个细胞内的检查点。抑制它，T 细胞更容易被不太强的肿瘤抗原启动。",
+        "design": [],
+        "innovation": "公司称，抑制 DGKζ 可以加强 T 细胞对次优肿瘤抗原的启动，并有机会绕过肿瘤微环境里的多种免疫抑制。",
+        "summary": "1 期 NCT05614102 仍在晚期实体瘤里进行，登记没有疗效结果。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "bay3375968": {
+      "name": "BAY 3375968",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-06",
+          "text": "Clinical and Experimental Medicine 发表临床前研究：去岩藻糖的全人 CCR8 抗体，靠 ADCC 和 ADCP 清除瘤内调节性 T 细胞",
+          "url": "https://doi.org/10.1007/s10238-024-01362-8"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Helge G. Roider"
+        },
+        {
+          "name": "Sabine Hoff"
+        },
+        {
+          "name": "Mátyás Gorjánácz"
+        }
+      ],
+      "basis": "瘤内活化的调节性 T 细胞上相对特异的 CCR8。全身清除调节性 T 细胞会带来自身免疫",
+      "brief": {
+        "intro": "抗 CCR8 抗体，清除瘤内调节性 T 细胞。",
+        "problem": "瘤内调节细胞压制免疫",
+        "problemNote": "全身清除会伤到正常免疫",
+        "what": "它结合趋化因子受体 CCR8。论文称，CCR8 主要在肿瘤里活化的调节性 T 细胞上，血液和癌旁组织里少。抗体靠 Fc 受体引起抗体依赖的细胞毒性和吞噬，把这群细胞清掉，CD8 T 细胞就更容易进来。",
+        "design": [
+          "用肿瘤和单细胞数据比较，论文称 CCR8 是最能标出瘤内活化调节性 T 细胞的基因之一。",
+          "做成全人 IgG1，并去掉岩藻糖，加强对 FcγRIIIA 的结合。",
+          "同时做了常规糖基化的对照抗体 BAY 3353497，以及 Fc 沉默的变体，用来确认杀伤依赖 Fc。"
+        ],
+        "innovation": "论文称，去岩藻糖以后对 FcγRIIIA 的结合大约是常规糖基化抗体的十倍，ADCC 更强。小鼠里单靠吞噬也能清掉瘤内的这群细胞。",
+        "summary": "1 期 NCT05537740 仍在晚期实体瘤里进行，论文和登记都没有疗效结果。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    }
+  }
+}

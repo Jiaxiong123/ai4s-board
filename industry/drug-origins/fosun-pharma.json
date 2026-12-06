@@ -1,0 +1,632 @@
+{
+  "fosun-pharma": {
+    "hlx22": {
+      "name": "Dulpatatug",
+      "aliases": [
+        "HLX22",
+        "AC101"
+      ],
+      "kind": "引进",
+      "from": "韩国 AbClon 的 AC101。2016 年 10 月 27 日汉霖取得中国大陆、台湾、香港和澳门的知识产权和商业化权利。2018 年 11 月 1 日行使选择权，取得全球开发商业化权利。抗体由 AbClon 的 NEST 平台找到新表位。",
+      "history": [
+        {
+          "date": "2016-10",
+          "text": "与 AbClon 签订 AC101 大中华区许可",
+          "url": "https://www.henlius.com/en/newsd/0/20996.html"
+        },
+        {
+          "date": "2018-11",
+          "text": "行使选择权，取得 AC101 的全球开发商业化权利",
+          "url": "https://www.henlius.com/en/newsd/0/20996.html"
+        },
+        {
+          "date": "2025-03",
+          "text": "胃癌治疗获 FDA 孤儿药资格，5 月获欧盟孤儿药资格",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000990_c.pdf"
+        }
+      ],
+      "basis": "曲妥珠单抗，同是结合 HER2 亚结构域 IV。公司称 HLX22 的表位不同，两药可以同时结合",
+      "sources": [
+        "https://www.henlius.com/NewsDetails-30360-26.html"
+      ],
+      "brief": {
+        "intro": "抗 HER2 单抗，治 HER2 阳性胃癌。",
+        "problem": "一线治疗后仍进展",
+        "problemNote": "单用曲妥珠单抗不够",
+        "what": "它是人源化 IgG1，结合 HER2。公司称它和曲妥珠单抗一样落在亚结构域 IV，但表位不同，所以两药可以同时绑在 HER2 上，受体阻断更强。",
+        "design": [
+          "AbClon 用 NEST 平台筛选新表位，得到人源化 IgG1 抗体 AC101。"
+        ],
+        "innovation": "公司称，表位与曲妥珠单抗不同，两药可以同时结合 HER2。通用名 dulpatatug 还在建议通用名阶段。",
+        "summary": "公司称，2 期在曲妥珠单抗加化疗的基础上再加 HLX22，一线胃癌的生存和缓解更好，安全性可控。国际多中心 3 期 HLX22-GC-301 对照曲妥珠单抗加化疗，可以再加或不加帕博利珠单抗。结果还没出来。",
+        "indication": "HER2 阳性胃癌",
+        "indications": [
+          {
+            "en": "HER2-positive gastric or gastroesophageal junction cancer",
+            "zh": "HER2 阳性胃或胃食管结合部癌"
+          },
+          {
+            "en": "HER2-positive breast cancer",
+            "zh": "HER2 阳性乳腺癌"
+          }
+        ]
+      }
+    },
+    "hlx43": {
+      "name": "HLX43",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-10",
+          "text": "治疗胸腺上皮肿瘤获 FDA 孤儿药资格",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000990_c.pdf"
+        },
+        {
+          "date": "2026-05",
+          "text": "单药或联合 HLX07 对比多西他赛治疗晚期肺鳞癌的国际 2/3 期在中国完成首例给药，并获日本许可",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101150_c.pdf"
+        }
+      ],
+      "basis": "PD-L1 既是免疫检查点，也在多种肿瘤细胞表面高表达，可以用来把毒素送进去",
+      "brief": {
+        "intro": "PD-L1 ADC，治晚期肺癌等实体瘤。",
+        "problem": "后线肺癌选择少",
+        "problemNote": "免疫治疗之后仍会进展",
+        "what": "公司年报写它是靶向 PD-L1 的抗体偶联药。PD-L1 会抑制 T 细胞，也出现在多种肿瘤细胞表面。抗体结合后把偶联的药物送进细胞。",
+        "design": [
+          "做成靶向 PD-L1 的抗体偶联药。"
+        ],
+        "innovation": "",
+        "summary": "",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-small Cell Lung Cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Advanced Solid Tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "fxs6837": {
+      "name": "FXS6837",
+      "aliases": [
+        "XH-S003"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "阵发性睡眠性血红蛋白尿症的 3 期在中国启动。公司称拥有自主知识产权，原代号 XH-S003",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1104/2026110401421_c.pdf"
+        }
+      ],
+      "basis": "补体旁路的 B 因子。已有的阵发性睡眠性血红蛋白尿症药也作用在补体",
+      "brief": {
+        "intro": "补体 B 因子抑制剂，治阵发性睡眠性血红蛋白尿症。",
+        "problem": "溶血反复发作",
+        "problemNote": "补体异常激活还没压住",
+        "what": "它是口服小分子，抑制补体系统。半年报写靶点是补体 B 因子。B 因子参与补体旁路。抑制以后，异常激活的补体对红细胞的攻击下降。",
+        "design": [
+          "复星医药产业做成拥有自主知识产权的补体小分子抑制剂，口服胶囊。"
+        ],
+        "innovation": "公司称，它用于补体异常激活的疾病。阵发性睡眠性血红蛋白尿症已经启动 3 期。",
+        "summary": "",
+        "indication": "阵发性睡眠性血红蛋白尿症",
+        "indications": [
+          {
+            "en": "Paroxysmal Nocturnal Hemoglobinuria",
+            "zh": "阵发性睡眠性血红蛋白尿症"
+          },
+          {
+            "en": "IgA nephropathy",
+            "zh": "IgA 肾病"
+          }
+        ]
+      }
+    },
+    "hlx13": {
+      "name": "伊匹木单抗",
+      "aliases": [
+        "HLX13",
+        "ipilimumab",
+        "Yervoy"
+      ],
+      "approved": {
+        "date": "2011-03-25",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2011/125377s000ltr.pdf"
+      }
+    },
+    "hlx10": {
+      "name": "斯鲁利单抗",
+      "aliases": [
+        "HLX10",
+        "汉斯状",
+        "Hetronifly",
+        "serplulimab"
+      ],
+      "approved": {
+        "date": "2022-03-22",
+        "where": "中国",
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn/YPSW202200012-W1/YPSW202200012-W1(PPT).pdf"
+      }
+    },
+    "hlx07": {
+      "name": "Pimurutamab",
+      "aliases": [
+        "HLX07"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-05",
+          "text": "联合汉斯状和化疗治疗晚期肺鳞癌的国际多中心 2/3 期在中国完成首例给药",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101150_c.pdf"
+        }
+      ],
+      "basis": "EGFR 是上皮来源肿瘤的既有靶点，已有抗 EGFR 抗体上市",
+      "brief": {
+        "intro": "抗 EGFR 单抗，治鳞状细胞癌。",
+        "problem": "肺鳞癌一线仍会进展",
+        "problemNote": "现有免疫加化疗不够",
+        "what": "它是重组抗 EGFR 的人源化单抗。EGFR 促进上皮肿瘤细胞增殖。抗体结合 EGFR 后，这条增殖信号被压住。",
+        "design": [
+          "做成重组抗 EGFR 人源化单抗。"
+        ],
+        "innovation": "公司把它和自己的 PD-1 抗体斯鲁利单抗、化疗联用，做肺鳞癌。",
+        "summary": "",
+        "indication": "鳞状非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Squamous Non-small Cell Lung Cancer",
+            "zh": "鳞状非小细胞肺癌"
+          },
+          {
+            "en": "Cutaneous squamous cell carcinoma",
+            "zh": "皮肤鳞状细胞癌"
+          }
+        ]
+      }
+    },
+    "luvometinib": {
+      "name": "芦沃美替尼",
+      "aliases": [
+        "Luvometinib",
+        "FCN-159",
+        "复迈宁"
+      ],
+      "approved": {
+        "date": "2025-05-29",
+        "where": "中国",
+        "url": "https://www.fosunpharma.com/content/details37_14601.html"
+      }
+    },
+    "hlx11": {
+      "name": "帕妥珠单抗生物类似药",
+      "aliases": [
+        "HLX11",
+        "POHERDY",
+        "汉倍优"
+      ],
+      "approved": {
+        "date": "2025-11-13",
+        "where": "美国",
+        "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-new-interchangeable-biosimilar-perjeta"
+      }
+    },
+    "hlx15": {
+      "name": "达雷妥尤单抗",
+      "aliases": [
+        "HLX15",
+        "daratumumab",
+        "Darzalex"
+      ],
+      "approved": {
+        "date": "2015-11-16",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2015/761036Orig1s000ltr.pdf"
+      }
+    },
+    "fcn159orallyoncedaily": {
+      "name": "FCN-159 , orally, once daily",
+      "skip": "与芦沃美替尼是同一个药，这条只是口服、每日一次的给药方式"
+    },
+    "hlx04o": {
+      "name": "HLX04-O",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-08",
+          "text": "湿性年龄相关性黄斑变性的上市申请获国家药监局受理。此前中国 3 期达到主要终点",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000990_c.pdf"
+        },
+        {
+          "date": "2026-06",
+          "text": "湿性年龄相关性黄斑变性的国际多中心 3 期达到主要终点",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082101150_c.pdf"
+        }
+      ],
+      "basis": "已上市的抗 VEGF 抗体贝伐珠单抗。HLX04 是肿瘤用生物类似药，HLX04-O 做成眼用",
+      "brief": {
+        "intro": "抗 VEGF 眼用抗体，治湿性黄斑变性。",
+        "problem": "黄斑新生血管渗漏",
+        "problemNote": "要长期往眼睛里打针",
+        "what": "它是重组抗 VEGF 的人源化单抗，用于眼内。VEGF 促进脉络膜新生血管。抗体中和 VEGF 后，渗出和新生血管受到抑制。",
+        "design": [
+          "在已有的抗 VEGF 抗体 HLX04 上做成眼科制剂。"
+        ],
+        "innovation": "公司把它从肿瘤用的贝伐珠单抗生物类似药改成治疗湿性年龄相关性黄斑变性。商业合作方是亿胜。",
+        "summary": "中国 3 期达到主要终点后，2025 年 8 月上市申请获受理。2026 年 6 月国际多中心 3 期也达到主要终点。截至 2026 年 8 月 20 日，公司仍写有望当年获批，没有写成已经获批。公告没有给出视力变化的具体数字。",
+        "indication": "湿性年龄相关性黄斑变性",
+        "indications": [
+          {
+            "en": "Wet age-related macular degeneration",
+            "zh": "湿性年龄相关性黄斑变性"
+          }
+        ]
+      }
+    },
+    "fkc289": {
+      "name": "FKC289",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-04",
+          "text": "获批开展复发难治膜性肾病和原发性轻链型淀粉样变的 1/2 期。公司称膜性肾病是同类首创",
+          "url": "https://www.fosunpharma.com/content/details37_16231.html"
+        }
+      ],
+      "basis": "BCMA 和 CD19 的 CAR-T 已经用在骨髓瘤和 B 细胞淋巴瘤。这里转去做浆细胞相关的自身免疫病",
+      "brief": {
+        "intro": "BCMA/CD19 CAR-T，治膜性肾病。",
+        "problem": "膜性肾病容易复发",
+        "problemNote": "长期免疫抑制毒性大",
+        "what": "它是自体 CAR-T，同时靶向 BCMA 和 CD19。BCMA 在浆细胞上，CD19 在上游 B 细胞上。清掉这两群细胞后，产生致病抗体的克隆减少。",
+        "design": [
+          "复星凯瑞做成同时识别 BCMA 和 CD19 的自体 CAR-T。"
+        ],
+        "innovation": "公司称，用于复发难治膜性肾病是同类首创。全球还没有同一分子机制的产品上市。",
+        "summary": "",
+        "indication": "膜性肾病",
+        "indications": [
+          {
+            "en": "Relapsed or refractory membranous nephropathy",
+            "zh": "复发或难治性膜性肾病"
+          },
+          {
+            "en": "Relapsed or refractory primary light-chain amyloidosis",
+            "zh": "复发或难治性原发性轻链型淀粉样变"
+          }
+        ]
+      }
+    },
+    "xhs003": {
+      "name": "XH-S003",
+      "skip": "XH-S003 是 FXS6837 的原代号，不是另一个药"
+    },
+    "fxr0906": {
+      "name": "FXR0906",
+      "aliases": [],
+      "kind": "引进",
+      "from": "公司称许可引进。复星医药产业发展（深圳）有限公司享有中国内地及港澳的独占研究、开发、注册、生产和商业化权利。截至 2026 年 6 月，含许可费用的累计研发投入约为 0.71 亿元。",
+      "history": [
+        {
+          "date": "2026-07",
+          "text": "公司称该药为许可引进，中国内地及港澳独家。截至 2026 年 6 月研发投入约 0.71 亿元，含许可费用",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0715/2026071500860_c.pdf"
+        }
+      ],
+      "basis": "APOC3 会抑制脂蛋白脂酶，沉默它可降低甘油三酯。已有靶向 APOC3 的核酸药在国外上市",
+      "brief": {
+        "intro": "肝靶向 siRNA，沉默 APOC3，降甘油三酯。",
+        "problem": "甘油三酯降不下来",
+        "problemNote": "现有药疗效有限",
+        "what": "它是肝靶向的 siRNA。公司称，它沉默 APOC3 的 mRNA。APOC3 会妨碍甘油三酯清除。沉默以后，血里的甘油三酯下降。",
+        "design": [
+          "做成肝靶向 siRNA，用来沉默 APOC3。"
+        ],
+        "innovation": "公司称，中国还没有治疗高甘油三酯血症的 siRNA 获批。",
+        "summary": "",
+        "indication": "高甘油三酯血症",
+        "indications": [
+          {
+            "en": "Hypertriglyceridemia",
+            "zh": "高甘油三酯血症"
+          }
+        ]
+      }
+    },
+    "fxs5626": {
+      "name": "FXS5626",
+      "aliases": [
+        "AC-201"
+      ],
+      "kind": "引进",
+      "from": "爱科诺生物医药的 AC-201。2025 年 8 月 29 日独家授予复星医药产业在中国内地及港澳的开发、生产和商业化权利。首付 6000 万元，生产技术转移完成后再付 2000 万元，开发里程碑最高 7600 万元，另加销售里程碑和至多两位数的梯度销售分成。爱科诺保留大中华区以外的权利。",
+      "history": [
+        {
+          "date": "2025-08",
+          "text": "从爱科诺引进 AC-201 的大中华区权利。首付 6000 万元，技术转移里程碑 2000 万元",
+          "url": "https://www.fosunpharma.com/content/details37_15099.html"
+        },
+        {
+          "date": "2026-09",
+          "text": "非节段型白癜风的 2/3 期适应性试验获国家药监局批准",
+          "url": "https://www.fosunpharma.com/content/details37_16833.html"
+        }
+      ],
+      "basis": "已上市的 JAK 抑制剂。公司称这款药只打 TYK2 和 JAK1 的假激酶结构域，不碰 JAK2",
+      "sources": [
+        "https://www.fosunpharma.com/content/details37_15099.html"
+      ],
+      "brief": {
+        "intro": "口服 TYK2/JAK1 抑制剂，治白癜风等。",
+        "problem": "白斑难复色",
+        "problemNote": "现有 JAK 药选择性不够",
+        "what": "它是口服小分子，抑制 TYK2 和 JAK1。公司称，它结合二者的假激酶结构域，不影响 JAK2。TYK2 和 JAK1 传递多种促炎细胞因子的信号。抑制以后，自身免疫性炎症下降。",
+        "design": [
+          "爱科诺做成高选择性的口服 TYK2/JAK1 抑制剂。"
+        ],
+        "innovation": "公司称，它不作用于 JAK2。截至 2026 年 9 月，中国还没有 TYK2/JAK1 双靶点抑制剂上市。",
+        "summary": "引进时公司称，银屑病 2 期治疗 12 周后各剂量组都达到 PASI 75，没有导致停药的不良事件或严重不良事件。公告没有给各组的具体应答率。白癜风的 2/3 期 2026 年 9 月获批，葡萄膜炎还在 2 期。",
+        "indication": "非节段型白癜风",
+        "indications": [
+          {
+            "en": "Non-segmental vitiligo",
+            "zh": "非节段型白癜风"
+          },
+          {
+            "en": "Moderate to severe plaque psoriasis",
+            "zh": "中重度斑块状银屑病"
+          },
+          {
+            "en": "Non-infectious uveitis",
+            "zh": "非感染性葡萄膜炎"
+          }
+        ]
+      }
+    },
+    "xs03": {
+      "name": "XS-03",
+      "aliases": [
+        "FXS4640"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-02",
+          "text": "获批与 FOLFOX 或 FOLFIRI 加贝伐珠单抗联合，治疗 RAS 突变转移性结直肠癌",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0227/2025022700816_c.pdf"
+        }
+      ],
+      "basis": "PLK1 管有丝分裂。公司称该抑制剂与 KRAS 突变有合成致死。对照方案是 FOLFOX 或 FOLFIRI 加贝伐珠单抗",
+      "brief": {
+        "intro": "口服 PLK1 抑制剂，治 RAS 突变肠癌。",
+        "problem": "RAS 突变肠癌难治",
+        "problemNote": "一线化疗之后仍会进展",
+        "what": "它抑制 PLK1。PLK1 推动细胞进入有丝分裂。抑制以后，分裂停住，癌细胞增殖下降。公司称，它对带 KRAS 突变的结直肠癌细胞更敏感。",
+        "design": [
+          "星盛新辉做成口服小分子 PLK1 抑制剂。"
+        ],
+        "innovation": "公司称，全球还没有同靶点的小分子抑制剂获批，单药或联合都没有。",
+        "summary": "",
+        "indication": "RAS 突变转移性结直肠癌",
+        "indications": [
+          {
+            "en": "RAS-mutant metastatic colorectal cancer",
+            "zh": "RAS 突变转移性结直肠癌"
+          }
+        ]
+      }
+    },
+    "hlx26": {
+      "name": "HLX26",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "LAG-3 是 T 细胞上的抑制受体。已有抗 LAG-3 抗体与 PD-1 抗体联用上市",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT05787613"
+      ],
+      "brief": {
+        "intro": "抗 LAG-3 单抗，治初治晚期肺癌。",
+        "problem": "一线肺癌仍会进展",
+        "problemNote": "PD-1 加化疗仍会耐药",
+        "what": "登记写它是抗 LAG-3 单抗。LAG-3 和 PD-1 一样，会抑制 T 细胞。抗体挡住 LAG-3 后，和抗 PD-1 抗体一起用，想再放开一部分 T 细胞。",
+        "design": [
+          "做成抗 LAG-3 的单克隆抗体。"
+        ],
+        "innovation": "试验把它和斯鲁利单抗、化疗合用，用于既往没治疗过的晚期非小细胞肺癌。",
+        "summary": "",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Previously untreated advanced non-small cell lung cancer",
+            "zh": "初治晚期非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "fkc876": {
+      "name": "FKC876",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "自体 CAR-T 已经用于 B 细胞淋巴瘤",
+      "sources": [
+        "https://www.fosunkairos.com/innovation/"
+      ],
+      "brief": {
+        "intro": "自体 CAR-T，治大 B 细胞淋巴瘤。",
+        "problem": "复发淋巴瘤难治愈",
+        "problemNote": "现有 CAR-T 仍会复发",
+        "what": "复星凯瑞的管线把它列为自体 CAR-T，用于大 B 细胞淋巴瘤的二线、三线及以后，也列了滤泡性淋巴瘤。页面没有写明靶点。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "大 B 细胞淋巴瘤",
+        "indications": [
+          {
+            "en": "Large B-cell lymphoma",
+            "zh": "大 B 细胞淋巴瘤"
+          },
+          {
+            "en": "Follicular lymphoma",
+            "zh": "滤泡性淋巴瘤"
+          }
+        ]
+      }
+    },
+    "hlx105": {
+      "name": "HLX105",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-03",
+          "text": "年报把它列为 PD-1 与 IL-2 变体分子，并写计划于 2026 年申报临床",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000990_c.pdf"
+        }
+      ],
+      "basis": "PD-1 抗体已经上市。把减毒的 IL-2 变体接到 PD-1 抗体上，是为了把刺激送到 PD-1 阳性的 T 细胞",
+      "brief": {
+        "intro": "PD-1/IL-2 双抗，治实体瘤。",
+        "problem": "PD-1 单抗会耐药",
+        "problemNote": "普通 IL-2 毒性大",
+        "what": "公司年报写它是 PD-1 与 IL-2 变体的分子，用于实体瘤。PD-1 抑制 T 细胞，IL-2 变体用来刺激 T 细胞。两者做在一个分子上，想把刺激送到表达 PD-1 的 T 细胞。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "Solid tumors",
+            "zh": "实体瘤"
+          }
+        ]
+      }
+    },
+    "hlx109": {
+      "name": "HLX109",
+      "aliases": [],
+      "kind": "引进",
+      "from": "优迈生物科技（连云港）有限公司的抗 IL-1R3 单抗。2025 年 12 月复宏汉霖获得该分子（代号 HLX109）的全球独家开发、生产和商业化权利。",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "与优迈生物科技（连云港）签订合作，取得抗 IL-1R3 单抗 HLX109 的全球独家权利",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0320/2026032000990_c.pdf"
+        }
+      ],
+      "basis": "IL-1 家族参与特应性皮炎和银屑病的炎症",
+      "brief": {
+        "intro": "抗 IL-1R3 单抗，治特应性皮炎。",
+        "problem": "皮炎反复发作",
+        "problemNote": "现有抗炎药控制不住",
+        "what": "公司年报写它是抗 IL-1R3 的单抗，用于特应性皮炎和银屑病。IL-1 受体这条通路传递炎症信号。抗体挡住受体后，下游炎症下降。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "特应性皮炎",
+        "indications": [
+          {
+            "en": "Atopic dermatitis",
+            "zh": "特应性皮炎"
+          },
+          {
+            "en": "Psoriasis",
+            "zh": "银屑病"
+          }
+        ]
+      }
+    },
+    "hlx49": {
+      "name": "HLX49",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-12",
+          "text": "晚期或转移性实体瘤的 1 期获澳大利亚伦理委员会批准，并完成 TGA 临床试验备案",
+          "url": "https://www.henlius.com/NewsDetails-31743-26.html"
+        }
+      ],
+      "basis": "曲妥珠单抗和 dulpatatug（HLX22）分别结合 HER2 的不同表位。德曲妥珠单抗是已上市的 HER2 抗体偶联药",
+      "sources": [
+        "https://www.henlius.com/NewsDetails-31743-26.html"
+      ],
+      "brief": {
+        "intro": "HER2 双表位 ADC，治晚期实体瘤。",
+        "problem": "低表达肿瘤杀伤不够",
+        "problemNote": "内吞差、表达不均匀",
+        "what": "公司称，它同时结合 HER2 亚结构域 IV 上两个不重叠的表位，促进受体进入细胞。进细胞后释放拓扑异构酶 I 抑制剂，造成 DNA 损伤。能透过细胞膜的载荷还可以杀伤旁边不表达 HER2 的细胞。",
+        "design": [
+          "以曲妥珠单抗和 dulpatatug（HLX22）做成双表位双抗。",
+          "用 Hanjugator 平台接上拓扑异构酶 I 抑制剂类载荷，药物抗体比约为 4。"
+        ],
+        "innovation": "公司称，截至 2026 年 12 月 1 日，全球还没有抗 HER2 双表位双特异性抗体偶联药物获批。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced or metastatic solid tumors",
+            "zh": "晚期或转移性实体瘤"
+          }
+        ]
+      }
+    },
+    "fxs0260": {
+      "name": "FXS0260",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "国家药监局同意用于晚期实体瘤开展临床试验。公司称全球还没有靶向 PKMYT1 的药获批",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001420_c.pdf"
+        }
+      ],
+      "basis": "PKMYT1 在 DNA 损伤还没修好时把细胞留在分裂间期",
+      "brief": {
+        "intro": "口服 PKMYT1 抑制剂，治晚期实体瘤。",
+        "problem": "带伤的癌细胞仍能活",
+        "problemNote": "现有药不打这个靶点",
+        "what": "它抑制 PKMYT1。公司称，这个激酶会把还没修好 DNA 损伤的细胞留在分裂间期。抑制以后，这些细胞提前进入有丝分裂并死亡。",
+        "design": [
+          "复星医药产业做成口服小分子 PKMYT1 抑制剂。"
+        ],
+        "innovation": "公司称，截至 2026 年 11 月 30 日，全球还没有靶向 PKMYT1 的药获批。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "hlx18": {
+      "name": "纳武利尤单抗",
+      "aliases": [
+        "HLX18",
+        "nivolumab",
+        "Opdivo"
+      ],
+      "approved": {
+        "date": "2014-12-22",
+        "where": "美国",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2014/125554Orig1s000ltr.pdf"
+      }
+    },
+    "fxs4640": {
+      "name": "FXS4640",
+      "skip": "FXS4640 是 XS-03 的新代号，不是另一个药"
+    }
+  }
+}

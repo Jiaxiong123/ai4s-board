@@ -1,0 +1,627 @@
+{
+  "hengrui": {
+    "shra1904": {
+      "name": "SHR-A1904",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-09",
+          "text": "获准在美国开展临床试验",
+          "url": "https://www.hengrui.com/media/detail-66.html"
+        },
+        {
+          "date": "2025-07",
+          "text": "胃癌 1 期结果在 Nature Medicine 发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40670772/"
+        },
+        {
+          "date": "2025-12",
+          "text": "胃癌适应症被纳入突破性治疗品种名单",
+          "url": "https://www.hengrui.com/media/detail-897.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Rui-Hua Xu",
+          "citations": 58356,
+          "hIndex": 112
+        }
+      ],
+      "basis": "CLDN18.2 在胃上皮恶性转化后暴露于肿瘤细胞表面，论文把它作为胃和胃食管结合部癌的治疗靶点",
+      "brief": {
+        "intro": "CLDN18.2 抗体偶联药，治晚期胃癌。",
+        "problem": "晚期胃癌难治",
+        "problemNote": "多线治疗后仍会进展",
+        "what": "它是靶向 CLDN18.2 的抗体偶联药。CLDN18.2 是胃上皮的紧密连接蛋白，癌变后露到细胞表面。抗体经可裂解肽连接子带上拓扑异构酶 I 抑制剂。",
+        "design": [
+          "做成靶向 CLDN18.2 的单抗，接上拓扑异构酶 I 抑制剂和可裂解肽连接子。",
+          "剂量从 0.6 mg/kg 加到 8.0 mg/kg，选出 6.0 mg/kg 和 8.0 mg/kg 扩组。"
+        ],
+        "innovation": "论文称载荷是拓扑异构酶 I 抑制剂，连接子是可裂解肽。公司称胃癌适应症已纳入突破性治疗品种。",
+        "summary": "95 名经治患者中，6.0 mg/kg 的确认客观缓解率是 24.2%，8.0 mg/kg 是 25.0%。中位无进展生存分别是 5.6 个月和 5.8 个月。这是单臂 1 期，没有对照。公司管线里，二线和一线胃癌的 3 期还在做。",
+        "indication": "胃癌"
+      }
+    },
+    "hrs1738": {
+      "name": "HRS-1738",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "公司管线把它标为 PSMA 核素药物，用于前列腺癌",
+      "brief": {
+        "intro": "PSMA 显像药，用于前列腺癌 PET。",
+        "problem": "盆腔淋巴结难判断",
+        "problemNote": "要在手术前看清转移",
+        "what": "公司管线写它的靶点是 PSMA。试验用它做 PET/CT，判断前列腺癌患者盆腔淋巴结有没有转移，并测量辐射剂量。",
+        "design": [
+          "做成注射剂，用于前列腺癌的 PET/CT。"
+        ],
+        "innovation": "登记把它用于根治术之前，判断盆腔淋巴结是否转移。",
+        "summary": "1/2 期和 3 期登记状态都是尚未开始招募。3 期打算入组 222 人，主要看参与者水平的特异度和敏感度。",
+        "indication": "前列腺癌"
+      }
+    },
+    "shr1703": {
+      "name": "SHR-1703",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-07",
+          "text": "获批开展嗜酸性肉芽肿性多血管炎临床试验，此前已在 2020 年 7 月获批哮喘试验",
+          "url": "https://www.hengrui.com/media/detail-365.html"
+        },
+        {
+          "date": "2024-07",
+          "text": "健康人 1 期药代和嗜酸性粒细胞数据发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38805242/"
+        },
+        {
+          "date": "2026-06",
+          "text": "哮喘患者 1 期结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41492932/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Zhu Luo"
+        }
+      ],
+      "basis": "IL-5 是嗜酸性粒细胞相关疾病的既有靶点",
+      "brief": {
+        "intro": "长效抗 IL-5 抗体，治嗜酸哮喘。",
+        "problem": "嗜酸炎症反复发作",
+        "problemNote": "长期用激素不良反应多",
+        "what": "它是皮下注射的人源化 IgG1 抗 IL-5 抗体。IL-5 促使嗜酸性粒细胞增殖和活化。抗体挡住 IL-5 与其受体结合后，外周血嗜酸性粒细胞下降。",
+        "design": [
+          "恒瑞做成皮下注射的人源化抗 IL-5 抗体。"
+        ],
+        "innovation": "论文称它是长效抗 IL-5 抗体。健康人 400 mg 单次后，嗜酸性粒细胞下降大约维持 6 个月。",
+        "summary": "哮喘患者 400 mg 组嗜酸性粒细胞较基线最多平均下降 87.7%，600 mg 组下降 91.1%，效果维持超过 100 天。给药后 1 天内降幅超过 50%。这是 1 期，还没有证明能减少哮喘发作。公司管线里嗜酸哮喘和嗜酸性肉芽肿性多血管炎都在 3 期。",
+        "indication": "嗜酸性粒细胞哮喘"
+      }
+    },
+    "hrs9190": {
+      "name": "HRS-9190",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "阳性对照是罗库溴铵，另一项 2 期对照顺阿曲库铵",
+      "brief": {
+        "intro": "nAChR 肌松药，用于全麻插管。",
+        "problem": "全麻插管需要肌松",
+        "problemNote": "要和罗库溴铵比较",
+        "what": "公司管线写它作用在 nAChR。试验把它作为神经肌肉阻滞药，在全身麻醉诱导时帮助气管插管，并在维持阶段保持骨骼肌松弛。",
+        "design": [
+          "做成静脉注射的肌松药。"
+        ],
+        "innovation": "公司把它列为作用在 nAChR 的肌松药，并用已上市的罗库溴铵做阳性对照。",
+        "summary": "对照罗库溴铵的插管 2 期登记状态是已完成。3 期正在邀请入组，主要看诱导期气管插管和维持期骨骼肌松弛是否有效，同时看安全性。",
+        "indication": "全身麻醉"
+      }
+    },
+    "shr1209": {
+      "name": "Recaticimab",
+      "aliases": [
+        "SHR-1209",
+        "瑞卡西单抗"
+      ],
+      "approved": {
+        "date": "2025-01-13",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-711.html"
+      }
+    },
+    "shr3167": {
+      "name": "SHR-3167",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-06",
+          "text": "公司披露两项 2 型糖尿病 2 期结果",
+          "url": "https://www.hengrui.com/media/detail-966.html"
+        },
+        {
+          "date": "2026-10",
+          "text": "两项 2 期在欧洲糖尿病研究协会年会作口头报告",
+          "url": "https://www.hengrui.com/media/detail-1052.html"
+        }
+      ],
+      "basis": "每日一次的甘精胰岛素和德谷胰岛素",
+      "brief": {
+        "intro": "每周一次基础胰岛素，治 2 型糖尿病。",
+        "problem": "每天注射负担重",
+        "problemNote": "现有基础胰岛素每日一次",
+        "what": "它是每周皮下注射一次的基础胰岛素。公司称半衰期为 10.4 到 11.9 天。每周一次降低糖化血红蛋白的幅度，和每天一次的甘精胰岛素或德谷胰岛素相近。",
+        "design": [
+          "做成作用时间以周计的基础胰岛素。"
+        ],
+        "innovation": "公司称它每周给药一次。2 期降糖幅度与每日一次的基础胰岛素相近。",
+        "summary": "口服药控制不佳的患者治疗 20 周，两个滴定组糖化血红蛋白下降 1.37% 和 1.49%，甘精胰岛素下降 1.35%。已用基础胰岛素的患者治疗 16 周，下降 0.57% 和 0.61%，德谷胰岛素下降 0.33%。试验是开放标签的 2 期。对照甘精胰岛素的 3 期尚未开始招募。",
+        "indication": "2 型糖尿病"
+      }
+    },
+    "fh006": {
+      "name": "FH-006",
+      "aliases": [],
+      "kind": "自研",
+      "brief": {
+        "intro": "注射用抗肿瘤药，治经治食管鳞癌。",
+        "problem": "免疫治疗后仍进展",
+        "problemNote": "失败后通常换化疗",
+        "what": "登记写的是注射用 FH-006。3 期把它单药用于局部晚期、复发或转移性食管鳞癌，受试者此前的 PD-1 或 PD-L1 抑制剂治疗已经失败。主要终点是总生存，对照是研究者选择的化疗。",
+        "design": [],
+        "innovation": "",
+        "summary": "3 期正在招募，主要比较总生存。1/2 期也在招募，用来确定后期剂量并看初步疗效。",
+        "indication": "食管鳞癌"
+      }
+    },
+    "hrs8427": {
+      "name": "HRS-8427",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "健康人肺内分布和药代结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41196282/"
+        },
+        {
+          "date": "2026-04",
+          "text": "健康人单次和多次给药的药代结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41773934/"
+        }
+      ],
+      "basis": "公司管线写它是 cefiderocol 的衍生物，属于铁载体头孢菌素",
+      "brief": {
+        "intro": "铁载体头孢，治耐药革兰阴性菌。",
+        "problem": "碳青霉烯耐药",
+        "problemNote": "常用抗生素常常压不住",
+        "what": "它是静脉注射的铁载体头孢菌素。论文称它在体外和感染动物模型里，对包括碳青霉烯耐药株在内的多种革兰阴性菌有活性。给药后大部分以原形从尿排出。",
+        "design": [
+          "按铁载体头孢菌素设计，针对碳青霉烯耐药的革兰阴性菌。"
+        ],
+        "innovation": "论文称它是新的铁载体头孢菌素。公司管线写它是 cefiderocol 的衍生物。",
+        "summary": "健康人单次 1500 mg 后血浆峰浓度 176 μg/mL，半衰期 3.89 到 4.28 小时，尿中排出给药量的 62.13% 到 71.12%。多次 2000 mg 后，末次给药 8 小时上皮衬液与血浆浓度比为 12.2%。复杂性尿路感染的 3 期登记为已完成。",
+        "indication": "复杂性尿路感染"
+      }
+    },
+    "shr1819": {
+      "name": "卓托奇拜单抗",
+      "aliases": [
+        "SHR-1819"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-10",
+          "text": "获批开展特应性皮炎临床试验",
+          "url": "https://www.hengrui.com/media/detail-83.html"
+        },
+        {
+          "date": "2024-09",
+          "text": "临床前论文报告抗体从免疫、人源化到动物模型",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39296644/"
+        },
+        {
+          "date": "2026-05",
+          "text": "特应性皮炎 2 期结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42210243/"
+        },
+        {
+          "date": "2026-09",
+          "text": "成人中重度特应性皮炎上市申请获受理",
+          "url": "https://www.hengrui.com/media/detail-1027.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Cheng Liao"
+        },
+        {
+          "name": "Jinhua Xu"
+        }
+      ],
+      "basis": "IL-4 与 IL-13 共用受体亚基 IL-4Rα。临床前论文称，只阻断其中一种配体，对一部分 2 型炎症病不够",
+      "brief": {
+        "intro": "抗 IL-4Rα 抗体，治特应性皮炎。",
+        "problem": "皮炎又痒又复发",
+        "problemNote": "外用药控制不住",
+        "what": "它是人源化抗 IL-4Rα 抗体。IL-4 和 IL-13 共用 IL-4Rα 这个亚基。挡住亚基后，两条促进 2 型炎症的信号一起被抑制。",
+        "design": [
+          "用重组人 IL-4Rα 免疫小鼠，再做人源化和亲和力成熟，得到 SHR-1819。",
+          "体外抑制 IL-4、IL-13 引起的细胞增殖和 STAT6 活化。"
+        ],
+        "innovation": "临床前论文称，单挡 IL-4 或 IL-13 对一部分 2 型炎症病不够，所以改挡共用的 IL-4Rα。",
+        "summary": "2 期 157 人治疗 16 周，EASI-75 在 300 mg 每 2 周、600 mg 每 2 周、600 mg 每 4 周分别是 69.2%、75.0% 和 85.4%，安慰剂是 37.8%。各组约 40 人，p 值是名义上的。公司称成人中重度特应性皮炎的 3 期达到两个共同主要终点，上市申请已于 2026 年 9 月获受理。",
+        "indication": "特应性皮炎"
+      }
+    },
+    "shr1905": {
+      "name": "SHR-1905",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-06",
+          "text": "获批开展慢性鼻窦炎伴鼻息肉临床试验",
+          "url": "https://www.hengrui.com/media/detail-335.html"
+        },
+        {
+          "date": "2024-07",
+          "text": "健康人单次给药 1 期结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39076593/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Kai Shen"
+        }
+      ],
+      "basis": "TSLP 参与哮喘的先天免疫和 2 型辅助性 T 细胞炎症",
+      "brief": {
+        "intro": "抗 TSLP 抗体，治严重哮喘。",
+        "problem": "严重哮喘难控制",
+        "problemNote": "上游的炎症没被挡住",
+        "what": "它是人源化 IgG1 抗体，抑制 TSLP 的生物活性。TSLP 推动先天免疫和 2 型辅助性 T 细胞炎症，和哮喘症状有关。论文称血清半衰期大约 80 天，可以支持每 6 个月给药一次。",
+        "design": [
+          "做成抑制 TSLP 的人源化抗体，用于严重未控制的哮喘。"
+        ],
+        "innovation": "论文称半衰期大约 80 天，可以支持每 6 个月给药一次。",
+        "summary": "健康人 1 期里，不良事件大多轻度，发生率和安慰剂相近。给药后 15% 的人出现抗药抗体，论文称对药代和安全性没有明显影响。公司管线中，哮喘和慢性鼻窦炎伴鼻息肉的 3 期还在进行。",
+        "indication": "哮喘"
+      }
+    },
+    "hetrombopag": {
+      "name": "Hetrombopag",
+      "aliases": [
+        "Herombopag",
+        "海曲泊帕"
+      ],
+      "approved": {
+        "date": "2021-06-21",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-18.html"
+      }
+    },
+    "noiiglutide": {
+      "name": "Noiiglutide",
+      "aliases": [
+        "SHR20004"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-03",
+          "text": "无糖尿病肥胖成人的 2 期减重结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38105342/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Yiming Mu",
+          "citations": 14193,
+          "hIndex": 53
+        }
+      ],
+      "basis": "GLP-1 受体激动剂这一类药物。它也是固定复方 HR17031 里的 GLP-1 组分",
+      "brief": {
+        "intro": "GLP-1 受体激动剂，治肥胖。",
+        "problem": "肥胖很难减下来",
+        "problemNote": "只靠生活方式往往不够",
+        "what": "它是每天皮下注射的 GLP-1 受体激动剂，研发代号 SHR20004。激活 GLP-1 受体后体重下降。它也是复方 HR17031 里的 GLP-1 组分。",
+        "design": [
+          "恒瑞做成新型 GLP-1 受体激动剂，代号 SHR20004。",
+          "没有糖尿病的肥胖成人中做 24 周随机双盲试验，每天 0.12、0.24 或 0.36 mg。"
+        ],
+        "innovation": "它是恒瑞自研的 GLP-1 受体激动剂，既可以单用，也可以和基础胰岛素 INS068 配成固定复方。",
+        "summary": "没有糖尿病的肥胖成人治疗 24 周，三个剂量的体重平均下降 8.03 到 8.50 kg，安慰剂下降 3.65 kg。只有中国成人，看的是 24 周。",
+        "indication": "肥胖"
+      }
+    },
+    "shra2102": {
+      "name": "SHR-A2102",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-12",
+          "text": "尿路上皮癌适应症被纳入拟突破性治疗品种公示",
+          "url": "https://www.hengrui.com/media/detail-683.html"
+        },
+        {
+          "date": "2026-04",
+          "text": "宫颈癌适应症被纳入突破性治疗品种名单",
+          "url": "https://www.hengrui.com/media/detail-939.html"
+        },
+        {
+          "date": "2026-09",
+          "text": "经治晚期实体瘤 1 期结果在 Lancet Oncology 发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42636836/"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Hua Zhong"
+        }
+      ],
+      "basis": "已获批的 Nectin-4 抗体偶联药使用 MMAE 作为细胞毒载荷",
+      "brief": {
+        "intro": "Nectin-4 抗体偶联药，治经治实体瘤。",
+        "problem": "标准治疗后仍进展",
+        "problemNote": "MMAE 载荷皮肤毒性多",
+        "what": "它是全人源抗 Nectin-4 抗体，经可裂解连接子接上拓扑异构酶 I 抑制剂 SHR169265。Nectin-4 在尿路上皮癌、肺癌、乳腺癌等肿瘤里高表达。公司称载荷可以杀死靶细胞，也会影响邻近的肿瘤细胞。",
+        "design": [
+          "做成 Nectin-4 抗体偶联药，载荷用拓扑异构酶 I 抑制剂，不用 MMAE。"
+        ],
+        "innovation": "公司称载荷换成拓扑异构酶 I 抑制剂，是为了减轻这类药常见的皮肤毒性和周围神经病变。",
+        "summary": "论文报告了 395 名经治晚期实体瘤患者，对多种肿瘤有初步疗效。212 人（54%）出现 3 到 4 级治疗相关不良事件，最常见的是中性粒细胞减少。这是单臂 1 期，没有对照，要看正在做的 3 期。",
+        "indication": "实体瘤"
+      }
+    },
+    "68gadotatoc": {
+      "name": "Gallium (68Ga) edotreotide",
+      "aliases": [
+        "68Ga-DOTATOC",
+        "edotreotide",
+        "SomaKit TOC"
+      ],
+      "approved": {
+        "date": "2016-12-08",
+        "where": "欧盟",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/somakit-toc"
+      }
+    },
+    "rezvilutamide": {
+      "name": "Rezvilutamide",
+      "aliases": [
+        "SHR3680",
+        "瑞维鲁胺"
+      ],
+      "approved": {
+        "date": "2022-06-29",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-223.html"
+      }
+    },
+    "hr17031": {
+      "name": "舒地胰岛素诺利糖肽",
+      "aliases": [
+        "HR17031",
+        "INS068/Noiiglutide"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-07",
+          "text": "获准在美国开展临床试验",
+          "url": "https://www.hengrui.com/media/detail-14.html"
+        },
+        {
+          "date": "2025-11",
+          "text": "复方对照两个单药组分的 2 期结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40859882/"
+        },
+        {
+          "date": "2026-03",
+          "text": "成人 2 型糖尿病上市申请获受理",
+          "url": "https://www.hengrui.com/media/detail-921.html"
+        }
+      ],
+      "basis": "基础胰岛素与 GLP-1 受体激动剂固定复方。两个组分是恒瑞的长效基础胰岛素类似物 INS068 和 GLP-1 受体激动剂 noiiglutide",
+      "brief": {
+        "intro": "胰岛素加 GLP-1 复方，治 2 型糖尿病。",
+        "problem": "口服药后血糖仍高",
+        "problemNote": "单用胰岛素容易增重",
+        "what": "它是长效基础胰岛素类似物 INS068 和 GLP-1 受体激动剂 noiiglutide 的固定比例复方。胰岛素降低血糖，GLP-1 受体激动剂也降糖，并能抵消胰岛素带来的体重增加。",
+        "design": [
+          "把 INS068 和 noiiglutide 配成固定比例，一次皮下注射。"
+        ],
+        "innovation": "一次注射同时给基础胰岛素和 GLP-1 受体激动剂。2 期降糖优于两个单药，而且没有出现单用 INS068 那样的体重增加。",
+        "summary": "2 期 455 人治疗 26 周，糖化血红蛋白 HR17031 下降 2.4%，INS068 下降 1.5%，noiiglutide 下降 1.7%。公司称两项 3 期都在主要终点上优于对照。上市申请已于 2026 年 3 月获受理。",
+        "indication": "2 型糖尿病"
+      }
+    },
+    "ivarmacitinib": {
+      "name": "Ivarmacitinib",
+      "aliases": [
+        "SHR0302",
+        "艾玛昔替尼"
+      ],
+      "approved": {
+        "date": "2025-03-24",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-742.html"
+      }
+    },
+    "hrs4357": {
+      "name": "HRS-4357",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-07",
+          "text": "获批开展前列腺癌临床试验",
+          "url": "https://www.hengrui.com/media/detail-366.html"
+        }
+      ],
+      "basis": "公司管线把它列为 PSMA 核素药，3 期对照药是雄激素受体通路抑制剂",
+      "brief": {
+        "intro": "PSMA 核素药，治转移性前列腺癌。",
+        "problem": "去势抵抗后仍进展",
+        "problemNote": "雄激素通路抑制剂会失效",
+        "what": "公司管线写它是 PSMA 核素药。试验要测量辐射剂量，并在 PSMA 阳性的转移性去势抵抗前列腺癌里，和恩扎卢胺或阿比特龙比较影像学无进展生存。",
+        "design": [
+          "做成注射用核素药，靶向 PSMA。"
+        ],
+        "innovation": "3 期的对照不是化疗，而是恩扎卢胺或阿比特龙，终点是影像学无进展生存。",
+        "summary": "3 期正在招募，计划入组 370 名 PSMA 阳性的转移性去势抵抗前列腺癌患者。主要终点是盲态独立审查评估的影像学无进展生存。",
+        "indication": "转移性去势抵抗前列腺癌"
+      }
+    },
+    "shr7280": {
+      "name": "SHR7280",
+      "aliases": [
+        "SHR-7280"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2021-09",
+          "text": "获批开展不孕症临床试验，公司称它是口服 GnRH 受体拮抗剂",
+          "url": "https://www.hengrui.com/media/detail-57.html"
+        },
+        {
+          "date": "2025-07",
+          "text": "辅助生殖 2 期剂量探索结果发表",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40373184/"
+        },
+        {
+          "date": "2025-09",
+          "text": "辅助生殖适应症上市申请获受理",
+          "url": "https://www.hengrui.com/media/detail-849.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jie Qiao"
+        }
+      ],
+      "basis": "已获批、用于防止促黄体生成素过早升高的 GnRH 拮抗剂是注射用肽类制剂",
+      "brief": {
+        "intro": "口服 GnRH 拮抗剂，用于辅助生殖。",
+        "problem": "取卵前会提前排卵",
+        "problemNote": "已上市拮抗剂要注射",
+        "what": "它是口服的非肽类 GnRH 受体拮抗剂。GnRH 受体被挡住后，促黄体生成素不会过早升高，从而减少控制性卵巢刺激期间的提前排卵。",
+        "design": [
+          "做成口服非肽小分子，而不是注射用肽。"
+        ],
+        "innovation": "论文称，已获批用于防止促黄体生成素过早高峰的 GnRH 拮抗剂都是注射用肽。SHR7280 改成口服。",
+        "summary": "2 期 85 名不孕妇女中，每 12 小时 200 mg 的 42 人全部抑制了促黄体生成素过早高峰，每 12 小时 300 mg 组也是 100%。该剂量组接受新鲜胚胎移植的人，临床妊娠率 53%。试验没有注射用拮抗剂作对照，而且只有中国患者。上市申请已于 2025 年 9 月获受理。",
+        "indication": "辅助生殖"
+      }
+    },
+    "fuzuloparib": {
+      "name": "Fuzuloparib",
+      "aliases": [
+        "Fluzoparib",
+        "氟唑帕利"
+      ],
+      "approved": {
+        "date": "2020-12",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-16.html"
+      }
+    },
+    "dalpiciclib": {
+      "name": "Dalpiciclib",
+      "aliases": [
+        "SHR6390",
+        "达尔西利"
+      ],
+      "approved": {
+        "date": "2022-01-03",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-142.html"
+      }
+    },
+    "tegileridine": {
+      "name": "Tegileridine",
+      "aliases": [
+        "SHR8554",
+        "泰吉利定",
+        "艾苏特"
+      ],
+      "approved": {
+        "date": "2024-01",
+        "where": "中国",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38771484/"
+      }
+    },
+    "shr4640": {
+      "name": "Ruzinurad",
+      "aliases": [
+        "SHR4640",
+        "鲁兹诺雷钠",
+        "瑞鸣"
+      ],
+      "approved": {
+        "date": "2026-05-29",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-957.html"
+      }
+    },
+    "shr2554": {
+      "name": "泽美妥司他",
+      "aliases": [
+        "SHR2554",
+        "艾瑞璟"
+      ],
+      "approved": {
+        "date": "2025-09-03",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-832.html"
+      }
+    },
+    "shr1701": {
+      "name": "瑞拉芙普α",
+      "aliases": [
+        "SHR-1701",
+        "艾泽利"
+      ],
+      "approved": {
+        "date": "2026-01-08",
+        "where": "中国",
+        "url": "https://www.hengrui.com/media/detail-901.html"
+      }
+    },
+    "hrs1518": {
+      "name": "HRS-1518",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-12",
+          "text": "ClinicalTrials.gov 公示 I/II 期 NCT07971925，恒瑞申办，口服，晚期实体瘤，计划约 200 人，尚未开始招募",
+          "url": "https://clinicaltrials.gov/study/NCT07971925"
+        }
+      ],
+      "brief": {
+        "intro": "口服化学药，治晚期实体瘤。",
+        "problem": "",
+        "problemNote": "",
+        "what": "它是恒瑞的口服片剂，按周期每天给药，用到疾病进展或不能耐受。这一期先确定推荐剂量，再用客观缓解率看抗肿瘤活性。",
+        "design": [],
+        "innovation": "",
+        "summary": "I/II 期 NCT07971925 尚未开始招募，登记里没有疗效结果。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    }
+  }
+}

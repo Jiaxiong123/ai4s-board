@@ -1,0 +1,617 @@
+{
+  "beigene": {
+    "pamiparib": {
+      "name": "Pamiparib",
+      "aliases": [
+        "BGB-290",
+        "Partruvix"
+      ],
+      "approved": {
+        "date": "2021-05-07",
+        "where": "中国",
+        "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130821000090/a8-kxex991x5x7x2021.htm"
+      }
+    },
+    "bgbb2033": {
+      "name": "BGB-B2033",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "FDA 授予快速通道，用于既往全身治疗后进展的成人肝细胞癌",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+        },
+        {
+          "date": "2026-11",
+          "text": "公司称获得欧盟委员会孤儿药资格，并进入英国创新许可和准入路径，适应症为肝细胞癌；ESMO 2026 更新了数据",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070469/exhibit991-q32026earningsr.htm"
+        }
+      ],
+      "basis": "GPC3 在肝癌高表达。公司称 4-1BB 只在肿瘤细胞表达 GPC3 时才被激活",
+      "brief": {
+        "intro": "GPC3 x 4-1BB 双抗，治肝癌。",
+        "problem": "后线肝癌选择少",
+        "problemNote": "靶向治疗后仍会进展",
+        "what": "它是双特异性抗体。一边认肿瘤细胞上的 GPC3，一边激活 CD8 T 细胞上的 4-1BB。公司称，激活依赖 GPC3，杀伤因此对着表达 GPC3 的肿瘤。公司还打算和抗 PD-1 的替雷利珠单抗合用。",
+        "design": [
+          "公司称，抗体同时结合两个 4-1BB，用来促进受体成簇和 T 细胞激活。",
+          "激活限定在表达 GPC3 的肿瘤细胞旁边。"
+        ],
+        "innovation": "公司称它是 GPC3 依赖的 4-1BB 双抗。2025 年 12 月，FDA 给予经治肝细胞癌快速通道。",
+        "summary": "",
+        "indication": "肝细胞癌",
+        "indications": [
+          {
+            "en": "Hepatocellular Carcinoma",
+            "zh": "肝细胞癌"
+          },
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT06427941",
+          "NCT07911683",
+          "NCT07836530"
+        ]
+      }
+    },
+    "bgb43395": {
+      "name": "BGB-43395",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-11",
+          "text": "公司称 SABCS 接收了 BGB-43395 的临床前特征和 1 期剂量爬坡摘要",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130824000150/exhibit991-q32024earningsr.htm"
+        }
+      ],
+      "basis": "已上市的 CDK4/6 抑制剂。公司称抑制 CDK6 会带来血液学毒性",
+      "brief": {
+        "intro": "口服选择性 CDK4 抑制剂，治乳腺癌。",
+        "problem": "内分泌治疗后进展",
+        "problemNote": "CDK6 抑制伤血液",
+        "what": "它抑制 CDK4，少碰 CDK6。CDK4 推动癌细胞分裂。公司称，躲开 CDK6 是为了减轻血液学毒性。合用对象是内分泌治疗，病种包括 HR 阳性、HER2 阴性乳腺癌。",
+        "design": [
+          "公司把它做成选择性 CDK4 抑制剂，要求避开 CDK6。"
+        ],
+        "innovation": "公司称，选择性抑制 CDK4、避开 CDK6，是为了减少 CDK4/6 抑制剂常见的血液学毒性。",
+        "summary": "",
+        "indication": "HR 阳性 HER2 阴性乳腺癌",
+        "indications": [
+          {
+            "en": "HR+/HER2- Breast Cancer",
+            "zh": "HR 阳性 HER2 阴性乳腺癌"
+          },
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT06120283",
+          "NCT07492641"
+        ]
+      }
+    },
+    "tacabrutideg": {
+      "name": "Tacabrutideg",
+      "aliases": [
+        "BGB-16673"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024",
+          "text": "FDA 授予快速通道，用于至少两线治疗后的复发难治 CLL/SLL（须用过 BTK 抑制剂和 BCL2 抑制剂），以及复发难治套细胞淋巴瘤",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+        },
+        {
+          "date": "2025-07",
+          "text": "EMA 授予 PRIME，用于用过 BTK 抑制剂的华氏巨球蛋白血症",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+        },
+        {
+          "date": "2025-12",
+          "text": "ASH 2025 更新 1 期 CaDAnCe-101。公司称耐受性可接受，多线治疗后的复发难治 CLL/SLL 缓解在加深",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026011946/bgne-20251231.htm"
+        }
+      ],
+      "basis": "BTK 抑制剂，以及造成耐药的 BTK 突变。3 期对照药是非共价 BTK 抑制剂 pirtobrutinib",
+      "brief": {
+        "intro": "口服 BTK 降解剂，治 B 细胞肿瘤。",
+        "problem": "BTK 抑制剂后耐药",
+        "problemNote": "突变型 BTK 仍能驱动",
+        "what": "它是口服 BTK 降解剂，公司称为 CDAC。它把野生型和常见耐药突变型 BTK 拉去降解，用来压住 B 细胞受体信号。公司称它能进脑。",
+        "design": [
+          "公司把它设计成口服降解剂，目标同时覆盖野生型和常见耐药突变型 BTK。"
+        ],
+        "innovation": "公司称它是进展最快的 BTK 降解剂，针对抑制剂耐药后仍在的野生型和突变型 BTK。",
+        "summary": "公司在 2025 年报称，全球 CaDAnCe 项目已治疗 1000 多名患者。ASH 2025 的 1 期 CaDAnCe-101 里，多线治疗后的复发难治 CLL/SLL 耐受性可接受，缓解在加深。这是单臂 1 期更新，没有对照组。下一步看对照 pirtobrutinib 的 3 期 CaDAnCe-304，公司称 2025 年 10 月已入组首例。",
+        "indication": "复发难治慢性淋巴细胞白血病",
+        "indications": [
+          {
+            "en": "Relapsed/Refractory Chronic Lymphocytic Leukemia",
+            "zh": "复发难治慢性淋巴细胞白血病"
+          },
+          {
+            "en": "Relapsed/Refractory Mantle Cell Lymphoma",
+            "zh": "复发难治套细胞淋巴瘤"
+          },
+          {
+            "en": "Waldenström Macroglobulinemia",
+            "zh": "华氏巨球蛋白血症"
+          }
+        ],
+        "sources": [
+          "NCT05006716",
+          "NCT06846671"
+        ]
+      }
+    },
+    "bgc9074": {
+      "name": "BG-C9074",
+      "aliases": [
+        "DB-1312",
+        "DB1312"
+      ],
+      "kind": "引进",
+      "from": "Duality Biologics (Suzhou) Co., Ltd. 的 B7-H4 ADC，代号 DB-1312。2025 年报列为引进项目。公司管线注明 BeOne 拥有全球临床、生产和商业化权利",
+      "basis": "B7-H4 在乳腺癌、卵巢癌、子宫内膜癌上调，正常组织表达有限",
+      "brief": {
+        "intro": "B7-H4 ADC，治卵巢癌等实体瘤。",
+        "problem": "妇科肿瘤后线少",
+        "problemNote": "正常组织也要少伤到",
+        "what": "它是靶向 B7-H4 的抗体偶联药物。B7-H4 在乳腺癌、卵巢癌和子宫内膜癌上调，正常组织表达少。公司称，它由高亲和抗体、可被酶切开的连接子和拓扑异构酶 I 抑制剂载荷组成，内化后有旁观者杀伤。",
+        "design": [
+          "偶联高亲和抗 B7-H4 抗体、可酶切连接子和拓扑异构酶 I 抑制剂载荷。",
+          "这个分子是 DualityBio 的 DB-1312。"
+        ],
+        "innovation": "公司称临床前内化好、旁观者杀伤强，并在临床看到剂量相关活性。",
+        "summary": "",
+        "indication": "卵巢癌",
+        "indications": [
+          {
+            "en": "Ovarian Cancer",
+            "zh": "卵巢癌"
+          },
+          {
+            "en": "Breast Cancer",
+            "zh": "乳腺癌"
+          },
+          {
+            "en": "Endometrial Cancer",
+            "zh": "子宫内膜癌"
+          }
+        ],
+        "sources": [
+          "NCT06233942",
+          "NCT07811271"
+        ]
+      }
+    },
+    "gimistotug": {
+      "name": "Gimistotug",
+      "aliases": [
+        "BGB-A445"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-09",
+          "text": "Frontiers of Medicine 发表临床前研究。论文称它是不阻断配体的 OX40 激动抗体",
+          "url": "https://doi.org/10.1007/s11684-023-0996-8"
+        },
+        {
+          "date": "2025-10",
+          "text": "Cancer Chemotherapy and Pharmacology 发表 1 期剂量爬坡结果，NCT04215978",
+          "url": "https://doi.org/10.1007/s00280-025-04809-1"
+        },
+        {
+          "date": "2026-10",
+          "text": "1b/2 期 NCT05661955 终止。登记写明申办方因 BGB-A445 的战略调整而停止",
+          "url": "https://clinicaltrials.gov/study/NCT05661955"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Beibei Jiang"
+        },
+        {
+          "name": "Lai Wang"
+        },
+        {
+          "name": "Ye Liu"
+        }
+      ],
+      "basis": "论文称，当时临床在研的 OX40 激动抗体大多竞争配体，疗效有限",
+      "brief": {
+        "intro": "OX40 激动抗体，治实体瘤。",
+        "problem": "免疫治疗后仍进展",
+        "problemNote": "配体竞争型抗体疗效有限",
+        "what": "它是人源化 IgG1 抗 OX40 抗体。OX40 主要在活化的 T 细胞上，连上配体后促进 T 细胞扩增。论文称它不挡住 OX40 和 OX40L 的结合，仍能激活 T 细胞，并通过抗体依赖细胞毒性减少调节性 T 细胞。",
+        "design": [
+          "论文称，多数在研 OX40 激动抗体会竞争配体。",
+          "BGB-A445 被做成不阻断配体的激动抗体。",
+          "论文称它在体外和体内剂量依赖地减少调节性 T 细胞。"
+        ],
+        "innovation": "论文称，它不阻断 OX40L，避免了配体竞争型抗体的钩状效应，并在人源化 OX40 小鼠的 MC38 模型里和抗 PD-1 抗体有联合抑瘤作用。",
+        "summary": "1 期剂量爬坡 NCT04215978 治疗 112 人，单药 63 人，联合替雷利珠单抗 49 人。单药未确认客观缓解率 3.3%（未确认部分缓解 2 人）；联合组确认客观缓解率 21.3%（含部分缓解 10 人）。没有剂量限制性毒性。3 级及以上治疗相关不良事件，单药 4 人（6.3%），联合 9 人（18.4%）。这是开放标签爬坡，联合组没有随机对照。1b/2 期 NCT05661955 已于 2026 年 10 月结束，登记原因是申办方对 BGB-A445 的战略调整。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT04215978",
+          "NCT05661955",
+          "PMID41060432",
+          "PMID37747585"
+        ]
+      }
+    },
+    "alcestobart": {
+      "name": "Alcestobart",
+      "aliases": [
+        "LBL-007"
+      ],
+      "kind": "引进",
+      "from": "Nanjing Leads Biolabs 的抗 LAG-3 抗体 LBL-007。2021 年 12 月签约，首付 3000 万美元。百济获得全球研发和生产权，以及中国以外的独家商业化权。开发、批准和销售里程碑合计最高 7.42 亿美元，销售提成是分级的两位数",
+      "history": [
+        {
+          "date": "2019-08",
+          "text": "mAbs 发表 LBL-007 的表征。论文称它从人抗体噬菌体展示库分离",
+          "url": "https://doi.org/10.1080/19420862.2019.1629239"
+        },
+        {
+          "date": "2021-12",
+          "text": "百济与 Nanjing Leads Biolabs 签订许可和合作，获得 LBL-007 的全球研发、生产权和中国以外独家商业化权，首付 3000 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000165130821000251/ax14dec2021xex994xleadspr.htm"
+        },
+        {
+          "date": "2026-02",
+          "text": "Clinical Cancer Research 发表一线复发或转移鼻咽癌 2 期：LBL-007 加替雷利珠单抗和吉西他滨顺铂，42 人，客观缓解率 83.3%",
+          "url": "https://doi.org/10.1158/1078-0432.ccr-25-2054"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Xiaoqiang Kang"
+        }
+      ],
+      "basis": "LAG-3 免疫检查点。论文用 relatlimab 类似物比较内吞，并用抗 PD-1 抗体做联合",
+      "brief": {
+        "intro": "抗 LAG-3 抗体，治实体瘤。",
+        "problem": "免疫治疗后进展",
+        "problemNote": "单阻断 PD-1 容易不够",
+        "what": "它是全人源 IgG4 抗 LAG-3 抗体。LAG-3 在活化 T 细胞上，把免疫往下压。论文称它挡住 LAG-3 与 MHC II 和 LSECtin 的结合，并促进 IL-2 分泌。",
+        "design": [
+          "从人抗体噬菌体展示库筛出 LBL-007。",
+          "论文称它只结合人 LAG-3，不结合人 CD4 或小鼠 LAG-3。",
+          "论文称它比 relatlimab 类似物更容易被细胞内吞。"
+        ],
+        "innovation": "论文称，它和抗 PD-1 抗体合用，比单药更能延缓小鼠结直肠癌生长。2021 年百济从 Nanjing Leads Biolabs 引进。",
+        "summary": "一线复发或转移鼻咽癌 2 期纳入 42 人，用 LBL-007、替雷利珠单抗和吉西他滨顺铂。中位随访 19.0 个月，客观缓解率 83.3%（95% 置信区间 68.6% 到 93.0%），疾病控制率 97.6%，中位无进展生存 15.8 个月（95% 置信区间 9.9 到无法估计）。这是单臂试验，没有对照。3 级或以上治疗相关不良事件 37 人（98.1%）。",
+        "indication": "复发或转移鼻咽癌",
+        "indications": [
+          {
+            "en": "Recurrent or Metastatic Nasopharyngeal Carcinoma",
+            "zh": "复发或转移鼻咽癌"
+          },
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT03744468",
+          "PMID41378996",
+          "PMID31242068"
+        ]
+      }
+    },
+    "bgb45035": {
+      "name": "BGB-45035",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-05",
+          "text": "类风湿关节炎 2 期 NCT07100938 停止。申办方称获益风险不佳，患者不太可能得到足够获益，不再继续这项临床开发",
+          "url": "https://clinicaltrials.gov/study/NCT07100938"
+        }
+      ],
+      "basis": "IRAK4 兼有激酶活性和支架功能。公司称降解可以把两样都关掉",
+      "brief": {
+        "intro": "口服 IRAK4 降解剂，治自身免疫病。",
+        "problem": "炎症反复发作",
+        "problemNote": "只抑制激酶留着支架",
+        "what": "它降解 IRAK4。IRAK4 在 IL-1 受体和 Toll 样受体通路里既当激酶，也当支架。公司称，降解后两样都关掉，用来压自身免疫炎症。",
+        "design": [
+          "公司把它做成高选择性的 IRAK4 降解剂，激酶功能和支架功能一起去掉。"
+        ],
+        "innovation": "公司称，比起只抑制激酶，降解可以同时去掉 IRAK4 的支架功能。",
+        "summary": "对照安慰剂的类风湿关节炎 2 期 NCT07100938 在 2026 年 5 月 12 日停止。ClinicalTrials.gov 记录的原因是，申办方认为获益风险不佳，患者不太可能从 BGB-45035 得到足够获益，因此不再继续这项临床开发。",
+        "indication": "类风湿关节炎",
+        "indications": [
+          {
+            "en": "Rheumatoid Arthritis",
+            "zh": "类风湿关节炎"
+          },
+          {
+            "en": "Atopic Dermatitis",
+            "zh": "特应性皮炎"
+          },
+          {
+            "en": "Prurigo Nodularis",
+            "zh": "结节性痒疹"
+          }
+        ],
+        "sources": [
+          "NCT06342713",
+          "NCT07100938"
+        ]
+      }
+    },
+    "surzebiclimab": {
+      "name": "Surzebiclimab",
+      "aliases": [
+        "BGB-A425"
+      ],
+      "kind": "自研",
+      "basis": "TIM-3，也就是 HAVCR2，是 T 细胞上的抑制受体",
+      "brief": {
+        "intro": "抗 TIM-3 抗体，治实体瘤。",
+        "problem": "免疫治疗后进展",
+        "problemNote": "单阻断 PD-1 容易不够",
+        "what": "它是人源化 IgG1 抗 TIM-3 抗体，靶点是 HAVCR2，代号 BGB-A425。TIM-3 在 T 细胞上抑制免疫。通用名记录写明它在中国仓鼠卵巢细胞生产，重链 Fc 段有氨基酸替换。百济拿它和替雷利珠单抗做过 1/2 期。",
+        "design": [],
+        "innovation": "",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT03744468"
+        ]
+      }
+    },
+    "bonc1393": {
+      "name": "BON-C1393",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "B7-H3 和整合素 β6 在肺癌等实体瘤常高表达。公司称单靶点 ADC 盖不住抗原不均一",
+      "brief": {
+        "intro": "B7-H3/ITGB6 双抗 ADC，治实体瘤。",
+        "problem": "抗原表达不均一",
+        "problemNote": "单靶点 ADC 容易漏",
+        "what": "它是双特异性抗体偶联药物，同时认 B7-H3 和整合素 β6。结合并内化后，释放拓扑异构酶 I 抑制剂，造成 DNA 损伤。公司称，只表达其中一个靶点或两个都表达的细胞都能被打到，旁边抗原阴性的细胞也有旁观者杀伤。",
+        "design": [
+          "做成同时靶向 B7-H3 和 ITGB6 的双特异性 ADC。",
+          "载荷用拓扑异构酶 I 抑制剂。"
+        ],
+        "innovation": "公司称双靶点加上旁观者效应，用来补单靶点 ADC 盖不住抗原不均一肿瘤的短板。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          },
+          {
+            "en": "Lung Cancer",
+            "zh": "肺癌"
+          }
+        ],
+        "sources": [
+          "NCT07904845"
+        ]
+      }
+    },
+    "bg75098": {
+      "name": "BG-75098",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "CDK2 与 cyclin E。公司称 cyclin E 升高和多种肿瘤耐药有关",
+      "brief": {
+        "intro": "CDK2 降解剂，治乳腺癌。",
+        "problem": "内分泌治疗会耐药",
+        "problemNote": "cyclin E 高时难抑制",
+        "what": "它降解 CDK2。CDK2 与 cyclin E 或 cyclin A 组成复合物，推动细胞周期。公司称，即使 cyclin E 很高，把 CDK2 去掉也能让这个复合物失活。它在乳腺癌和其他实体瘤里评估。",
+        "design": [
+          "公司把它做成高选择性 CDK2 降解剂，用来在 cyclin E 升高时仍关掉 CDK2 复合物。"
+        ],
+        "innovation": "公司称它有望成为同类第一个 CDK2 降解剂。",
+        "summary": "",
+        "indication": "乳腺癌",
+        "indications": [
+          {
+            "en": "Breast Cancer",
+            "zh": "乳腺癌"
+          },
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT07226349"
+        ]
+      }
+    },
+    "bgc0979": {
+      "name": "BG-C0979",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "ADAM9 在非小细胞肺癌和胃肠癌高表达，正常组织表达有限",
+      "brief": {
+        "intro": "ADAM9 ADC，治肺癌和胃肠癌。",
+        "problem": "肿瘤容易侵袭转移",
+        "problemNote": "正常组织也要少伤到",
+        "what": "它靶向 ADAM9。ADAM9 是金属蛋白酶，参与侵袭、转移和血管生成。公司称它由人源化抗体、可切割连接子和拓扑异构酶 I 抑制剂组成。ADAM9 内化快，不同表达水平的肿瘤都可能被打到。",
+        "design": [
+          "人源化抗 ADAM9 抗体，接可切割连接子和拓扑异构酶 I 抑制剂载荷。"
+        ],
+        "innovation": "公司称 ADAM9 内化快，表达高低不同的肿瘤都可能起效。",
+        "summary": "",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-Small Cell Lung Cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Gastrointestinal Cancer",
+            "zh": "胃肠癌"
+          }
+        ],
+        "sources": [
+          "NCT07414836"
+        ]
+      }
+    },
+    "bgb58067": {
+      "name": "BGB-58067",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司称在 ESMO 2026 首次公布临床数据",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070469/exhibit991-q32026earningsr.htm"
+        }
+      ],
+      "basis": "MTAP 缺失的肿瘤更依赖 PRMT5。公司称第一代 PRMT5 抑制剂有血液学毒性",
+      "brief": {
+        "intro": "MTA 协同 PRMT5 抑制剂，治实体瘤。",
+        "problem": "MTAP缺失肿瘤缺药",
+        "problemNote": "第一代药伤血液",
+        "what": "它抑制 PRMT5。MTAP 缺失时，癌细胞更依赖 PRMT5 才能活；正常细胞还留着 MTAP，对 PRMT5 没那么依赖。公司称因此可以优先杀肿瘤，并减少第一代抑制剂的血液学毒性。公司还称它能进脑，临床前和 MAT2A 抑制剂有协同。",
+        "design": [
+          "做成 MTA 协同的 PRMT5 抑制剂，用来避开第一代药的血液学毒性。",
+          "公司称它活性高、选择性好，并能进脑。"
+        ],
+        "innovation": "公司称大约 15% 的肿瘤有 MTAP 缺失，这款药选择性地杀这类细胞。",
+        "summary": "",
+        "indication": "MTAP 缺失实体瘤",
+        "indications": [
+          {
+            "en": "MTAP-deleted solid tumors",
+            "zh": "MTAP 缺失实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT06589596"
+        ]
+      }
+    },
+    "bg75202": {
+      "name": "BG-75202",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "公司称 KAT6 在 HR 阳性、HER2 阴性乳腺癌已被临床验证",
+      "brief": {
+        "intro": "KAT6A/B 抑制剂，治乳腺癌。",
+        "problem": "内分泌治疗后进展",
+        "problemNote": "单用内分泌治疗不够",
+        "what": "它抑制 KAT6A 和 KAT6B。这两种酶给组蛋白加乙酰基，管基因转录。公司称抑制后，多条促癌转录和致癌信号下降。KAT6 在 HR 阳性、HER2 阴性乳腺癌已被临床验证。公司还称，在急性髓系白血病模型里，抑制 KAT6 会压住白血病干细胞相关转录。",
+        "design": [
+          "公司选择抑制 KAT6A/B。公司称这个靶点已在 HR 阳性、HER2 阴性乳腺癌被临床验证。"
+        ],
+        "innovation": "公司称它有望成为同类更优的 KAT6A/B 抑制剂，并看到对急性髓系白血病相关转录的抑制。",
+        "summary": "",
+        "indication": "HR 阳性 HER2 阴性乳腺癌",
+        "indications": [
+          {
+            "en": "HR+/HER2- Breast Cancer",
+            "zh": "HR 阳性 HER2 阴性乳腺癌"
+          },
+          {
+            "en": "Acute Myeloid Leukemia",
+            "zh": "急性髓系白血病"
+          }
+        ],
+        "sources": [
+          "NCT07222267",
+          "NCT07619287"
+        ]
+      }
+    },
+    "bg92505": {
+      "name": "BG-92505",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "KEAP1-CUL3 把 NRF2 送去降解。NRF2 持续活化帮助肿瘤活下来并耐药",
+      "brief": {
+        "intro": "KEAP1 分子胶，治 NRF2 依赖瘤。",
+        "problem": "NRF2 升高就耐药",
+        "problemNote": "化疗和免疫容易失效",
+        "what": "它是共价结合 KEAP1 的分子胶。KEAP1 本来把 NRF2 送去降解。公司称它加强 KEAP1 和 CUL3 的复合物，从而恢复对 NRF2 的降解，压住肿瘤生存、治疗耐药和免疫逃逸。",
+        "design": [
+          "做成共价结合 KEAP1 的分子胶，加强 KEAP1-CUL3 复合物。",
+          "目的是恢复 KEAP1 对 NRF2 的降解。"
+        ],
+        "innovation": "公司称，在 KEAP1-NRF2 通路失调的非临床模型里，它诱导 NRF2 降解并抑制肿瘤生长。",
+        "summary": "",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ],
+        "sources": [
+          "NCT07896460"
+        ]
+      }
+    },
+    "bgc477": {
+      "name": "BG-C477",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-11",
+          "text": "公司称在 ESMO 2026 首次公布临床数据，并获 FDA 快速通道，用于既往全身治疗后进展、CEA 高表达的晚期或转移性非小细胞肺癌",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070469/exhibit991-q32026earningsr.htm"
+        }
+      ],
+      "basis": "CEA 在胃肠癌和非小细胞肺癌高表达，正常组织少",
+      "brief": {
+        "intro": "CEA ADC，治肺癌和胃肠癌。",
+        "problem": "CEA 高的肿瘤难治",
+        "problemNote": "中低表达容易被漏掉",
+        "what": "它靶向 CEACAM5，也叫 CEA。CEA 在胃肠癌和非小细胞肺癌高表达，正常组织少，并参与癌细胞抵抗失巢凋亡和着床。公司称它由人源化抗体、可切割连接子和拓扑异构酶 I 抑制剂组成。",
+        "design": [
+          "人源化抗 CEA 抗体，接可切割连接子和拓扑异构酶 I 抑制剂。",
+          "公司称设计上覆盖中低表达。"
+        ],
+        "innovation": "公司称这款 ADC 可以打到中低 CEA 表达的肿瘤。2026 年三季报称，FDA 给予快速通道，用于既往全身治疗后进展、CEA 高表达的晚期非小细胞肺癌。",
+        "summary": "",
+        "indication": "非小细胞肺癌",
+        "indications": [
+          {
+            "en": "Non-Small Cell Lung Cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Gastrointestinal Cancer",
+            "zh": "胃肠癌"
+          }
+        ],
+        "sources": [
+          "NCT06596473"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "junshi": {
+    "js207": {
+      "name": "JS207",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-05",
+          "text": "抗 PD-1/VEGF 双抗专利申请优先权，申请人是上海君实生物",
+          "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4717714NWA1/document.pdf"
+        },
+        {
+          "date": "2025-06",
+          "text": "Frontiers in Immunology 发表分子设计和临床前结果。论文称由君实独立开发",
+          "url": "https://doi.org/10.3389/fimmu.2025.1612547"
+        },
+        {
+          "date": "2026-10",
+          "text": "三季报写，JS207 联合 JS007 一线治疗晚期肝细胞癌的 3 期已经在做",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1029/2026102901688_c.pdf"
+        }
+      ],
+      "patent": {
+        "id": "WO2024240171",
+        "url": "https://data.epo.org/publication-server/rest/v1.2/patents/EP4717714NWA1/document.pdf",
+        "applicant": "Shanghai Junshi Biosciences Co., Ltd.",
+        "date": "2023-05"
+      },
+      "inventors": [
+        "Jing Wang",
+        "Min Hong",
+        "Yuehua Zhou",
+        "Chun Wu",
+        "Dandan Liu",
+        "Qiuju Xie",
+        "Xiaojie Du",
+        "Chenchen Liu",
+        "Hui Feng",
+        "Sheng Yao"
+      ],
+      "scientists": [
+        {
+          "name": "Sheng Yao"
+        },
+        {
+          "name": "Shihua Lin"
+        }
+      ],
+      "basis": "特瑞普利单抗的抗 PD-1 骨架，以及已上市的抗 VEGFA 抗体贝伐珠单抗。论文用 AK112 做对照",
+      "sources": [
+        "https://doi.org/10.3389/fimmu.2025.1612547"
+      ],
+      "brief": {
+        "intro": "抗 PD-1/VEGF 双抗，治晚期肿瘤。",
+        "problem": "晚期肿瘤易耐药",
+        "problemNote": "两药联用难协调",
+        "what": "它同时结合 PD-1 和 VEGFA。PD-1 会抑制 T 细胞杀肿瘤，VEGFA 促进血管生成并压制免疫。论文称，两头一起挡住后，T 细胞活化和细胞表面 PD-1 的内吞都会增强。",
+        "design": [
+          "抗 PD-1 部分采用特瑞普利单抗的 Fab、铰链和 Fc。",
+          "抗 VEGFA 纳米抗体经柔性连接肽接在重链铰链上，做成四价 IgG-VHH。",
+          "论文称，它只结合 VEGFA，不结合 VEGF 家族的其他成员。"
+        ],
+        "innovation": "论文称，有 VEGFA 时，它结合 PD-1、活化 T 细胞和促使 PD-1 内吞都更强。抗 VEGF 这一头用纳米抗体，热稳定性好。",
+        "summary": "人黑色素瘤 A375 模型里，10 mg/kg 的抑瘤率是 72.0%，同摩尔剂量的 AK112 是 52.7%。这是小鼠实验。公司 2026 年三季报写，联合抗 CTLA-4 抗体一线治疗晚期肝癌的 3 期已经在做。早期人体数据还没有随机对照。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Hepatocellular Carcinoma",
+            "zh": "肝细胞癌"
+          },
+          {
+            "en": "Non-small Cell Lung Cancer",
+            "zh": "非小细胞肺癌"
+          }
+        ]
+      }
+    },
+    "js005": {
+      "name": "偌考奇拜单抗",
+      "aliases": [
+        "JS005",
+        "Roconkibart",
+        "Recombinant humanized IL-17A Monoclonal Antibody"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "Acta Dermato-Venereologica 发表健康人和斑块状银屑病患者的 1a 及 1b/2 期",
+          "url": "https://doi.org/10.2340/actadv.v105.41105"
+        },
+        {
+          "date": "2025-12",
+          "text": "中重度斑块状银屑病的上市申请获国家药监局受理，规格 150 mg",
+          "url": "https://www.junshipharma.com/%e5%90%9b%e5%ae%9e%e7%94%9f%e7%89%a9%e5%ae%a3%e5%b8%83%e5%81%8c%e8%80%83%e5%a5%87%e6%8b%9c%e5%8d%95%e6%8a%97%ef%bc%88il-17a%ef%bc%89%e6%b2%bb%e7%96%97%e4%b8%ad%e9%87%8d%e5%ba%a6%e6%96%91%e5%9d%97/"
+        },
+        {
+          "date": "2026-06",
+          "text": "把大中华区开发、注册、生产和商业化权授给复星万邦。首付 2.15 亿元，开发和销售里程碑最高 11.25 亿元，另加大中华区净销售额双位数提成",
+          "url": "https://www.junshipharma.com/%e5%90%9b%e5%ae%9e%e7%94%9f%e7%89%a9%e4%b8%8e%e5%a4%8d%e6%98%9f%e4%b8%87%e9%82%a6%e8%be%be%e6%88%90%e7%a0%94%e5%8f%91%e5%92%8c%e5%95%86%e4%b8%9a%e5%8c%96%e5%90%88%e4%bd%9c/"
+        },
+        {
+          "date": "2026-08",
+          "text": "业绩会称仍在上市审评中，公司预计 2027 年获批",
+          "url": "http://dataclouds.cninfo.com.cn/shgonggao/investor/2026/20260828/065bbbeb42bf5311b50b573b43bf460d.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Jianzhong Zhang"
+        }
+      ],
+      "basis": "已上市的抗 IL-17A 抗体司库奇尤单抗和依奇珠单抗。论文称 JS005 的互补决定区与它们不同",
+      "sources": [
+        "https://doi.org/10.2340/actadv.v105.41105",
+        "https://www.junshipharma.com/%e5%90%9b%e5%ae%9e%e7%94%9f%e7%89%a9%e4%b8%8e%e5%a4%8d%e6%98%9f%e4%b8%87%e9%82%a6%e8%be%be%e6%88%90%e7%a0%94%e5%8f%91%e5%92%8c%e5%95%86%e4%b8%9a%e5%8c%96%e5%90%88%e4%bd%9c/",
+        "https://www.junshipharma.com/%e5%90%9b%e5%ae%9e%e7%94%9f%e7%89%a9%e5%ae%a3%e5%b8%83%e5%81%8c%e8%80%83%e5%a5%87%e6%8b%9c%e5%8d%95%e6%8a%97%ef%bc%88il-17a%ef%bc%89%e6%b2%bb%e7%96%97%e4%b8%ad%e9%87%8d%e5%ba%a6%e6%96%91%e5%9d%97/"
+      ],
+      "brief": {
+        "intro": "抗 IL-17A 单抗，治斑块状银屑病。",
+        "problem": "皮损反复难清",
+        "problemNote": "部分患者清除不全",
+        "what": "它结合 IL-17A。IL-17A 由 T 细胞等分泌，推动银屑病炎症。抗体挡住 IL-17A 与受体 IL-17RA、IL-17RC 结合后，下游炎症因子减少。公司称，它既能结合 IL-17A 同源二聚体，也能结合 IL-17A/IL-17F 异源二聚体。",
+        "design": [
+          "论文称，它的互补决定区与司库奇尤单抗、依奇珠单抗不同，并已申请专利。"
+        ],
+        "innovation": "论文称，12 周 PASI 75 在数值上高于司库奇尤单抗的历史数据，和依奇珠单抗、比奇珠单抗、布罗利尤单抗相近。这不是头对头试验。",
+        "summary": "2 期里，150 mg 组 48 人在 12 周的 PASI 75 是 95.8%，安慰剂组 48 人是 8.3%。3 期公司称，150 mg 组第 16 周 PASI 90 达到 91%，第 52 周 PASI 100 达到 65%。该研究入组 747 人，公告没有写出安慰剂组的具体应答率。上市申请已受理，2026 年 8 月公司仍称还在审评。",
+        "indication": "斑块状银屑病",
+        "indications": [
+          {
+            "en": "Moderate to Severe Chronic Plaque Psoriasis",
+            "zh": "中重度斑块状银屑病"
+          },
+          {
+            "en": "Active Ankylosing Spondylitis",
+            "zh": "活动性强直性脊柱炎"
+          }
+        ]
+      }
+    },
+    "js107": {
+      "name": "JS107",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-03",
+          "text": "JS107 注射液获批开展晚期恶性实体瘤临床试验。公司称当时国内外尚无同类靶点产品上市",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0311/2022031101257.pdf"
+        },
+        {
+          "date": "2025-12",
+          "text": "ESMO Asia 口头报告一线联合特瑞普利单抗和 XELOX。公司称 Claudin18.2 高表达患者客观缓解率 86.7%，疾病控制率 100%，中位无进展生存 11.14 个月",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600488.pdf"
+        },
+        {
+          "date": "2026-08",
+          "text": "中期报告称两项 3 期已启动：二线及以后对照研究者选择，一线联合特瑞普利单抗和化疗对照信迪利单抗联合化疗",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600488.pdf"
+        }
+      ],
+      "basis": "Claudin18.2 在胃黏膜紧密连接里，癌变后露到肿瘤细胞表面。阳性对照抗体是 IMAB362",
+      "brief": {
+        "intro": "Claudin18.2 ADC，治胃癌和胰腺癌。",
+        "problem": "晚期胃癌易进展",
+        "problemNote": "多线治疗后选择少",
+        "what": "它是抗 Claudin18.2 的人源化抗体，连着毒素 MMAE。抗体结合肿瘤细胞表面的 Claudin18.2 后被内吞，在细胞内释放 MMAE。公司称，抗体还保留 ADCC 和 CDC，MMAE 还能杀掉邻近的肿瘤细胞。",
+        "design": [
+          "抗 Claudin18.2 单抗由小鼠杂交瘤筛选，再做人源化。",
+          "在抗体偶联平台上比较不同的抗体、连接子和毒素。",
+          "公司年报写，最终用 vc-MMAE，药物抗体比是 4。"
+        ],
+        "innovation": "公司称，它在偶联 MMAE 之后仍保留 ADCC 和 CDC，并靠毒素的旁观者效应杀邻近细胞。",
+        "summary": "公司中期报告写，一线联合特瑞普利单抗和化疗，在 Claudin18.2 高表达患者里看到较高缓解率。这是 1 期单臂，没有对照。二线及以后、以及一线的两项 3 期都已启动，结果还没出来。",
+        "indication": "胃癌",
+        "indications": [
+          {
+            "en": "Advanced Gastric or Gastroesophageal Junction Adenocarcinoma",
+            "zh": "晚期胃或胃食管结合部腺癌"
+          },
+          {
+            "en": "Advanced Pancreatic Cancer",
+            "zh": "晚期胰腺癌"
+          }
+        ]
+      }
+    },
+    "js212": {
+      "name": "JS212",
+      "aliases": [],
+      "kind": "合作开发",
+      "from": "Anwita Biosciences 官网管线列出 JS212，适应症写非小细胞肺癌和结直肠癌。2026 年 AACR 临床前摘要的作者包括 Ziyang Zhong，他是 Anwita 的总裁，也是 AWT020 论文的通讯作者。君实申报了中国和美国的临床试验。没有查到单独公布的首付款。",
+      "history": [
+        {
+          "date": "2025-03",
+          "text": "中国临床试验申请获国家药监局批准",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600488.pdf"
+        },
+        {
+          "date": "2025-12",
+          "text": "晚期实体瘤的临床试验申请获 FDA 批准",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082600488.pdf"
+        },
+        {
+          "date": "2026-04",
+          "text": "AACR 公布临床前和首次人体数据。摘要称载荷是拓扑异构酶 I 抑制剂 exatecan，药物抗体比是 6",
+          "url": "https://doi.org/10.1158/1538-7445.am2026-1715"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Ziyang Zhong"
+        },
+        {
+          "name": "Wenli Shi"
+        }
+      ],
+      "basis": "已有的 HER3 ADC patritumab deruxtecan，以及 EGFR/HER3 双抗 ADC BL-B01D1。摘要用它们做对照",
+      "sources": [
+        "https://www.anwitabio.com/"
+      ],
+      "brief": {
+        "intro": "EGFR/HER3 ADC，治晚期实体瘤。",
+        "problem": "单靶点容易耐药",
+        "problemNote": "HER3 会介导耐药",
+        "what": "它一头是结合 EGFR 的 Fab，另一头是结合 HER3 的 scFv，经可裂解连接子带上拓扑异构酶 I 抑制剂 exatecan。EGFR 和 HER3 在多种上皮肿瘤细胞上高表达，一起推动增殖。毒素释放后杀死肿瘤细胞。",
+        "design": [
+          "做成 EGFR 的 Fab 加 HER3 的 scFv。",
+          "用可裂解连接子偶联 exatecan，药物抗体比做成均一的 6。",
+          "在移植瘤模型和食蟹猴里比较抑瘤、耐受和药代。"
+        ],
+        "innovation": "摘要称，多个移植瘤模型里它比 BL-B01D1 抑瘤更强，在奥希替尼、patritumab deruxtecan 或 BL-B01D1 耐药的模型里也有活性。",
+        "summary": "摘要称，在 EGFR 为主的移植瘤里，单次给药的抑瘤强于同摩尔剂量的 BL-B01D1，食蟹猴重复给药可以耐受。首次人体研究仍是单臂 1/2 期，摘要称多个剂量看到缓解，随访还短，没有对照。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced Malignant Solid Tumors",
+            "zh": "晚期恶性实体瘤"
+          },
+          {
+            "en": "Triple-negative Breast Cancer",
+            "zh": "三阴性乳腺癌"
+          }
+        ]
+      }
+    },
+    "js015": {
+      "name": "JS015",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-04",
+          "text": "AACR 壁报公布联合治疗胃肠道肿瘤的初步结果。公司称这是国内首个公布临床结果的抗 DKK1 单抗",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-03-14/1225009180.PDF"
+        }
+      ],
+      "basis": "DKK1 是分泌蛋白，能抑制免疫、促进血管新生并激活肿瘤相关信号",
+      "brief": {
+        "intro": "抗 DKK1 单抗，治晚期实体瘤。",
+        "problem": "胃肠道肿瘤易进展",
+        "problemNote": "现有方案缓解有限",
+        "what": "它结合分泌蛋白 DKK1。公司称，DKK1 能抑制免疫、促进血管新生，并激活肿瘤相关信号。抗体以高亲和力结合人 DKK1 后，这些途径被压住。",
+        "design": [
+          "公司把它做成重组人源化抗 DKK1 单抗。"
+        ],
+        "innovation": "公司称，这是国内首个公布临床结果的抗 DKK1 单抗。",
+        "summary": "公司在 2025 年报里汇总了 1b/2 期和两项研究者发起研究，写联合贝伐珠单抗、化疗或特瑞普利单抗后，结直肠癌和胃癌看到缓解。这不是随机对照。胃肠道肿瘤的 2 期还在做。",
+        "indication": "晚期胃肠道肿瘤",
+        "indications": [
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "wj47156": {
+      "name": "WJ47156",
+      "aliases": [
+        "JS125"
+      ],
+      "kind": "合作开发",
+      "from": "微境生物医药科技（上海）有限公司。2024 年 7 月君实公告，WJ47156 片（项目代号 JS125）由双方合作开发。",
+      "history": [
+        {
+          "date": "2024-07",
+          "text": "WJ47156 片的临床试验申请获国家药监局受理",
+          "url": "https://static.cninfo.com.cn/finalpage/2024-07-10/1220589221.PDF"
+        }
+      ],
+      "basis": "组蛋白去乙酰化酶参与赖氨酸乙酰化平衡，表达与多种恶性肿瘤相关",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT06571422"
+      ],
+      "brief": {
+        "intro": "口服 HDAC1/2/3 抑制剂，治晚期实体瘤。",
+        "problem": "晚期实体瘤缺少新药",
+        "problemNote": "现有方案选择有限",
+        "what": "它抑制 HDAC1、HDAC2 和 HDAC3。这些酶调节组蛋白和非组蛋白的乙酰化。公告称，抑制之后可以让细胞周期停住、血管生成下降，并促使癌细胞衰老和凋亡。",
+        "design": [
+          "君实与微境生物合作，做成只抑制 HDAC1、HDAC2 和 HDAC3 的口服片剂。"
+        ],
+        "innovation": "公告称，它选择性抑制这三种亚型，属于表观遗传调控剂。",
+        "summary": "1 期 NCT06571422 评估单药，以及联合特瑞普利单抗、贝伐珠单抗或 JS207。登记里没有疗效结果。",
+        "indication": "晚期恶性实体瘤",
+        "indications": [
+          {
+            "en": "Advanced Malignant Solid Tumors",
+            "zh": "晚期恶性实体瘤"
+          }
+        ]
+      }
+    },
+    "awt020": {
+      "name": "AWT020",
+      "aliases": [
+        "JS213"
+      ],
+      "kind": "引进",
+      "from": "Anwita Biosciences 设计的抗 PD-1 纳米抗体与 IL-2 突变体融合蛋白。Anwita 2025 年 10 月新闻写，海外 1 期 NCT06092580 由 Anwita 申办，中国 1 期 NCT06839105 由君实申办。2024 年 11 月君实与未具名许可方签订两款双靶点融合蛋白许可，首付 150 万美元，里程碑累计不超过 7.4 亿元。公告豁免披露对方和品种名称。许可产品 1 当时已在海外做 1 期，君实已提交中国 1 期申请。AWT020 的中国申请于 2024 年 11 月 22 日获受理。",
+      "history": [
+        {
+          "date": "2024-11",
+          "text": "君实签两款双靶点融合蛋白许可，对方名称未披露。首付 150 万美元，里程碑累计不超过 7.4 亿元",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2024/1119/2024111901093_c.pdf"
+        },
+        {
+          "date": "2025-02",
+          "text": "AWT020 注射用无菌粉末（项目代号 JS213）获批在中国开展单药和联合治疗的临床试验",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0205/2025020502051_c.pdf"
+        },
+        {
+          "date": "2025-02",
+          "text": "Frontiers in Immunology 发表 AWT020 的设计和临床前研究，通讯作者是 Fan Ye 和 Ziyang Zhong",
+          "url": "https://doi.org/10.3389/fimmu.2025.1537466"
+        },
+        {
+          "date": "2025-10",
+          "text": "FDA 授予胸腺上皮肿瘤孤儿药资格。Anwita 称中国 1 期由君实申办",
+          "url": "https://www.anwitabio.com/assets/news/pr-9.pdf"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Fan Ye"
+        },
+        {
+          "name": "Ziyang Zhong"
+        }
+      ],
+      "basis": "罗氏的 PD-1/IL-2v。那种 IL-2 突变体用 F42A、Y45A、L72G，不结合 IL-2Rα，但仍高亲和结合 IL-2Rβγ",
+      "sources": [
+        "https://doi.org/10.3389/fimmu.2025.1537466",
+        "https://www.anwitabio.com/"
+      ],
+      "brief": {
+        "intro": "PD-1/IL-2 融合蛋白，治晚期肿瘤。",
+        "problem": "PD-1 单抗会耐药",
+        "problemNote": "普通 IL-2 毒性大",
+        "what": "它含两个人源化抗 PD-1 纳米抗体、人 IgG4 的 Fc，以及接在 Fc 末端的 IL-2 突变体 IL-2c。抗 PD-1 部分把分子送到肿瘤里的 T 细胞，同时挡住 PD-1。IL-2c 不结合 IL-2Rα，对 IL-2Rβγ 的亲和力也降低，只在已经锚定到 PD-1 的细胞上以顺式方式启动 IL-2 信号。",
+        "design": [
+          "对照晶体结构 1z92 和 2erj，改造 IL-2 与受体的结合面。",
+          "用一段人 IL-15 的肽替换 IL-2 第 29 到 40 位氨基酸，得到 IL-2c。",
+          "把两个抗 PD-1 纳米抗体、IgG4 Fc 和 IL-2c 接成一个分子。",
+          "另做亲和力更高的 IL-2x 对照，突变是 F42A、Y45A 和 L72G。"
+        ],
+        "innovation": "论文称，IL-2c 比对 IL-2Rβγ 仍高亲和的 no-α 突变体更弱，想减少外周 NK 细胞带来的毒性，把激活留在肿瘤里的 CD8 T 细胞。",
+        "summary": "论文报告，小鼠模型里肿瘤内 CD8 T 细胞扩增，外周 NK 细胞的贡献很小。海外 1 期 NCT06092580 和中国 1 期 NCT06839105 都在进行，登记里没有疗效结果。公司中期报告引用了剂量递增的初步缓解，人数少，没有对照。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Non-Small Cell Lung Cancer",
+            "zh": "非小细胞肺癌"
+          },
+          {
+            "en": "Advanced Solid Tumors",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      }
+    },
+    "js203": {
+      "name": "JS203",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-12",
+          "text": "ASH 更新 1 期。推荐剂量下 30 mg 单药，B 细胞非霍奇金淋巴瘤客观缓解率 72.4%，弥漫大 B 细胞淋巴瘤 69.7%，完全缓解率 39.4%",
+          "url": "https://www.junshipharma.com/js203-dlbcl%e4%b8%89%e6%9c%9f%e7%a0%94%e7%a9%b6%e5%ae%8c%e6%88%90%e9%a6%96%e4%be%8b%e7%bb%99%e8%8d%af/"
+        },
+        {
+          "date": "2026-10",
+          "text": "联合化疗对照利妥昔单抗联合化疗的 3 期完成首例给药，计划入组 282 人，主要终点是总生存",
+          "url": "https://www.junshipharma.com/js203-dlbcl%e4%b8%89%e6%9c%9f%e7%a0%94%e7%a9%b6%e5%ae%8c%e6%88%90%e9%a6%96%e4%be%8b%e7%bb%99%e8%8d%af/"
+        }
+      ],
+      "basis": "已上市的抗 CD20 抗体利妥昔单抗，以及 CD3 双抗把 T 细胞拉到肿瘤细胞上的做法",
+      "sources": [
+        "https://www.junshipharma.com/js203-dlbcl%e4%b8%89%e6%9c%9f%e7%a0%94%e7%a9%b6%e5%ae%8c%e6%88%90%e9%a6%96%e4%be%8b%e7%bb%99%e8%8d%af/"
+      ],
+      "brief": {
+        "intro": "CD20/CD3 双抗，治复发淋巴瘤。",
+        "problem": "复发淋巴瘤难治愈",
+        "problemNote": "现有方案生存仍短",
+        "what": "它一头结合淋巴瘤细胞上的 CD20，另一头结合 T 细胞上的 CD3。CD20 是 B 细胞淋巴瘤用过的靶点，CD3 用来启动 T 细胞。两头拉到一起后，T 细胞杀死淋巴瘤细胞。",
+        "design": [
+          "以已有药物的 CD20 和 CD3 抗体序列为起点。",
+          "比较多种序列和结构的质量、稳定性和毒性。",
+          "公司年报写，最终分子是 2 比 1，保留 CD20 的高亲和力，降低 CD3 的亲和力。"
+        ],
+        "innovation": "公司称，国内尚无同类靶点产品获批。阶梯加量后，细胞因子释放综合征发生率 27.3%，没有发生 ICANS。",
+        "summary": "1 期推荐剂量下，30 mg 单药治疗 CD20 阳性复发或难治 B 细胞非霍奇金淋巴瘤，客观缓解率 72.4%。其中弥漫大 B 细胞淋巴瘤客观缓解率 69.7%，完全缓解率 39.4%。这是单臂 1 期。3 期 NCT07808827 计划入组 282 人，对照利妥昔单抗联合化疗，主要看总生存，2026 年 10 月完成首例给药。",
+        "indication": "弥漫大 B 细胞淋巴瘤",
+        "indications": [
+          {
+            "en": "Relapsed/Refractory Diffuse Large B-cell Lymphoma",
+            "zh": "复发或难治性弥漫大 B 细胞淋巴瘤"
+          }
+        ]
+      }
+    }
+  }
+}

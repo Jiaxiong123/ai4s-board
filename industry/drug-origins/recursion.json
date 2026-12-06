@@ -1,0 +1,332 @@
+{
+  "recursion": {
+    "rec4881": {
+      "name": "REC-4881",
+      "aliases": [
+        "TAK-733"
+      ],
+      "kind": "引进",
+      "from": "2020 年 5 月从武田制药引进临床阶段化合物 TAK-733 的全球独家权益。TAK-733 原是 Millennium（武田）的 MEK1/2 抑制剂，曾在晚期实体瘤的 1 期试验 C20001 里给过 51 人，剂量 0.2 mg 到 22 mg，最大耐受剂量 16 mg，没有上市。签约时付给武田 150 万美元，开发和注册里程碑合计最多 3950 万美元，净销售额提成是低到中个位数。",
+      "history": [
+        {
+          "date": "2020-05",
+          "text": "与武田签订许可，获得 TAK-733 的全球独家开发、生产和销售权，首付 150 万美元",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        },
+        {
+          "date": "2025-12",
+          "text": "年报披露 TUPELO 2 期部分截至 2025 年 12 月的数据：4 mg 每天 1 次，12 名可评估患者中位息肉负荷下降 43%",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        }
+      ],
+      "basis": "武田的临床阶段 MEK 抑制剂 TAK-733。公司用 APC 敲低的人细胞做表型筛选，看到它比其他 MEK 抑制剂更能挽救形态缺陷，然后引进，改用于家族性腺瘤性息肉病。",
+      "sources": [
+        "https://www.recursion.com/pipeline",
+        "https://clinicaltrials.gov/study/NCT05552755"
+      ],
+      "brief": {
+        "intro": "口服 MEK1/2 抑制剂，治家族性腺瘤性息肉病。",
+        "problem": "息肉几乎都会癌变",
+        "problemNote": "没有获批的药",
+        "what": "它是别构、不占 ATP 位点的 MEK1 和 MEK2 抑制剂。公司年报称，APC 丢失后 Wnt 失控，RAS 稳住，ERK 被激活，细胞靠 MYC 增殖。抑制 MEK1/2 后，下游 ERK 不再被磷酸化，MYC 下降。",
+        "design": [
+          "公司在 APC 敲低的人细胞里做高内涵表型筛选，REC-4881 能挽救形态缺陷。",
+          "和几千个其他分子比，它对这个表型的反应更集中。公司因此从武田引进 TAK-733。",
+          "年报称，它对 MEK1 的 IC50 是 2 到 3 nM，对 MEK2 是 3 到 5 nM。"
+        ],
+        "innovation": "分子是武田的老药 TAK-733，原来做肿瘤，没有上市。新的是用途。公司称，表型筛选把 MEK1/2 抑制认成 APC 功能丢失的补救办法，并把它用于还没有药的家族性腺瘤性息肉病。",
+        "summary": "4 mg 每天 1 次、治疗 12 周时，12 名可评估患者里 75% 息肉负荷下降，中位数下降 43%，40% 的人 Spigelman 分期改善 1 分。停药再过 12 周，11 人里 82% 仍下降，中位数下降 53%。疗效部分没有安慰剂对照，安全性只看了 19 人，4 人因治疗相关不良事件停药。公司准备在 2026 年上半年和 FDA 谈注册路径。",
+        "indication": "家族性腺瘤性息肉病",
+        "indications": [
+          {
+            "en": "Familial adenomatous polyposis",
+            "zh": "家族性腺瘤性息肉病"
+          }
+        ]
+      }
+    },
+    "rec7735": {
+      "name": "REC-7735",
+      "aliases": [],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-02",
+          "text": "年报披露临床前数据：从第一个新苗头到 REC-7735 合成 242 个化合物，用了 10 个月",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        }
+      ],
+      "basis": "已有的泛 PI3K 抑制剂分不开突变型和野生型，会带来高血糖，常常要减量，糖尿病患者往往不能用。",
+      "sources": [
+        "https://www.recursion.com/pipeline",
+        "https://clinicaltrials.gov/study/NCT07819136"
+      ],
+      "brief": {
+        "intro": "口服 PI3Kα H1047R 抑制剂，治实体瘤。",
+        "problem": "突变驱动肿瘤生长",
+        "problemNote": "泛 PI3K 药会高血糖",
+        "what": "它选择性抑制带 H1047R 突变的 PI3Kα。PIK3CA 的这个突变会驱动乳腺癌、子宫内膜癌、卵巢癌和结直肠癌。公司想躲开抑制野生型 PI3Kα 带来的高血糖和其他脱靶反应。",
+        "design": [
+          "公司用 Recursion OS 做精准设计，从第一个新苗头到 REC-7735，合成 242 个化合物，用了 10 个月。",
+          "年报称，它对这种突变的选择性比野生型 PI3Kα 高 100 倍以上。",
+          "公司称，临床前模型里单药和联合标准治疗都能让肿瘤缩小。"
+        ],
+        "innovation": "公司称，它只打最常见的 PIK3CA 突变 H1047R，想避开野生型 PI3Kα 抑制剂那种要减量、还把糖尿病患者排除在外的代谢毒性。",
+        "summary": "",
+        "indication": "带 PIK3CA H1047R 突变的实体瘤",
+        "indications": [
+          {
+            "en": "PIK3CA H1047R-mutated solid tumors",
+            "zh": "带 PIK3CA H1047R 突变的实体瘤"
+          }
+        ]
+      }
+    },
+    "gtaexs617": {
+      "name": "GTAEXS617",
+      "aliases": [
+        "REC-617"
+      ],
+      "kind": "收购得来",
+      "from": "原是 Exscientia 和 GT Apeiron 的 CDK7 项目。双方 2021 年 7 月 1 日签合作协议。2024 年 7 月 Exscientia 买下全部知识产权：付给 Apeiron 1000 万美元，免除 Apeiron 的欠款，再给 1000 万美元限制性美国存托股份，并交回 Exscientia 持有的 Apeiron 股份。商业化后向 Apeiron 付个位数比例分成；如果再对外授权，也分一个个位数比例。",
+      "history": [
+        {
+          "date": "2021-07",
+          "text": "Exscientia 与 GT Apeiron 签订 CDK7 抑制剂合作协议",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        },
+        {
+          "date": "2024-07",
+          "text": "Exscientia 买断 REC-617 的知识产权，首付 1000 万美元并免除欠款，另给 1000 万美元股票",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        },
+        {
+          "date": "2025-11",
+          "text": "单药剂量爬坡的 29 名重度经治患者里，1 名卵巢癌患者确认部分缓解，另有 5 人稳定",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        }
+      ],
+      "basis": "CDK7 同时管细胞周期和基因转录，晚期肿瘤常常靠这条转录通路。已有抑制剂很多是共价结合。",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT05985655",
+        "https://www.recursion.com/pipeline"
+      ],
+      "brief": {
+        "intro": "口服 CDK7 抑制剂，治晚期实体瘤。",
+        "problem": "晚期肿瘤缺少选择",
+        "problemNote": "转录依赖的肿瘤难压住",
+        "what": "它抑制 CDK7。CDK7 推动细胞周期，也管基因转录。公司称，依赖转录通路的晚期肿瘤常常高表达 CDK7。抑制它，是想同时压住增殖和致癌转录。",
+        "design": [
+          "公司用生成式 AI 和主动学习改分子，做成非共价结合，并改善吸收、分布、代谢和排泄。",
+          "这个设计循环合成了 136 个新化合物，不到 11 个月选出先导候选药。"
+        ],
+        "innovation": "公司称，它是潜在同类最佳的口服选择性 CDK7 抑制剂，结合方式做成非共价，并按吸收速度做过优化。项目原属 GT Apeiron 与 Exscientia 的合作，2024 年由 Exscientia 买断。",
+        "summary": "2024 年 AACR 专题会先报了 19 人。2025 年 11 月更新到 29 名重度经治患者：1 名卵巢癌患者得到确认且持续的部分缓解，另有 5 人最佳疗效是持续稳定。每天 1 次的最大耐受剂量是 10 mg，7%（2 人）因治疗相关不良事件停药。没有对照，人数少。试验 NCT05985655 已在铂耐药卵巢癌里加联合治疗。",
+        "indication": "晚期实体瘤",
+        "indications": [
+          {
+            "en": "Advanced solid tumors",
+            "zh": "晚期实体瘤"
+          },
+          {
+            "en": "Platinum-resistant ovarian cancer",
+            "zh": "铂耐药卵巢癌"
+          }
+        ]
+      }
+    },
+    "rec1245": {
+      "name": "REC-1245",
+      "aliases": [],
+      "kind": "自研",
+      "basis": "CDK12 是已验证的 DNA 损伤修复靶点，但和 CDK13 太像，直接抑制 CDK12 会误伤 CDK13。先前的 RBM39 降解剂还有整合素 ITGA2 的脱靶问题。",
+      "sources": [
+        "https://www.recursion.com/pipeline-asset/rbm39-degrader-rec-1245",
+        "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm",
+        "https://clinicaltrials.gov/study/NCT06678659"
+      ],
+      "brief": {
+        "intro": "口服 RBM39 分子胶降解剂，治实体瘤和淋巴瘤。",
+        "problem": "难治肿瘤修复能力强",
+        "problemNote": "直接打 CDK12 毒性大",
+        "what": "它把 RBM39 拉去降解。RBM39 是 RNA 结合蛋白，参与可变剪接和 DNA 损伤修复。公司称，敲除 RBM39 的表型像敲除 CDK12，但不波及 CDK13。降解 RBM39 后，DNA 损伤修复被压住，细胞周期停住。",
+        "design": [
+          "公司的生物地图比较全基因组敲除表型，发现敲除 RBM39 像敲除 CDK12，而 CDK13 和它们都不像。",
+          "再用表型学平台做构效优化，设计出分子胶降解剂 REC-1245。"
+        ],
+        "innovation": "公司称，这是第一次看到 RBM39 能在表型上代替 CDK12、又不碰到 CDK13。它不抑制 CDK12 激酶，也减轻了以前 RBM39 降解剂的 ITGA2 脱靶。",
+        "summary": "公司管线页称，DAHLIA 1 期里，重度经治患者出现抗肿瘤活性，包括子宫内膜癌和肝细胞癌的部分缓解，治疗相关不良事件主要是 1 级或 2 级。页面没有给出缓解人数、缓解率和对照。下一步看这项仍在进行的 NCT06678659。",
+        "indication": "实体瘤和淋巴瘤",
+        "indications": [
+          {
+            "en": "Solid tumors and lymphoma",
+            "zh": "实体瘤和淋巴瘤"
+          }
+        ]
+      }
+    },
+    "rec994": {
+      "name": "REC-994",
+      "aliases": [
+        "tempol"
+      ],
+      "kind": "引进",
+      "from": "2016 年 2 月从犹他大学研究基金会取得 tempol 用于脑海绵状血管畸形的独家专利许可，以及相关技术的非独家许可。对价包括向基金会发行公司股权，并报销一部分专利费用。年报没有写现金首付。tempol 是已知的超氧化物清除剂，不是某家药企已经上市的药。",
+      "history": [
+        {
+          "date": "2015-01",
+          "text": "Circulation 发表筛选：2100 个已知药物和活性化合物里，维生素 D3 和 tempol 能把小鼠病变负担降低大约 50%",
+          "url": "https://doi.org/10.1161/CIRCULATIONAHA.114.010403"
+        },
+        {
+          "date": "2016-02",
+          "text": "与犹他大学研究基金会修订许可，取得 tempol 治疗脑海绵状血管畸形的全球独家权利，对价包含公司股权",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183022000012/rxrx-20211231.htm"
+        },
+        {
+          "date": "2024-09",
+          "text": "SYCAMORE 2 期 12 个月顶线结果公布，主要终点是安全，探索性病灶体积有趋势",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000035/rxrx-20241231.htm"
+        },
+        {
+          "date": "2025-02",
+          "text": "在国际卒中会议口头报告 SYCAMORE：400 mg 组 20 人里 50% 病灶总体积下降，安慰剂 18 人里 28%",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183025000035/rxrx-20241231.htm"
+        },
+        {
+          "date": "2025-05",
+          "text": "公司为集中资源，停止 REC-994 的临床开发，或寻求对外合作",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Christopher C. Gibson"
+        },
+        {
+          "name": "Dean Y. Li"
+        }
+      ],
+      "basis": "已知化合物 tempol，一种超氧化物清除剂。Gibson 等人 2015 年在 Circulation 的筛选里，它和维生素 D3 一起从 2100 个已知分子中被留下。",
+      "sources": [
+        "https://doi.org/10.1002/prp2.1200"
+      ],
+      "brief": {
+        "intro": "口服超氧化物清除剂，治脑海绵状血管畸形。",
+        "problem": "畸形血管会出血",
+        "problemNote": "没有获批的药",
+        "what": "它就是 tempol，一种氧化还原循环的氮氧自由基，用来清除超氧化物。论文称，脑海绵状血管畸形来自 CCM1、CCM2 或 CCM3 功能丢失，内皮里超氧化物升高会破坏细胞连接。把超氧化物降下来，是想稳住血管、减少病变。",
+        "design": [
+          "论文用 CCM2 缺失的人内皮细胞做自动成像和机器学习初筛，看细胞结构能不能被已知药物救回来。",
+          "再测内皮屏障，然后在内皮敲除 Ccm2 的小鼠里看皮肤微血管渗漏和病变负担。",
+          "2100 个已知药物和活性化合物里留下两个：维生素 D3 和 tempol。论文称，两者都把小鼠病变负担降低大约 50%。",
+          "公司推进的是 tempol，后来代号定为 REC-994，并向犹他大学研究基金会取得这一用途的许可。"
+        ],
+        "innovation": "药本身是已知的超氧化物清除剂 tempol，不是新骨架。新的是用途。论文称，这是用表型筛选把已知分子改用于还没有药物的脑海绵状血管畸形。",
+        "summary": "SYCAMORE 是随机、双盲、安慰剂对照，每天 200 mg、400 mg 或安慰剂，看 12 个月。400 mg 组病灶总体积平均减少 457 mm3，200 mg 组增加 61 mm3，安慰剂组增加 53 mm3。体积下降的比例是 400 mg 的 20 人里 50%，安慰剂 18 人里 28%，200 mg 的 17 人里 24%。探索性终点没有按统计效力来设计。2025 年 5 月公司停止这个临床项目，或改为寻找合作。",
+        "indication": "有症状的脑海绵状血管畸形",
+        "indications": [
+          {
+            "en": "Symptomatic cerebral cavernous malformation",
+            "zh": "有症状的脑海绵状血管畸形"
+          }
+        ]
+      }
+    },
+    "exs73565": {
+      "name": "EXS73565",
+      "aliases": [
+        "REC-3565"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2024-11",
+          "text": "Recursion 收购 Exscientia，这款 Exscientia 自有的 MALT1 抑制剂随之并入",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        }
+      ],
+      "basis": "淋巴瘤里多种突变会让 MALT1 蛋白酶一直开着，NF-κB 异常，B 细胞肿瘤得以存活。口服竞品在早期试验里出现过治疗相关的高胆红素血症。",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT06980116"
+      ],
+      "brief": {
+        "intro": "口服 MALT1 抑制剂，治复发难治 B 细胞肿瘤。",
+        "problem": "B 细胞瘤会耐药",
+        "problemNote": "竞品有高胆红素血症",
+        "what": "它可逆、别构地抑制 MALT1 蛋白酶。MALT1 是 NF-κB 通路的关键介质。淋巴瘤里的一些突变让它一直有活性，肿瘤细胞因此增殖。抑制它，是想压住这条生存信号。公司称，单药或合用 BTK 抑制剂时，临床前能维持抗肿瘤活性。",
+        "design": [
+          "公司用分子动力学工具做物理预测，再用 AI 找热点，想降低临床安全风险。",
+          "从确定苗头到先导候选药合成 344 个新化合物，用了 15 个月。",
+          "公司称，分子被做成降低 UGT1A1 抑制风险，对靶点的选择性高于已经报过高胆红素血症的口服竞品。"
+        ],
+        "innovation": "公司称，它是可逆别构的 MALT1 抑制剂，选择性更高，想避开竞品在 1/2 期里出现的治疗相关高胆红素血症，以便单药或与 BTK、BCL2 抑制剂合用。",
+        "summary": "",
+        "indication": "复发或难治的 B 细胞恶性肿瘤",
+        "indications": [
+          {
+            "en": "Relapsed or refractory B-cell malignancies",
+            "zh": "复发或难治的 B 细胞恶性肿瘤"
+          }
+        ]
+      }
+    },
+    "exs74539": {
+      "name": "EXS74539",
+      "aliases": [
+        "REC-4539"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-04",
+          "text": "AACR 壁报报告 EXS74539，称为可逆的 LSD1 抑制剂，用于小细胞肺癌",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        },
+        {
+          "date": "2024-11",
+          "text": "Recursion 收购 Exscientia，这款 LSD1 抑制剂随之并入，后来也称 REC-4539",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        },
+        {
+          "date": "2025-01",
+          "text": "FDA 批准 ENLYGHT 的 IND",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        },
+        {
+          "date": "2025-05",
+          "text": "公司把项目战略暂停",
+          "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000039/rxrx-20251231.htm"
+        }
+      ],
+      "basis": "LSD1 在小细胞肺癌和急性髓系白血病里高表达。不可逆的 LSD1 抑制剂容易压低血小板。",
+      "sources": [
+        "https://clinicaltrials.gov/study/NCT07517198"
+      ],
+      "brief": {
+        "intro": "口服可逆 LSD1 抑制剂，治实体瘤。",
+        "problem": "小细胞肺癌很凶",
+        "problemNote": "老药容易压低血小板",
+        "what": "它可逆地抑制 LSD1，并且能进中枢。LSD1 是表观遗传酶，从组蛋白上拿掉甲基，从而控制基因表达。小细胞肺癌靠它维持神经内分泌表型。在急性髓系白血病里，它还干扰正常造血。抑制它，是想压住肿瘤细胞，同时少碰血小板。",
+        "design": [
+          "公司做多参数优化，把可逆结合和进中枢放在同一个分子上。",
+          "合成 414 个新化合物，22 个月得到先导候选药。",
+          "年报称，临床前在小细胞肺癌和急性髓系白血病的人源异种移植模型里有抗肿瘤活性，对血小板影响有限。"
+        ],
+        "innovation": "公司称，它是第一个同时做成可逆和能进中枢的 LSD1 抑制剂。可逆是为了减轻这类靶点上常见的血小板毒性。",
+        "summary": "",
+        "indication": "实体瘤，包括小细胞肺癌",
+        "indications": [
+          {
+            "en": "Solid tumors including small-cell lung cancer",
+            "zh": "实体瘤，包括小细胞肺癌"
+          },
+          {
+            "en": "Acute myeloid leukemia",
+            "zh": "急性髓系白血病"
+          }
+        ]
+      }
+    }
+  }
+}

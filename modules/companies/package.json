@@ -1,0 +1,12 @@
+{
+  "name": "@aihot/companies",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./module.ts",
+    "./server": "./server.ts",
+    "./web": "./web.tsx",
+    "./hot": "./hot.ts",
+    "./find": "./find.ts"
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "insilico": {
+    "ins018055": {
+      "name": "Rentosertib",
+      "aliases": [
+        "INS018_055",
+        "ISM001-055"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2020-12",
+          "text": "公司称提名临床前候选药，从假设到候选药不到 18 个月，合成不到 80 个分子",
+          "url": "https://insilico.com/blog/pcc"
+        },
+        {
+          "date": "2023-02",
+          "text": "FDA 授予特发性肺纤维化孤儿药资格",
+          "url": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3"
+        },
+        {
+          "date": "2024-03",
+          "text": "Nature Biotechnology 发表从靶点发现到 1 期的研究，1 期 NCT05154240 纳入 78 名健康人",
+          "url": "https://doi.org/10.1038/s41587-024-02143-0"
+        },
+        {
+          "date": "2024-11",
+          "text": "公司公布中国 2a 期顶线结果，71 人、12 周",
+          "url": "https://insilico.com/news/tnik-ipf-phase2a"
+        },
+        {
+          "date": "2025-06",
+          "text": "Nature Medicine 发表 2a 期结果：60 mg 每天 1 次组肺活量平均增加 98.4 mL，安慰剂组平均减少 20.3 mL",
+          "url": "https://doi.org/10.1038/s41591-025-03743-2"
+        },
+        {
+          "date": "2026-09",
+          "text": "3 期 GENESIS-IPF-3 完成首例患者给药。公司称尚未获任何监管机构批准",
+          "url": "https://insilico.com/news/isn1009261-insilico-medicine-doses-first-patient-genesis-ipf-3"
+        }
+      ],
+      "patent": {
+        "id": "WO2022179528A1",
+        "url": "https://patents.google.com/patent/WO2022179528A1/en",
+        "applicant": "InSilico Medicine IP Ltd",
+        "date": "2021-02"
+      },
+      "inventors": [
+        "Aleksandrs Zavoronkovs",
+        "Aleksandr Aliper",
+        "Vladimir Aladinskiy",
+        "Andrey Kukharenko"
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        },
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        }
+      ],
+      "basis": "已公开的 TNIK 晶体结构 PDB 5D7A（结合 NCB-0846）和 PDB 5AX9，以及先行抑制剂 NCB-0846",
+      "brief": {
+        "intro": "口服 TNIK 抑制剂，治特发性肺纤维化。",
+        "problem": "肺功能持续下降",
+        "problemNote": "现有药不能逆转病程",
+        "what": "它抑制激酶 TNIK。论文称，TNIK 连着 TGF-β、WNT 等促纤维化信号。抑制以后，这些信号一起被压住。",
+        "design": [
+          "PandaOmics 用肺纤维化的组学和文献给靶点打分，TNIK 排第一。",
+          "Chemistry42 对着已有晶体结构生成分子，要求能结合铰链区 Cys108。",
+          "合成并测活性，再改溶解和代谢，得到 INS018_055。",
+          "论文称，从发现靶点到提名临床前候选药大约 18 个月。"
+        ],
+        "innovation": "靶点和分子都由生成式 AI 做出。论文称，这是第一个把 TNIK 用于特发性肺纤维化的药，结合方式也和先行药 NCB-0846 不同。",
+        "summary": "60 mg 每天 1 次的 18 人，12 周后肺活量平均增加 98.4 mL，95% 置信区间 10.9 到 185.9。安慰剂组 17 人平均减少 20.3 mL，95% 置信区间 -116.1 到 75.6。每组不到 20 人，只看了 12 周。下一步看 3 期 NCT07687459，计划做 52 周、约 320 人。",
+        "indication": "特发性肺纤维化",
+        "indications": [
+          {
+            "en": "Idiopathic Pulmonary Fibrosis",
+            "zh": "特发性肺纤维化"
+          }
+        ]
+      }
+    },
+    "ism3412": {
+      "name": "ISM3412",
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-05",
+          "text": "公司提名一款 MAT2A 抑制剂为临床前候选药，称项目启动后约 12 个月。后来公开的代号是 ISM3412",
+          "url": "https://www.prnewswire.com/news-releases/insilico-medicine-expands-synthetic-lethality-portfolio-with-nomination-of-a-preclinical-candidate-targeting-mat2a-for-the-treatment-of-mtap-deleted-cancers-301540618.html"
+        },
+        {
+          "date": "2026-03",
+          "text": "公司 2025 年业绩称，ISM3412 已启动全球多中心 1 期并完成首例患者给药",
+          "url": "https://insilico.com/news/ohz9ozx0t1-insilico-medicine-announces-2025-annual"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        }
+      ],
+      "basis": "MAT2A 是 MTAP 缺失肿瘤里的合成致死靶点。公司称，已报道的 MAT2A 抑制剂对缺失细胞和野生型细胞的选择性不够",
+      "brief": {
+        "intro": "口服 MAT2A 抑制剂，治 MTAP 缺失肿瘤。",
+        "problem": "MTAP 缺失预后差",
+        "problemNote": "已报道的药选择性不够",
+        "what": "它抑制 MAT2A。MAT2A 负责合成 S-腺苷甲硫氨酸。在 MTAP 缺失的癌细胞里抑制它，会压低这种分子，干扰 PRMT5 依赖的剪接，从而抑制增殖。",
+        "design": [
+          "公司用 Chemistry42 设计分子。",
+          "2022 年 5 月提名临床前候选药，公司称项目启动后约 12 个月。",
+          "公司称，候选药在低剂量动物模型里有活性，对 MTAP 缺失细胞的选择性高于已报道的抑制剂。"
+        ],
+        "innovation": "公司称，它对 MTAP 缺失癌细胞的选择性高于已报道的 MAT2A 抑制剂。",
+        "summary": "全球多中心 1 期 NCT06414460 仍在招募，登记里没有疗效结果。公司在 2025 年业绩里称已完成首例患者给药。",
+        "indication": "MTAP 缺失的实体瘤",
+        "indications": [
+          {
+            "en": "MTAP-deleted cancers",
+            "zh": "MTAP 缺失肿瘤"
+          }
+        ]
+      },
+      "aliases": []
+    },
+    "ism5411": {
+      "name": "Garutadustat",
+      "aliases": [
+        "ISM5411",
+        "ISM012-042"
+      ],
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2022-01",
+          "text": "提名肠道限制性 PHD 抑制剂 ISM012-042 为临床前候选药，用于炎症性肠病。公司称两款 PHD 候选药合计约 12 个月、合成测试约 115 个化合物",
+          "url": "https://www.prnewswire.com/news-releases/insilico-medicine-announces-the-nomination-of-two-preclinical-candidates-for-phd2-12-months-after-program-initiation-301454231.html"
+        },
+        {
+          "date": "2024-12",
+          "text": "公司称 Nature Biotechnology 发表 ISM5411 的临床前研究",
+          "url": "https://insilico.com/news/gyjl5gbtd1-insilico-medicine-completes-first-patien"
+        },
+        {
+          "date": "2026-01",
+          "text": "溃疡性结肠炎 2a 期 BETHESDA 完成首例患者给药。USAN 通用名定为 Garutadustat",
+          "url": "https://insilico.com/news/gyjl5gbtd1-insilico-medicine-completes-first-patien"
+        },
+        {
+          "date": "2026-01",
+          "text": "公司公布澳大利亚 1 期数据：76 名健康人，没有严重不良事件",
+          "url": "https://insilico.com/news/28ohjfj6u1-insilico-medicine-to-present-3-abstracts"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        },
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        },
+        {
+          "name": "Alex Aliper"
+        }
+      ],
+      "basis": "已获批用于肾性贫血的 PHD 抑制剂。论文称，这类药治炎症性肠病没有显效",
+      "brief": {
+        "intro": "口服肠道限制性 PHD1/2 抑制剂，治炎症性肠病。",
+        "problem": "肠黏膜反复破损",
+        "problemNote": "全身性 PHD 药治肠炎无效",
+        "what": "它抑制肠道里的 PHD1 和 PHD2，从而稳住 HIF-1α。论文称，这会促进保护肠黏膜的基因表达，修好屏障，并减轻炎症。它很少进入血液。",
+        "design": [
+          "2022 年 1 月，公司用 Chemistry42 提名临床前候选药 ISM012-042。两款 PHD 候选药合计合成并测试约 115 个化合物，大约 12 个月。",
+          "论文称，生成式 AI 把它做成口服、只留在肠道的 PHD1/2 选择性抑制剂。"
+        ],
+        "innovation": "论文称，已获批的 PHD 抑制剂能治肾性贫血，但治炎症性肠病没有显效。这款药改成肠道限制，想避开全身暴露。",
+        "summary": "澳大利亚 1 期 NCT06012578 给了 76 名健康人，单次 50 到 1000 mg，多次每天 200、400 或 800 mg，共 14 天。公司称没有严重不良事件，ISM5411 组不良事件 25.0%，安慰剂组 55.0%，前者都是 1 级。疗效要看正在进行的溃疡性结肠炎 2a 期 BETHESDA，计划约 80 人。",
+        "indication": "炎症性肠病",
+        "indications": [
+          {
+            "en": "Inflammatory Bowel Disease",
+            "zh": "炎症性肠病"
+          },
+          {
+            "en": "Ulcerative Colitis",
+            "zh": "溃疡性结肠炎"
+          }
+        ]
+      }
+    },
+    "ism6331": {
+      "name": "ISM6331",
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2023-06",
+          "text": "提名泛 TEAD 抑制剂为临床前候选药，骨架由 Chemistry42 生成",
+          "url": "https://insilico.com/news/034jeh2rl1-insilico-medicine-receives-fda-fast-trac"
+        },
+        {
+          "date": "2024-06",
+          "text": "FDA 授予间皮瘤孤儿药资格",
+          "url": "https://insilico.com/news/034jeh2rl1-insilico-medicine-receives-fda-fast-trac"
+        },
+        {
+          "date": "2026-07",
+          "text": "FDA 授予快速通道，用于抗 PD-1 治疗后进展的不可切除恶性胸膜间皮瘤",
+          "url": "https://insilico.com/news/034jeh2rl1-insilico-medicine-receives-fda-fast-trac"
+        },
+        {
+          "date": "2026-10",
+          "text": "ESMO 公布 1 期数据：130 mg 组客观缓解率 40%（2/5）",
+          "url": "https://insilico.com/news/pr8951ba20602e4375b723-insilico-medicine-reports-40-orr-at-130-mg-for-pan-tead-inhibitor-ism6331-designed-using-generative"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        },
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        }
+      ],
+      "basis": "Hippo 通路。公司称，间皮瘤等肿瘤常有 NF2 功能缺失，Merlin 压不住 YAP/TAZ-TEAD",
+      "brief": {
+        "intro": "口服泛 TEAD 抑制剂，治间皮瘤等实体瘤。",
+        "problem": "间皮瘤后线选择少",
+        "problemNote": "标准治疗后容易进展",
+        "what": "它非共价抑制 TEAD1 到 TEAD4。NF2 缺失时，Hippo 通路压不住 YAP/TAZ-TEAD，肿瘤继续增殖。抑制 TEAD 是想把这条转录停下来。",
+        "design": [
+          "Chemistry42 按结构设计新骨架。",
+          "2023 年 6 月提名临床前候选药。"
+        ],
+        "innovation": "公司称它是非共价泛 TEAD 抑制剂，骨架由 Chemistry42 生成。1 期里，130 mg 组 5 名可评估间皮瘤患者有 2 人客观缓解。",
+        "summary": "截至 2026 年 8 月 14 日，1 期 NCT06566079 入组 36 人，130 mg 每天 1 次的客观缓解率是 40%（2/5）。30 到 130 mg 合计客观缓解率 18.2%（4/22），疾病控制率 68.2%。15 到 130 mg 没有剂量限制性毒性，但 130 mg 只有 5 人，剂量爬坡还没结束。公司计划选定剂量后再做随机 2a 期。",
+        "indication": "恶性间皮瘤",
+        "indications": [
+          {
+            "en": "Malignant Mesothelioma",
+            "zh": "恶性间皮瘤"
+          },
+          {
+            "en": "Advanced Solid Tumor",
+            "zh": "晚期实体瘤"
+          }
+        ]
+      },
+      "aliases": []
+    },
+    "ism8969": {
+      "name": "ISM8969",
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2024-12",
+          "text": "提名可入脑的口服 NLRP3 抑制剂为临床前候选药",
+          "url": "https://insilico.com/news/fyvt4m40f1-transforming-parkinsons-disease-treatmen"
+        },
+        {
+          "date": "2025-08",
+          "text": "完成 IND 支持研究。公司称小鼠帕金森模型中 20 mpk 组运动能力接近健康对照",
+          "url": "https://insilico.com/news/fyvt4m40f1-transforming-parkinsons-disease-treatmen"
+        },
+        {
+          "date": "2026-01",
+          "text": "FDA 批准用于帕金森病的临床试验。公司披露与 Hygtia Therapeutics 全球共同开发，双方各持 50% 权益，英矽智能最多可获 6600 万美元首付款和里程碑付款",
+          "url": "https://insilico.com/news/az7xmeem81-insilico-medicine-receives-ind-approval"
+        },
+        {
+          "date": "2026-06",
+          "text": "澳大利亚 1 期完成首例给药，由英矽智能负责这项 1 期",
+          "url": "https://insilico.com/news/bno2kl4lp1-insilico-completes-first-in-human-dosing"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        },
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        }
+      ],
+      "basis": "NLRP3 炎症小体。公司拿已进入临床的外周限制型 NLRP3 抑制剂作比较",
+      "brief": {
+        "intro": "口服可入脑的 NLRP3 抑制剂，治帕金森病。",
+        "problem": "现有药不改病程",
+        "problemNote": "外周限制的药进不了脑",
+        "what": "它抑制 NLRP3 炎症小体。NLRP3 过度激活会让促炎细胞因子过多，加重神经炎症。它能穿过血脑屏障，公司想用它压住中枢的慢性炎症。",
+        "design": [
+          "用 Chemistry42 优化成可入脑的口服分子。",
+          "2024 年 12 月提名临床前候选药。"
+        ],
+        "innovation": "公司称，和已进入临床的外周限制型 NLRP3 抑制剂相比，它能进入中枢。与 Hygtia Therapeutics 全球共同开发，双方各持 50% 权益。",
+        "summary": "1 期 NCT07581431 在澳大利亚做，计划约 80 名健康人和 20 名有心血管风险的肥胖成人，看安全、药代，并取脑脊液看入脑。还没有疗效结果。",
+        "indication": "帕金森病",
+        "indications": [
+          {
+            "en": "Parkinson's Disease",
+            "zh": "帕金森病"
+          }
+        ]
+      },
+      "aliases": []
+    },
+    "ism5939": {
+      "name": "ISM5939",
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2025-05",
+          "text": "Nature Communications 发表设计与临床前结果。论文称 FDA 已批准 1 期剂量设计，IND 172399",
+          "url": "https://doi.org/10.1038/s41467-025-59874-0"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        },
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        }
+      ],
+      "basis": "先行 ENPP1 抑制剂 QS1、QPS2，以及晶体结构 PDB 6wfj 和 6wev。已进入临床的有 RBS2418、TXN10128、SR-8541A",
+      "brief": {
+        "intro": "口服 ENPP1 抑制剂，治实体瘤。",
+        "problem": "免疫治疗覆盖有限",
+        "problemNote": "直接激动 STING 获益有限",
+        "what": "它抑制 ENPP1。ENPP1 会水解 cGAMP，从而压住 STING。抑制以后，细胞外 cGAMP 更稳定，旁边的抗原呈递细胞被激活。论文称，这不会放出毒性炎症因子，也不杀死肿瘤里的 T 细胞。",
+        "design": [
+          "PandaOmics 用多组学把 ENPP1 选成比直接激动 STING 更合适的靶点。",
+          "Chemistry42 从已报道抑制剂 QS1、QPS2 的结合方式出发设计。公司页面称，项目启动 3 个月内得到先导化合物。",
+          "优化后得到口服的 ISM5939。"
+        ],
+        "innovation": "论文称，和根据专利合成的其他已进入 1 期的 ENPP1 抑制剂相比，它酶活更强、结合更紧，小鼠里暴露更高、清除更低。",
+        "summary": "论文报告，小鼠同基因瘤模型里，它和抗 PD-1 或抗 PD-L1 抗体、或化疗合用能抑制肿瘤，耐受性好。文中称 FDA 已批准 1 期剂量设计，IND 172399。人体试验 NCT06724042 尚未开始招募，没有人体疗效数据。",
+        "indication": "实体瘤",
+        "indications": [
+          {
+            "en": "solid tumors",
+            "zh": "实体瘤"
+          }
+        ]
+      },
+      "aliases": []
+    },
+    "ism9528": {
+      "name": "ISM9528",
+      "kind": "自研",
+      "history": [
+        {
+          "date": "2026-07",
+          "text": "提名非阿片类止痛临床前候选药。公司称靶点由 PandaOmics 找出，此前没有被系统关联到止痛",
+          "url": "https://insilico.com/news/3hbxchsjl1-targeting-the-100-billion-market-insilic"
+        },
+        {
+          "date": "2026-12",
+          "text": "阿布扎比探索性早期 1 期完成给药，只有 1 名健康志愿者，剂量 25 mg、45 mg、90 mg",
+          "url": "https://insilico.com/news/pr8ebb50ea27f548730c53-establishing-local-r-d-loop-in-abu-dhabi-insilico-medicine-completes-first-in-human-dosing-for-ism95"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        },
+        {
+          "name": "Feng Ren",
+          "citations": 3825,
+          "hIndex": 30
+        }
+      ],
+      "basis": "公司称靶点此前没有被系统关联到止痛。临床前对照包括吗啡和普瑞巴林",
+      "brief": {
+        "intro": "口服非阿片止痛药，治急性和神经痛。",
+        "problem": "阿片药会上瘾",
+        "problemNote": "非阿片药常压不住剧痛",
+        "what": "公司称它是可入脑的口服小分子，抑制公司称为 Target Z 的靶点。这个靶点过去没有被系统拿来止痛。它不走阿片通路。",
+        "design": [
+          "PandaOmics 从组学里标出这个靶点，再发现已有化合物能对上。",
+          "Chemistry42 重新生成分子，优化选择性和药代，选出 ISM9528。",
+          "2026 年 7 月 22 日提名为临床前候选药。"
+        ],
+        "innovation": "公司称靶点是新的，化学结构也不同，临床前急性术后痛和神经痛模型里优于标准治疗。脊髓神经结扎模型里，中等剂量在给药后 6 小时内与相近剂量的普瑞巴林相当。",
+        "summary": "早期 1 期 NCT07932041 只做了 1 名健康志愿者，2026 年 10 月底到 11 月初依次口服 25 mg、45 mg、90 mg。公司称暴露和剂量成比例，半衰期大约 9 小时。这不是疗效试验，公司准备 2027 年再报正式临床方案。",
+        "indication": "疼痛",
+        "indications": [
+          {
+            "en": "acute postsurgical pain",
+            "zh": "急性术后疼痛"
+          },
+          {
+            "en": "neuropathic pain",
+            "zh": "神经痛"
+          }
+        ]
+      },
+      "aliases": []
+    },
+    "ism8207": {
+      "name": "ISM8207",
+      "kind": "合作开发",
+      "history": [
+        {
+          "date": "2022-01",
+          "text": "与复星医药约定共同开发 QPCTL 项目。英矽智能做到 IND，之后由复星医药做临床并全球共同开发。首付款 1300 万美元同时覆盖该项目和另外 4 个靶点的研发合作，另有股权投资",
+          "url": "https://www.prnewswire.com/news-releases/fosun-pharma-and-insilico-medicine-announce-a-strategic-ai-driven-drug-discovery-and-development-collaboration-to-jointly-advance-multiple-targets-301457569.html"
+        }
+      ],
+      "scientists": [
+        {
+          "name": "Alex Zhavoronkov",
+          "citations": 24814,
+          "hIndex": 75
+        }
+      ],
+      "basis": "CD47-SIRPα 先天免疫检查点。公司称这条信号由 QPCTL 维持",
+      "brief": {
+        "intro": "口服 QPCTL 抑制剂，治实体瘤和 B 细胞淋巴瘤。",
+        "problem": "癌细胞躲开吞噬",
+        "problemNote": "标准治疗耐药后缺药",
+        "what": "它抑制 QPCTL。QPCTL 维持 CD47-SIRPα 这条先天免疫检查点，癌细胞借此躲开吞噬。公司称，在实体瘤和血液瘤模型里，它与利妥昔单抗、抗 PD-1 或紫杉醇合用时抗肿瘤作用更强。",
+        "design": [
+          "这是英矽智能自己的 QPCTL 项目。",
+          "公司页面称，临床前有口服吸收，并与利妥昔单抗、抗 PD-1、紫杉醇或阿扎胞苷合用做过疗效实验。"
+        ],
+        "innovation": "公司称它是口服小分子，针对靠 QPCTL 维持的 CD47-SIRPα 轴，而不是直接阻断 CD47 的抗体。",
+        "summary": "1 期 NCT06445517 仍在招募，登记里没有疗效结果。适应症是晚期实体瘤和复发或难治 B 细胞淋巴瘤。",
+        "indication": "实体瘤和 B 细胞淋巴瘤",
+        "indications": [
+          {
+            "en": "Advanced Solid Tumors",
+            "zh": "晚期实体瘤"
+          },
+          {
+            "en": "Relapsed/Refractory B-cell Lymphoma",
+            "zh": "复发或难治 B 细胞淋巴瘤"
+          }
+        ]
+      },
+      "aliases": []
+    }
+  }
+}

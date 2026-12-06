@@ -1,0 +1,657 @@
+[
+  {
+    "id": "alphafold2",
+    "name": "AlphaFold 2",
+    "org": "DeepMind",
+    "field": "结构预测",
+    "does": "从氨基酸序列预测蛋白三维结构",
+    "problem": "实验解析结构太慢太少",
+    "doi": "10.1038/s41586-021-03819-2",
+    "repo": "google-deepmind/alphafold",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-021-03819-2",
+      "https://github.com/google-deepmind/alphafold"
+    ]
+  },
+  {
+    "id": "alphafold3",
+    "name": "AlphaFold 3",
+    "org": "Google DeepMind",
+    "field": "结构预测",
+    "does": "预测蛋白、核酸和小分子的复合物",
+    "problem": "看清分子之间怎么结合",
+    "doi": "10.1038/s41586-024-07487-w",
+    "repo": "google-deepmind/alphafold3",
+    "buildsOn": [
+      {
+        "id": "alphafold2",
+        "how": "在它之后，把架构更新成扩散生成",
+        "url": "https://doi.org/10.1038/s41586-024-07487-w"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41586-024-07487-w",
+      "https://github.com/google-deepmind/alphafold3"
+    ]
+  },
+  {
+    "id": "rosettafold",
+    "name": "RoseTTAFold",
+    "org": "华盛顿大学蛋白质设计研究所",
+    "field": "结构预测",
+    "does": "用三轨网络预测结构和相互作用",
+    "problem": "要接近实验精度又要快",
+    "doi": "10.1126/science.abj8754",
+    "repo": "RosettaCommons/RoseTTAFold",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1126/science.abj8754",
+      "https://github.com/RosettaCommons/RoseTTAFold"
+    ]
+  },
+  {
+    "id": "rosettafold-all-atom",
+    "name": "RoseTTAFold All-Atom",
+    "org": "华盛顿大学蛋白质设计研究所",
+    "field": "结构预测",
+    "does": "连小分子和核酸一起预测结构",
+    "problem": "蛋白模型盖不住其他分子",
+    "doi": "10.1126/science.adl2528",
+    "repo": "baker-laboratory/RoseTTAFold-All-Atom",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1126/science.adl2528",
+      "https://github.com/baker-laboratory/RoseTTAFold-All-Atom"
+    ]
+  },
+  {
+    "id": "esmfold",
+    "name": "ESMFold",
+    "org": "Meta FAIR",
+    "field": "结构预测",
+    "does": "用语言模型从序列直接折出结构",
+    "problem": "不做比对也要快速出结构",
+    "doi": "10.1126/science.ade2574",
+    "repo": "Biohub/esm-archive",
+    "buildsOn": [
+      {
+        "name": "ESM-2",
+        "how": "用它的语言模型从序列直接折出结构",
+        "url": "https://github.com/Biohub/esm-archive"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1126/science.ade2574",
+      "https://github.com/Biohub/esm-archive"
+    ]
+  },
+  {
+    "id": "esm3",
+    "name": "ESM3",
+    "org": "EvolutionaryScale",
+    "field": "蛋白设计",
+    "does": "按序列、结构和功能生成新蛋白",
+    "problem": "要设计远离已知的蛋白",
+    "doi": "10.1126/science.ads0018",
+    "repo": null,
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1126/science.ads0018"
+    ]
+  },
+  {
+    "id": "openfold",
+    "name": "OpenFold",
+    "org": "Columbia University、Harvard University",
+    "field": "结构预测",
+    "does": "把结构预测做成可重新训练",
+    "problem": "原实现不能自己再训练",
+    "doi": "10.1038/s41592-024-02272-z",
+    "repo": "aqlaboratory/openfold",
+    "buildsOn": [
+      {
+        "id": "alphafold2",
+        "how": "把它重写成可从头训练的开源实现",
+        "url": "https://doi.org/10.1038/s41592-024-02272-z"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41592-024-02272-z",
+      "https://github.com/aqlaboratory/openfold"
+    ]
+  },
+  {
+    "id": "boltz-1",
+    "name": "Boltz-1",
+    "org": "MIT",
+    "field": "结构预测",
+    "does": "开源预测生物分子复合物结构",
+    "problem": "复合物预测长期不够开放",
+    "doi": "10.1101/2024.11.19.624167",
+    "repo": "jwohlwend/boltz",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1101/2024.11.19.624167",
+      "https://github.com/jwohlwend/boltz"
+    ]
+  },
+  {
+    "id": "boltz-2",
+    "name": "Boltz-2",
+    "org": "MIT",
+    "field": "结构预测",
+    "does": "同时预测复合物结构和结合强弱",
+    "problem": "有结构仍算不准亲和力",
+    "doi": "10.1101/2025.06.14.659707",
+    "repo": "jwohlwend/boltz",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1101/2025.06.14.659707",
+      "https://github.com/jwohlwend/boltz"
+    ]
+  },
+  {
+    "id": "chai-1",
+    "name": "Chai-1",
+    "org": "Chai Discovery",
+    "field": "结构预测",
+    "does": "预测分子结构，并可加实验约束",
+    "problem": "预测不好加进实验信息",
+    "doi": "10.1101/2024.10.10.615955",
+    "repo": "chaidiscovery/chai-lab",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1101/2024.10.10.615955",
+      "https://github.com/chaidiscovery/chai-lab"
+    ]
+  },
+  {
+    "id": "protenix",
+    "name": "Protenix",
+    "org": "ByteDance",
+    "field": "结构预测",
+    "does": "开源复现复合物结构预测",
+    "problem": "闭源模型难以核对和改",
+    "doi": "10.1101/2025.01.08.631967",
+    "repo": "bytedance/Protenix",
+    "buildsOn": [
+      {
+        "id": "alphafold3",
+        "how": "照着它把复合物结构预测开源复现",
+        "url": "https://doi.org/10.1101/2025.01.08.631967"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1101/2025.01.08.631967",
+      "https://github.com/bytedance/Protenix"
+    ]
+  },
+  {
+    "id": "rfdiffusion",
+    "name": "RFdiffusion",
+    "org": "华盛顿大学蛋白质设计研究所",
+    "field": "蛋白设计",
+    "does": "用扩散生成新蛋白骨架和功能",
+    "problem": "从头设计蛋白又慢又窄",
+    "doi": "10.1038/s41586-023-06415-8",
+    "repo": "RosettaCommons/RFdiffusion",
+    "buildsOn": [
+      {
+        "id": "rosettafold",
+        "how": "把它的结构网络微调成去噪生成模型",
+        "url": "https://doi.org/10.1038/s41586-023-06415-8"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41586-023-06415-8",
+      "https://github.com/RosettaCommons/RFdiffusion"
+    ]
+  },
+  {
+    "id": "proteinmpnn",
+    "name": "ProteinMPNN",
+    "org": "华盛顿大学蛋白质设计研究所",
+    "field": "蛋白设计",
+    "does": "给蛋白骨架设计氨基酸序列",
+    "problem": "序列设计仍多靠物理方法",
+    "doi": "10.1126/science.add2187",
+    "repo": "dauparas/ProteinMPNN",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1126/science.add2187",
+      "https://github.com/dauparas/ProteinMPNN"
+    ]
+  },
+  {
+    "id": "bindcraft",
+    "name": "BindCraft",
+    "org": "EPFL、Swiss Institute of Bioinformatics",
+    "field": "蛋白设计",
+    "does": "一次生成就能结合目标蛋白",
+    "problem": "设计结合蛋白要大量筛选",
+    "doi": "10.1038/s41586-025-09429-6",
+    "repo": "martinpacesa/BindCraft",
+    "buildsOn": [
+      {
+        "id": "alphafold2",
+        "how": "调用它的权重来直接生成结合蛋白",
+        "url": "https://doi.org/10.1038/s41586-025-09429-6"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41586-025-09429-6",
+      "https://github.com/martinpacesa/BindCraft"
+    ]
+  },
+  {
+    "id": "chroma",
+    "name": "Chroma",
+    "org": "Generate Biomedicines",
+    "field": "蛋白设计",
+    "does": "按条件生成蛋白结构和序列",
+    "problem": "有功能的蛋白只占很小一块",
+    "doi": "10.1038/s41586-023-06728-8",
+    "repo": "generatebio/chroma",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-023-06728-8",
+      "https://github.com/generatebio/chroma"
+    ]
+  },
+  {
+    "id": "evodiff",
+    "name": "EvoDiff",
+    "org": "Microsoft Research",
+    "field": "蛋白设计",
+    "does": "在序列空间里扩散生成新蛋白",
+    "problem": "只生成结构会漏掉很多序列",
+    "doi": "10.7554/elife.112029",
+    "repo": "microsoft/evodiff",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.7554/elife.112029",
+      "https://github.com/microsoft/evodiff"
+    ]
+  },
+  {
+    "id": "ligandmpnn",
+    "name": "LigandMPNN",
+    "org": "华盛顿大学蛋白质设计研究所",
+    "field": "蛋白设计",
+    "does": "按配体和核酸来设计蛋白序列",
+    "problem": "设计序列时不管小分子",
+    "doi": "10.1038/s41592-025-02626-1",
+    "repo": "dauparas/LigandMPNN",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41592-025-02626-1",
+      "https://github.com/dauparas/LigandMPNN"
+    ]
+  },
+  {
+    "id": "saprot",
+    "name": "SaProt",
+    "org": "Westlake University",
+    "field": "蛋白设计",
+    "does": "把结构和序列一起做成语言模型",
+    "problem": "只看序列会漏掉结构信息",
+    "doi": "10.1101/2023.10.01.560349",
+    "repo": "westlake-repl/SaProt",
+    "buildsOn": [
+      {
+        "name": "Foldseek",
+        "how": "用它把三维结构编成模型的结构词元",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1c42513b8895ab11fbbb5b7e8e6b6b02-Abstract-Conference.html"
+      }
+    ],
+    "sources": [
+      "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1c42513b8895ab11fbbb5b7e8e6b6b02-Abstract-Conference.html",
+      "https://github.com/westlake-repl/SaProt"
+    ]
+  },
+  {
+    "id": "evo",
+    "name": "Evo",
+    "org": "Arc Institute、Stanford University",
+    "field": "基因组与变异",
+    "does": "用长上下文建模基因组并做设计",
+    "problem": "从基因序列读懂功能很难",
+    "doi": "10.1126/science.ado9336",
+    "repo": "evo-design/evo",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1126/science.ado9336",
+      "https://github.com/evo-design/evo"
+    ]
+  },
+  {
+    "id": "evo-2",
+    "name": "Evo 2",
+    "org": "Arc Institute",
+    "field": "基因组与变异",
+    "does": "跨生命域预测变异并设计序列",
+    "problem": "基因组尺度的功能还读不懂",
+    "doi": "10.1038/s41586-026-10176-5",
+    "repo": "ArcInstitute/evo2",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-026-10176-5",
+      "https://github.com/ArcInstitute/evo2"
+    ]
+  },
+  {
+    "id": "alphagenome",
+    "name": "AlphaGenome",
+    "org": "Google DeepMind",
+    "field": "基因组与变异",
+    "does": "从百万碱基预测多种基因组功能",
+    "problem": "序列很长又要单碱基精度",
+    "doi": "10.1038/s41586-025-10014-0",
+    "repo": "google-deepmind/alphagenome",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-025-10014-0",
+      "https://github.com/google-deepmind/alphagenome"
+    ]
+  },
+  {
+    "id": "enformer",
+    "name": "Enformer",
+    "org": "DeepMind",
+    "field": "基因组与变异",
+    "does": "整合长程序列来预测基因表达",
+    "problem": "非编码区如何控制表达",
+    "doi": "10.1038/s41592-021-01252-x",
+    "repo": null,
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41592-021-01252-x",
+      "https://github.com/google-deepmind/deepmind-research/blob/master/enformer/README.md"
+    ]
+  },
+  {
+    "id": "nucleotide-transformer",
+    "name": "Nucleotide Transformer",
+    "org": "InstaDeep",
+    "field": "基因组与变异",
+    "does": "预训练基因组模型再用于下游",
+    "problem": "标注少就很难预测表型",
+    "doi": "10.1038/s41592-024-02523-z",
+    "repo": "instadeepai/nucleotide-transformer",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41592-024-02523-z",
+      "https://github.com/instadeepai/nucleotide-transformer"
+    ]
+  },
+  {
+    "id": "borzoi",
+    "name": "Borzoi",
+    "org": "Calico Life Sciences",
+    "field": "基因组与变异",
+    "does": "从序列预测各组织的转录覆盖",
+    "problem": "现有模型看不到转录全貌",
+    "doi": "10.1038/s41588-024-02053-6",
+    "repo": "calico/borzoi",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41588-024-02053-6",
+      "https://github.com/calico/borzoi"
+    ]
+  },
+  {
+    "id": "scgpt",
+    "name": "scGPT",
+    "org": "University of Toronto、Vector Institute",
+    "field": "单细胞",
+    "does": "用生成式模型表示单细胞转录组",
+    "problem": "细胞类型多，数据又杂",
+    "doi": "10.1038/s41592-024-02201-0",
+    "repo": "bowang-lab/scGPT",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41592-024-02201-0",
+      "https://github.com/bowang-lab/scGPT"
+    ]
+  },
+  {
+    "id": "geneformer",
+    "name": "Geneformer",
+    "org": "Broad Institute、Dana-Farber Cancer Institute",
+    "field": "单细胞",
+    "does": "预训练单细胞模型再用于下游",
+    "problem": "稀有组织的数据不够用",
+    "doi": "10.1038/s41586-023-06139-9",
+    "repo": null,
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-023-06139-9"
+    ]
+  },
+  {
+    "id": "uce",
+    "name": "UCE",
+    "org": "Stanford University",
+    "field": "单细胞",
+    "does": "把不同物种的细胞嵌进同一空间",
+    "problem": "细胞类型难以跨物种比较",
+    "doi": "10.1038/s41586-026-10689-z",
+    "repo": "snap-stanford/UCE",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-026-10689-z",
+      "https://github.com/snap-stanford/UCE"
+    ]
+  },
+  {
+    "id": "scfoundation",
+    "name": "scFoundation",
+    "org": "BioMap、Tsinghua University",
+    "field": "单细胞",
+    "does": "预训练大规模单细胞转录组模型",
+    "problem": "基因关系复杂，缺通用模型",
+    "doi": "10.1038/s41592-024-02305-7",
+    "repo": "biomap-research/scFoundation",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41592-024-02305-7",
+      "https://github.com/biomap-research/scFoundation"
+    ]
+  },
+  {
+    "id": "alphamissense",
+    "name": "AlphaMissense",
+    "org": "Google DeepMind",
+    "field": "基因组与变异",
+    "does": "预测错义变异会不会致病",
+    "problem": "多数错义变异意义不明",
+    "doi": "10.1126/science.adg7492",
+    "repo": "google-deepmind/alphamissense",
+    "buildsOn": [
+      {
+        "id": "alphafold2",
+        "how": "把它微调到人群频率上，用来估致病性",
+        "url": "https://doi.org/10.1126/science.adg7492"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1126/science.adg7492",
+      "https://github.com/google-deepmind/alphamissense"
+    ]
+  },
+  {
+    "id": "diffdock",
+    "name": "DiffDock",
+    "org": "MIT",
+    "field": "小分子与药物",
+    "does": "用扩散生成小分子的对接构象",
+    "problem": "分子对接又慢又不够准",
+    "doi": "10.48550/arxiv.2210.01776",
+    "repo": "gcorso/DiffDock",
+    "buildsOn": [],
+    "sources": [
+      "https://openreview.net/forum?id=kKF8_K-mBbS",
+      "https://github.com/gcorso/DiffDock"
+    ]
+  },
+  {
+    "id": "unimol",
+    "name": "Uni-Mol",
+    "org": "DP Technology",
+    "field": "小分子与药物",
+    "does": "用三维构象学习分子通用表示",
+    "problem": "一维二维表示丢掉空间信息",
+    "doi": "10.26434/chemrxiv-2022-jjm0j-v4",
+    "repo": "deepmodeling/Uni-Mol",
+    "buildsOn": [],
+    "sources": [
+      "https://openreview.net/forum?id=6K2RM6wVqKu",
+      "https://github.com/deepmodeling/Uni-Mol"
+    ]
+  },
+  {
+    "id": "chemprop",
+    "name": "Chemprop",
+    "org": "MIT",
+    "field": "小分子与药物",
+    "does": "用图网络预测分子性质",
+    "problem": "分子性质靠实验测不过来",
+    "doi": "10.1021/acs.jcim.9b00237",
+    "repo": "chemprop/chemprop",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1021/acs.jcim.9b00237",
+      "https://github.com/chemprop/chemprop"
+    ]
+  },
+  {
+    "id": "uni",
+    "name": "UNI",
+    "org": "Dana-Farber Cancer Institute、Broad Institute",
+    "field": "病理与医学影像",
+    "does": "自监督学习病理图像的通用表示",
+    "problem": "病理标注贵，而且难泛化",
+    "doi": "10.1038/s41591-024-02857-3",
+    "repo": "mahmoodlab/UNI",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41591-024-02857-3",
+      "https://github.com/mahmoodlab/UNI"
+    ]
+  },
+  {
+    "id": "conch",
+    "name": "CONCH",
+    "org": "Dana-Farber Cancer Institute、Broad Institute",
+    "field": "病理与医学影像",
+    "does": "用图文对照学习病理图像表征",
+    "problem": "病理模型看不懂配套文字",
+    "doi": "10.1038/s41591-024-02856-4",
+    "repo": "mahmoodlab/CONCH",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41591-024-02856-4",
+      "https://github.com/mahmoodlab/CONCH"
+    ]
+  },
+  {
+    "id": "prov-gigapath",
+    "name": "Prov-GigaPath",
+    "org": "Microsoft Research",
+    "field": "病理与医学影像",
+    "does": "用整张切片预训练病理基础模型",
+    "problem": "大切片通常只能看局部",
+    "doi": "10.1038/s41586-024-07441-w",
+    "repo": "prov-gigapath/prov-gigapath",
+    "buildsOn": [
+      {
+        "name": "LongNet",
+        "how": "沿用它的长上下文来编码整张切片",
+        "url": "https://doi.org/10.1038/s41586-024-07441-w"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41586-024-07441-w",
+      "https://github.com/prov-gigapath/prov-gigapath"
+    ]
+  },
+  {
+    "id": "virchow",
+    "name": "Virchow",
+    "org": "Paige",
+    "field": "病理与医学影像",
+    "does": "做临床级病理模型并覆盖罕见癌",
+    "problem": "常见模型盖不住少见癌种",
+    "doi": "10.1038/s41591-024-03141-0",
+    "repo": null,
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41591-024-03141-0"
+    ]
+  },
+  {
+    "id": "retfound",
+    "name": "RETFound",
+    "org": "University College London",
+    "field": "病理与医学影像",
+    "does": "用眼底图像做可迁移的疾病识别",
+    "problem": "影像模型太依赖大量标注",
+    "doi": "10.1038/s41586-023-06555-x",
+    "repo": "rmaphoh/RETFound",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-023-06555-x",
+      "https://github.com/rmaphoh/RETFound"
+    ]
+  },
+  {
+    "id": "medsam",
+    "name": "MedSAM",
+    "org": "University of Toronto、University Health Network",
+    "field": "病理与医学影像",
+    "does": "跨模态分割各类医学图像",
+    "problem": "分割模型换部位就失效",
+    "doi": "10.1038/s41467-024-44824-z",
+    "repo": "bowang-lab/MedSAM",
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41467-024-44824-z",
+      "https://github.com/bowang-lab/MedSAM"
+    ]
+  },
+  {
+    "id": "med-palm-2",
+    "name": "Med-PaLM 2",
+    "org": "Google Research",
+    "field": "医学大模型",
+    "does": "回答医学考试题和长篇问题",
+    "problem": "医学问答还达不到专家",
+    "doi": "10.1038/s41591-024-03423-7",
+    "repo": null,
+    "buildsOn": [
+      {
+        "name": "Med-PaLM",
+        "how": "在它之上做医学微调，并改进推理",
+        "url": "https://doi.org/10.1038/s41591-024-03423-7"
+      }
+    ],
+    "sources": [
+      "https://doi.org/10.1038/s41591-024-03423-7"
+    ]
+  },
+  {
+    "id": "amie",
+    "name": "AMIE",
+    "org": "Google Research",
+    "field": "医学大模型",
+    "does": "用对话完成病史采集和诊断",
+    "problem": "问诊对话很难规模化",
+    "doi": "10.1038/s41586-025-08866-7",
+    "repo": null,
+    "buildsOn": [],
+    "sources": [
+      "https://doi.org/10.1038/s41586-025-08866-7"
+    ]
+  }
+]
