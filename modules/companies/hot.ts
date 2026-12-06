@@ -271,7 +271,8 @@ const modelEntry = z.object({
 });
 type ModelEntry = z.infer<typeof modelEntry>;
 
-/** 看板主人在候选里点「加入」的模型，存在数据目录（Docker 下 API 和 worker 共用这个目录），不改仓库里的名单。 */
+/** 看板主人在候选里点「加入」的模型，存在数据目录（Docker 下 API 和 worker 共用这个目录），不改仓库里的名单。
+ * 这个文件由 candidates.ts 的 syncAddedModels 按库里的候选状态整份重写，库是准的。 */
 export const ADDED_MODELS_FILE = path.join(config.dataDir, "ai-models.added.json");
 
 function readModels(file: string): ModelEntry[] {
@@ -286,9 +287,12 @@ function readModels(file: string): ModelEntry[] {
   }
 }
 
-/** industry/ai-models.json：查证过的模型名单，加上候选里加入的。坏掉的条目跳过，不拖垮整页；同一个 id 以名单里的为准。 */
+/** industry/ai-models.json：查证过的模型名单。 */
+export const curatedModels = () => readModels(path.join(REPO_ROOT, "industry/ai-models.json"));
+
+/** 查证过的名单，加上候选里加入的。坏掉的条目跳过，不拖垮整页；同一个 id 以名单里的为准。 */
 export function modelList(): ModelEntry[] {
-  const listed = readModels(path.join(REPO_ROOT, "industry/ai-models.json"));
+  const listed = curatedModels();
   const ids = new Set(listed.map((model) => model.id));
   return [...listed, ...readModels(ADDED_MODELS_FILE).filter((model) => !ids.has(model.id))];
 }

@@ -7,7 +7,7 @@ import { chatJson } from "@aihot/backend/providers/llm";
 import { BudgetExceededError, ModelUnavailableError } from "@aihot/backend/providers/receipts";
 import { beijingDate } from "@aihot/contracts/time";
 import { room } from "./brief.ts";
-import { ADDED_MODELS_FILE, citationGraph, forgetBoard, modelList, yearAgo, type CandidateView } from "./hot.ts";
+import { ADDED_MODELS_FILE, citationGraph, curatedModels, forgetBoard, modelList, yearAgo, type CandidateView } from "./hot.ts";
 import { readme, readmeText } from "./hot-media.ts";
 import { fetchJson } from "./refresh.ts";
 
@@ -105,7 +105,7 @@ const draftForm = z.object({
   buildsOn: z.array(z.object({ id: z.string(), how: z.string().catch("") })).catch([]),
 });
 /** mention：提到这个仓库的那篇论文的 DOI，只当来源，不当模型自己的论文（那篇可能只是用了或比较了它）。 */
-type Draft = { name: string; org: string; field: string; does: string; buildsOn: Array<{ id: string; how: string }>; mention: string };
+type Draft = { name: string; org: string; field: string; does: string; buildsOn: Array<{ id: string; how: string }>; mention?: string; doi?: string };
 
 /** 免费模型写的草稿只留能核对的：方向必须是名单里有的，建在谁上面只能是名单里的模型。 */
 export function checkedDraft(data: z.infer<typeof draftForm>, knownIds: ReadonlySet<string>, mention: string): Draft | null {
@@ -196,33 +196,6 @@ export function modelId(name: string, taken: ReadonlySet<string>): string {
   return id;
 }
 
-/** 候选里加入的模型追加到数据目录的名单文件；同一个仓库已经在名单里就不重复加。先写临时文件再换名，写到一半断电也不会留下半个名单。 */
-function addToList(repo: string, draft: Draft): void {
-  const listed = modelList();
-  if (listed.some((model) => model.repo?.toLowerCase() === repo)) return;
-  let added: unknown[] = [];
-  try {
-    const raw = JSON.parse(readFileSync(ADDED_MODELS_FILE, "utf8")) as unknown;
-    if (Array.isArray(raw)) added = raw;
-  } catch { /* 还没有这个文件 */ }
-  added.push({
-    id: modelId(draft.name, new Set(listed.map((model) => model.id))),
-    name: draft.name,
-    org: draft.org,
-    field: draft.field,
-    does: draft.does,
-    problem: "",
-    doi: "",
-    repo,
-    buildsOn: draft.buildsOn,
-    sources: [`https://github.com/${repo}`, draft.mention ? `https://doi.org/${draft.mention}` : ""].filter(Boolean),
-  });
-  mkdirSync(path.dirname(ADDED_MODELS_FILE), { recursive: true });
-  const temp = `${ADDED_MODELS_FILE}.${process.pid}.tmp`;
-  writeFileSync(temp, `${JSON.stringify(added, null, 2)}\n`);
-  renameSync(temp, ADDED_MODELS_FILE);
-}
-
 const LOOPBACK = /^(?:127\.\d{1,3}\.\d{1,3}\.\d{1,3}|::1|::ffff:127\.\d{1,3}\.\d{1,3}\.\d{1,3})$/;
 
 /** 本机访客：连进接口的是本机（网页代理或本机命令），网页代理转来的访客地址也是本机。 */
@@ -231,26 +204,49 @@ export function localVisitor(socket: string | undefined, realIp: string | string
   return !!socket && LOOPBACK.test(socket) && (visitor === undefined || LOOPBACK.test(visitor.trim()));
 }
 
-/** 名单文件一次只让一个请求改，两个不同的候选同时加入也不会互相覆盖。 */
+/** 加入的模型以库里 status = 'added' 的候选为准，数据目录的名单文件按它整份重写：
+ * 中途崩溃、文件坏了或被删了，下次重写就恢复，不会把候选卡住，也不会丢。先写临时文件再换名。 */
+export function addedEntries(rows: ReadonlyArray<Pick<Row, "repo" | "draft">>, curated: ReadonlyArray<{ id: string; repo?: string | null }>): unknown[] {
+  const taken = new Set(curated.map((model) => model.id));
+  const known = new Set(curated.flatMap((model) => model.repo ? [model.repo.toLowerCase()] : []));
+  return rows.flatMap((row) => {
+    const draft = row.draft;
+    if (!draft || known.has(row.repo)) return [];
+    known.add(row.repo);
+    const id = modelId(draft.name, taken);
+    taken.add(id);
+    // 早先的草稿把提及的论文存在 doi 里，一样只当来源。
+    const mention = draft.mention ?? draft.doi ?? "";
+    return [{
+      id, name: draft.name, org: draft.org, field: draft.field, does: draft.does, problem: "", doi: "", repo: row.repo, buildsOn: draft.buildsOn,
+      sources: [`https://github.com/${row.repo}`, mention ? `https://doi.org/${mention}` : ""].filter(Boolean),
+    }];
+  });
+}
+
+/** 一次只让一个请求重写名单文件。 */
 let writing: Promise<unknown> = Promise.resolve();
+
+export async function syncAddedModels(): Promise<void> {
+  const job = writing.then(async () => {
+    const rows = await sql<Row[]>`SELECT * FROM hot_model_candidates WHERE status = 'added' ORDER BY decided_at, repo`;
+    mkdirSync(path.dirname(ADDED_MODELS_FILE), { recursive: true });
+    const temp = `${ADDED_MODELS_FILE}.${process.pid}.tmp`;
+    writeFileSync(temp, `${JSON.stringify(addedEntries(rows, curatedModels()), null, 2)}\n`);
+    renameSync(temp, ADDED_MODELS_FILE);
+  });
+  writing = job.catch(() => undefined);
+  await job;
+}
 
 /** 看板主人点了「加入」或「不要」。加入的模型下次更新时取引用数、写中文解读。 */
 export async function decideCandidate(repo: string, action: "add" | "reject"): Promise<boolean> {
-  // 先在库里抢占这一条：两个标签页同时点，只有一个能改成功，另一个返回 false。
+  // 在库里抢占这一条：两个标签页同时点，只有一个能改成功，另一个返回 false。
   const [row] = await sql<Row[]>`UPDATE hot_model_candidates SET status = ${action === "add" ? "added" : "rejected"}, decided_at = now()
     WHERE repo = ${repo} AND status = 'open' AND (${action} = 'reject' OR draft IS NOT NULL) RETURNING *`;
   if (!row) return false;
-  if (action === "add") {
-    const job = writing.then(() => addToList(repo, row.draft!));
-    writing = job.catch(() => undefined);
-    try {
-      await job;
-    } catch (error) {
-      // 名单没写成，就把候选放回去，下次还能点。
-      await sql`UPDATE hot_model_candidates SET status = 'open', decided_at = NULL WHERE repo = ${repo}`;
-      throw error;
-    }
-  }
+  // 名单文件没写成也不要紧：库里已经是 added，下次同步（接口启动、每天更新前）会补上。
+  if (action === "add") await syncAddedModels();
   forgetBoard();
   return true;
 }

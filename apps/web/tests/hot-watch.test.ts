@@ -15,12 +15,14 @@ test("关注的条目和现在比：名次、评分、看点、引用关系变�
   assert.equal(changesOf(before, { drugs: list(row("/b", 90)), models: list(), papers: list() }), null);
 });
 
-test("榜单暂时没取到不算下榜；下榜后点过「都看过了」不再提醒，回到榜上照常比", () => {
+test("下榜后点过「都看过了」不再提醒；回到榜上提一次，看过后再下榜照常提醒；真空榜也算下榜", () => {
   const before = snapOf(row("/a", 80), 2, "drugs");
-  assert.deepEqual(changesOf(before, { drugs: list(), models: list(), papers: list() }), []);
+  assert.equal(changesOf(before, { drugs: list(), models: list(), papers: list() }), null);
   const seen = { ...before, gone: true };
   assert.deepEqual(changesOf(seen, { drugs: list(row("/b", 90)), models: list(), papers: list() }), []);
-  assert.deepEqual(changesOf(seen, { drugs: list(row("/b", 90), row("/a", 80)), models: list(), papers: list() }), []);
+  assert.deepEqual(changesOf(seen, { drugs: list(row("/b", 90), row("/a", 80)), models: list(), papers: list() }), [{ kind: "back" }]);
+  const again = snapOf(row("/a", 80), 2, "drugs");
+  assert.equal(changesOf(again, { drugs: list(row("/b", 90)), models: list(), papers: list() }), null);
   assert.equal(parseWatch([{ ...seen }])[0]!.gone, true);
 });
 

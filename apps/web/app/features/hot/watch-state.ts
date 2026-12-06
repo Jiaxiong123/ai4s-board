@@ -28,15 +28,16 @@ export type Change =
   | { kind: "rank"; from: number; to: number }
   | { kind: "score"; from: number; to: number }
   | { kind: "next"; next: HotRow["next"] }
-  | { kind: "related"; text: string };
+  | { kind: "related"; text: string }
+  | { kind: "back" };
 
-/** 和关注时比，变了哪几样；条目不在候选里了返回 null。
- * 这一栏一条都没有，是榜单暂时没取到，不是都下榜了，当作没变；下榜后点过「都看过了」的也不再提。 */
+/** 和关注时比，变了哪几样；条目不在候选里了返回 null。board 必须是真取到的榜（取不到时页面不调用）。
+ * 下榜后点过「都看过了」的不再提；回到榜上要提一次「回到榜上」，看过后再下榜照常提醒。 */
 export function changesOf(snap: WatchSnap, board: Pick<HotBoard, Tab>): Change[] | null {
   const rows = board[snap.tab].rows;
-  if (!rows.length) return [];
   const index = rows.findIndex((row) => row.href === snap.href);
   if (index < 0) return snap.gone ? [] : null;
+  if (snap.gone) return [{ kind: "back" }];
   const row = rows[index]!;
   const out: Change[] = [];
   if (snap.rank !== index + 1) out.push({ kind: "rank", from: snap.rank, to: index + 1 });

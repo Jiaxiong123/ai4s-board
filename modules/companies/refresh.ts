@@ -397,16 +397,16 @@ async function savePapers(slug: string, key: string, papers: PaperDraft[]) {
 async function refreshOne(company: Company, today: string): Promise<"ok" | "skip"> {
   const token = sponsorQuery(company.id, company.orgNames.find((name) => /[A-Za-z]{4,}/.test(name)) ?? company.en);
   const raws: unknown[] = [];
-  let complete = true;
   for (const name of [token, ...(EXTRA_QUERIES[company.id] ?? [])]) {
     const listed = await ctPages({
       "filter.advanced": `${area("LeadSponsorName", name)} AND AREA[StudyType]INTERVENTIONAL AND (AREA[InterventionType]DRUG OR AREA[InterventionType]BIOLOGICAL)`,
       fields: LIST_FIELDS,
       pageSize: "1000",
     }, 8);
-    if (listed === "fail") return "skip";
+    // 没读全就整次跳过，页面和库里都保留上一份：用一半的列表会让后几页的药从页面消失，还会被当成消失删掉。
+    // shortcut: 一家公司超过 8 页（8000 个试验）就一直不刷新，真遇到时再按年份拆查询。
+    if (listed === "fail" || !listed.complete) return "skip";
     raws.push(...listed.studies);
-    complete &&= listed.complete;
   }
   const trials = leadStudies(raws, company);
   // 一个试验都没拿到，多半是上游出了问题或查询对不上，不是这家公司真的没有在研药：先不动库里的数据。
@@ -418,8 +418,8 @@ async function refreshOne(company: Company, today: string): Promise<"ok" | "skip
   if (!marketed) return "skip";
   const kept = open.filter((group) => ![group.name, ...group.aliases].some((name) => fdaMatches(name, marketed)));
   if (!kept.length) {
-    if (complete) await clearCompany(company.id);
-    return complete ? "ok" : "skip";
+    await clearCompany(company.id);
+    return "ok";
   }
   const saved = new Map((await savedRows(company.id)).map((row) => [row.nct_id, row]));
   const keyOf = new Map(kept.flatMap((group) => group.studies.map((study) => [study.nctId, group.key] as const)));
@@ -446,11 +446,8 @@ async function refreshOne(company: Company, today: string): Promise<"ok" | "skip
   const ids = [...keyOf.keys()];
   const keys = cards.map(({ card }) => card.key);
   await sql.begin(async (tx) => {
-    // 列表没读全时，没读到的试验不一定消失了：只增改，不删。
-    if (complete) {
-      await tx`DELETE FROM company_studies WHERE slug = ${company.id} AND nct_id <> ALL(${ids}::text[])`;
-      await tx`DELETE FROM company_papers WHERE slug = ${company.id} AND drug_key <> ALL(${keys}::text[])`;
-    }
+    await tx`DELETE FROM company_studies WHERE slug = ${company.id} AND nct_id <> ALL(${ids}::text[])`;
+    await tx`DELETE FROM company_papers WHERE slug = ${company.id} AND drug_key <> ALL(${keys}::text[])`;
     await tx`INSERT INTO company_pipeline (slug, drugs, trial_count, note, fetched_at)
       VALUES (${company.id}, ${sql.json(cards.map(({ card }) => card) as never)}, ${trials.length}, ${note}, now())
       ON CONFLICT (slug) DO UPDATE SET drugs = EXCLUDED.drugs, trial_count = EXCLUDED.trial_count, note = EXCLUDED.note, fetched_at = now()`;

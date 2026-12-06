@@ -19,7 +19,7 @@ import { backupLocally } from "./backup.ts";
 import { findDossiers } from "./find.ts";
 import { drugNeighbors } from "./peers.ts";
 import { sessionPrincipal } from "@aihot/backend/admin/auth";
-import { decideCandidate, draftCandidates, findCandidates, listCandidates, localVisitor } from "./candidates.ts";
+import { decideCandidate, draftCandidates, findCandidates, listCandidates, localVisitor, syncAddedModels } from "./candidates.ts";
 
 const SITES: Record<string, string> = {
   hengrui: "https://www.hengrui.com/",
@@ -187,10 +187,12 @@ export default defineServerModule({
   schedules: [
     { name: "companies.refresh", cron: "10 5 * * *", missed: "once", run: refreshCompanies },
     { name: "companies.briefs", cron: "40 6,13,20 * * *", missed: "once", run: () => writeBriefs() },
-    { name: "companies.hot", cron: "20 8 * * *", missed: "once", run: async () => { await refreshHot(); await findCandidates(); await draftCandidates(); } },
+    { name: "companies.hot", cron: "20 8 * * *", missed: "once", run: async () => { await syncAddedModels(); await refreshHot(); await findCandidates(); await draftCandidates(); } },
     { name: "board.backup", cron: "30 4 * * *", missed: "once", run: () => backupLocally() },
   ],
   http(app) {
+    // 接口启动时按库里的候选状态重写一次加入的名单，上次写到一半退出的也补上。
+    void syncAddedModels().catch(() => undefined);
     app.get("/api/ai4s-hot", async (_req, reply) => {
       const board = await hotBoard();
       // 候选不进一小时的缓存：点了「加入」「不要」，刷新就看得到。

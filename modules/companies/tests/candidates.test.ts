@@ -38,3 +38,17 @@ test("候选按钮只有本机访客能点：接口从本机连进来，网页�
   assert.equal(localVisitor("172.18.0.3", "127.0.0.1"), false);
   assert.equal(localVisitor(undefined, "127.0.0.1"), false);
 });
+
+test("加入的名单按库里的候选整份生成：名单里已有的仓库不重复，id 不撞，早先草稿的 doi 只当来源", async () => {
+  const { addedEntries } = await import("../candidates.ts");
+  const draft = (name: string, extra = {}) => ({ name, org: "", field: "结构预测", does: "", buildsOn: [], ...extra });
+  const out = addedEntries([
+    { repo: "lab/alpha", draft: draft("AlphaFold 2") },
+    { repo: "lab/new", draft: draft("ESM 3", { doi: "10.1/old" }) },
+    { repo: "lab/new2", draft: draft("ESM 3", { mention: "10.1/new" }) },
+    { repo: "lab/none", draft: null },
+  ], [{ id: "alphafold2", repo: "Lab/Alpha" }, { id: "esm-3", repo: "x/y" }]) as Array<{ id: string; doi: string; sources: string[] }>;
+  assert.deepEqual(out.map((item) => item.id), ["esm-3-2", "esm-3-3"]);
+  assert.deepEqual(out.map((item) => item.doi), ["", ""]);
+  assert.deepEqual(out[0]!.sources, ["https://github.com/lab/new", "https://doi.org/10.1/old"]);
+});

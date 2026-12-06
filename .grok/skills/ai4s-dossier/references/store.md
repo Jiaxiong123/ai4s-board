@@ -10,7 +10,7 @@
 | 疗效比对照好不好 | `hot_verdicts` | 模型判断，只能四选一 |
 | 热点榜的论文和中文 | `hot_papers` | 程序取，模型写中文，程序把关 |
 | 模型名单 | `industry/ai-models.json` | 查证的人写 |
-| 候选里加入的模型 | 数据目录 `ai-models.added.json` | 看板主人点「加入榜单」 |
+| 候选里加入的模型 | 库里 `hot_model_candidates` 的 `added`，数据目录 `ai-models.added.json` 按它生成 | 看板主人点「加入榜单」 |
 | 模型的被引用和收藏 | `hot_models` | 程序 |
 | 热点榜每天的名次 | `hot_ranks` | 程序，每天刷新后存一份，用来标名次变化 |
 | 热门论文的参考文献 | `hot_paper_refs` | 程序，OpenAlex，一月一次 |
