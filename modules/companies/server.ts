@@ -18,7 +18,8 @@ import { hotBoard, modelPage, paperPage, refreshHot, standingOf } from "./hot.ts
 import { backupLocally } from "./backup.ts";
 import { findDossiers } from "./find.ts";
 import { drugNeighbors } from "./peers.ts";
-import { decideCandidate, draftCandidates, findCandidates, listCandidates } from "./candidates.ts";
+import { sessionPrincipal } from "@aihot/backend/admin/auth";
+import { decideCandidate, draftCandidates, findCandidates, listCandidates, localVisitor } from "./candidates.ts";
 
 const SITES: Record<string, string> = {
   hengrui: "https://www.hengrui.com/",
@@ -198,6 +199,9 @@ export default defineServerModule({
     app.post("/api/ai4s-hot/candidates", async (req, reply) => {
       // 只认本站页面发来的 JSON：别的网页偷偷提交的表单带不上这两样。
       if (req.headers["sec-fetch-site"] !== "same-origin" || !String(req.headers["content-type"] ?? "").startsWith("application/json")) return reply.code(403).send();
+      // 谁能改：在本机打开看板的人（网页代理从本机连进来，访客也是本机），或已登录管理后台的人。
+      // 部署到别的机器（比如 Docker 对外开端口）时，只有管理员能点。
+      if (!localVisitor(req.socket.remoteAddress, req.headers["x-real-ip"]) && !(await sessionPrincipal(req.headers.cookie))) return reply.code(403).send();
       const { repo, action } = (req.body ?? {}) as { repo?: unknown; action?: unknown };
       if (typeof repo !== "string" || !/^[a-z0-9-]{1,39}\/[a-z0-9._-]{1,100}$/.test(repo) || (action !== "add" && action !== "reject")) return reply.code(400).send();
       return (await decideCandidate(repo, action)) ? reply.send({ ok: true }) : reply.code(404).send();

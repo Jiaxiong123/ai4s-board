@@ -90,7 +90,7 @@ function Scheme({ scheme, stack = false }: { scheme: NonNullable<Dossier["scheme
         </div>
         {arrow}
         <div className="min-w-0 self-center">
-          <span className="mb-1.5 block text-center text-ui-caption font-semibold text-accent-ink">{scheme.split}</span>
+          {scheme.split && <span className="mb-1.5 block text-center text-ui-caption font-semibold text-accent-ink">{scheme.split}</span>}
           <ol className="grid grid-cols-[minmax(0,1fr)] gap-1.5">
             {scheme.arms.map((arm) => (
               <li key={arm.label} className={`${box} flex min-w-0 items-baseline justify-between gap-2 py-1.5 ${arm.control ? "" : "ring-accent/40"}`}>

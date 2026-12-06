@@ -1,4 +1,4 @@
-import { readFileSync, renameSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { REPO_ROOT, modelCallsEnabled } from "@aihot/backend/config";
@@ -7,7 +7,7 @@ import { chatJson } from "@aihot/backend/providers/llm";
 import { BudgetExceededError, ModelUnavailableError } from "@aihot/backend/providers/receipts";
 import { beijingDate } from "@aihot/contracts/time";
 import { room } from "./brief.ts";
-import { citationGraph, forgetBoard, modelList, yearAgo, type CandidateView } from "./hot.ts";
+import { ADDED_MODELS_FILE, citationGraph, forgetBoard, modelList, yearAgo, type CandidateView } from "./hot.ts";
 import { readme, readmeText } from "./hot-media.ts";
 import { fetchJson } from "./refresh.ts";
 
@@ -20,7 +20,6 @@ const CANDIDATE_CAP = 10;
 const CANDIDATE_PROMPT = "model-candidate-1";
 const STARS_PER_RUN = 15;
 const FIELDS = ["结构预测", "蛋白设计", "基因组与变异", "单细胞", "小分子与药物", "病理与医学影像", "医学大模型"];
-const MODELS_FILE = path.join(REPO_ROOT, "industry/ai-models.json");
 
 /** 文字里提到的仓库，统一成小写的「owner/name」。 */
 export function reposIn(text: string): string[] {
@@ -105,10 +104,11 @@ const draftForm = z.object({
   does: z.string().catch(""),
   buildsOn: z.array(z.object({ id: z.string(), how: z.string().catch("") })).catch([]),
 });
-type Draft = { name: string; org: string; field: string; does: string; buildsOn: Array<{ id: string; how: string }>; doi: string };
+/** mention：提到这个仓库的那篇论文的 DOI，只当来源，不当模型自己的论文（那篇可能只是用了或比较了它）。 */
+type Draft = { name: string; org: string; field: string; does: string; buildsOn: Array<{ id: string; how: string }>; mention: string };
 
 /** 免费模型写的草稿只留能核对的：方向必须是名单里有的，建在谁上面只能是名单里的模型。 */
-export function checkedDraft(data: z.infer<typeof draftForm>, knownIds: ReadonlySet<string>, doi: string): Draft | null {
+export function checkedDraft(data: z.infer<typeof draftForm>, knownIds: ReadonlySet<string>, mention: string): Draft | null {
   if (!data.isModel || !data.name.trim()) return null;
   return {
     name: data.name.trim().slice(0, 60),
@@ -116,7 +116,7 @@ export function checkedDraft(data: z.infer<typeof draftForm>, knownIds: Readonly
     field: FIELDS.includes(data.field) ? data.field : "其他",
     does: data.does.trim().slice(0, 80),
     buildsOn: data.buildsOn.filter((item) => knownIds.has(item.id)).slice(0, 4),
-    doi,
+    mention,
   };
 }
 
@@ -196,33 +196,61 @@ export function modelId(name: string, taken: ReadonlySet<string>): string {
   return id;
 }
 
-/** 看板主人点了「加入」或「不要」。加入就照草稿写进 industry/ai-models.json，下次更新时自动写中文解读。 */
+/** 候选里加入的模型追加到数据目录的名单文件；同一个仓库已经在名单里就不重复加。先写临时文件再换名，写到一半断电也不会留下半个名单。 */
+function addToList(repo: string, draft: Draft): void {
+  const listed = modelList();
+  if (listed.some((model) => model.repo?.toLowerCase() === repo)) return;
+  let added: unknown[] = [];
+  try {
+    const raw = JSON.parse(readFileSync(ADDED_MODELS_FILE, "utf8")) as unknown;
+    if (Array.isArray(raw)) added = raw;
+  } catch { /* 还没有这个文件 */ }
+  added.push({
+    id: modelId(draft.name, new Set(listed.map((model) => model.id))),
+    name: draft.name,
+    org: draft.org,
+    field: draft.field,
+    does: draft.does,
+    problem: "",
+    doi: "",
+    repo,
+    buildsOn: draft.buildsOn,
+    sources: [`https://github.com/${repo}`, draft.mention ? `https://doi.org/${draft.mention}` : ""].filter(Boolean),
+  });
+  mkdirSync(path.dirname(ADDED_MODELS_FILE), { recursive: true });
+  const temp = `${ADDED_MODELS_FILE}.${process.pid}.tmp`;
+  writeFileSync(temp, `${JSON.stringify(added, null, 2)}\n`);
+  renameSync(temp, ADDED_MODELS_FILE);
+}
+
+const LOOPBACK = /^(?:127\.\d{1,3}\.\d{1,3}\.\d{1,3}|::1|::ffff:127\.\d{1,3}\.\d{1,3}\.\d{1,3})$/;
+
+/** 本机访客：连进接口的是本机（网页代理或本机命令），网页代理转来的访客地址也是本机。 */
+export function localVisitor(socket: string | undefined, realIp: string | string[] | undefined): boolean {
+  const visitor = Array.isArray(realIp) ? realIp[0] : realIp;
+  return !!socket && LOOPBACK.test(socket) && (visitor === undefined || LOOPBACK.test(visitor.trim()));
+}
+
+/** 名单文件一次只让一个请求改，两个不同的候选同时加入也不会互相覆盖。 */
+let writing: Promise<unknown> = Promise.resolve();
+
+/** 看板主人点了「加入」或「不要」。加入的模型下次更新时取引用数、写中文解读。 */
 export async function decideCandidate(repo: string, action: "add" | "reject"): Promise<boolean> {
-  const [row] = await sql<Row[]>`SELECT * FROM hot_model_candidates WHERE repo = ${repo} AND status = 'open'`;
-  if (!row || (action === "add" && !row.draft)) return false;
+  // 先在库里抢占这一条：两个标签页同时点，只有一个能改成功，另一个返回 false。
+  const [row] = await sql<Row[]>`UPDATE hot_model_candidates SET status = ${action === "add" ? "added" : "rejected"}, decided_at = now()
+    WHERE repo = ${repo} AND status = 'open' AND (${action} = 'reject' OR draft IS NOT NULL) RETURNING *`;
+  if (!row) return false;
   if (action === "add") {
-    const list = JSON.parse(readFileSync(MODELS_FILE, "utf8")) as Array<{ id: string; repo?: string | null }>;
-    if (!list.some((model) => model.repo?.toLowerCase() === repo)) {
-      const draft = row.draft!;
-      list.push({
-        id: modelId(draft.name, new Set(list.map((model) => model.id))),
-        name: draft.name,
-        org: draft.org,
-        field: draft.field,
-        does: draft.does,
-        problem: "",
-        doi: draft.doi,
-        repo,
-        buildsOn: draft.buildsOn,
-        sources: [draft.doi ? `https://doi.org/${draft.doi}` : "", `https://github.com/${repo}`].filter(Boolean),
-      } as never);
-      // 先写临时文件再换名，写到一半断电也不会留下半个名单。
-      const temp = `${MODELS_FILE}.tmp`;
-      writeFileSync(temp, `${JSON.stringify(list, null, 2)}\n`);
-      renameSync(temp, MODELS_FILE);
+    const job = writing.then(() => addToList(repo, row.draft!));
+    writing = job.catch(() => undefined);
+    try {
+      await job;
+    } catch (error) {
+      // 名单没写成，就把候选放回去，下次还能点。
+      await sql`UPDATE hot_model_candidates SET status = 'open', decided_at = NULL WHERE repo = ${repo}`;
+      throw error;
     }
   }
-  await sql`UPDATE hot_model_candidates SET status = ${action === "add" ? "added" : "rejected"}, decided_at = now() WHERE repo = ${repo}`;
   forgetBoard();
   return true;
 }

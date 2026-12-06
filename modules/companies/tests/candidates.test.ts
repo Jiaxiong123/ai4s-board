@@ -20,11 +20,21 @@ test("草稿只留能核对的：不是模型的不要，方向和建在谁上�
   const known = new Set(["esm2"]);
   assert.equal(checkedDraft({ isModel: false, name: "X", org: "", field: "", does: "", buildsOn: [] }, known, ""), null);
   const draft = checkedDraft({ isModel: true, name: " AbBind ", org: "", field: "抗体", does: "预测抗体和抗原能否结合", buildsOn: [{ id: "esm2", how: "微调" }, { id: "made-up", how: "" }] }, known, "10.1/x");
-  assert.deepEqual(draft, { name: "AbBind", org: "", field: "其他", does: "预测抗体和抗原能否结合", buildsOn: [{ id: "esm2", how: "微调" }], doi: "10.1/x" });
+  assert.deepEqual(draft, { name: "AbBind", org: "", field: "其他", does: "预测抗体和抗原能否结合", buildsOn: [{ id: "esm2", how: "微调" }], mention: "10.1/x" });
 });
 
 test("名单 id：小写、连字符，重了加数字", () => {
   assert.equal(modelId("Boltz-2", new Set()), "boltz-2");
   assert.equal(modelId("ESM 3", new Set(["esm-3"])), "esm-3-2");
   assert.equal(modelId("蛋白模型", new Set()), "model");
+});
+
+test("候选按钮只有本机访客能点：接口从本机连进来，网页代理转来的访客也是本机", async () => {
+  const { localVisitor } = await import("../candidates.ts");
+  assert.equal(localVisitor("127.0.0.1", "127.0.0.1"), true);
+  assert.equal(localVisitor("::ffff:127.0.0.1", "::1"), true);
+  assert.equal(localVisitor("127.0.0.1", undefined), true);
+  assert.equal(localVisitor("127.0.0.1", "192.168.1.20"), false);
+  assert.equal(localVisitor("172.18.0.3", "127.0.0.1"), false);
+  assert.equal(localVisitor(undefined, "127.0.0.1"), false);
 });

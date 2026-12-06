@@ -10,11 +10,12 @@
 | 疗效比对照好不好 | `hot_verdicts` | 模型判断，只能四选一 |
 | 热点榜的论文和中文 | `hot_papers` | 程序取，模型写中文，程序把关 |
 | 模型名单 | `industry/ai-models.json` | 查证的人写 |
+| 候选里加入的模型 | 数据目录 `ai-models.added.json` | 看板主人点「加入榜单」 |
 | 模型的被引用和收藏 | `hot_models` | 程序 |
 | 热点榜每天的名次 | `hot_ranks` | 程序，每天刷新后存一份，用来标名次变化 |
 | 热门论文的参考文献 | `hot_paper_refs` | 程序，OpenAlex，一月一次 |
 
-数据库每天 04:30 在本机备份一份到 `.data/backups/ai4s-日期.dump`（`modules/companies/backup.ts`，留最近 7 份），不往外传。要恢复：`pg_restore -d ai4s --clean <文件>`。
+数据库每天 04:30 在本机备份一份到 `.data/backups/ai4s-日期.dump`（`modules/companies/backup.ts`，留最近 7 份；先写临时文件，`pg_restore --list` 能列出目录才换成正式文件名，同一天重跑失败不会毁掉早上那份），不往外传。要恢复：`pg_restore -d ai4s --clean <文件>`。
 
 ## 模型怎么调用
 

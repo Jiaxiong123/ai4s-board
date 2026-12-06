@@ -103,6 +103,8 @@ test("试验示意图只用登记字段：延伸期不算一组，对照组标�
   assert.equal(scheme?.weeks, "48");
   assert.ok(scheme?.primary);
   assert.equal(trialScheme({ ...study, arms: [] }, "", ""), null);
+  assert.equal(trialScheme({ ...study, allocation: null, masking: null }, "", "")?.split, "");
+  assert.equal(trialScheme({ ...study, allocation: "NON_RANDOMIZED", masking: null }, "", "")?.split, "不随机分组");
 });
 
 test("登记里的负责人：部门、公司、客服电话不当人名", async () => {

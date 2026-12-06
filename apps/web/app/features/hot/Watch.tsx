@@ -43,8 +43,11 @@ export function WatchChanges({ board }: { board: Pick<HotBoard, Tab> }) {
   const changed = rows.filter((item) => item.changes === null || item.changes.length > 0);
   const quiet = rows.length - changed.length;
   const acknowledge = () => store.save(store.fresh().map((snap) => {
-    const index = board[snap.tab].rows.findIndex((row) => row.href === snap.href);
-    return index < 0 ? snap : snapOf(board[snap.tab].rows[index]!, index + 1, snap.tab);
+    const rows = board[snap.tab].rows;
+    // 榜单没取到时不动；确实下榜的记成 gone，以后不再提醒，回到榜上再照常比。
+    if (!rows.length) return snap;
+    const index = rows.findIndex((row) => row.href === snap.href);
+    return index < 0 ? { ...snap, gone: true } : snapOf(rows[index]!, index + 1, snap.tab);
   }));
   const describe = (change: Change) => {
     if (change.kind === "rank" || change.kind === "score") {

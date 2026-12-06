@@ -3,8 +3,8 @@ import type { HotBoard, HotRow } from "@aihot/companies/hot";
 
 export type Tab = "drugs" | "models" | "papers";
 
-/** 关注那一刻（或上次点「都看过了」时）的样子，拿来和现在比。 */
-export interface WatchSnap { href: string; name: string; tab: Tab; rank: number; score: number; next: string; related: string }
+/** 关注那一刻（或上次点「都看过了」时）的样子，拿来和现在比。gone：点「都看过了」时它已经不在榜上，不再提醒。 */
+export interface WatchSnap { href: string; name: string; tab: Tab; rank: number; score: number; next: string; related: string; gone?: boolean }
 
 const TABS = new Set<string>(["drugs", "models", "papers"]);
 
@@ -13,7 +13,7 @@ export function parseWatch(raw: unknown): WatchSnap[] {
   return raw.flatMap((item): WatchSnap[] => {
     const row = item as Partial<WatchSnap> | null;
     if (!row || typeof row.href !== "string" || !/^\/(?!\/)/.test(row.href) || typeof row.name !== "string" || !TABS.has(String(row.tab))) return [];
-    return [{ href: row.href, name: row.name, tab: row.tab as Tab, rank: Number(row.rank) || 0, score: Number(row.score) || 0, next: String(row.next ?? ""), related: String(row.related ?? "") }];
+    return [{ href: row.href, name: row.name, tab: row.tab as Tab, rank: Number(row.rank) || 0, score: Number(row.score) || 0, next: String(row.next ?? ""), related: String(row.related ?? ""), ...(row.gone === true ? { gone: true } : {}) }];
   }).slice(0, 200);
 }
 
@@ -30,11 +30,13 @@ export type Change =
   | { kind: "next"; next: HotRow["next"] }
   | { kind: "related"; text: string };
 
-/** 和关注时比，变了哪几样；条目不在候选里了返回 null。 */
+/** 和关注时比，变了哪几样；条目不在候选里了返回 null。
+ * 这一栏一条都没有，是榜单暂时没取到，不是都下榜了，当作没变；下榜后点过「都看过了」的也不再提。 */
 export function changesOf(snap: WatchSnap, board: Pick<HotBoard, Tab>): Change[] | null {
   const rows = board[snap.tab].rows;
+  if (!rows.length) return [];
   const index = rows.findIndex((row) => row.href === snap.href);
-  if (index < 0) return null;
+  if (index < 0) return snap.gone ? [] : null;
   const row = rows[index]!;
   const out: Change[] = [];
   if (snap.rank !== index + 1) out.push({ kind: "rank", from: snap.rank, to: index + 1 });

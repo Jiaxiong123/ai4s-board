@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { REPO_ROOT, modelCallsEnabled } from "@aihot/backend/config";
+import { REPO_ROOT, config, modelCallsEnabled } from "@aihot/backend/config";
 import { sql } from "@aihot/backend/db";
 import { chatJson } from "@aihot/backend/providers/llm";
 import { BudgetExceededError, ModelUnavailableError } from "@aihot/backend/providers/receipts";
@@ -271,10 +271,12 @@ const modelEntry = z.object({
 });
 type ModelEntry = z.infer<typeof modelEntry>;
 
-/** industry/ai-models.json：查证过的模型名单。坏掉的条目跳过，不拖垮整页。 */
-export function modelList(): ModelEntry[] {
+/** 看板主人在候选里点「加入」的模型，存在数据目录（Docker 下 API 和 worker 共用这个目录），不改仓库里的名单。 */
+export const ADDED_MODELS_FILE = path.join(config.dataDir, "ai-models.added.json");
+
+function readModels(file: string): ModelEntry[] {
   try {
-    const raw = JSON.parse(readFileSync(path.join(REPO_ROOT, "industry/ai-models.json"), "utf8")) as unknown;
+    const raw = JSON.parse(readFileSync(file, "utf8")) as unknown;
     return (Array.isArray(raw) ? raw : []).flatMap((item) => {
       const parsed = modelEntry.safeParse(item);
       return parsed.success ? [parsed.data] : [];
@@ -282,6 +284,13 @@ export function modelList(): ModelEntry[] {
   } catch {
     return [];
   }
+}
+
+/** industry/ai-models.json：查证过的模型名单，加上候选里加入的。坏掉的条目跳过，不拖垮整页；同一个 id 以名单里的为准。 */
+export function modelList(): ModelEntry[] {
+  const listed = readModels(path.join(REPO_ROOT, "industry/ai-models.json"));
+  const ids = new Set(listed.map((model) => model.id));
+  return [...listed, ...readModels(ADDED_MODELS_FILE).filter((model) => !ids.has(model.id))];
 }
 
 /** 年初几个月今年的数还少，就把去年也算上。 */
@@ -316,6 +325,8 @@ export async function refreshModels(): Promise<number> {
           .map((row) => [String(row.year), row.cited_by_count as number]));
       }
     }
+    // 没有论文的模型（候选里加入的多半这样），详情只靠代码仓库说明文件，不然永远写不了解读。
+    if (!model.doi && model.repo) await saveModelDetail(model, { title: "", journal: "", year: null, abstract: "", pmcid: null });
     let stars: number | null = null;
     if (model.repo && /^[\w.-]+\/[\w.-]+$/.test(model.repo)) {
       const repo = await fetchJson(`https://api.github.com/repos/${model.repo}`, 1_000_000);

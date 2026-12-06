@@ -1,7 +1,8 @@
 import Cocoa
 import WebKit
 
-// 应用装在本机，启动时复用仓库里的 start.command。仓库在哪由 build.command 编译时写进 BoardRoot.swift 的 boardRoot。
+// 应用装在本机，启动时复用仓库里的 start.command。仓库在哪由 build.command 写进 Info.plist 的 AI4SBoardRoot。
+let boardRoot = (Bundle.main.object(forInfoDictionaryKey: "AI4SBoardRoot") as? String) ?? ""
 let siteURL = URL(string: "http://127.0.0.1:3000/")!
 
 @main

@@ -1,7 +1,7 @@
 // 本机数据库备份：每天导一份到 .data/backups（仓库所在的外接盘，和数据库不在同一块盘），留最近 7 份。
 // 引擎自带的备份要传到云存储，这里只在本机，不往外送数据。
 import { execFile } from "node:child_process";
-import { mkdir, readdir, rm } from "node:fs/promises";
+import { mkdir, readdir, rename, rm } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { config } from "@aihot/backend/config";
@@ -23,9 +23,15 @@ export async function backupLocally(now = new Date()): Promise<string> {
   const url = new URL(config.databaseUrl);
   const env = { ...process.env, ...(url.password ? { PGPASSWORD: decodeURIComponent(url.password) } : {}) };
   url.password = "";
-  await run("pg_dump", ["--format=custom", "--compress=6", "--no-owner", "--file", file, url.href], { env, maxBuffer: 16 * 1024 * 1024 });
-  // 能列出目录才算备份好了。
-  await run("pg_restore", ["--list", file], { maxBuffer: 64 * 1024 * 1024 });
+  // 先写临时文件，能列出目录才换成正式文件名：同一天重跑失败时，早上那份好的备份不会被截断。
+  const temp = `${file}.${process.pid}.tmp`;
+  try {
+    await run("pg_dump", ["--format=custom", "--compress=6", "--no-owner", "--file", temp, url.href], { env, maxBuffer: 16 * 1024 * 1024 });
+    await run("pg_restore", ["--list", temp], { maxBuffer: 64 * 1024 * 1024 });
+    await rename(temp, file);
+  } finally {
+    await rm(temp, { force: true });
+  }
   for (const old of oldBackups(await readdir(dir))) await rm(path.join(dir, old), { force: true });
   return file;
 }

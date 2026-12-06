@@ -734,7 +734,8 @@ export function trialScheme(study: StudyRecord | undefined, primaryZh: string, w
     phase: phaseLabel(study),
     enrollment: study.enrollment,
     who,
-    split: [study.allocation === "RANDOMIZED" ? "随机分组" : arms.length > 1 ? "不随机分组" : "单组", maskWord(study.masking)].filter(Boolean).join(" · "),
+    // 只写登记里明说的；没写是否随机就不推断。
+    split: [study.allocation === "RANDOMIZED" ? "随机分组" : study.allocation === "NON_RANDOMIZED" ? "不随机分组" : arms.length === 1 ? "单组" : "", maskWord(study.masking)].filter(Boolean).join(" · "),
     arms: arms.slice(0, SCHEME_ARMS).map((arm) => {
       const label = armZh(arm.label);
       // 有的登记把标准治疗组、安慰剂组也写成 EXPERIMENTAL，看组名改回对照。
