@@ -1,6 +1,7 @@
 #!/bin/bash
 # 双击启动 AI4S 看板：本机 Postgres、迁移、信源、预算确认，然后在后台跑网站、接口和采集。
-# 只监听 127.0.0.1。模型调用在确认 llm 预算为每分钟 15、每天 900 之后才打开。
+# 只监听 127.0.0.1。模型调用在确认 llm 预算为每分钟 15、每小时和每天 750 之后才打开。
+# 750 而不是 900：免费模型账号每天的次数有限，还要留给别的用途（2026-12-06 定）。
 set -euo pipefail
 cd "$(dirname "$0")"
 # 从访达打开应用时没有终端的 PATH。node 在 nvm 里，用版本号最大的那一个。
@@ -54,10 +55,10 @@ node scripts/migrate.ts
 node scripts/seed.ts
 
 psql -h 127.0.0.1 -d ai4s -v ON_ERROR_STOP=1 -c \
-  "UPDATE budgets SET per_minute=15, per_hour=900, per_day=900, updated_at=now() WHERE service='llm'"
+  "UPDATE budgets SET per_minute=15, per_hour=750, per_day=750, updated_at=now() WHERE service='llm'"
 budget="$(psql -h 127.0.0.1 -d ai4s -tAc "SELECT per_minute || ',' || per_hour || ',' || per_day FROM budgets WHERE service='llm'")"
-if [[ "$budget" != "15,900,900" ]]; then
-  echo "llm 预算没有写成 15,900,900，当前是 ${budget}。不启动模型调用。" >&2
+if [[ "$budget" != "15,750,750" ]]; then
+  echo "llm 预算没有写成 15,750,750，当前是 ${budget}。不启动模型调用。" >&2
   exit 1
 fi
 
