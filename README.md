@@ -60,4 +60,4 @@ macOS 上运行 `bash macos/build.command`，可以编一个「AI4S 看板」应
 
 ## 致谢与许可
 
-基于 [数字生命卡兹克](https://github.com/KKKKhazix) 开源的 [AIHOT](https://github.com/KKKKhazix/AIHOT) 开发，感谢原作者。[MIT 许可](LICENSE)（详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)），截图中的论文原图版权归原出版社。
+基于 [数字生命卡兹克](https://github.com/KKKKhazix) 开源的 [AIHOT](https://github.com/KKKKhazix/AIHOT) 开发，感谢原作者。[MIT 许可](LICENSE)（详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)），看板运行时显示的论文原图版权归原论文和出版社。
