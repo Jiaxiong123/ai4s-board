@@ -243,13 +243,13 @@ export async function syncAddedModels(): Promise<void> {
 }
 
 /** 看板主人点了「加入」或「不要」。加入的模型下次更新时取引用数、写中文解读。 */
-export async function decideCandidate(repo: string, action: "add" | "reject"): Promise<boolean> {
+export async function decideCandidate(repo: string, action: "add" | "reject", sync: () => Promise<void> = syncAddedModels): Promise<boolean> {
   // 在库里抢占这一条：两个标签页同时点，只有一个能改成功，另一个返回 false。
   const [row] = await sql<Row[]>`UPDATE hot_model_candidates SET status = ${action === "add" ? "added" : "rejected"}, decided_at = now()
     WHERE repo = ${repo} AND status = 'open' AND (${action} = 'reject' OR draft IS NOT NULL) RETURNING *`;
   if (!row) return false;
   // 库里改成功就算数。名单文件这次没写成也不报失败（再点会是 404）：接口启动、每天更新时会再同步。
-  if (action === "add") await syncAddedModels().catch((error: unknown) => console.error("ai4s: added models not written yet", error));
+  if (action === "add") await sync().catch((error: unknown) => console.error("ai4s: added models not written yet", error));
   forgetBoard();
   return true;
 }
