@@ -1,4 +1,5 @@
-import { mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import { randomUUID } from "node:crypto";
+import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
 import { REPO_ROOT, modelCallsEnabled } from "@aihot/backend/config";
@@ -224,19 +225,21 @@ export function addedEntries(rows: ReadonlyArray<Pick<Row, "repo" | "draft">>, c
   });
 }
 
-/** 一次只让一个请求重写名单文件。 */
-let writing: Promise<unknown> = Promise.resolve();
-
+/** 从读库到换名整段拿着同一把数据库锁：接口和 worker 两个进程（Docker 下两个容器）一次只有一个在写，
+ * 不会有拿旧数据的把新名单盖掉。临时文件名每次不同，两个容器的进程号一样也撞不上。 */
 export async function syncAddedModels(): Promise<void> {
-  const job = writing.then(async () => {
-    const rows = await sql<Row[]>`SELECT * FROM hot_model_candidates WHERE status = 'added' ORDER BY decided_at, repo`;
+  await sql.begin(async (tx) => {
+    await tx`SELECT pg_advisory_xact_lock(hashtext('ai4s:added-models'))`;
+    const rows = await tx<Row[]>`SELECT * FROM hot_model_candidates WHERE status = 'added' ORDER BY decided_at, repo`;
     mkdirSync(path.dirname(ADDED_MODELS_FILE), { recursive: true });
-    const temp = `${ADDED_MODELS_FILE}.${process.pid}.tmp`;
-    writeFileSync(temp, `${JSON.stringify(addedEntries(rows, curatedModels()), null, 2)}\n`);
-    renameSync(temp, ADDED_MODELS_FILE);
+    const temp = `${ADDED_MODELS_FILE}.${randomUUID()}.tmp`;
+    try {
+      writeFileSync(temp, `${JSON.stringify(addedEntries(rows, curatedModels()), null, 2)}\n`);
+      renameSync(temp, ADDED_MODELS_FILE);
+    } finally {
+      rmSync(temp, { force: true });
+    }
   });
-  writing = job.catch(() => undefined);
-  await job;
 }
 
 /** 看板主人点了「加入」或「不要」。加入的模型下次更新时取引用数、写中文解读。 */
@@ -245,8 +248,8 @@ export async function decideCandidate(repo: string, action: "add" | "reject"): P
   const [row] = await sql<Row[]>`UPDATE hot_model_candidates SET status = ${action === "add" ? "added" : "rejected"}, decided_at = now()
     WHERE repo = ${repo} AND status = 'open' AND (${action} = 'reject' OR draft IS NOT NULL) RETURNING *`;
   if (!row) return false;
-  // 名单文件没写成也不要紧：库里已经是 added，下次同步（接口启动、每天更新前）会补上。
-  if (action === "add") await syncAddedModels();
+  // 库里改成功就算数。名单文件这次没写成也不报失败（再点会是 404）：接口启动、每天更新时会再同步。
+  if (action === "add") await syncAddedModels().catch((error: unknown) => console.error("ai4s: added models not written yet", error));
   forgetBoard();
   return true;
 }

@@ -187,7 +187,13 @@ export default defineServerModule({
   schedules: [
     { name: "companies.refresh", cron: "10 5 * * *", missed: "once", run: refreshCompanies },
     { name: "companies.briefs", cron: "40 6,13,20 * * *", missed: "once", run: () => writeBriefs() },
-    { name: "companies.hot", cron: "20 8 * * *", missed: "once", run: async () => { await syncAddedModels(); await refreshHot(); await findCandidates(); await draftCandidates(); } },
+    { name: "companies.hot", cron: "20 8 * * *", missed: "once", run: async () => {
+      // 名单文件写不进去只记一笔，药物、模型、论文三张榜照常更新。
+      await syncAddedModels().catch((error: unknown) => console.error("ai4s: added models not written", error));
+      await refreshHot();
+      await findCandidates();
+      await draftCandidates();
+    } },
     { name: "board.backup", cron: "30 4 * * *", missed: "once", run: () => backupLocally() },
   ],
   http(app) {
