@@ -62,7 +62,7 @@
 
 名单不会自己变长，所以每天研究榜跑完后再找候选：榜上论文的摘要、近 120 天新闻的正文和链接里写到的 GitHub 仓库，去掉名单里已有的，存进 `hot_model_candidates`。被提到最多的 15 个去问 GitHub 收藏数（没登录每小时只有 60 次）。够格才列（`candidateScore`）：收藏 ≥ 300，或榜上 ≥ 2 篇论文引用（看提到它的那篇论文被榜上几篇引用），或 ≥ 2 条新闻提到。按收藏、引用、新闻合成一个分，模型栏最下面列前 5 个。
 
-列出来之前，免费模型按 `dist/candidate-lite.md` 读说明文件和论文摘要，先判断是不是模型（数据集、工具包、评测记成 `skipped`，不再列），再填名单要的机构、方向、一句话、建在谁上面（`checkedDraft`：方向只能是名单里有的，建在谁上面只能用名单里的 id），每天最多 10 次。卡片上「加入榜单」把草稿追加进 `industry/ai-models.json`（先写临时文件再换名），下次更新时取引用数、写中文解读；「不要」记成 `rejected`，以后不再列。按钮走 `POST /api/ai4s-hot/candidates`，只认本站页面发来的 JSON（`sec-fetch-site: same-origin`）。
+列出来之前，免费模型按 `dist/candidate-lite.md` 读说明文件和论文摘要，先判断是不是模型（数据集、工具包、评测记成 `skipped`，不再列），再填名单要的机构、方向、一句话、建在谁上面（`checkedDraft`：方向只能是名单里有的，建在谁上面只能用名单里的 id），每天最多 10 次。卡片上「加入榜单」先在库里把这条候选抢占成 `added`（两个标签页同时点只有一个成功），数据目录的 `ai-models.added.json`（`ADDED_MODELS_FILE`，Docker 下 API 和 worker 共用）由 `syncAddedModels` 按库里所有 `added` 的候选整份重写（先写临时文件再换名）；加入时、接口启动时、每天更新前各重写一次，所以中途崩溃、文件坏了都能自己恢复，库是准的。`modelList` 读仓库名单加这个文件，仓库里的 `industry/ai-models.json` 不改。下次更新时取引用数；没有论文的模型只靠代码仓库说明文件写详情和中文解读。提到它的那篇论文只记作来源，不当成模型自己的论文。「不要」记成 `rejected`，以后不再列。按钮走 `POST /api/ai4s-hot/candidates`：只认本站页面发来的 JSON（`sec-fetch-site: same-origin`），而且只有本机访客（`localVisitor`）或已登录管理后台的人能点。
 
 只认 GitHub 链接：新闻只写了名字、没给链接的模型认不出来。
 

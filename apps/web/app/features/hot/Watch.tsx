@@ -43,14 +43,17 @@ export function WatchChanges({ board }: { board: Pick<HotBoard, Tab> }) {
   const changed = rows.filter((item) => item.changes === null || item.changes.length > 0);
   const quiet = rows.length - changed.length;
   const acknowledge = () => store.save(store.fresh().map((snap) => {
-    const index = board[snap.tab].rows.findIndex((row) => row.href === snap.href);
-    return index < 0 ? snap : snapOf(board[snap.tab].rows[index]!, index + 1, snap.tab);
+    const rows = board[snap.tab].rows;
+    // 确实下榜的记成 gone，以后不再提醒；回到榜上的照现在重记，gone 就没了。
+    const index = rows.findIndex((row) => row.href === snap.href);
+    return index < 0 ? { ...snap, gone: true } : snapOf(rows[index]!, index + 1, snap.tab);
   }));
   const describe = (change: Change) => {
     if (change.kind === "rank" || change.kind === "score") {
       return change.kind === "rank" ? t(`名次 ${change.from} → ${change.to}`, `rank ${change.from} → ${change.to}`) : t(`评分 ${change.from} → ${change.to}`, `score ${change.from} → ${change.to}`);
     }
     if (change.kind === "related") return change.text;
+    if (change.kind === "back") return t("回到榜上了", "back on the list");
     const next = change.next;
     return next ? t(`看点：${next.date} ${next.label}，${next.note}`, `next: ${next.date} ${next.label}, ${next.note}`) : t("没有在跑的试验了", "no trials running");
   };

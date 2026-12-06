@@ -55,12 +55,8 @@ for size in 16 32 128 256 512; do
 done
 iconutil -c icns "$iconset" -o "$work/AppIcon.icns"
 
-# 仓库在哪编进应用：就是这个脚本所在目录的上一级。
-board="$(cd "$root/.." && pwd)"
-printf 'let boardRoot = "%s"\n' "${board//\"/\\\"}" > "$work/BoardRoot.swift"
-
 swiftc -O -parse-as-library -framework Cocoa -framework WebKit \
-  -o "$work/AI4SBoard" "$root/Sources/main.swift" "$work/BoardRoot.swift"
+  -o "$work/AI4SBoard" "$root/Sources/main.swift"
 
 app="/Applications/AI4S 看板.app"
 rm -rf "$app"
@@ -102,5 +98,7 @@ cat > "$app/Contents/Info.plist" <<'PLIST'
 </dict>
 </plist>
 PLIST
+# 仓库在哪写进 Info.plist（就是这个脚本所在目录的上一级），应用启动时读。plutil 把路径当一个参数，任何字符都原样存。
+plutil -insert AI4SBoardRoot -string "$(cd "$root/.." && pwd)" "$app/Contents/Info.plist"
 codesign --force --sign - "$app"
 echo "已安装 $app"

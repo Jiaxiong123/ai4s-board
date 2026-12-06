@@ -39,7 +39,8 @@ export async function loader({ request }: { request: Request }) {
       return EMPTY_BOARD;
     }),
   ]);
-  return cachedPage(120, { hot, board });
+  // 研究榜没取到时 board 是空榜兜底，「关注」不能拿它判断谁下榜了。
+  return cachedPage(120, { hot, board, boardOk: board !== EMPTY_BOARD });
 }
 
 export function meta({ loaderData, location }: Route.MetaArgs) {
@@ -141,7 +142,7 @@ function EventsMethod() {
 
 export default function HotPage() {
   const t = useT();
-  const { hot, board } = useLoaderData<typeof loader>();
+  const { hot, board, boardOk } = useLoaderData<typeof loader>();
   const [params, setParams] = useSearchParams();
   const current = TABS.find((item) => item.key === params.get("tab")) ?? TABS[0];
   const tab = current.key;
@@ -188,7 +189,7 @@ export default function HotPage() {
       </header>
 
       <Today picks={board.today} />
-      <WatchChanges board={board} />
+      {boardOk && <WatchChanges board={board} />}
 
       <nav aria-label={t("榜单", "Lists")} className="mb-4 mt-1 flex gap-6 overflow-x-auto border-b border-line-soft">
         {TABS.map((item) => (

@@ -73,7 +73,8 @@ function area(field: string, value: string): string {
 
 interface CtPage { studies?: unknown[]; nextPageToken?: string }
 
-async function ctPages(query: Record<string, string>, pages: number): Promise<unknown[] | "fail"> {
+/** complete：所有页都读完了。翻到页数上限还有下一页，就是不完整的，不能拿来判断谁消失了。 */
+async function ctPages(query: Record<string, string>, pages: number): Promise<{ studies: unknown[]; complete: boolean } | "fail"> {
   const studies: unknown[] = [];
   let token: string | undefined;
   for (let i = 0; i < pages; i++) {
@@ -86,7 +87,7 @@ async function ctPages(query: Record<string, string>, pages: number): Promise<un
     token = page.nextPageToken;
     if (!token) break;
   }
-  return studies;
+  return { studies, complete: !token };
 }
 
 function leadStudies(raws: readonly unknown[], company: Company): StudyRecord[] {
@@ -402,8 +403,10 @@ async function refreshOne(company: Company, today: string): Promise<"ok" | "skip
       fields: LIST_FIELDS,
       pageSize: "1000",
     }, 8);
-    if (listed === "fail") return "skip";
-    raws.push(...listed);
+    // 没读全就整次跳过，页面和库里都保留上一份：用一半的列表会让后几页的药从页面消失，还会被当成消失删掉。
+    // shortcut: 一家公司超过 8 页（8000 个试验）就一直不刷新，真遇到时再按年份拆查询。
+    if (listed === "fail" || !listed.complete) return "skip";
+    raws.push(...listed.studies);
   }
   const trials = leadStudies(raws, company);
   // 一个试验都没拿到，多半是上游出了问题或查询对不上，不是这家公司真的没有在研药：先不动库里的数据。
@@ -424,7 +427,7 @@ async function refreshOne(company: Company, today: string): Promise<"ok" | "skip
   for (let i = 0; i < stale.length; i += 20) {
     const full = await ctPages({ "filter.ids": stale.slice(i, i + 20).join(","), pageSize: "20" }, 1);
     if (full === "fail") return "skip";
-    for (const raw of full) {
+    for (const raw of full.studies) {
       const study = parseStudy(raw);
       if (study) await saveStudy(company.id, keyOf.get(study.nctId) ?? "", study, raw, sha256(JSON.stringify(raw)));
     }
