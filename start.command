@@ -4,19 +4,10 @@
 # 750 而不是 900：免费模型账号每天的次数有限，还要留给别的用途（2026-12-06 定）。
 set -euo pipefail
 cd "$(dirname "$0")"
-# 从访达打开应用时没有终端的 PATH。node 在 nvm 里，用版本号最大的那一个。
-node_bin=""
-best=""
-for dir in "${HOME}/.nvm/versions/node/"v*; do
-  [[ -x "${dir}/bin/node" ]] || continue
-  ver="${dir##*/v}"
-  if [[ -z "${best}" ]] || [[ "$(printf '%s\n%s\n' "${best}" "${ver}" | sort -t. -k1,1n -k2,2n -k3,3n | tail -n 1)" == "${ver}" ]]; then
-    best="${ver}"
-    node_bin="${dir}/bin"
-  fi
-done
-export PATH="${node_bin:+${node_bin}:}/opt/homebrew/bin:/usr/local/bin:/opt/homebrew/opt/postgresql@17/bin:/usr/local/opt/postgresql@17/bin:${PATH}"
-mkdir -p logs
+# PATH（从访达、应用打开时没有终端的 PATH）、仓库级锁、认进程，和 stop.command 共用一份。
+# shellcheck disable=SC1091
+source scripts/local-control.sh
+board_lock
 
 if [[ ! -f .env ]]; then
   echo "缺少 .env" >&2
@@ -67,25 +58,35 @@ export COLLECT_ENABLED=true
 export MODEL_CALLS_ENABLED=true
 
 write_pid_and_run() {
-  local name="$1"
-  shift
-  local pidfile="logs/${name}.pid"
-  # 重启电脑后旧 pid 可能归了别的程序，所以连命令一起核对。
-  if [[ -f "$pidfile" ]] && ps -p "$(cat "$pidfile")" -o command= | grep -qF -- "${*: -1}"; then
-    echo "$name 已在运行（pid $(cat "$pidfile")）"
+  local name="$1" pid status=0
+  pid="$(board_pid "$name")" || status=$?
+  if [[ "$status" == 0 ]]; then
+    echo "$name 已在运行（pid ${pid}）"
     return
   fi
-  python3 - "$name" "$@" <<'PY'
+  # 认不准时不起第二份：worker 不占端口，重复了也不会报错，同一件事会做两遍。
+  [[ "$status" == 1 ]] || exit 1
+  # 上一代停止时没清完的子进程，先清掉再起新的；新的起来后停止脚本只认新一代，旧的就没人管了。
+  if ! board_clear_leftover "$name"; then
+    echo "$name 上一代的子进程清不掉，先处理再启动。" >&2
+    exit 1
+  fi
+  # shellcheck disable=SC2046
+  set -- $(board_cmd "$name")
+  pid="$(python3 - "$name" "$@" <<'PY'
 import subprocess, sys
 name, *cmd = sys.argv[1:]
 log = open(f"logs/{name}.log", "ab", buffering=0)
 proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
-open(f"logs/{name}.pid", "w").write(str(proc.pid))
-print(f"{name} pid {proc.pid}")
+print(proc.pid)
 PY
+)"
+  # 连启动时刻一起记，以后按它认进程，防止 pid 被别的同名进程重用。
+  board_record "$name" "$pid"
+  echo "$name pid ${pid}"
 }
 
-write_pid_and_run proxy node scripts/connect-proxy.mjs
+write_pid_and_run proxy
 # 这台 Mac 的系统 DNS 是 fake-ip。代理还没听上就启动采集，公网信源会被当成内网地址拒绝。
 proxy_port="${CONNECT_PROXY_PORT:-8899}"
 proxy_ready=0
@@ -101,9 +102,9 @@ if [[ "$proxy_ready" != 1 ]]; then
   exit 1
 fi
 
-write_pid_and_run api node --env-file=.env apps/api/src/main.ts
-write_pid_and_run worker node --env-file=.env apps/worker/src/main.ts
-write_pid_and_run web node --env-file=.env apps/web/server.ts
+write_pid_and_run api
+write_pid_and_run worker
+write_pid_and_run web
 
 echo "AI4S 看板：http://127.0.0.1:${WEB_PORT}"
 echo "停止：双击 stop.command"
